@@ -1,0 +1,1907 @@
+
+--- PÁGINA 1 ---
+Aula 04 - Evandro
+Dalla Vecchia
+DataPrev (Perfil 6: Gestão de Serviços
+de TIC) Arquitetura de Computadores -
+2026 (Pós-Edital)
+Autor:
+Evandro Dalla Vecchia
+08 de Julho de 2026
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 2 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+Índice
+.1..). .A..r.m...a..z..e..n..a..m...e..n..t.o.. .-. .P...a..d..r.õ..e..s.. .d..e.. .D..i.s..c..o..s. .e.. .I.n..t.e..r..f.a..c.e..s.. .-. .T...e..o..r.i.a..............................................................................................3
+.2..). .A..r.m...a..z..e..n..a..m...e..n..t.o.. .-. .R...e..d..e..s.. .d..e.. .A..r.m...a..z..e..n..a..m...e..n..t.o.. .-. .T..e..o..r..ia....................................................................................................1..1
+.3..). .A..r.m...a..z..e..n..a..m...e..n..t.o.. .-. .P...a..d..r.õ..e..s.. .d..e.. .D..i.s..c..o..s. .e.. .I.n..t.e..r..f.a..c.e..s.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .M...u..l.t.i.b..a..n..c..a..s...........................................2..8
+.4..). .A..r.m...a..z..e..n..a..m...e..n..t.o.. .-. .R...e..d..e..s.. .d..e.. .A..r.m...a..z..e..n..a..m...e..n..t.o.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .M...u..l.t.i.b..a..n..c..a..s..................................................3..2
+.5..). .A..r.m...a..z..e..n..a..m...e..n..t.o.. .-. .R...e..d..e..s.. .d..e.. .A..r.m...a..z..e..n..a..m...e..n..t.o.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .C...E..B...R..A...S..P..E...................................................4..0
+.6..). .A..r.m...a..z..e..n..a..m...e..n..t.o.. .-. .P...a..d..r.õ..e..s.. .d..e.. .D..i.s..c..o..s. .e.. .I.n..t.e..r..f.a..c.e..s.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s. .-.. .M...u..lt.i.b..a..n..c..a..s...................................................4..7
+.7..). .A..r.m...a..z..e..n..a..m...e..n..t.o.. .-. .R...e..d..e..s.. .d..e.. .A..r.m...a..z..e..n..a..m...e..n..t.o.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s.t.õ..e..s.. .-. .M...u..l.t.i.b..a..n..c..a..s..........................................................5..0
+.8..). .A..r.m...a..z..e..n..a..m...e..n..t.o.. .-. .R...e..d..e..s.. .d..e.. .A..r.m...a..z..e..n..a..m...e..n..t.o.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s.t.õ..e..s.. .-. .C...E..B...R..A...S..P...E..........................................................5..5
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 2
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 3 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+P D I
+ADRÕES DE ISCOS E NTERFACES
+Uma coisa é ter um disco rápido, a outra é ter uma comunicação rápida do disco com o restante
+do sistema. Esse "meio de campo" é conhecido como interface, um padrão que define como os
+dados são transmitidos. Vamos ver a seguir as principais interfaces cobradas em concursos.
+IDE (Integrated Drive Electronics) ou PATA (Parallel Advanced Technology Attachment): possui
+vias de transmissão dos sinais paralelas, ou seja, diversos bits são enviados ao mesmo tempo.
+Suporta 2 dispositivos por conexão (master e slave). Abaixo um cabo IDE/PATA de 80 vias (a ponta
+preta deve ser conectada à placa mãe e as outras duas a discos ou drive de discos – CD, DVD etc.
+– uma master e a outra slave):
+Por utilizar uma transmissão paralela você pode pensar que o IDE é mais rápido que SATA (serial),
+mas não é verdade. Como existe interferência entre os sinais paralelos, o desempenho é
+prejudicado e o padrão IDE é mais lento que padrão SATA. Um detalhe: a conexão era feita
+inicialmente por meio de um cabo flat de 40 vias e mais tarde foi lançado um outro modelo de
+cabo flat com 80 vias, sendo que os fios extras servem para evitar a perda de dados causada por
+ruídos.
+Para configurar o disco como principal (master) ou secundário (slave) são utilizados jumpers, que
+são peças plásticas com um pequeno filamento de metal responsável pela condução de
+eletricidade. De acordo com a disposição dessas peças nos chamados pinos, o fluxo de
+eletricidade é desviado, ativando configurações distintas. Na figura abaixo vemos um jumper
+configurando o HD como master:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 3
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 4 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+SATA (Serial Advanced Technology Attachment): interface com transmissão serial que se tornou
+padrão na atualidade, possuindo várias vantagens em relação ao padrão IDE/PATA. Algumas delas
+são:
+• Maiores taxas de transmissão de dados;
+• Dispensa o uso de jumpers;
+• Cabo de conexão e alimentação mais finos (facilita a circulação de ar dentro do gabinete);
+• Em um cabo SATA não é possível ligar mais de um dispositivo, mas as placas mãe atuais
+possuem normalmente vários conectores para esse tipo de cabo.
+Em relação à transferência de dados, o padrão SATA pode alcançar taxas de acordo com o seu
+tipo:
+• SATA I: até 150MB/s;
+• SATA II: até 300MB/s;
+• SATA III: até 600MB/s;
+Em relação ao armazenamento, vamos focar no HD, no SSD, e no armazenamento óptico, assuntos
+bastante cobrados em provas de concurso! O HD (Hard Disk – disco rígido, ou winchester), possui
+a função de armazenar dados. Nele são gravados os programas e os arquivos do computador e
+possui uma capacidade muito superior à da memória RAM. Os dados armazenados no HD não são
+perdidos quando o computador é desligado, ou seja, não é uma memória volátil. Abaixo é
+mostrado o interior de um HD. Como é possível observar, discos rígidos contêm em seu interior
+um ou mais pratos (discos) com uma cabeça de leitura/gravação para cada face, que se
+movimentam presas a um braço. A superfície desses pratos é coberta por um material magnético,
+possibilitando a leitura e gravação pelas cabeças.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 4
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 5 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+A figura a seguir apresenta a distribuição lógica em uma face de um prato do disco rígido, onde
+é possível observar os elementos básicos para a leitura e a gravação de dados: setor, cluster e
+trilha.
+==9c109==
+Um setor é a menor unidade de armazenamento física do dispositivo, e, em geral, tem capacidade
+de 512 bytes (nos discos ópticos pode ser maior como, por exemplo, 2048 bytes), embora discos
+rígidos com setores físicos maiores, tais como 4096 bytes, estejam se tornando cada vez mais
+comuns.
+O cluster é a menor unidade de armazenamento lógica de dados em um dispositivo, podendo ser
+formada, geralmente, de 1 a 128 setores (se o setor for de 512 bytes, o cluster varia de 512 bytes
+a 64KB, na figura a seguir o cluster foi definido como 1024 bytes, ou seja, 2 setores).
+•menor unidade de armazenamento física do
+Setor
+dispositivo
+•menor unidade de armazenamento lógica de
+Cluster
+dados em um dispositivo
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 5
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 6 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+Se um arquivo possuir o tamanho maior do que um cluster, ele será distribuído em tantos clusters
+quanto forem necessários. Entretanto, um mesmo cluster não poderá armazenar mais de um
+arquivo.
+Algumas questões cobram o conhecimento em relação às unidades que representam a capacidade
+de armazenamento. Vamos a elas:
+1 MB = 1 milhão de bytes. Dificilmente você encontrará um HD que utilize a unidade MB, a não
+ser que seja um muito antigo, como por exemplo um de 540MB, utilizado no início dos anos 2000;
+1 GB = 1 bilhão de bytes. Ainda se encontram HDs (usados) ou novos de 500GB, entre outros;
+1 TB = 1 trilhão de bytes. O Terabyte é a unidade mais encontrada para a compra de um HD novo,
+a partir de 1TB.
+Desconsiderando o tempo que o sistema operacional leva para interpretar determinado comando
+e passar a ordem para o controlador do disco, temos o somatório de três tempos para definir o
+tempo de acesso, como veremos a seguir.
+Tempo de busca (seek time): interpretação do endereço pela unidade de controle e movimento
+mecânico do braço para cima da trilha desejada. É o maior componente do tempo de acesso.
+Valores comuns são 5 a 10 ms. Lembre-se, esse braço mecânico é o mais lerdo dos componentes!!!
+Tempo de latência: período decorrido entre a chegada da cabeça de leitura/gravação sobre a
+trilha e a passagem do bloco (setor) desejada sobre a referida cabeça (depende da velocidade de
+rotação do disco). Ou seja, já passamos pelo tempo de busca e a cabeça de leitura/gravação já
+está posicionada na trilha correta, mas como os discos ficam girando, tem que esperar chegar no
+ponto exato (setor) para começar a ler ou gravar os dados. Um exemplo de valor típico é 7200
+rpm (rotações por minuto) - quanto maior esse valor, melhor, ou seja, mais rápido o tempo de
+latência.
+Tempo de transferência: depois de a cabeça de leitura/gravação estar na trilha correta e o setor
+de início ter sido alcançado (com o giro dos discos), é hora de começar a transmitir de fato os
+sinais elétricos (bits) para o destinatário. Esse é o tempo de transferência. Valor típico = 0,4 a 0,8
+ms.
+Aos poucos vem surgindo um substituto para o HD, o SSD (Solid State Disk). Trata-se de uma nova
+tecnologia de armazenamento que não possui partes móveis e é construído em torno de um
+circuito integrado semicondutor, o qual é responsável pelo armazenamento.
+Com a eliminação das partes mecânicas (utilizadas em um HD), há redução de vibrações, tornando
+os SSDs completamente silenciosos. Outra vantagem é o tempo de acesso reduzido à memória
+flash presente nos SSDs em relação aos meios magnéticos e ópticos. O SSD também é mais
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 6
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 7 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+resistente que os HDs comuns devido à ausência de partes mecânicas, algo considerado muito
+importante quando se trata de computadores portáteis.
+O HDD (Hard Disk Drive, muitas vezes chamado apenas de HD) tem como vantagens:
+• menor valor de venda, por ser uma tecnologia mais antiga e popular, com maior produção;
+• maior espaço de armazenamento.
+A desvantagem é o tempo de leitura e escrita maior, devido a ter um funcionamento mecânico (o
+braço tem que se mover até a trilha correta e aguardar o disco rodar até a posição onde deve
+começar a leitura ou gravação).
+O SSD tem como principais vantagens:
+• maior velocidade, pois não possuem partes mecânicas;
+• baixo consumo de energia: chega a gastar duas vezes menos energia que um HD
+convencional.
+Vantagens HDD Vantagens SSD
+menor valor de venda maior velocidade
+maior espaço de baixo consumo de
+armazenamento energia
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 7
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 8 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+A principal desvantagem é o valor de venda (mais caro), mesmo sendo vendido com espaço de
+armazenamento menor do que um HD convencional. Isso ocorre porque ainda não atingiu um
+grande volume de vendas, para realizar uma produção em massa.
+Um dispositivo de armazenamento ótico é uma unidade eletromecânica que pode gravar e ler
+informações sobre um meio especial de disco utilizando uma luz laser. As unidades óticas são
+projetadas para trabalhar com vários tipos de mídia: CD (Compact Disc), DVD (Digital Versatile
+Disc) e discos Blu-ray.
+Para a gravação dos dados em um disco um feixe de laser é utilizado para queimar buracos
+(inchaços) em um material especial. Esse fluxo de dados é colocado em um caminho em espiral,
+começando na trilha mais interna em direção à borda do disco. Nos discos fabricados em massa
+(discos industriais - ex.: discos de músicas ou filmes), os dados são colocados no disco por uma
+máquina de estampagem.
+Os dispositivos (unidades ou drives) de armazenamento ótico utilizavam interface IDE
+antigamente, mas na atualidade é mais comum encontrar a interface SATA. Abaixo é possível ver
+a frente de um drive de CD com interface IDE (à esquerda) e a parte de trás de um drive de CD
+com interface SATA (à direita).
+Existem alguns tipos de CDs ou DVDs com diferentes capacidades de armazenamento, mas as
+mais comuns são:
+• CD - 700MB;
+• DVD - 4,7GB (uma camada) ou 8,5 GB (dupla camada).
+Para saber se o drive a ser utilizado permite ou não a gravação de dados é importante verificar
+essas “letrinhas” a seguir. Obviamente que, além do drive, a mídia a ser utilizada também deve
+permitir a gravação e/ou regravação. Vejamos:
+• Drive de CD-ROM: permite apenas a leitura de CD-ROMs (ROM - Read Only Memory), ou
+seja, aqueles CDs de música que compramos em lojas (por exemplo);
+• CD-R/RW: permite a leitura de qualquer tipo de CD e a gravação em CD-R (CDs que só
+podem ser gravados uma vez) e CD-RW (CDs regraváveis – podem ser gravados quantas
+vezes quiser).
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 8
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 9 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+• DVD-ROM: permite apenas a leitura de CD-ROMs e DVD-ROMs. DVD-ROMs eram muito
+utilizados em filmes, principalmente quando havia muitas locadoras (hoje existem poucas);
+• DVD-R/RW: permite a leitura de qualquer tipo de CD e DVD, além da gravação em CD-R e
+DVD-R (mídias que só podem ser gravadas uma vez), CD-RW e DVD-RW (mídias regraváveis
+– podem ser gravadas quantas vezes quiser).
+Nas mídias que permitem a gravação (CD-R e DVD-R) uma informação que aparece no formato
+“1X” até “16X” significa que a mídia pode ser gravada em qualquer aparelho gravador que rode
+numa faixa de velocidade que vai de 1X a 16X.
+Em mídias regraváveis (CD-RW e DVD-RW), o primeiro X indica a velocidade de regravação,
+enquanto o segundo X indica a velocidade de gravação. Por exemplo, se a embalagem indicar
+“4X-10X”, isso quer dizer que a gravação é feita em 10X e a regravação é feita em 4X. Um X
+equivale a 150 KB/s.
+Vale a pena lembrar que a mídia ótica é a mais lenta na hierarquia de memórias, sendo mais lenta
+inclusive que o drive de discos rígidos (HDD).
+1. (CESPE/Polícia Federal - 2018) Seek time é o tempo que a cabeça de leitura e gravação de um
+disco rígido leva para ir de uma trilha a outra do disco.
+Comentários:
+Tempo de busca (seek time): interpretação do endereço pela unidade de controle e movimento
+mecânico do braço para cima da trilha desejada. É o maior componente do tempo de acesso.
+Valores comuns são 5 a 10 ms. Lembre-se, esse braço mecânico é o mais lerdo dos componentes!!!
+Portanto, a questão está correta.
+Gabarito: Correta
+2. (CESPE/FUB - 2016) O SSD (solid state drive) utiliza memória flash para armazenamento não
+volátil de dados.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 9
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 10 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+Questão direta ao ponto. Já vimos algumas vezes que o SSD utiliza memória flash, enquanto o HD
+utiliza discos magnéticos e um braço mecânico com cabeças de leitura/gravação. Portanto, a
+questão está correta.
+Gabarito: Correta
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 10
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 11 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+S /R A
+ERVIÇOS EDES DE RMAZENAMENTO
+Há um bom tempo atrás estávamos acostumados a ter mídias de armazenamento dentro dos
+servidores...e pronto! Mas muita coisa evoluiu e hoje temos maneiras para garantir um melhor
+desempenho, como por exemplo as redes de armazenamento. Basicamente existe o storage
+conectado diretamente ao servidor (DAS - Directed Attached Storage) e as redes de storage
+independentes, as quais possuem uma combinação de protocolos específicos e interfaces de
+discos (NAS - Network Attached Storage e SAN - Storage Area Network). Abaixo podemos ver
+uma figura retirada do livro do Veras, a qual mostra as interfaces mais comuns (mas não as únicas)
+para o armazenamento interno em um servidor, para DAS, SAN e NAS. Detalhes sobre interfaces
+de discos veremos mais adiante.
+Na sequência veremos alguns conceitos importantes de armazenamento e depois os tipos
+cobrados em provas de concurso.
+Armazenamento, Replicação e Formatação de Dados
+O armazenamento de discos é o sistema físico ou lógico onde os dados são armazenados em
+discos rígidos (HDDs) ou discos de estado sólido (SSDs). Existem diferentes tipos e
+configurações, que variam de acordo com o uso e necessidades de desempenho e resiliência de
+um órgão/empresa. As principais tecnologias e configurações incluem:
+● RAID (Redundant Array of Independent Disks): Usa múltiplos discos para oferecer
+desempenho e/ou redundância;
+● SAN (Storage Area Network): Um sistema de armazenamento em rede que conecta
+múltiplos dispositivos a uma rede de dados dedicada, permitindo maior desempenho e
+flexibilidade (veremos detalhes na sequência);
+● NAS (Network Attached Storage): Uma solução de armazenamento conectada diretamente
+a uma rede, permitindo o compartilhamento de arquivos entre usuários e dispositivos
+(veremos detalhes na sequência).
+Replicação dos Dados
+A replicação de dados é o processo de criar cópias idênticas de um conjunto de dados para
+garantir alta disponibilidade (High Availability) e integridade. A replicação é importante para
+manter os dados disponíveis em caso de falhas e desastres, e ocorre em diferentes formas e
+contextos:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 11
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 12 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+● Replicação Síncrona: Os dados são gravados simultaneamente em duas ou mais
+localizações, sendo considerado “gravado” quando todas as cópias são atualizadas;
+● Replicação Assíncrona: Os dados são copiados para outro local de armazenamento, mas
+sem sincronização em tempo real. As cópias são realizadas em intervalos, o que implica em
+um melhor desempenho, porém com um pequeno risco de perda de dados recente;
+● Replicação de Armazenamento em Nuvem: Serviços de nuvem frequentemente replicam
+dados em vários locais geograficamente dispersos, garantindo alta disponibilidade e
+recuperação rápida em casos de desastres naturais ou falhas regionais;
+● Replicação Geográfica: Frequentemente utilizada por grandes corporações para garantir
+que os dados estejam acessíveis em várias regiões.
+Formatação dos Dados
+A formatação de dados é o processo de estruturar e organizar os dados para facilitar a leitura,
+análise e armazenamento, garantindo que estejam em um determinado padrão. Essa
+padronização é essencial para que sistemas, usuários e softwares possam interpretar e manipular
+os dados de forma eficiente. Os principais aspectos da formatação de dados incluem:
+● Tipos de Dados: Numérico, texto data/hora, booleano etc.;
+● Formatos de Arquivo: CSV (Comma-Separated Values - dados organizados em colunas e
+linhas, separados por vírgulas), JSON (JavaScript Object Notation - formato leve, com
+dados estruturados em pares de chave-valor), XML (Extensible Markup Language -
+formato hierárquico com tags, usado para representar dados complexos de maneira
+estruturada), entre outros tantos;
+● Formatação de Campos Específicos: Números podem ser formatados para incluir casas
+decimais, separadores de milhar, prefixos de moeda etc. (ex.: R$1.111.22). Outros campos
+específicos são as datas, endereços, telefones etc.;
+● Padrões de Formatação e Validação: Expressões Regulares (Regex) podem ser usadas para
+validar o formato de dados como e-mails, CPFs, telefones etc.
+Tipos de Storage: Bloco, Objeto e CAS
+Basicamente existem três tipos de storage: bloco, objeto e Content Addressable Storage (CAS),
+como veremos a seguir.
+Storage de Bloco (Block Storage)
+O armazenamento em bloco organiza os dados em blocos independentes de tamanho fixo,
+gerenciados pelo sistema operacional do servidor. Cada bloco recebe um identificador único e
+pode ser armazenado em discos físicos ou virtuais. Possui as seguintes características:
+● Utilizado em sistemas de arquivos (ex.: NTFS, ext2/3/4 etc.) e bancos de dados;
+● Alto desempenho e baixa latência;
+● Suporta RAID e replicação para redundância;
+● Acesso via protocolo iSCSI, Fibre Channel (FC) ou NVMe-oF.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 12
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 13 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+Suas vantagens são:
+● Baixa latência e alto desempenho;
+● Controle preciso sobre a estrutura de dados;
+● Boa integração com sistemas operacionais.
+Suas desvantagens são:
+● Requer gerenciamento mais complexo;
+● Menos eficiente para armazenamento massivo e distribuído.
+Armazenamento Orientado a Objetos (Object Storage)
+Os servidores de armazenamento orientado a objetos, como o Amazon S3 (Simple Storage
+Service) da AWS, são uma solução amplamente utilizada para armazenar grandes quantidades de
+dados de forma eficiente, escalável e segura. Esse tipo de armazenamento é ideal para dados
+não estruturados, como por exemplo arquivos de imagem, vídeos e registros de log. As
+principais características do “Object Storage” são:
+● No armazenamento orientado a objetos, os dados são armazenados em “objetos”, que
+são compostos de:
+○ Dados Brutos: o conteúdo do arquivo ou dado em si, como por exemplo uma
+imagem;
+○ Metadados: informações adicionais sobre o dado, como autor, data de criação etc.;
+○ ID Único (Key - Chave): identificador exclusivo que permite localizar e acessar o
+objeto;
+● Buckets: Os dados são organizados em “buckets” (baldes), que funcionam como
+contêineres para armazenar e organizar objetos. Cada bucket recebe um nome único e
+pode conter qualquer número de objetos;
+● Escalabilidade: O S3 e outros serviços de armazenamento orientado a objetos escalam
+automaticamente conforme o volume de dados e as necessidades de armazenamento
+aumentam;
+● Alta Disponibilidade e Durabilidade: O S3 replica os dados em várias zonas de
+disponibilidade, garantindo que eles estejam sempre acessíveis e protegidos contra falhas
+de hardware;
+● Controle de Acesso e Segurança: O S3 possui controle granular de permissões, onde o
+usuário define quem pode acessar o bucket e os objetos. Também oferece criptografia dos
+dados armazenados e dos dados em transferência;
+● Políticas de Retenção e Ciclo de Vida: O S3 permite configurar regras de ciclo de vida para
+gerenciar automaticamente o armazenamento dos dados, como a transição de objetos
+entre classes de armazenamento ou a exclusão de dados obsoletos.
+Content Addressable Storage (CAS)
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 13
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 14 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+O Content Addressable Storage (CAS) é um tipo especializado de storage de objeto, onde os
+dados são armazenados e referenciados por um identificador baseado no conteúdo (hash). Como
+funciona?
+● Cada objeto recebe um hash único baseado no seu conteúdo, sendo ideal para
+arquivamento imutável e registros auditáveis;
+● Utiliza protocolos como WORM (Write Once, Read Many).
+Alguns exemplos de uso de CAS são:
+● Armazenamento de documentos legais, imagens médicas, e-mails arquivados;
+● Sistemas de Compliance (LGPD, SOX, entre outros);
+● Proteção contra alterações maliciosas, provocadas por malwares.
+Como vantagens, temos:
+● Garantia de integridade dos dados (verificação via hash);
+● Ideal para retenção de longo prazo;
+● Redução de redundância e deduplicação automática.
+E, como desvantagens, temos:
+● Não é adequado para edição frequente de dados;
+● Pode ter maior latência de acesso devido à verificação de hash.
+Qual a melhor solução?
+Resposta clássica: Depende!!! O storage de bloco é ideal para aplicações que exigem alto
+desempenho e acesso rápido a dados estruturados. O storage de objetos oferece escalabilidade
+para grandes volumes de dados, sendo amplamente usado em nuvem.O CAS é um subtipo de
+storage de objeto voltado para arquivamento seguro e compliance.
+Armazenamento Definido por Software (SDS)
+O Armazenamento Definido por Software (Software Defined Storage, SDS) é uma abordagem
+flexível para a gestão de armazenamento, onde os recursos de armazenamento são desacoplados
+do hardware subjacente e gerenciados por meio de software. Vamos analisar os principais
+conceitos e componentes:
+● Separação entre hardware e software: A camada de software controla os recursos de
+armazenamento, enquanto o hardware pode ser um conjunto heterogêneo de dispositivos
+de armazenamento;
+● Escalabilidade horizontal: Os sistemas podem ser expandidos através da adição de novos
+nós de armazenamento;
+● Automação e orquestração: É utilizado software para automatizar a gestão de volumes,
+provisionamento e políticas de dados;
+● Compatibilidade com múltiplas plataformas: Há o suporte para ambientes de nuvem,
+on-premises (recursos mantidos e gerenciados dentro das instalações físicas da
+organização) e híbridos.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 14
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 15 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+Arquitetura de Armazenamento Distribuído
+A arquitetura de SDS geralmente utiliza um sistema distribuído composto por:
+● Nós de armazenamento: Computadores conectados que fornecem capacidade e poder de
+processamento;
+● Plano de controle, responsável pela gestão, provisionamento e orquestração dos recursos;
+● Plano de dados, que realiza o fluxo e manipulação dos dados (gravação, leitura e
+replicação);
+● Os componentes típicos são:
+○ Mecanismos de replicação para alta disponibilidade;
+○ Distribuição de dados para balanceamento de carga e resiliência;
+○ Metadados centralizados ou distribuídos para localização eficiente dos dados.
+==9c109==
+Desduplicação de Dados
+A desduplicação é o processo que consiste na eliminação de cópias redundantes de dados para
+economizar espaço de armazenamento. Há a identificação dos blocos de dados idênticos,
+armazenando apenas uma instância e usando referências para representar as cópias. Existe em
+nível de:
+● Bloco (atua em blocos de dados menores);
+● Arquivo (remove arquivos duplicados inteiros).
+Compressão de Dados
+A compressão de dados é o processo de redução do tamanho dos dados armazenados para
+maximizar a utilização do espaço. Existem as compressões:
+● Em tempo real, aplicada durante a gravação de dados no sistema;
+● Pós-processamento, realizada após os dados serem armazenados.
+Proteção de Dados
+Alguns procedimentos aplicados na proteção de dados são:
+● Replicação: Mantém cópias redundantes dos dados em diferentes locais ou nós;
+● Erasure Coding: Divide os dados em fragmentos e armazena informações de paridade
+para recuperação de falhas;
+● Snapshots: Capturas de estado dos dados em um momento específico para recuperação
+rápida (muito utilizado em backups);
+● Criptografia: Protege os dados contra acessos não autorizados;
+● Políticas de backup e recuperação: Procuram garantir a restauração eficiente dos dados.
+Níveis de abstração: blocos, objetos e volumes
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 15
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 16 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+No contexto de armazenamento SDS, os sistemas são estruturados em diferentes níveis de
+abstração: blocos, objetos e volumes. Cada abordagem tem características específicas para
+atender a diferentes requisitos de desempenho, gerenciamento e escalabilidade, como veremos
+na sequência.
+Armazenamento em Blocos
+O armazenamento em blocos divide os dados em blocos de tamanho fixo, que são tratados
+individualmente pelo sistema de armazenamento e mapeados diretamente a dispositivos físicos.
+Algumas características são:
+● Granularidade de baixo nível: Os dados são divididos em blocos de 512 bytes ou mais;
+● Desempenho alto: Ideal para sistemas que exigem leitura e gravação rápidas, como por
+exemplo, bancos de dados;
+● Gerenciamento no nível do sistema operacional: Volumes de blocos são montados como
+dispositivos de disco pelo sistema operacional.
+Os protocolos típicos são:
+● iSCSI (Internet Small Computer Systems Interface);
+● Fibre Channel.
+Armazenamento de Objetos
+No armazenamento de objetos, os dados são armazenados como objetos junto com seus
+metadados e um identificador exclusivo. Os objetos não possuem uma estrutura hierárquica
+como diretórios. Algumas características são:
+● Escalabilidade massiva, sendo ideal para o armazenamento de grandes quantidades de
+dados;
+● Metadados ricos, incluindo informações adicionais sobre cada objeto;
+● Não é baseado em blocos ou arquivos, ou seja, os dados são acessados por meio de APIs
+e identificadores, não diretamente pelo sistema operacional.
+Os protocolos típicos são:
+● HTTP/REST para acesso via API;
+● Amazon S3, OpenStack Swift.
+Armazenamento em Volumes
+Os volumes (partições) são uma unidade lógica de armazenamento composta por blocos
+agregados. Um volume é apresentado como uma única entidade ao sistema operacional ou a
+uma aplicação. Algumas características são:
+● Camada lógica sobre blocos físicos, fornecendo abstração para facilitar o gerenciamento;
+● Capacidade de provisionamento, podendo ser configurado com espaço alocado
+dinamicamente;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 16
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 17 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+● Recursos adicionais: Snapshots, replicação, e provisionamento fino.
+Em relação aos protocolos típicos, são usados em conjunto com soluções baseadas em blocos
+(iSCSI, Fibre Channel) ou como volumes virtuais gerenciados por software de SDS.
+DAS (Directed Attached Storage)
+DAS é um sistema de armazenamento conectado diretamente ao computador, utilizando um host
+bus adapter (HBA), sem quaisquer dispositivos de rede intermediários. O acesso é realizado
+diretamente aos blocos de dados, ex.: um arquivo possui 100 blocos, então os 100 blocos são
+buscados, como se fosse um HD interno. Abaixo podemos ver um exemplo de HBA, à esquerda,
+e um exemplo de conexão entre um servidor e um DAS, à direita. Na conexão são mostrados os
+protocolos SAS e SCSI, mas poderiam ser outros também, como por exemplo SATA, Fibre
+Channel (FC) ou iSCSI.
+O HBA mostrado acima utiliza Fibre Channel (FC), enquanto um NIC (Network Interface Card -
+uma placa de rede) geralmente utiliza Ethernet.
+NAS (Network Attached Storage)
+O NAS atua como se fosse um computador comum. Como assim? Para começar, ele possui
+sistema operacional próprio, normalmente dedicado a servir arquivos. Utiliza TCP/IP, CIFS
+(Common Internet File System) e NFS (Network File System), esses dois últimos são sistemas de
+arquivos em rede, o CIFS/SMB é o padrão para o Windows e o NFS para o Linux (na prática,
+qualquer sistema operacional pode suportar qualquer sistema de arquivos, basta possuir a
+implementação adequada).
+Ao lado podemos ver um cenário de um NAS, o
+qual quase sempre é baseado no padrão Gigabit
+Ethernet.
+Atenção: o dado armazenado é o arquivo, e não o
+bloco! Ou seja, um arquivo é solicitado ao NAS e
+ele envia tal arquivo. Não tem como pedir os
+blocos 5 a 200 de um disco do NAS, por exemplo!
+Em relação ao DAS, o NAS é mais escalável, tem
+maior disponibilidade e é mais fácil de gerenciar.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 17
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 18 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+SAN (Storage Area Network)
+Quando falamos em SAN, lembramos de LAN (Local Area Network - rede local). Então vamos
+associar SAN com uma rede separada, específica para o armazenamento de dados, separada da
+LAN. Assim fica mais fácil para diferenciar dos outros tipos que vimos. Abaixo podemos ver como
+funciona. Note que há uma LAN com 2 hubs/switches, 4 computadores (Unix, NT, Netware,
+HTTP), além de 3 servidores. Esses servidores estão conectados “do outro lado” a uma SAN.
+Na SAN podemos ver diversos tipos de armazenamento de dados: RAID, storage óptico,
+armazenamento em fitas, entre outros. Um termo importante que às vezes é cobrado em prova
+de concurso é LAN-free backup, que é um backup de um servidor de dados para um storage
+central sem enviar os dados através da LAN.
+Algumas características da SAN são:
+• Infraestrutura de rede baseada no padrão FC (Fibre Channel) ou Gigabit Ethernet;
+• Conectividade ponto a ponto para servidores e dispositivos de armazenamento, usando
+comutadores FC compatíveis com o protocolo FC;
+• Utiliza roteadores, dispositivos de gateway e cabos que ajudam a interconexão dos
+servidores SAN com dispositivos de armazenamento;
+• Armazenamento baseado em redes dedicadas e escaláveis;
+• A rede SAN opera independentemente do sistema operacional e pode ser composta por
+dispositivos de armazenamento distintos;
+• Protocolos para o transporte dos dados: iSCSI, Fibre Channel (FC), FCoE, NVMe-oF;
+• Armazenamento usualmente no nível de bloco (assim como o DAS);
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 18
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 19 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+• Zoneamento: um dispositivo ou grupo de dispositivos só “enxerga” outro
+dispositivo/grupo que esteja na mesma zona (semelhante a uma VLAN), o que garante a
+segurança nas redes SAN;
+• Suporte a QoS (Qualidade de Serviço): garante que os recursos de armazenamento sejam
+alocados de forma eficiente e que os aplicativos tenham acesso ao desempenho
+necessário.
+Zoneamento
+Em relação aos tipos de zoneamento, há dois métodos principais (hard e soft), que combinam
+com dois conjuntos de atributos (nome e porta), conforme veremos na sequência.
+Soft e hard zoning: O fabric name service permite que cada dispositivo consulte os endereços de
+todos os outros dispositivos (assim como funciona o DNS).
+O soft zoning restringe o fabric name service a mostrar apenas um conjunto de dispositivos
+permitidos. De qualquer forma, qualquer servidor ainda pode acessar qualquer dispositivo pelo
+seu endereço de rede.
+O hard zoning restringe a comunicação através dos fabric switches, o que requer uma
+implementação de hardware eficiente, sendo mais seguro. Afinal, tudo que é feito em hardware
+tende a ser mais seguro do que em software, não é?
+Port e WWN (World Wide Name) zoning: o zoneamento pode ser aplicado tanto à porta do
+switch que um dispositivo está conectado ou ao WWN (nome) do host que está conectado. O
+zoneamento baseado na porta restringe o fluxo de tráfego baseado na porta específica em que
+um dispositivo está conectado, ou seja, se o dispositivo for movido, vai perder o acesso. E, se um
+dispositivo diferente for conectado na porta em questão, ele terá o acesso garantido! O
+zoneamento WWN (name zoning) restringe o acesso pelo nome do dispositivo, então o
+dispositivo pode ser movido, sem problemas de acesso.
+Uma notificação é enviada para todos os nós especificados no caso de mudanças na fabric.
+Trata-se da Registered State Change Notification (RSCN). Isso permite que os nós tenham
+conhecimento imediatamente sobre a fabric e reajam de forma adequada.
+Protocolos
+Veremos quatro dos protocolos possíveis de serem utilizados em uma SAN. Começaremos com
+dois menos conhecidos (em provas de concurso) e depois os dois mais “conhecidos”.
+Fibre Channel over Ethernet (FCoE): É um protocolo que permite o transporte de tráfego de
+Fibre Channel sobre redes Ethernet de alta velocidade, o que permite que as organizações
+consolidem suas redes LAN e SAN, reduzindo custos e simplificando a infraestrutura. Obs.:
+Veremos FC na sequência.
+NVMe over Fabrics (NVMe-oF): É uma especificação que permite o transporte de comandos
+NVMe (Non-Volatile Memory Express) sobre uma rede de dados, como Ethernet ou FC. Isso
+permite que os dispositivos de armazenamento NVMe sejam acessados remotamente com baixa
+latência e alta largura de banda.
+iSCSI (Internet Small Computer System Interface): É um protocolo que encapsula comandos SCSI
+em pacotes IP, permitindo que o armazenamento seja transmitido sobre redes TCP/IP padrão, o
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 19
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 20 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+que torna torna mais fácil e econômico implementar uma SAN usando infraestrutura de rede já
+existente, baseada em Ethernet.
+Um conceito importante é o de LUN (Logical Unit Number), que é o número usado para
+identificar uma unidade lógica de um dispositivo endereçável através do protocolo SCSI ou
+protocolos SAN, que encapsulam SCSI, como Fibre Channel ou iSCSI. Uma LUN pode ser usada
+com qualquer dispositivo que suporta operações de leitura/escrita, mas é frequentemente usada
+para se referir a discos lógicos como os criados em uma SAN.
+Fibre Channel (FC): (o mais citado!) É um protocolo de comunicação de alta velocidade projetado
+especificamente para SANs. Ele oferece taxas de transferência muito altas e baixa latência, sendo
+amplamente adotado em ambientes empresariais. Trata os blocos em nível de E/S como se
+estivesse lidando com um HD interno. Há uma menor perda de sinal em relação ao SCSI (Small
+Computer System Interface) e permite uma maior distância. Também permite a ligação de discos
+SCSI aos servidores e há suporte para protocolos de várias camadas de alto nível, sendo o SCSI o
+mais utilizado.
+O FC (Fibre Channel) pode utilizar fibra óptica ou cobre como meio
+de comunicação. Pelo nome pode ser que o candidato pense que
+aceita apenas a fibra óptica! Fique atento!
+Abaixo uma figura retirada do livro do Veras, onde podemos ver as camadas do FC. Na
+sequência veremos a explicação de cada uma.
+● FC4 - Aplicação: define interfaces com vários protocolos de nível superior; responsável
+pelo encapsulamento das várias camadas;
+● FC3 - Funções auxiliares: implementa compressão, criptografia, striping (multiplica largura
+de banda usando multiplas N_ports), hunt groups (habilidade de mais do que uma porta
+responder a um mesmo endereço), multicast (uma transmissão para várias portas destino)
+etc.;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 20
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 21 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+● FC2 - Camada de Rede: define a estrutura dos frames do FC e os protocolos de sinal, de
+controle de fluxo e as classes de serviço que o FC suporta. Para suportar estes serviços, o
+FC-2 define os formatos de mensagens: Ordered Set, Frame, Sequence e Exchange;
+● FC1 - Camada de Ligação dos dados: implementa a codificação e decodificação do sinal e
+controle de erros;
+● FC0 - Camada Física: inclui cabos, conectores, parâmetros ópticos e elétricos etc.
+Se você já estudou a arquitetura TCP/IP, vai perceber que é muito semelhante às camadas do FC.
+Os componentes do FC são:
+● Portas dos nós: cada nó é fonte ou origem da informação;
+● Cabeamento: fibra óptica ou cobre para pequenas distâncias (lembre-se da pegadinha!);
+● Dispositivos de interconexão: hubs, switches e directors
+o Directors são similares aos switches, com maior número de portas e maior robustez;
+● Unidades de armazenamento;
+● Software de gerenciamento de SAN: gerencia a interface entre os servidores, dispositivos
+de interconexão e redes de storage.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 21
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 22 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+Na terminologia FC, um dispositivo de comunicação é chamado de nó. O HBA (Host Bus
+Adapter), por exemplo, é um nó no FC. Na figura1 a seguir podemos ver exemplos de tipos de
+portas comuns nas redes FC.
+Cada tipo de porta tem uma função e é de fundamental importância saber quais portas e como
+Porta_N (Porta Nó): utilizada para conectar dispositivos
+com os fabric switches ou com Porta_N em configurações
+ponto a ponto.
+Porta_F (Portas Fabric): encontradas nos switches e são
+utilizadas para conectar os switches com as Portas_N.
+Porta_E (Porta de Expansão): utilizadas para a conexão
+entre dois switches Fibre Channel.
+Porta_G (Porta Genérica): encontradas nos switches e são
+capazes de operar como uma Porta_E ou Porta_F.
+Porta_B (Porta Ponte, ou Bridge): utilizada para conectar
+fabrics com componentes não Fibre Channel ou redes
+como LAN e WAN.
+Porta_L (Porta Laço): utilizadas na topologia laço
+arbitrado, onde não são utilizados switches FC. As portas
+F, G, N que tiverem interface com um laço arbitrado serão
+chamadas de Porta_FL, Porta_GL, e Porta_NL.
+elas são utilizadas na conexão dos componentes de uma rede FC. A figura abaixo ilustra os
+principais casos.A conexão do tipo Porta_E para Porta_E (figura abaixo), uma interconexão entre
+switches, é chamada de Inter-Switch Link (ISL).
+1 As figuras a partir desse ponto foram retiradas de Cisco Networkers 2006 - SAN-1501 - Introduction to Storage Area
+Networking.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 22
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 23 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+Um ISL Trunk é um ISL lógico que provê uma largura de banda maior, agrupando conexões físicas
+(de mesma capacidade ou de capacidades diferentes):
+Troncos (trunks) são utilizados para transportar o tráfego que pertence a várias VLANs (Virtual
+LANs) entre dispositivos no mesmo link. Um dispositivo pode determinar qual VLAN o tráfego
+pertence por seu identificador de VLAN. O identificador VLAN é uma etiqueta (tag) que é
+encapsulado com os dados. ISL e 802.1Q dois tipos de encapsulamento que são usados para
+transportar dados de várias VLANs através de ligações interurbanas.
+ISL é um protocolo proprietário da Cisco para a interconexão de vários switches e manutenção
+de informações de VLAN que o tráfego vai entre switches. ISL opera em um ambiente
+ponto-a-ponto e pode suportar até 1000 VLANs. O ISL utiliza Per VLAN Spanning Tree (PVST),
+que executa uma instância do Spanning Tree Protocol (STP) por VLAN. O PVST permite a
+otimização da colocação de interruptor de raiz para cada VLAN e suporta o balanceamento de
+carga de VLANs através de vários links de tronco.
+802.1Q é o padrão IEEE para marcar os pacotes em um tronco e suporta até 4096 VLANs. Em
+802.1Q, o dispositivo de entroncamento insere uma tag de 4 bytes para o quadro original e
+recalcula a sequência de verificação de quadro (FCS) antes que o dispositivo envie o quadro
+sobre o link tronco. Na extremidade receptora, a tag é removida e o quadro é encaminhado para
+a VLAN atribuída. O IEEE 802.1Q define uma única instância de Spanning Tree que corre na
+VLAN nativa para todas as VLANs na rede (Mono Spanning Tree - MST), ou seja, não tem a
+flexibilidade e capacidade de balanceamento de carga do PVST (disponível no ISL).
+As grandes vantagens da tecnologia FC são:
+● Hot-swap: os discos FC podem ser instalados e removidos enquanto o sistema está em
+operação;
+● Padrão ANSI para interfaces: não requer adaptadores especiais;
+● Velocidade: atualmente até 8 Gbit/s, expansível até 10 Gbit/s;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 23
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 24 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+● Loop redundância: permite alta integridade de dados em sistemas com múltiplos drives,
+incluindo FC RAID;
+● Cabeamento mais longo: consegue manter a integridade dos dados em cabos compridos
+(utiliza LVD - Low Voltage Differencial).
+Como vimos, o FC é um conjunto de protocolos. As implementações atualmente utilizadas
+desses protocolos são o Fibre Channel Arbitrated Loop (FC-AL) e o Switched Fabric (FC-SW). Um
+link em FC consiste em duas fibras unidirecionais que transmitem em direções opostas. Cada
+fibra está ligada a uma porta transmissora (TX) e a uma porta receptora (RX). Quando existe um
+Fabric, a fibra pode ser ligada uma porta_N e a uma porta do Fabric (porta_F). Vamos ver essas
+topologias a seguir.
+● Point-to-Point (FC-P2P): Dois dispositivos ligados diretamente. É a topologia mais simples;
+● Arbitrated Loop (FC-AL): Todos os dispositivos estão ligados em loop ou anel. Adicionar
+ou remover dispositivos obriga a ser interrompida toda a atividade. A falha em um
+dispositivo quebra o anel. Existem hubs FC que permitem ligações múltiplas entre
+dispositivos;
+● Switched Fabric (FC-SW): Todos os dispositivos FC estão ligados a switches (Fabric), em
+uma ligação similar às redes Ethernet atuais. Fornece uma estrutura que permite
+interconectar milhares de portas e a distância pode ser estendida (por milhares de
+quilômetros) através do uso de roteadores e outros componentes da SAN.
+1. (COMPERVE/UFRN/2018) Uma rede de área de armazenamento (SAN) utiliza protocolos
+específicos para possibilizar a transferência de dados entre dispositivos em um datacenter.
+São exemplos de protocolos utilizados em uma SAN:
+A) DAS e UDP.
+B) FCP e NAS.
+C) FCP e iSCSI.
+D) iSCSI e UDP.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 24
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 25 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+Comentários:
+Fibre Channel Protocol (FCP) é o que estamos mais acostumados a ver como protocolo utilizado
+por uma SAN. Outro bastante comum é o iSCSI, que é um protocolo que transporta comandos
+SCSI entre um computador anfitrião (initiator) e um dispositivo de destino (target).
+Gabarito: C
+2. (CEBRASPE/TJ-SE/2014) O uso de interfaces Fiber Channel de 10 Gbps nas conexões ISL, em
+relação a interfaces de 8 Gbps, aumenta a largura de banda disponível por ISL e reduz o
+número de conexões entre switches.
+Comentários:
+Analise a figura mostrada na questão anterior (ISL- ligação entre portas E de dois switches).
+Obviamente que se forem utilizadas interfaces de 10 Gbps no lugar de interfaces de 8 Gbps, a
+largura de banda aumenta! A segunda parte da afirmativa eu confesso que fiquei na dúvida, pelo
+jeito que está escrito. Creio que o examinador quis dizer que se a largura de banda total
+permanecer a mesma, ex.: 40 Gbps, então se eu aumentar de 8 para 10 Gbps cada ISL, em vez
+de 5, precisarei de 4 conexões entre switches. Aí a questão pode ser considerada correta. Mas,
+como disse, isso está implícito e não ficou muito claro.
+Gabarito: Correta
+Arquiteturas de Armazenamento Corporativo de Dados:
+Storages Físicos e Virtualizados
+O armazenamento de dados em ambientes corporativos pode ser estruturado de diferentes
+maneiras, de acordo com as necessidades de desempenho, escalabilidade e segurança. As duas
+abordagens principais são Storage Físico (Tradicional) e Storage Virtualizado, como veremos na
+sequência.
+Storage Físico (Tradicional)
+Esse tipo de armazenamento é baseado em hardware dedicado, como SAN (Storage Area
+Network) e NAS (Network-Attached Storage). As vantagens são:
+● Alto desempenho, especialmente quando se utiliza SAN;
+● Controle total sobre o hardware e segurança;
+● Baixa latência, dependendo da infraestrutura;
+● Boa escalabilidade em grandes empresas.
+As desvantagens são:
+● Alto custo inicial e manutenção;
+● Requer espaço físico e refrigeração;
+● Dificuldade de escalabilidade rápida, pois envolve muitos aspectos físicos;
+● Complexidade na administração.
+Storage Virtualizado
+A virtualização de armazenamento desacopla o hardware do armazenamento lógico, criando uma
+camada de abstração entre servidores e dispositivos físicos. os tipos de Storage Virtualizado são:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 25
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 26 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+● SDS (Software-Defined Storage): Armazenamento gerenciado por software, podendo rodar
+em hardware genérico. Exemplo: VMware vSAN;
+● HCI (Hyperconverged Infrastructure): Infraestrutura hiperconvergente que combina
+computação, rede e armazenamento em um único sistema, com software gerenciando
+tudo isso. Exemplos: Nutanix, VMware vSAN;
+● Storage em Nuvem: Armazenamento baseado em provedores como AWS S3, Google
+Cloud Storage, entre outros.
+As vantagens do Storage Virtualizado são:
+● Maior flexibilidade e escalabilidade;
+● Melhor utilização dos recursos (consolidação de storage);
+● Menor dependência de hardware proprietário;
+● Facilidade de gerenciamento com automação.
+Suas desvantagens são:
+● Pode haver maior latência, dependendo da rede;
+● Os custos podem escalar rapidamente em nuvem;
+● Dependência de software para gestão e desempenho.
+Qual a melhor solução?
+A resposta é: Depende! Empresas com alta demanda de desempenho e controle tendem a
+preferir storages físicos SAN/NAS. Ambientes que buscam flexibilidade e escalabilidade, optam
+por virtualização e armazenamento definido por software (SDS, HCI, nuvem). Uma abordagem
+híbrida (SAN/NAS com SDS e nuvem) é cada vez mais utilizada para obter o melhor dos dois
+mundos.
+Gestão e Segurança dos Dados
+A gestão e segurança de dados são fundamentais para garantir a integridade, disponibilidade e
+confidencialidade das informações. Na sequência veremos estratégias robustas para a gestão do
+armazenamento de dados e a sua proteção.
+Gestão de Dados
+As principais práticas de gestão de dados envolvem:
+● Classificação de Dados: Definição dos níveis de criticidade (ex.: confidencial, sensível,
+público), e aplicação de políticas de retenção e exclusão;
+● Governança de Dados: Definição de políticas de acesso, conformidade e auditoria, com a
+garantia de alinhamento com leis como LGPD e HIPAA;
+● Armazenamento e Backup: Uso de tipo de storage adequado (bloco, objeto, CAS),
+implementação de estratégias de backup, replicação para sites de recuperação de
+desastres;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 26
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 27 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+● Desduplicação e Compressão: Redução de espaço em armazenamento, com melhoria no
+desempenho de backup e recuperação;
+● Gerenciamento do Ciclo de Vida dos Dados (ILM - Information Lifecycle Management):
+Automatização da movimentação de dados conforme idade e relevância, arquivamento de
+dados antigos para sistemas de menor custo.
+Segurança de Dados
+A segurança de dados envolve práticas e tecnologias para proteger os dados contra acessos não
+autorizados, vazamentos, corrupção e perda. As principais estratégias de segurança envolvem:
+● Controle de Acesso e Autenticação: Implementação de MFA (Multi-Factor Authentication),
+uso de RBAC (Role-Based Access Control) e ABAC (Attribute-Based Access Control),
+monitoramento de privilégios mínimos para evitar acessos indevidos;
+● Criptografia: Criptografia em mídias de armazenamento e em trânsito (transferência de
+dados), utilização de protocolos seguros como TLS/SSL e AES-256, utilização de HSM
+(Hardware Security Module) para gerenciamento de chaves;
+● Proteção contra Ransomware e Malware: Implementação de snapshots imutáveis em
+storages, monitoramento de comportamentos anômalos, atualização e aplicação de
+patches de segurança;
+● Monitoramento e Auditoria: SIEM (Security Information and Event Management) para
+análise de logs, DLP (Data Loss Prevention) para evitar vazamento de dados sensíveis, além
+de auditoria contínua para conformidade regulatória;
+● Recuperação de Desastres e Continuidade: Implementação de sites de Disaster Recovery
+(DR), testes periódicos de backup e recuperação, planos de contingência e resposta a
+incidentes.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 27
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 28 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+Q C - P D
+UESTÕES OMENTADAS ADRÕES DE ISCOS E
+I - M
+NTERFACES ULTIBANCAS
+1. (FUNCAB/IF-AM - 2014) São exemplos de memória ótica e de memória magnética,
+respectivamente:
+A) disco rígido e mídia CDROM.
+B) mídia bluray e mídia de DVD.
+C) mídia de DVD e fita magnética.
+D) fita magnética e disquetes.
+E) pen drive e disco rígido.
+Comentários:
+São mídia óticas: CDs, DVDs e Blu-rays. São mídias magnéticas: HDs, disquetes e fitas magnéticas.
+SSDs e pen drives utilizam memória flash. Portanto, a alternativa C está correta e é o gabarito da
+questão.
+Gabarito: Letra C
+2. (CESPE/FUB - 2015) As unidades SSD (solid state drive) possuem menor tempo de acesso à
+memória do que os HDs magnéticos ou os drives ópticos; porém, essas unidades apresentam
+a desvantagem de ainda utilizarem partes móveis eletromecânicas, o que aumenta a vibração
+e o ruído do equipamento.
+Comentários:
+As unidades que possuem partes mecânicas são os HDs (aquele braço mecânico contendo as
+cabeças de leitura/gravação). Isso não ocorre com as unidades de SSD, as quais possuem memória
+flash. Portanto, a questão está errada.
+Gabarito: Errada
+3. (CESPE/TCU - 2015) Embora a tecnologia flash dos discos de estado sólido (SSDs) ofereça
+vantagens de desempenho significativas em comparação aos HDDs, o custo do desempenho
+tende a ser mais elevado por gigabyte de armazenamento. O ganho de desempenho será
+menor para aplicações com cargas de trabalho em que grandes blocos de dados sequenciais
+sejam lidos de uma só vez. Nesse caso, se as cabeças do disco forem reposicionadas com muito
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 28
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 29 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+menos frequência, a vantagem relativa também será menor porque os HDDs convencionais
+tendem a ser melhores.
+Comentários:
+Bom, tudo que é melhor tende a ser mais caro, não é? É o caso do SSD, em relação ao HD. A
+grande vantagem do SSD é sua velocidade, pois não possui parte mecânica (aquele braço que fica
+se movendo entre as trilhas em um HD, por exemplo). Em situações em que há muitos movimentos
+do braço no HD, a leitura/gravação de dados se torna cada vez mais lenta. Por isso, quando há a
+comparação em uma situação em que um HD utilize pouco a parte mecânica (dados não
+fragmentados, por exemplo) com um SSD, a vantagem do SSD será menor.
+Portanto, a questão está correta.
+Gabarito: Correta
+4. (CESPE/FUB - 2016) O SSD (solid state drive) utiliza memória flash para armazenamento não
+volátil de dados.
+Comentários:
+Questão direta ao ponto. Já vimos algumas vezes que o SSD utiliza memória flash, enquanto o HD
+utiliza discos magnéticos e um braço mecânico com cabeças de leitura/gravação. Portanto, a
+questão está correta.
+Gabarito: Correta
+5. (IF-PE/IF-PE - 2017) TEXTO 08 - O UV400 da Kingston é impulsionado por uma controladora
+Marvell de quatro canais, proporcionando velocidades incríveis e melhor desempenho
+comparado com um disco rígido mecânico. Ele aumenta drasticamente a frequência de
+resposta do seu computador e é 10 vezes mais rápido do que um disco rígido de 7200 RPM.
+Mais robusto, confiável e durável do que um disco rígido, o UV400 é produzido com o uso de
+memória Flash. Para facilitar a instalação o UV400 está disponível em kits e em várias
+capacidades, de 120GB até 960GB.
+O TEXTO 08 traz a descrição de um produto do site de seu fabricante. Assinale a alternativa
+que melhor descreve a tecnologia de armazenamento adotada pelo UV400.
+A) Serial ATA.
+B) Mídia Blu-ray.
+C) Solid-State Drive.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 29
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 30 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+D) Small Computer System Interface.
+E) Redundant Array of Independent Disks.
+Comentários:
+HDD (Hard Disk Drive): possui discos com duas faces cada, com uma superfície magnética em cada
+face. Para a leitura e escrita possui braços mecânicos com cabeças de leitura/gravação. Utiliza a
+unidade RPM (rotações por minuto) para descrever a velocidade de rotação.
+SSD (Solid-State Drive, também chamado de Solid-State Disk): não possui “partes mecânicas”,
+utiliza memória flash.
+Portanto, a alternativa C está correta e é o gabarito da questão.
+==9c109==
+Gabarito: Letra C
+6. (CESPE/EBSERH - 2018) Ainda que possuam uma interface semelhante, os discos SCSI e IDE
+são diferentes em relação ao modo como seus cilindros, trilhas e setores são organizados.
+Comentários:
+O modo de funcionamento “interno” (cilindros, trilhas e setores), a parte dos dados em si, é o
+mesmo para discos IDE ou SCSI. O que muda é a maneira de se comunicar com o sistema, como
+os dados são transmitidos/recebidos. Afinal de contas, SCSI e IDE são interfaces (responsáveis por
+fazer o “meio de campo”). Portanto, a questão está errada.
+Gabarito: Errada
+7. (CESPE/EBSERH - 2018) Ainda que possuam uma interface semelhante, os discos SCSI e IDE
+são diferentes em relação ao modo como seus cilindros, trilhas e setores são organizados.
+Comentários:
+SCSI e IDE (PATA) são apenas interfaces. O modo como os cilindros, trilhas e setores são
+organizados em HDs permanecem do mesmo jeito! Portanto, a questão está errada.
+Gabarito: Errada
+8. (CESPE/Polícia Federal - 2018) Seek time é o tempo que a cabeça de leitura e gravação de um
+disco rígido leva para ir de uma trilha a outra do disco.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 30
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 31 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+Tempo de busca (seek time): interpretação do endereço pela unidade de controle e movimento
+mecânico do braço para cima da trilha desejada. É o maior componente do tempo de acesso.
+Valores comuns são 5 a 10 ms. Lembre-se, esse braço mecânico é o mais lerdo dos componentes!!!
+Portanto, a questão está correta.
+Gabarito: Correta
+9. (CS-UFG/IF Goiano - 2019) Considerando as unidades de armazenamento de dados sob a
+perspectiva histórica, a princípio, houve a presença de partes móveis em seus projetos. No
+entanto, devido à evolução tecnológica, foram desenvolvidas unidades que não se enquadram
+no conjunto dos “acionadores de disco”, como é o caso do
+A) HDD
+B) ODD
+C) SSD
+D) FDD
+Comentários:
+O SSD (Solid State Drive) não possui partes mecânicas e não há um acionamento de disco. O HDD
+(Hard Disk Drive) e o disquete (Floppy Disk Drive) possuem o acionamento, assim como o disco
+óptico (ODD). Portanto, a alternativa C está correta e é o gabarito da questão.
+Gabarito: Letra C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 31
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 32 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+Q C - M
+UESTÕES OMENTADAS ULTIBANCAS
+1. (CETAP/BANPARÁ/2025) No contexto de armazenamento de dados o que é um(a) SAN?
+A) É um protocolo de compartilhamento de arquivos que permite que sistemas operacionais
+diferentes, como Windows, Linux e macOS, compartilhem arquivos e recursos em uma rede.
+B) É um dispositivo de armazenamento conectado à rede que permite o acesso e
+compartilhamento de arquivos entre múltiplos usuários e sistemas.
+C) É um protocolo de rede que permite a comunicação de dados entre servidores e dispositivos
+de armazenamento através de redes IP, como LANs, WANSs ou a Internet. Ele encapsula
+comandos SCSI em pacotes TCP/IP, possibilitando que os servidores acessem dispositivos de
+armazenamento remoto como se estivessem conectados localmente.
+D) É uma rede dedicada de alta velocidade que conecta servidores a dispositivos de
+armazenamento em bloco, permitindo que os servidores acessem o armazenamento como se
+fosse local.
+E) É um sistema de armazenamento conectado diretamente a um servidor, oferecendo alta
+performance e baixo custo, mas com capacidade limitada de compartilhamento.
+Comentários:
+A) Isso descreve o protocolo SMB (Server Message Block) ou o NFS (Network File System). Tais
+protocolos são usados em NAS. A SAN não trabalha com arquivos, trabalha com blocos de
+dados.
+B) Essa é a definição de NAS (Network Attached Storage). O NAS compartilha arquivos via rede
+local, enquanto a SAN compartilha blocos de armazenamento em uma rede dedicada.
+C) A descrição se refere ao iSCSI (Internet Small Computer System Interface), que é um protocolo
+utilizado dentro de uma SAN baseada em IP.
+D) CORRETA - Essa é a definição de SAN (Storage Area Network):
+● Rede dedicada apenas para armazenamento;
+● Alta velocidade e baixa latência;
+● Acesso em nível de bloco (como se o armazenamento fosse interno ao servidor);.
+● Utiliza tecnologias como Fibre Channel ou iSCSI;
+● Muito usada em data centers e ambientes corporativos.
+E) Essa descrição corresponde ao DAS (Direct Attached Storage) - armazenamento conectado
+diretamente a um servidor (sem rede intermediária).
+Gabarito: D
+2. (IDESG/Prefeitura de Cariacica-ES/2025) É uma categoria de rede de computadores
+especializada em armazenamento e que conecta servidores e dispositivos de armazenamento
+em uma rede dedicada. Esta rede de computadores faz uso de protocolos como Fibre
+Channel ou iSCSI para estabelecer armazenamento de blocos de dados de alto desempenho
+diretamente aos servidores. Qual o nome dessa categoria de rede?
+A) SMB
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 32
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 33 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+B) NAS
+C) NAT
+D) SAN
+Comentários:
+A) SMB (Server Message Block) é um protocolo de compartilhamento de arquivos, usado em NAS
+e redes Windows. Opera em nível de arquivo.
+B) NAS (Network Attached Storage) é um dispositivo de armazenamento conectado à rede (LAN),
+acessado por múltiplos usuários.
+C) NAT (Network Address Translation) é uma técnica usada em roteadores para converter
+endereços IP privados em públicos (e vice-versa).
+D) CORRETA - SAN (Storage Area Network) é uma rede de computadores dedicada ao
+==9c109==
+armazenamento que conecta servidores e dispositivos de armazenamento. Ela utiliza protocolos
+como Fibre Channel e iSCSI e trabalha com armazenamento em nível de bloco.
+Gabarito: D
+3. (IF-ES/IF-ES/2023) O NAS (Network-Attached Storage, armazenamento conectado à rede) é
+um dispositivo de compartilhamento de arquivos baseado em IP e conectado a uma rede
+local. Identifique a afirmação INCORRETA sobre essa tecnologia:
+A) NAS usa protocolos de rede e de compartilhamento de arquivos para executar funções de
+arquivamento e armazenamento.
+B) NAS permite a usuários UNIX e Microsoft Windows compartilhar os mesmos dados sem
+problemas.
+C) Para possibilitar o compartilhamento de dados, o NAS utiliza geralmente NFS para UNIX, CIFS
+para Windows e o File Transfer Protocol (FTP) e outros protocolos para ambos os ambientes.
+D) Um dispositivo NAS emprega seu próprio sistema operacional e componentes de hardware e
+software integrados para satisfazer a necessidades específicas do serviço de arquivos.
+E) Os ambientes NAS tradicionais permitem I/O de blocos em Fibre Channel.
+Comentários:
+A) CORRETA - NAS usa protocolos de rede (TCP/IP e Ethernet, geralmente) para executar
+funções de arquivamento e armazenamento (basicamente, um servidor de arquivos).
+B) CORRETA - NAS permite o acesso, independentemente do sistema operacional do cliente.
+C) CORRETA - NAS utiliza geralmente NFS, CIFS e o FTP, além de outros protocolos.
+D) CORRETA - Um dispositivo NAS emprega seu próprio sistema operacional e componentes de
+hardware e software integrados para satisfazer as necessidades específicas do serviço de
+arquivos, assim como um servidor de arquivos “comum”.
+E) INCORRETA - Os ambientes NAS tradicionais utilizam protocolos TCP/IP e Ethernet para
+trafegar arquivos, como um servidor de arquivos “comum”.
+Gabarito: E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 33
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 34 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+4. (UNICENTRO/Prefeitura de Laranjeiras do Sul-PR/2023) Qual é a principal diferença entre as
+tecnologias NAS (Network Attached Storage) e SAN (Storage Area Network)?
+A) NAS é uma tecnologia de armazenamento baseada em nuvem, enquanto SAN é local.
+B) NAS é uma solução de armazenamento centralizada, enquanto SAN é distribuída.
+C) NAS é voltado para armazenamento de arquivos, enquanto SAN é voltado para
+armazenamento de blocos.
+D) NAS é mais adequado para aplicações de alta performance, enquanto SAN é melhor para
+armazenamento de backup.
+E) NAS é uma tecnologia legada, enquanto SAN é uma tecnologia moderna.
+Comentários:
+NAS é voltado para armazenamento de arquivos, ou seja, um cliente solicita o arquivo “teste.txt”
+e o recebe.
+SAN é voltado para armazenamento de blocos, então um computador “pensa” que o disco está
+dentro dele e acessa os blocos 4000, 4001 e 4005, porém esses blocos são acessados em um
+storage através da rede.
+Gabarito: C
+5. (PR-4 UFRJ/UFRJ/2023) As Redes de Área de Armazenamento (SAN) são essenciais para as
+áreas de negócios que demandam acesso confiável, disponibilidade constante, desempenho
+e capacidade de armazenamento. Avalie as afirmações a seguir como verdadeiras (V) ou
+falsas (F):
+I - As SAN fornecem conectividade ponto a ponto para servidores e dispositivos de
+armazenamento usando comutadores Fibre Channel (FC) compatíveis com o protocolo FC.
+II - Roteadores, dispositivos de gateway e cabos que ajudam a interconexão dos servidores
+SAN com dispositivos de armazenamento, também fazem parte da malha SAN.
+III - Uma SAN é uma rede que opera independentemente do sistema operacional e pode ser
+composta por dispositivos de armazenamento distintos.
+IV - O armazenamento SAN é uma solução menos complexa que o armazenamento NAS, pois
+utiliza comutadores ethernet e armazena dados no nível de sessão.
+V - Os switches FC SAN utilizam cabos coaxiais e são usados para conectar dispositivos
+dentro de uma SAN para criar a malha SAN.
+Com relação a SAN, assinale a opção correta:
+A) I, II e III são verdadeiros.
+B) III e V são falsos.
+C) Somente IV é verdadeiro.
+D) II e IV são verdadeiros.
+E) III e IV são falsos.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 34
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 35 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+Algumas características da SAN são:
+• Infraestrutura de rede baseada no padrão FC (Fibre Channel) ou Gigabit Ethernet;
+• Conectividade ponto a ponto para servidores e dispositivos de armazenamento, usando
+comutadores FC compatíveis com o protocolo FC;
+• Utiliza roteadores, dispositivos de gateway e cabos que ajudam a interconexão dos
+servidores SAN com dispositivos de armazenamento;
+• Armazenamento baseado em redes dedicadas e escaláveis;
+• A rede SAN opera independentemente do sistema operacional e pode ser composta por
+dispositivos de armazenamento distintos;
+• Protocolos para o transporte dos dados: iSCSI, Fibre Channel (FC), FCoE, NVMe-oF;
+• Armazenamento usualmente no nível de bloco (assim como o DAS);
+• Zoneamento: um dispositivo ou grupo de dispositivos só “enxerga” outro
+dispositivo/grupo que esteja na mesma zona (semelhante a uma VLAN), o que garante a
+segurança nas redes SAN;
+• Suporte a QoS (Qualidade de Serviço): garante que os recursos de armazenamento sejam
+alocados de forma eficiente e que os aplicativos tenham acesso ao desempenho
+necessário.
+I - CORRETA - Conforme mostrado na lista acima.
+II - CORRETA - Conforme mostrado na lista acima.
+III - CORRETA - Conforme mostrado na lista acima.
+IV - ERRADA - O armazenamento SAN é uma solução mais complexa que o armazenamento
+NAS, pois opera a nível de bloco, diferente da tecnologia NAs, que opera a nível de arquivo.
+V - ERRADA - Um link em FC consiste em duas fibras unidirecionais que transmitem em direções
+opostas. Cada fibra está ligada a uma porta transmissora (TX) e a uma porta receptora (RX).
+Quando existe um Fabric, a fibra pode ser ligada uma porta_N e a uma porta do Fabric (porta_F).
+Vamos ver essas topologias a seguir.
+● Point-to-Point (FC-P2P): Dois dispositivos ligados diretamente. É a topologia mais simples;
+● Arbitrated Loop (FC-AL): Todos os dispositivos estão ligados em loop ou anel. Adicionar
+ou remover dispositivos obriga a ser interrompida toda a atividade. A falha em um
+dispositivo quebra o anel. Existem hubs FC que permitem ligações múltiplas entre
+dispositivos;
+● Switched Fabric (FC-SW): Todos os dispositivos FC estão ligados a switches (Fabric), em
+uma ligação similar às redes Ethernet atuais. Fornece uma estrutura que permite
+interconectar milhares de portas e a distância pode ser estendida (por milhares de
+quilômetros) através do uso de roteadores e outros componentes da SAN.
+Gabarito: A
+6. (FEPESE/Companhia Águas de Joinville/2023) Analise as afirmativas abaixo com relação à
+Storage Area Network (SAN).
+1. É uma rede do tipo WAN.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 35
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 36 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+2. De modo geral, constitui-se de um ou mais servidores de arquivos ou dispositivos de
+armazenamento conectados a uma rede.
+3. Suporta implementações de QoS para gerenciar a performance e priorizar tráfego no que
+diz respeito ao armazenamento de dados.
+Selecione a alternativa que contém todas as afirmações corretas.
+A) É correta apenas a afirmativa 3.
+B) São corretas apenas as afirmativas 1 e 2.
+C) São corretas apenas as afirmativas 1 e 3.
+D) São corretas apenas as afirmativas 2 e 3.
+E) São corretas as afirmativas 1, 2 e 3.
+Comentários:
+Algumas características da SAN são:
+• Infraestrutura de rede baseada no padrão FC (Fibre Channel) ou Gigabit Ethernet;
+• Conectividade ponto a ponto para servidores e dispositivos de armazenamento, usando
+comutadores FC compatíveis com o protocolo FC;
+• Utiliza roteadores, dispositivos de gateway e cabos que ajudam a interconexão dos
+servidores SAN com dispositivos de armazenamento;
+• Armazenamento baseado em redes dedicadas e escaláveis;
+• A rede SAN opera independentemente do sistema operacional e pode ser composta por
+dispositivos de armazenamento distintos;
+• Protocolos para o transporte dos dados: iSCSI, Fibre Channel (FC), FCoE, NVMe-oF;
+• Armazenamento usualmente no nível de bloco (assim como o DAS);
+• Zoneamento: um dispositivo ou grupo de dispositivos só “enxerga” outro
+dispositivo/grupo que esteja na mesma zona (semelhante a uma VLAN), o que garante a
+segurança nas redes SAN;
+• Suporte a QoS (Qualidade de Serviço): garante que os recursos de armazenamento sejam
+alocados de forma eficiente e que os aplicativos tenham acesso ao desempenho
+necessário.
+Agora vamos às afirmativas:
+1. ERRADA - É uma rede local, então não é WAN!
+2. ERRADA - Servidores de arquivos são aplicados a NAS. Em redes SAN, os dispositivos de
+armazenamento são acessados a nível de bloco.
+3. CORRETA - Conforme mostrado acima.
+Gabarito: A
+7. (IBFC/IDAM/2019) Quando se projeta ou se implementa o SAN (Storage Area Network) ou o
+DAS (Direct Attached Storage), observa-se que eles possuem uma transferência de dados
+eficiente, pois utilizam o conceito de:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 36
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 37 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+A) armazenamento em bloco
+B) compartilhamento por arquivos
+C) transferência em nível de arquivo
+D) movimentação por diretórios
+Comentários:
+DAS e SAN utilizam blocos, enquanto o NAS trabalha com arquivos. Portanto, a alternativa A está
+correta e é o gabarito da questão.
+Gabarito: A
+8. (COMPERVE/UFRN/2018) Os analistas da UFRN criaram um projeto para um novo datacenter
+que incluirá servidores, storages e bibliotecas de fitas. Um dos itens desse projeto prevê a
+criação de uma rede de área de armazenamento (Storage Area Network – SAN). Uma das
+características de uma SAN é
+A) criar restrições para acesso aos sistemas de arquivos existentes nos storages.
+B) disponibilizar um sistema de arquivos e protocolos para manipulação de arquivos.
+C) promover criptografia nos dados armazenados nos storages.
+D) promover a transferência de dados entre computadores/servidores e storages.
+Comentários:
+SAN é uma rede de storages e, para acessá-los, temos os servidores:
+Gabarito: D
+9. (COMPERVE/UFRN/2018) Arquitetura para armazenamento de dados em rede que armazena
+e recupera dados na forma de arquivos, utilizando a rede IP. Nessa arquitetura, o servidor de
+aplicação não tem controle e nem conhecimento de como é a estrutura do subsistema de
+discos, volume e partição. Essa arquitetura é a
+A) DAS.
+B) NAS.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 37
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 38 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+C) SAN.
+D) SAD.
+Comentários:
+Quando a questão fala em recuperação de arquivos fica mais fácil, pois dos 3 tipos, apenas um
+trabalha dessa forma. Os outros dois trabalham com blocos. Vamos relembrar:
+Ao lado podemos ver um cenário de um NAS, o
+qual quase sempre é baseado no padrão Gigabit
+Ethernet.
+Atenção: o dado armazenado é o arquivo, e não o
+bloco! Ou seja, um arquivo é solicitado ao NAS e
+ele envia tal arquivo. Não tem como pedir os
+blocos 5 a 200 de um disco do NAS, por exemplo!
+Em relação ao DAS, o NAS é mais escalável, tem
+maior disponibilidade e é mais fácil de gerenciar.
+Gabarito: B
+10. (COMPERVE/UFRN/2018) Uma rede de área de armazenamento (SAN) utiliza protocolos
+específicos para possibilizar a transferência de dados entre dispositivos em um datacenter.
+São exemplos de protocolos utilizados em uma SAN:
+A) DAS e UDP.
+B) FCP e NAS.
+C) FCP e iSCSI.
+D) iSCSI e UDP.
+Comentários:
+Fibre Channel Protocol (FCP) é o que estamos mais acostumados a ver como protocolo utilizado
+por uma SAN. Outro bastante comum é o iSCSI, que é um protocolo que transporta comandos
+SCSI entre um computador anfitrião (initiator) e um dispositivo de destino (target).
+Gabarito: C
+11. (SUGEP-UFRPE/UFRPE/2018) Analise as características apresentadas abaixo.
+1) O tipo de informação que trafega neste tipo de rede é o bloco de dados.
+2) Disponibiliza armazenamento e sistema de arquivos.
+3) Fornece protocolos de camada.
+4) Roda um sistema operacional completo e funciona como um servidor de arquivos, ligado
+diretamente na rede.
+As características acima (1 a 4) correspondem, respectivamente, a:
+A) NAS - SAN - NAS - SAN
+B) SAN - NAS - NAS - NAS
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 38
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 39 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+C) SAN - NAS - SAN - NAS
+D) SAN - NAS - NAS - SAN
+E) NAS - SAN - SAN - NAS
+Comentários:
+1) Bloco de dados = SAN (o DAS também, mas não aparece na questão).
+2) Sistema de arquivos = NAS, pois dos 3 tipos, é o único que trabalha com arquivo e não com
+blocos.
+3) Protocolos de camada = SAN. Vimos o FC que trabalha com 5 camadas.
+4) Sistema operacional completo e funciona como um servidor de arquivos = NAS, o qual tem
+suporte ao TCP/IP, CIFS/SMB, NFS etc.
+Gabarito: C
+12. (FCM/IF Baiano/2017) Avalie as afirmações abaixo com relação ao sistema de storage SAN e
+assinale (V) para verdadeiro ou (F) para falso.
+( ) Permite redes LAN para troca de arquivos entre todos os nós.
+( ) Admite conexão de discos magnéticos, de discos óticos e até mesmo de fitas.
+( ) Permite que servidores realizem boot por meio da própria infraestrutura de rede.
+( ) Não é possível implementar recursos de RAID.
+( ) Permite aumento de escala na capacidade de armazenamento; todavia, para isso, é necessário
+desligar os servidores.
+De acordo com as afirmações, a sequência correta é
+A) V, V, F, F, V.
+B) V, F, V, V, F.
+C) F, F, F, V, V.
+D) F, V, V, F, F
+E) V, F, V, F, V.
+Comentários:
+Para as questões F, coloquei ao lado como seria o correto:
+(F) A SAN é uma rede separada para os dados, justamente para deixar a LAN “mais livre”.
+(V) Admite conexão de HDs, de discos óticos, fitas. Permite RAID etc.
+(V) Existe boot remoto, se a placa de rede permitir.
+(F) É possível implementar RAID, sim! Na verdade, é bastante utilizado, ótimo para redundância.
+(F) Nada de desligar os servidores, pois eles permitem troca à quente (hot swap).
+Gabarito: D
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 39
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 40 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+Q C - CEBRASPE
+UESTÕES OMENTADAS
+1. (CEBRASPE/CNPQ/2024) A respeito de SAN, julgue o item a seguir.
+A SAN possui um sistema operacional próprio que opera como um servidor de arquivos.
+Comentários:
+Esse é o conceito de NAS! O NAS atua como se fosse um computador comum. Ele possui
+sistema operacional próprio, normalmente dedicado a servir arquivos. Utiliza TCP/IP, CIFS
+(Common Internet File System) e NFS (Network File System), esses dois últimos são sistemas de
+arquivos em rede, o CIFS/SMB é o padrão para o Windows e o NFS para o Linux (na prática,
+qualquer sistema operacional pode suportar qualquer sistema de arquivos, basta possuir a
+implementação adequada).
+Gabarito: Errada
+2. (CEBRASPE/CNPQ/2024) A respeito de SAN, julgue o item a seguir.
+O zoneamento em uma SAN faz que um dispositivo ou um grupo de dispositivos somente se
+comunique com outro dispositivo que esteja na mesma zona.
+Comentários:
+Algumas características da SAN são:
+• Infraestrutura de rede baseada no padrão FC ou Gigabit Ethernet;
+• Armazenamento baseado em redes dedicadas e escaláveis;
+• Storage usualmente no nível de bloco (assim como o DAS);
+• Zoneamento: um dispositivo ou grupo de dispositivos só “enxerga” outro
+dispositivo/grupo que esteja na mesma zona (semelhante a uma VLAN), o que garante a
+segurança nas redes SAN.
+Gabarito: Certa
+3. (CEBRASPE/CNMP/2023) Com relação a armazenamento de dados, julgue o item que se
+segue.
+Ponto a ponto, laço arbitrado e fabric são exemplos de topologias de transporte para uma
+arquitetura fiber channel.
+Comentários:
+As topologias de transporte são:
+● Point-to-Point (FC-P2P): Dois dispositivos ligados diretamente. É a topologia mais simples;
+● Arbitrated Loop (FC-AL): Todos os dispositivos estão ligados em loop ou anel. Adicionar
+ou remover dispositivos obriga a ser interrompida toda a atividade. A falha em um
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 40
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 41 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+dispositivo quebra o anel. Existem hubs FC que permitem ligações múltiplas entre
+dispositivos;
+● Switched Fabric (FC-SW): Todos os dispositivos FC estão ligados a switches (Fabric), em
+uma ligação similar às redes Ethernet atuais.
+Gabarito: Certa
+4. (CEBRASPE/CNMP/2023) Com relação a armazenamento de dados, julgue o item que se
+segue.
+O zoneamento é uma forma de restringir o acesso a certos nós de uma rede de dispositivos
+em uma arquitetura fiber channel.
+Comentários:
+Algumas características da SAN são:
+• Infraestrutura de rede baseada no padrão FC ou Gigabit Ethernet;
+• Armazenamento baseado em redes dedicadas e escaláveis;
+• Storage usualmente no nível de bloco (assim como o DAS);
+• Zoneamento: um dispositivo ou grupo de dispositivos só “enxerga” outro
+dispositivo/grupo que esteja na mesma zona (semelhante a uma VLAN), o que garante a
+segurança nas redes SAN.
+Gabarito: Certa
+5. (CEBRASPE/CNMP/2023) Com relação a armazenamento de dados, julgue o item que se
+segue.
+O ISL é um protocolo de encapsulamento usado para comutar VLANs por meio de switches
+de qualquer fabricante.
+Comentários:
+A conexão do tipo Porta_E para Porta_E (figura abaixo), uma interconexão entre switches, é
+chamada de Inter-Switch Link (ISL).
+ISL é um protocolo proprietário da Cisco para a interconexão de vários switches e manutenção de
+informações de VLAN que o tráfego vai entre switches. ISL opera em um ambiente
+ponto-a-ponto e pode suportar até 1000 VLANs. O ISL utiliza Per VLAN Spanning Tree (PVST),
+que executa uma instância do Spanning Tree Protocol (STP) por VLAN. O PVST permite a
+otimização da colocação de interruptor de raiz para cada VLAN e suporta o balanceamento de
+carga de VLANs através de vários links de tronco.
+Gabarito: Errada
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 41
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 42 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+6. (CEBRASPE/CNMP/2023) Com relação a armazenamento de dados, julgue o item que se
+segue.
+Trunk é uma forma de usar duas ou mais portas ou conexões físicas para transmitir quadros
+de múltiplas VLANs.
+Comentários:
+Troncos (trunks) são utilizados para transportar o tráfego que pertence a várias VLANs (Virtual
+LANs) entre dispositivos no mesmo link. Um dispositivo pode determinar qual VLAN o tráfego
+pertence por seu identificador de VLAN. O identificador VLAN é uma etiqueta (tag) que é
+encapsulado com os dados. ISL e 802.1Q dois tipos de encapsulamento que são usados para
+transportar dados de várias VLANs através de ligações interurbanas.
+Gabarito: Errada
+7. (CEBRASPE/SEDF/2017) Acerca do armazenamento de dados e das redes fibre channel SAN,
+julgue o item a seguir.
+Na configuração estática de zoneamento, a zona é designada ao dispositivo, o que facilita a
+mobilidade dos dispositivos entre as portas, caso isso se faça necessário.
+Comentários:
+A configuração estática está atrelada a uma porta (port zoning), enquanto a dinâmica está
+atrelada ao nome do dispositivo (WWN zoning).
+Gabarito: Errada
+8. (CEBRASPE/TCE-PA/2016) Apesar das semelhanças entre Switches e Directors Fiber Channel,
+apenas Switches podem ser aplicados em redes SAN e utilizados como FCoE (Fibre Channel
+over Ethernet).
+Comentários:
+Directors são similares aos switches, com maior número de portas e maior robustez. Portanto,
+ambos podem ser utilizados em redes SAN.
+Gabarito: Errada
+9. (CEBRASPE/TJ-SE/2014) No que se refere às redes SAN (storage area network), Switches e
+Directors Fiber Channel, ISL (inter switch link), trunk e zoning, julgue os próximos itens.
+As conexões entre switches, ou ISL, são realizadas em portas tipo N_port.
+Comentários:
+A conexão do tipo Porta_E para Porta_E (figura abaixo), uma interconexão entre switches, é
+chamada de Inter-Switch Link (ISL).
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 42
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 43 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+Gabarito: Errada
+10. (CEBRASPE/TJ-SE/2014) O uso de interfaces Fiber Channel de 10 Gbps nas conexões ISL, em
+relação a interfaces de 8 Gbps, aumenta a largura de banda disponível por ISL e reduz o
+número de conexões entre switches.
+Comentários:
+Analise a figura mostrada na questão anterior (ISL- ligação entre portas E de dois switches).
+Obviamente que se forem utilizadas interface==9c109==s de 10 Gbps no lugar de interfaces de 8 Gbps, a
+largura de banda aumenta! A segunda parte da afirmativa eu confesso que fiquei na dúvida, pelo
+jeito que está escrito. Creio que o examinador quis dizer que se a largura de banda total
+permanecer a mesma, ex.: 40 Gbps, então se eu aumentar de 8 para 10 Gbps cada ISL, em vez
+de 5, precisarei de 4 conexões entre switches. Aí a questão pode ser considerada correta. Mas,
+como disse, isso está implícito e não ficou muito claro.
+Gabarito: Certa
+11. (CEBRASPE/TJ-SE/2014) Um Director Fiber Channel apresenta maior capacidade (por
+exemplo, em número de portas para conexão) e maior tolerância a falhas que um Switch
+Fiber Channel.
+Comentários:
+Os componentes do FC são:
+● Portas dos nós: cada nó é fonte ou origem da informação;
+● Cabeamento: fibra óptica ou cobre para pequenas distâncias (lembre-se da pegadinha!);
+● Dispositivos de interconexão: hubs, switches e directors
+o Directors são similares aos switches, com maior número de portas e maior robustez;
+● Unidades de armazenamento;
+● Software de gerenciamento de SAN: gerencia a interface entre os servidores, dispositivos
+de interconexão e redes de storage.
+Gabarito: Certa
+12. (CEBRASPE/TJ-SE/2014) Trunk é um agregado de enlaces entre switches, o qual pode apenas
+ser criado usando-se ISLs de mesma capacidade.
+Comentários:
+Um ISL Trunk é um ISL lógico que provê uma largura de banda maior, agrupando conexões físicas
+(de mesma capacidade ou de capacidades diferentes), conforme mostrado na figura abaixo.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 43
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 44 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+O que torna a questão errada é afirmar que só pode ser criado com ISLs de mesma capacidade.
+Gabarito: Errada
+13. (CEBRASPE/TJ-SE/2014) Uma rede SAN dispensa o uso de soluções de rede dedicadas como
+as redes com base em Fiber Channel —, pois os servidores, ao utilizarem as redes de dados
+comuns da organização, como, por exemplo, uma rede Gigabit Ethernet, passam a ter, com a
+SAN, acesso direto aos dispositivos de armazenamento.
+Comentários:
+A rede SAN não dispensa o uso de uma rede dedicada! Vamos relembrar a figura abaixo, onde
+está bem claro que há uma rede específica para storage:
+Gabarito: Errada
+14. (CEBRASPE/TJ-SE/2014) Ao configurar o zoneamento em uma rede SAN, os dispositivos
+localizados fora de determinada zona não serão visíveis para os dispositivos que pertencem a
+essa zona, de modo que o tráfego dentro da referida zona passará a ser isolado das demais
+zonas.
+Comentários:
+Algumas características da SAN são:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 44
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 45 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+● Infraestrutura de rede baseada no padrão FC ou Gigabit Ethernet;
+● Armazenamento baseado em redes dedicadas e escaláveis;
+● Storage usualmente no nível de bloco (assim como o DAS);
+● Zoneamento: um dispositivo ou grupo de dispositivos só “enxerga” outro
+dispositivo/grupo que esteja na mesma zona (semelhante a uma VLAN), o que garante a
+segurança nas redes SAN.
+Gabarito: Certa
+15. (CEBRASPE/TJ-CE/2014) Acerca do ISL (Inter Switch Link), assinale a opção correta.
+A) Esse protocolo de encapsulamento funciona perfeitamente em equipamentos de outros
+fabricantes, apesar de ser um protocolo proprietário da CISCO.
+B) Uma das vantagens do ISL reside na forma como o frame é encapsulado, de modo a realizar
+modificações no frame Ethernet e recalcular seu FCS.
+C) O ISL otimiza o uso de links físicos trabalhando com uma instância de spanning tree protocol
+de cada vez.
+D) Esse protocolo possui alta capacidade de interligação, podendo, em alguns casos, suportar
+até 1.000 VLANs.
+E) O ISL, um protocolo proprietário que serve para manter a comunicação de no máximo dois
+switches, possui um software de gerenciamento com interface intuitiva.
+Comentários:
+ISL é um protocolo proprietário da Cisco para a interconexão de vários switches e manutenção de
+informações de VLAN que o tráfego vai entre switches. ISL opera em um ambiente
+ponto-a-ponto e pode suportar até 1000 VLANs. O ISL utiliza Per VLAN Spanning Tree (PVST),
+que executa uma instância do Spanning Tree Protocol (STP) por VLAN. O PVST permite a
+otimização da colocação de interruptor de raiz para cada VLAN e suporta o balanceamento de
+carga de VLANs através de vários links de tronco.
+Gabarito: D
+16. (CEBRASPE/ANATEL/2014) A função zoneamento (zoning) em SAN pode ser classificada em
+três tipos: WWN zoning, soft zoning e hard zoning. Em uma soft zoning, a informação da
+zona deve ser atualizada sempre que o administrador realizar qualquer mudança nas portas
+de um switch.
+Comentários:
+Em relação aos tipos de zoneamento, há dois métodos principais (hard e soft), que combinam
+com dois conjuntos de atributos (nome e porta), conforme veremos na sequência.
+Soft e hard zoning: O fabric name service permite que cada dispositivo consulte os endereços de
+todos os outros dispositivos (assim como funciona o DNS). O soft zoning restringe o fabric name
+service a mostrar apenas um conjunto de dispositivos permitidos. De qualquer forma, qualquer
+servidor ainda pode acessar qualquer dispositivo pelo seu endereço de rede. O hard zoning
+restringe a comunicação através dos fabric switches, o que requer uma implementação de
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 45
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 46 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+hardware eficiente, sendo mais seguro. Afinal, tudo que é feito em hardware tende a ser mais
+seguro do que em software, não é?
+Port e WWN (World Wide Name) zoning: o zoneamento pode ser aplicado tanto à porta do
+switch que um dispositivo está conectado ou ao WWN (nome) do host que está conectado. O
+zoneamento baseado na porta restringe o fluxo de tráfego baseado na porta específica em que
+um dispositivo está conectado, ou seja, se o dispositivo for movido, vai perder o acesso. E, se um
+dispositivo diferente for conectado na porta em questão, ele terá o acesso garantido! O
+zoneamento WWN (name zoning) restringe o acesso pelo nome do dispositivo, então o
+dispositivo pode ser movido, sem problemas de acesso.
+Gabarito: Errada
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 46
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 47 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+L Q - P D I -
+ISTA DE UESTÕES ADRÕES DE ISCOS E NTERFACES
+M
+ULTIBANCAS
+1. (FUNCAB/IF-AM - 2014) São exemplos de memória ótica e de memória magnética,
+respectivamente:
+A) disco rígido e mídia CDROM.
+B) mídia bluray e mídia de DVD.
+C) mídia de DVD e fita magnética.
+D) fita magnética e disquetes.
+E) pen drive e disco rígido.
+2. (CESPE/FUB - 2015) As unidades SSD (solid state drive) possuem menor tempo de acesso à
+memória do que os HDs magnéticos ou os drives ópticos; porém, essas unidades apresentam
+a desvantagem de ainda utilizarem partes móveis eletromecânicas, o que aumenta a vibração
+e o ruído do equipamento.
+3. (CESPE/TCU - 2015) Embora a tecnologia flash dos discos de estado sólido (SSDs) ofereça
+vantagens de desempenho significativas em comparação aos HDDs, o custo do desempenho
+tende a ser mais elevado por gigabyte de armazenamento. O ganho de desempenho será
+menor para aplicações com cargas de trabalho em que grandes blocos de dados sequenciais
+sejam lidos de uma só vez. Nesse caso, se as cabeças do disco forem reposicionadas com muito
+menos frequência, a vantagem relativa também será menor porque os HDDs convencionais
+tendem a ser melhores.
+4. (CESPE/FUB - 2016) O SSD (solid state drive) utiliza memória flash para armazenamento não
+volátil de dados.
+5. (IF-PE/IF-PE - 2017) TEXTO 08 - O UV400 da Kingston é impulsionado por uma controladora
+Marvell de quatro canais, proporcionando velocidades incríveis e melhor desempenho
+comparado com um disco rígido mecânico. Ele aumenta drasticamente a frequência de
+resposta do seu computador e é 10 vezes mais rápido do que um disco rígido de 7200 RPM.
+Mais robusto, confiável e durável do que um disco rígido, o UV400 é produzido com o uso de
+memória Flash. Para facilitar a instalação o UV400 está disponível em kits e em várias
+capacidades, de 120GB até 960GB.
+O TEXTO 08 traz a descrição de um produto do site de seu fabricante. Assinale a alternativa
+que melhor descreve a tecnologia de armazenamento adotada pelo UV400.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 47
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 48 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+A) Serial ATA.
+B) Mídia Blu-ray.
+C) Solid-State Drive.
+D) Small Computer System Interface.
+E) Redundant Array of Independent Disks.
+6. (CESPE/EBSERH - 2018) Ainda que possuam uma interface semelhante, os discos SCSI e IDE
+são diferentes em relação ao modo como seus cilindros, trilhas e setores são organizados.
+7. (CESPE/EBSERH - 2018) Ainda que possuam uma interface semelhante, os discos SCSI e IDE
+==9c109==
+são diferentes em relação ao modo como seus cilindros, trilhas e setores são organizados.
+8. (CESPE/Polícia Federal - 2018) Seek time é o tempo que a cabeça de leitura e gravação de um
+disco rígido leva para ir de uma trilha a outra do disco.
+9. (CS-UFG/IF Goiano - 2019) Considerando as unidades de armazenamento de dados sob a
+perspectiva histórica, a princípio, houve a presença de partes móveis em seus projetos. No
+entanto, devido à evolução tecnológica, foram desenvolvidas unidades que não se enquadram
+no conjunto dos “acionadores de disco”, como é o caso do
+A) HDD
+B) ODD
+C) SSD
+D) FDD
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 48
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 49 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+G
+ABARITO
+1- C 4- Correta 7- Errada
+2- Errada 5- C 8- Correta
+3- Correta 6- Errada 9- C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 49
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 50 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+L Q - MULTIBANCAS
+ISTA DE UESTÕES
+1. (CETAP/BANPARÁ/2025) No contexto de armazenamento de dados o que é um(a) SAN?
+A) É um protocolo de compartilhamento de arquivos que permite que sistemas operacionais
+diferentes, como Windows, Linux e macOS, compartilhem arquivos e recursos em uma rede.
+B) É um dispositivo de armazenamento conectado à rede que permite o acesso e
+compartilhamento de arquivos entre múltiplos usuários e sistemas.
+C) É um protocolo de rede que permite a comunicação de dados entre servidores e dispositivos
+de armazenamento através de redes IP, como LANs, WANSs ou a Internet. Ele encapsula
+comandos SCSI em pacotes TCP/IP, possibilitando que os servidores acessem dispositivos de
+armazenamento remoto como se estivessem conectados localmente.
+D) É uma rede dedicada de alta velocidade que conecta servidores a dispositivos de
+armazenamento em bloco, permitindo que os servidores acessem o armazenamento como se
+fosse local.
+E) É um sistema de armazenamento conectado diretamente a um servidor, oferecendo alta
+performance e baixo custo, mas com capacidade limitada de compartilhamento.
+2. (IDESG/Prefeitura de Cariacica-ES/2025) É uma categoria de rede de computadores
+especializada em armazenamento e que conecta servidores e dispositivos de armazenamento
+em uma rede dedicada. Esta rede de computadores faz uso de protocolos como Fibre
+Channel ou iSCSI para estabelecer armazenamento de blocos de dados de alto desempenho
+diretamente aos servidores. Qual o nome dessa categoria de rede?
+A) SMB
+B) NAS
+C) NAT
+D) SAN
+3. (IF-ES/IF-ES/2023) O NAS (Network-Attached Storage, armazenamento conectado à rede) é
+um dispositivo de compartilhamento de arquivos baseado em IP e conectado a uma rede
+local. Identifique a afirmação INCORRETA sobre essa tecnologia:
+A) NAS usa protocolos de rede e de compartilhamento de arquivos para executar funções de
+arquivamento e armazenamento.
+B) NAS permite a usuários UNIX e Microsoft Windows compartilhar os mesmos dados sem
+problemas.
+C) Para possibilitar o compartilhamento de dados, o NAS utiliza geralmente NFS para UNIX, CIFS
+para Windows e o File Transfer Protocol (FTP) e outros protocolos para ambos os ambientes.
+D) Um dispositivo NAS emprega seu próprio sistema operacional e componentes de hardware e
+software integrados para satisfazer a necessidades específicas do serviço de arquivos.
+E) Os ambientes NAS tradicionais permitem I/O de blocos em Fibre Channel.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 50
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 51 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+4. (UNICENTRO/Prefeitura de Laranjeiras do Sul-PR/2023) Qual é a principal diferença entre as
+tecnologias NAS (Network Attached Storage) e SAN (Storage Area Network)?
+A) NAS é uma tecnologia de armazenamento baseada em nuvem, enquanto SAN é local.
+B) NAS é uma solução de armazenamento centralizada, enquanto SAN é distribuída.
+C) NAS é voltado para armazenamento de arquivos, enquanto SAN é voltado para
+armazenamento de blocos.
+D) NAS é mais adequado para aplicações de alta performance, enquanto SAN é melhor para
+armazenamento de backup.
+E) NAS é uma tecnologia legada, enquanto SAN é uma tecnologia moderna.
+5. (PR-4 UFRJ/UFRJ/2023) As Redes de Área de Armazenamento (SAN) são essenciais para as
+áreas de negócios que demandam acesso confiável, disponibilidade constante, desempenho
+e capacidade de armazenamento. Avalie as afirmações a seguir como verdadeiras (V) ou
+==9c109==
+falsas (F):
+I - As SAN fornecem conectividade ponto a ponto para servidores e dispositivos de
+armazenamento usando comutadores Fibre Channel (FC) compatíveis com o protocolo FC.
+II - Roteadores, dispositivos de gateway e cabos que ajudam a interconexão dos servidores
+SAN com dispositivos de armazenamento, também fazem parte da malha SAN.
+III - Uma SAN é uma rede que opera independentemente do sistema operacional e pode ser
+composta por dispositivos de armazenamento distintos.
+IV - O armazenamento SAN é uma solução menos complexa que o armazenamento NAS, pois
+utiliza comutadores ethernet e armazena dados no nível de sessão.
+V - Os switches FC SAN utilizam cabos coaxiais e são usados para conectar dispositivos
+dentro de uma SAN para criar a malha SAN.
+Com relação a SAN, assinale a opção correta:
+A) I, II e III são verdadeiros.
+B) III e V são falsos.
+C) Somente IV é verdadeiro.
+D) II e IV são verdadeiros.
+E) III e IV são falsos.
+6. (FEPESE/Companhia Águas de Joinville/2023) Analise as afirmativas abaixo com relação à
+Storage Area Network (SAN).
+1. É uma rede do tipo WAN.
+2. De modo geral, constitui-se de um ou mais servidores de arquivos ou dispositivos de
+armazenamento conectados a uma rede.
+3. Suporta implementações de QoS para gerenciar a performance e priorizar tráfego no que
+diz respeito ao armazenamento de dados.
+Selecione a alternativa que contém todas as afirmações corretas.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 51
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 52 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+A) É correta apenas a afirmativa 3.
+B) São corretas apenas as afirmativas 1 e 2.
+C) São corretas apenas as afirmativas 1 e 3.
+D) São corretas apenas as afirmativas 2 e 3.
+E) São corretas as afirmativas 1, 2 e 3.
+7. (IBFC/IDAM/2019) Quando se projeta ou se implementa o SAN (Storage Area Network) ou o
+DAS (Direct Attached Storage), observa-se que eles possuem uma transferência de dados
+eficiente, pois utilizam o conceito de:
+A) armazenamento em bloco
+B) compartilhamento por arquivos
+C) transferência em nível de arquivo
+D) movimentação por diretórios
+8. (COMPERVE/UFRN/2018) Os analistas da UFRN criaram um projeto para um novo datacenter
+que incluirá servidores, storages e bibliotecas de fitas. Um dos itens desse projeto prevê a
+criação de uma rede de área de armazenamento (Storage Area Network – SAN). Uma das
+características de uma SAN é
+A) criar restrições para acesso aos sistemas de arquivos existentes nos storages.
+B) disponibilizar um sistema de arquivos e protocolos para manipulação de arquivos.
+C) promover criptografia nos dados armazenados nos storages.
+D) promover a transferência de dados entre computadores/servidores e storages.
+9. (COMPERVE/UFRN/2018) Arquitetura para armazenamento de dados em rede que armazena
+e recupera dados na forma de arquivos, utilizando a rede IP. Nessa arquitetura, o servidor de
+aplicação não tem controle e nem conhecimento de como é a estrutura do subsistema de
+discos, volume e partição. Essa arquitetura é a
+A) DAS.
+B) NAS.
+C) SAN.
+D) SAD.
+10. (COMPERVE/UFRN/2018) Uma rede de área de armazenamento (SAN) utiliza protocolos
+específicos para possibilizar a transferência de dados entre dispositivos em um datacenter.
+São exemplos de protocolos utilizados em uma SAN:
+A) DAS e UDP.
+B) FCP e NAS.
+C) FCP e iSCSI.
+D) iSCSI e UDP.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 52
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 53 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+11. (SUGEP-UFRPE/UFRPE/2018) Analise as características apresentadas abaixo.
+1) O tipo de informação que trafega neste tipo de rede é o bloco de dados.
+2) Disponibiliza armazenamento e sistema de arquivos.
+3) Fornece protocolos de camada.
+4) Roda um sistema operacional completo e funciona como um servidor de arquivos, ligado
+diretamente na rede.
+As características acima (1 a 4) correspondem, respectivamente, a:
+A) NAS - SAN - NAS - SAN
+B) SAN - NAS - NAS - NAS
+C) SAN - NAS - SAN - NAS
+D) SAN - NAS - NAS - SAN
+E) NAS - SAN - SAN - NAS
+12. (FCM/IF Baiano/2017) Avalie as afirmações abaixo com relação ao sistema de storage SAN e
+assinale (V) para verdadeiro ou (F) para falso.
+( ) Permite redes LAN para troca de arquivos entre todos os nós.
+( ) Admite conexão de discos magnéticos, de discos óticos e até mesmo de fitas.
+( ) Permite que servidores realizem boot por meio da própria infraestrutura de rede.
+( ) Não é possível implementar recursos de RAID.
+( ) Permite aumento de escala na capacidade de armazenamento; todavia, para isso, é necessário
+desligar os servidores.
+De acordo com as afirmações, a sequência correta é
+A) V, V, F, F, V.
+B) V, F, V, V, F.
+C) F, F, F, V, V.
+D) F, V, V, F, F
+E) V, F, V, F, V.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 53
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 54 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+G
+ABARITO
+1. D
+2. D
+3. E
+4. C
+5. A
+6. A
+7. A
+8. D
+9. B
+10. C
+11. C
+12. D
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 54
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 55 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+L Q - CEBRASPE
+ISTA DE UESTÕES
+1. (CEBRASPE/CNPQ/2024) A respeito de SAN, julgue o item a seguir.
+A SAN possui um sistema operacional próprio que opera como um servidor de arquivos.
+2. (CEBRASPE/CNPQ/2024) A respeito de SAN, julgue o item a seguir.
+O zoneamento em uma SAN faz que um dispositivo ou um grupo de dispositivos somente se
+comunique com outro dispositivo que esteja na mesma zona.
+3. (CEBRASPE/CNMP/2023) Com relação a armazenamento de dados, julgue o item que se
+segue.
+Ponto a ponto, laço arbitrado e fabric são exemplos de topologias de transporte para uma
+arquitetura fiber channel.
+4. (CEBRASPE/CNMP/2023) Com relação a armazenamento de dados, julgue o item que se
+segue.
+O zoneamento é uma forma de restringir o acesso a certos nós de uma rede de dispositivos
+em uma arquitetura fiber channel.
+5. (CEBRASPE/CNMP/2023) Com relação a armazenamento de dados, julgue o item que se
+segue.
+O ISL é um protocolo de encapsulamento usado para comutar VLANs por meio de switches
+de qualquer fabricante.
+6. (CEBRASPE/CNMP/2023) Com relação a armazenamento de dados, julgue o item que se
+segue.
+Trunk é uma forma de usar duas ou mais portas ou conexões físicas para transmitir quadros
+de múltiplas VLANs.
+7. (CEBRASPE/SEDF/2017) Acerca do armazenamento de dados e das redes fibre channel SAN,
+julgue o item a seguir.
+Na configuração estática de zoneamento, a zona é designada ao dispositivo, o que facilita a
+mobilidade dos dispositivos entre as portas, caso isso se faça necessário.
+8. (CEBRASPE/TCE-PA/2016) Apesar das semelhanças entre Switches e Directors Fiber Channel,
+apenas Switches podem ser aplicados em redes SAN e utilizados como FCoE (Fibre Channel
+over Ethernet).
+9. (CEBRASPE/TJ-SE/2014) No que se refere às redes SAN (storage area network), Switches e
+Directors Fiber Channel, ISL (inter switch link), trunk e zoning, julgue os próximos itens.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 55
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 56 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+As conexões entre switches, ou ISL, são realizadas em portas tipo N_port.
+10. (CEBRASPE/TJ-SE/2014) O uso de interfaces Fiber Channel de 10 Gbps nas conexões ISL, em
+relação a interfaces de 8 Gbps, aumenta a largura de banda disponível por ISL e reduz o
+número de conexões entre switches.
+11. (CEBRASPE/TJ-SE/2014) Um Director Fiber Channel apresenta maior capacidade (por
+exemplo, em número de portas para conexão) e maior tolerância a falhas que um Switch
+Fiber Channel.
+12. (CEBRASPE/TJ-SE/2014) Trunk é um agregado de enlaces entre switches, o qual pode apenas
+ser criado usando-se ISLs de mesma capacidade.
+13. (CEBRASPE/TJ-SE/2014) Uma rede SAN dispensa o uso de soluções de rede dedicadas como
+as redes com base em Fiber Channel —, pois os servidores, ao utilizarem as redes de dados
+==9c109==
+comuns da organização, como, por exemplo, uma rede Gigabit Ethernet, passam a ter, com a
+SAN, acesso direto aos dispositivos de armazenamento.
+14. (CEBRASPE/TJ-SE/2014) Ao configurar o zoneamento em uma rede SAN, os dispositivos
+localizados fora de determinada zona não serão visíveis para os dispositivos que pertencem a
+essa zona, de modo que o tráfego dentro da referida zona passará a ser isolado das demais
+zonas.
+15. (CEBRASPE/TJ-CE/2014) Acerca do ISL (Inter Switch Link), assinale a opção correta.
+A) Esse protocolo de encapsulamento funciona perfeitamente em equipamentos de outros
+fabricantes, apesar de ser um protocolo proprietário da CISCO.
+B) Uma das vantagens do ISL reside na forma como o frame é encapsulado, de modo a realizar
+modificações no frame Ethernet e recalcular seu FCS.
+C) O ISL otimiza o uso de links físicos trabalhando com uma instância de spanning tree protocol
+de cada vez.
+D) Esse protocolo possui alta capacidade de interligação, podendo, em alguns casos, suportar
+até 1.000 VLANs.
+E) O ISL, um protocolo proprietário que serve para manter a comunicação de no máximo dois
+switches, possui um software de gerenciamento com interface intuitiva.
+16. (CEBRASPE/ANATEL/2014) A função zoneamento (zoning) em SAN pode ser classificada em
+três tipos: WWN zoning, soft zoning e hard zoning. Em uma soft zoning, a informação da
+zona deve ser atualizada sempre que o administrador realizar qualquer mudança nas portas
+de um switch.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 56
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 57 ---
+Evandro Dalla Vecchia
+Aula 04 - Evandro Dalla Vecchia
+G
+ABARITO
+1. Errada
+2. Certa
+3. Certa
+4. Certa
+5. Errada
+6. Errada
+7. Errada
+8. Errada
+9. Errada
+10. Certa
+11. Certa
+12. Errada
+13. Errada
+14. Certa
+15. D
+16. Errada
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 57
+www.estrategiaconcursos.com.br 58
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA

@@ -1,0 +1,1656 @@
+
+--- PÁGINA 1 ---
+Aula 02 - Evandro
+Dalla Vecchia
+DataPrev (Perfil 6: Gestão de Serviços
+de TIC) Arquitetura de Computadores -
+2026 (Pós-Edital)
+Autor:
+Evandro Dalla Vecchia
+08 de Julho de 2026
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 2 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+Índice
+.1..). .S..i.s..t.e..m...a..s. .D...i.s..t.r.i.b..u..í.d..o..s. .-.. .T..e..o..r.i.a...........................................................................................................................................3
+.2..). .S..i.s..t.e..m...a..s. .D...i.s..t.r.i.b..u..í.d..o..s. .-.. .Q..u..e..s..t.õ..e..s.. .C...o..m...e..n..t.a..d..a..s. .-.. .M...u..lt.i.b..a..n..c..a..s........................................................................................1..7
+.3..). .S..i.s..t.e..m...a..s. .D...i.s..t.r.i.b..u..í.d..o..s. .-.. .Q..u..e..s..t.õ..e..s.. .C...o..m...e..n..t.a..d..a..s. .-.. .C..E...B..R...A..S..P...E........................................................................................2..2
+.4..). .S..i.s..t.e..m...a..s. .D...i.s..t.r.i.b..u..í.d..o..s. .-.. .Q..u..e..s..t.õ..e..s.. .C...o..m...e..n..t.a..d..a..s. .-.. .F..G...V....................................................................................................2..7
+.5..). .S..i.s..t.e..m...a..s. .D...i.s..t.r.i.b..u..í.d..o..s. .-.. .Q..u..e..s..t.õ..e..s.. .C...o..m...e..n..t.a..d..a..s. .-.. .F..C..C.....................................................................................................2..8
+.6..). .S..i.s..t.e..m...a..s. .D...i.s..t.r.i.b..u..í.d..o..s. .-.. .L..is..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s.. .-. .M...u..l.t.ib..a..n..c..a..s................................................................................................2..9
+.7..). .S..i.s..t.e..m...a..s. .D...i.s..t.r.i.b..u..í.d..o..s. .-.. .L..is..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s.. .-. .C..E...B..R...A..S...P..E................................................................................................3..3
+.8..). .S..i.s..t.e..m...a..s. .D...i.s..t.r.i.b..u..í.d..o..s. .-.. .L..is..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s.. .-. .F..G...V............................................................................................................3..6
+.9..). .S..i.s..t.e..m...a..s. .D...i.s..t.r.i.b..u..í.d..o..s. .-.. .L..is..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s.. .-. .F..C...C............................................................................................................3..8
+.1..0..). .R..e..s..i.l.iê..n..c..i.a.. .d..e.. .A..p..l.i.c..a..ç..õ..e..s. .-.. .T..e..o..r.i.a.................................................................................................................................4..0
+.1..1..). .R..e..s..i.l.iê..n..c..i.a.. .d..e.. .A..p..l.i.c..a..ç..õ..e..s. .-.. .Q..u..e..s..t.õ..e..s.. .C...o..m...e..n..t.a..d..a..s. .-.. .C..e..b..r.a..s..p..e....................................................................................4..8
+.1..2..). .R..e..s..i.l.iê..n..c..i.a.. .d..e.. .A..p..l.i.c..a..ç..õ..e..s. .-.. .L..is..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s.. .-. .C..e..b..r..a..s.p..e............................................................................................4..9
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 2
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 3 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+S D
+ISTEMAS ISTRIBUÍDOS
+Vamos começar o assunto com a definição de sistemas distribuídos, segundo dois autores
+conhecidos. Silberschatz define um sistema distribuído como:
+“Uma coleção de processadores que não compartilham a memória ou um clock. Em vez disso,
+cada processador possui sua própria memória local. Os processadores se comunicam entre si
+através de diversas redes de comunicações, como barramentos de alta velocidade”.
+Tanenbaum define que: “Um sistema distribuído é um conjunto de computadores independentes
+entre si que se apresenta a seus usuários como um sistema único e coerente.”
+Resumindo, são sistemas que o usuário “enxerga” como um único computador, mas na verdade
+existem alguns (ou muitos), geograficamente distribuídos. Como as mensagens são trocadas e
+como é realizado o processamento, o usuário nem fica sabendo (é transparente), ele só recebe o
+resultado final.
+Imagine uma situação em que são necessários diversos cálculos para resolver um problema,
+como por exemplo, verificar se há sinais enviados através de estrelas ou planetas (vida
+extraterrestre). Então, quem quiser participar desse projeto, pode ceder processamento de seu
+computador quando estiver ocioso (através de um programa previamente instalado). Os
+computadores voluntários realizam os cálculos e enviam resultados a outros computadores.
+Parece loucura, não? Mas existe esse projeto, é só verificar em <https://www.seti.org/>.
+Note que o exemplo acima, que é real, mostra que para um usuário se trata de um único sistema,
+mas “por baixo dos panos” diversos computadores interagem, realizam cálculos etc. Pode ser
+que um computador possua processador RISC, outro CISC, um com sistema operacional Unix,
+Linux, Windows, Mac OS, e por aí vai. No fim, todos se entendem (de forma transparente) e o
+usuário vê apenas uma interface.
+Quando falamos em transparência, não é apenas em relação à localização. Vamos ver na tabela a
+seguir que um sistema distribuído pode requerer alguns tipos de transparência.
+Transparência Descrição
+Acesso Oculta diferenças na representação de dados e no modo de
+acesso a um recurso.
+Localização Oculta o lugar em que um recurso está localizado.
+Migração Oculta que um recurso pode ser movido para outra
+localização.
+Relocação Oculta que um recurso pode ser movido para outra
+localização enquanto em uso.
+Replicação Oculta que um recurso é replicado.
+Concorrência Oculta que um recurso pode ser compartilhado por diversos
+usuários concorrentes.
+Falha Oculta a falha e a recuperação de um recurso.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 3
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 4 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+Os sistemas distribuídos são muito comuns em ambientes que exigem alta disponibilidade, pois
+mesmo que parte dele “caia”, o sistema ainda continua operando. Em comparação a um sistema
+centralizado, as principais vantagens são a possibilidade de crescimento incremental e a
+possibilidade de implementação de tolerância a falhas através da replicação de processos em
+unidades de computação distintas.
+Vejamos alguns exemplos de sistemas distribuídos bastante conhecidos:
+Buscadores:
+Internet:
+Computação em Nuvem:
+Alguns conceitos importantes são:
+Middleware: camada de software localizada logicamente entre uma camada de nível mais alto
+(usuários e aplicações) e uma camada subjacente (frameworks e facilidades de comunicação). As
+principais funções da camada de middleware são:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 4
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 5 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+● Ocultar do usuário que a aplicação é executada em diferentes máquinas distribuídas
+geograficamente;
+● Ocultar a heterogeneidade dos sistemas operacionais (ex.: Windows, Linux etc.) e
+protocolos de comunicação subjacentes.
+Processo: conjunto dos recursos alocados a uma tarefa para sua execução. Um processo é um
+programa em execução ou uma forma de gerenciar recursos. Cada tarefa precisa de um conjunto
+de recursos para executar e atingir o seu objetivo: processador, memória, dados, arquivos,
+conexões de rede etc.
+Microsserviço: é um estilo arquitetural onde uma aplicação é estruturada como um conjunto de
+serviços pequenos, independentes e autônomos, que se comunicam principalmente através de
+protocolos leves, como HTTP/REST ou mensageria. Cada microsserviço:
+● Implementa uma função específica ou um domínio de negócio;
+● Possui seu próprio banco de dados ou persistência de dados;
+● Pode ser desenvolvido, implantado e escalado independentemente dos demais.
+Microsserviços são um modelo natural para sistemas distribuídos, onde cada serviço pode estar
+em máquinas diferentes ou em containers separados. Pode haver escalabilidade de acordo com
+sua demanda específica. Podem ser utilizadas tecnologias diferentes (Java, Python etc.). Alguns
+mecanismos de comunicação são REST, gRPC e AMQP.
+Escalonamento: em muitas situações pode haver mais de um processo competindo pelo uso de
+um mesmo recurso. O escalonador do sistema distribuído é o responsável em decidir o nó de
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 5
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 6 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+processamento responsável pelo processamento da tarefa. Portanto, trata-se de um dos
+componentes mais importantes, o qual utiliza um algoritmo de escalonamento.
+As principais características de um sistema distribuído são:
+● Concorrência: diferentes nós do sistema distribuído executam-se em concorrência;
+● Não há relógio global: os relógios locais não estão necessariamente iguais, assim a única
+forma de coordenação é por troca de mensagens;
+● Falhas independentes: qualquer componente pode falhar de forma independente de
+outros
+As vantagens de sistemas distribuídos incluem a possibilidade de seu crescimento incremental
+(computadores e linhas de comunicação podem ser acrescidos ao sistema), a possibilidade de
+implementação de aplicações inerentemente distribuídas e a possibilidade de implementação de
+tolerância a falhas e a replicação de processos em unidades de computação distintas.
+As principais motivações para a utilização de um sistema distribuído podem ser:
+● Distribuição geográfica (organização com instalações em várias localidades diferentes);
+● Necessidade de ligação entre organizações independentes;
+● Necessidade de extensibilidade, modularidade ou crescimento gradual;
+● Partilha de recursos como troca de informação entre departamentos e/ou empresas;
+● Necessidade de maior disponibilidade ou replicação de dados;
+● Necessidade de maior desempenho ou de distribuição de carga.
+Parece que tem só coisa boa, heim? Não...vamos a alguns desafios:
+● Segurança: intrusões podem acarretar na leitura de mensagens em trânsito e/ou a injeção
+de novas mensagens;
+● Escalabilidade: o sistema deve continuar a funcionar de forma eficaz mesmo que haja um
+crescimento significativo no número de recursos e no número de clientes;
+● Heterogeneidade: Equipamentos com representações de dados diferentes (arquiteturas
+RISC, CISC), sistemas operacionais diferentes (Windows, Linux etc.) devem ser integrados
+no mesmo sistema distribuído.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 6
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 7 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+Hadoop Distributed File System (HDFS)
+O Hadoop Distributed File System (HDFS) é o sistema de arquivos distribuído do Apache
+Hadoop. Foi projetado para armazenar grandes volumes de dados em clusters de servidores
+“comuns” (hardware com baixo custo), com alta tolerância a falhas e capacidade de
+escalabilidade.
+A arquitetura do HDFS é composta por:
+● NameNode (nó mestre): Responsável por gerenciar a estrutura do sistema de arquivos,
+como diretórios e nomes de arquivos. Controla onde os blocos de dados estão
+armazenados, porém não armazena os dados em si. O NameNode é o ponto crítico do
+sistema, pois, se falhar, o sistema não funciona corretamente;
+● DataNode (nós de dados): Responsável pelo armazenamento dos blocos de dados. Os
+DataNodes realizam leituras e gravações de dados conforme instruções do NameNode.
+Também enviam relatórios regulares ao NameNode sobre o status dos dados;
+● Secondary NameNode: Ajuda o NameNode a manter backups dos metadados. Não é um
+backup direto, mas faz checkpoints periódicos.
+As principais características do HDFS são:
+● Armazenamento distribuído, com os arquivos divididos em blocos (geralmente blocos de
+128 MB ou 256 MB) e distribuídos entre os DataNodes;
+● Tolerância a falhas: Cada bloco é replicado em diferentes nós para evitar a perda de
+dados. O padrão são 3 cópias;
+● Alta taxa de transferência, com otimização para leitura e escrita de grandes volumes de
+dados sequenciais;
+● Escrita única, leitura múltipla: Um arquivo geralmente é escrito uma vez e lido diversas
+vezes;
+● Escalabilidade, permitindo o crescimento para milhares de nós e petabytes (PB) de dados.
+Alguns exemplos de uso do HDFS são:
+● Processamento em lote com MapReduce ou Apache Spark (veremos na sequência);
+● Armazenamento de grandes volumes de logs ou dados de sensores;
+● Data Lakes (repositório centralizado que permite armazenar grandes volumes de dados) e
+análise de big data.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 7
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 8 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+Integração com o Sistema de Arquivos Local
+O HDFS pode ser acessado e integrado ao sistema de arquivos local de uma máquina, embora
+existam algumas limitações.
+O que é possível fazer?
+● Transferência de arquivos entre o sistema local e o HDFS (permite enviar ou baixar
+arquivos, comandos put e get):
+hdfs dfs -put arquivo_local.txt /diretorio/hdfs/
+hdfs dfs -get /diretorio/hdfs/arquivo.txt arquivo_local.txt
+● Montagem do HDFS no sistema local, com ferramentas como FUSE (Filesystem in
+Userspace). Ex.: usando o Hadoop-FUSE, é possível montar /mnt/hdfs e navegar pelos
+arquivos como em qualquer diretório;
+● Acesso programático, através de linguagens como Java e Python (com PyArrow ou hdfs3),
+permitindo que aplicações leiam e escrevam diretamente no HDFS.
+É importante deixar claro que:
+● O HDFS não substitui o sistema de arquivos local. Ele foi projetado para armazenamento
+em larga escala e não para operações tradicionais de sistemas de arquivos (ex.: edição de
+arquivos diretamente);
+● Não é adequado para arquivos pequenos e operações aleatórias ou frequentes de leitura
+e escrita (como acontece com sistemas locais).
+Hadoop MapReduce
+O Hadoop MapReduce é um modelo de programação para processamento e geração de
+grandes volumes de dados de forma paralela e distribuída, dentro do ecossistema Apache
+Hadoop, sendo útil quando deseja-se processar grandes quantidades de dados de forma
+distribuída em um cluster. Ele é composto por dois passos principais: Map (Mapeamento) e
+Reduce (Redução).
+Vamos ver um exemplo de como funciona o MapReduce abaixo.
+● Problema: Contar quantas vezes cada palavra aparece em milhões de documentos;
+● Shuffle and Sort (embaralhamento e ordenação): o Hadoop agrupa e organiza os dados
+intermediários por chave;
+● Redução: os valores são somados para cada chave.
+Os principais componentes são:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 8
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 9 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+● JobTracker (ou ResourceManager, no YARN - Yet Another Resource Negotiator -
+gerenciador de recursos e de execução de tarefas do ecossistema Apache Hadoop):
+Coordena os trabalhos MapReduce, através da divisão dos trabalhos em tarefas (map e
+reduce);
+● TaskTracker (ou NodeManager, no YARN): Executa as tarefas atribuídas em cada nó do
+cluster;
+● InputFormat/OutputFormat: Define como os dados de entrada e saída serão lidos/escritos.
+As vantagens são:
+● Processamento paralelo de dados em larga escala;
+● Escalabilidade horizontal, quanto maior a quantidade de máquinas, melhor o
+desempenho;
+● Tolerância a falhas automática, com a reexecução das tarefas que falham.
+Alguns exemplos comuns de uso são:
+● Contagem de palavras;
+● Análise de logs;
+● Agregações de grandes volumes de dados;
+● Indexação de texto.
+Apache Spark
+O Apache Spark é uma plataforma de processamento de dados rápida, de código aberto e
+projetada para processamento distribuído de grandes volumes de dados. Ele melhora e amplia o
+modelo do Hadoop MapReduce, oferecendo maior velocidade, facilidade de uso e versatilidade,
+suportando tanto processamento batch (em lote) quanto em tempo real (streaming).
+As principais características do Apache Spark são:
+● Velocidade, com processamento em memória RAM, evitando o uso intensivo de disco
+como no Hadoop MapReduce. É considerado até 100 vezes mais rápido que MapReduce
+em certos casos;
+● Compatibilidade: Pode ler e escrever dados de diversas fontes, como HDFS, Amazon S3,
+JDBC (bancos relacionais), entre outros;
+● APIs em múltiplas linguagens, incluindo Scala (linguagem nativa do Spark), Java, Python
+(com PySpark), R e SQL (via SparkSQL);
+● Processamento distribuído, com a divisão de tarefas em múltiplos nós de um cluster, com
+o processamento de grandes conjuntos de dados de forma paralela e eficiente.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 9
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 10 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+Componentes
+Os componentes principais do Apache Spark são:
+● Spark Core: É o motor de execução de tarefas, responsável por gerenciar a memória,
+falhas e agendamento de tarefas;
+● Spark SQL: Permite consultas SQL, criação de DataFrames e integração com BI;
+● Spark Streaming: Responsável pelo processamento de dados em tempo real, como logs,
+sensores ou mensagens de sistemas como Kafka;
+● MLlib: Biblioteca de aprendizado de máquina (regressão, classificação, clustering etc.);
+● GraphX: Responsável pelo processamento de grafos e execução de algoritmos como
+PageRank.
+Operações Algébricas
+O Spark oferece diversas operações algébricas sobre conjuntos de dados, principalmente através
+das abstrações de RDDs (Resilient Distributed Datasets) e DataFrames. Alguns exemplos de
+operações algébricas suportadas pelo Spark são:
+● Em RDDs:
+○ map: aplica uma função a cada elemento;
+○ filter: filtra elementos;
+○ reduce: reduz o conjunto com uma operação binária (como soma, multiplicação);
+○ union: união de conjuntos;
+○ intersection: interseção;
+○ cartesian: produto cartesiano;
+○ aggregate: agrega com operações associativas e comutativas;
+● Em DataFrames e Spark SQL:
+○ Projeções: seleção de colunas;
+○ Seleção: filtros (WHERE);
+○ Junções (JOIN): combina tabelas;
+○ Agrupamentos (GROUP BY): agrupamento seguido de agregações como SUM(),
+AVG();
+○ Ordenação (ORDER BY);
+○ Funções matemáticas: soma, média, entre outras.
+Integração com outras ferramentas
+Pode haver integração com as seguintes ferramentas:
+● Kafka: para ingestão de dados em tempo real;
+● Hadoop HDFS: para armazenamento;
+● Hive: para consultas SQL;
+● Delta Lake: para transações ACID em Data Lakes.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 10
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 11 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+Filtro Bloom
+Um Filtro Bloom é uma estrutura de dados probabilística, eficiente em termos de espaço,
+utilizada para testar rapidamente se um elemento pertence a um conjunto. O filtro pode retornar
+duas respostas: “Possivelmente pertence” ou “Com certeza não pertence”. Ou seja, admite
+falsos positivos (quando diz que está, mas não está), mas nunca falsos negativos (se diz que não
+está, pode-se ter certeza que não está). Funciona da seguinte forma:
+● Utiliza múltiplas funções hash;
+● Cada elemento inserido ativa bits em um vetor de bits;
+● Para consultar, aplica-se as mesmas funções hash e verifica se os bits correspondentes
+estão todos ativados;
+● Se algum não estiver ativado, o element==9c109== o com certeza não pertence ao conjunto;
+● Se todos estiverem ativados, possivelmente pertence.
+As vantagens são:
+● Eficiência de espaço, pois ocupa pouca memória (mesmo para conjuntos muito grandes);
+● Muito rápido para inserção e consulta.
+As desvantagens são:
+● Possui falsos positivos;
+● Não permite remoção direta de elementos (sem variantes como Counting Bloom Filter);
+● Só serve para consultas de igualdade, não suporta consultas de intervalo ou ordenadas.
+Alguns exemplos de aplicação do filtro Bloom são:
+● Sistemas de cache, com o intuito de evitar buscas dispendiosas;
+● Sistemas de banco de dados distribuídos;
+● Blockchain (verifica rapidamente a presença de transações).
+Resumindo, o filtro Bloom é ideal para ambientes onde a memória é restrita, a rapidez é essencial
+e é aceitável ter falsos positivos, mas não falsos negativos.
+Funções, Modelos/Arquiteturas e Plataformas
+Gerenciamento de recursos: a principal tarefa do sistema é garantir o controle sobre quem usa o
+quê. Esse controle também permite o compartilhamento dos recursos.
+Gerenciamento de processos: essa funcionalidade distribui o processamento de forma justa entre
+as aplicações, evitando que uma aplicação monopolize o recurso. A gerência do processador está
+diretamente relacionada ao escalonamento. A sensação de que um processador está sendo
+compartilhado entre os vários processos é dita pseudoparalelismo.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 11
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 12 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+Nos sistemas distribuídos podemos observar o paralelismo real, típico dos sistemas
+multiprocessados. O ciclo de processamento típico pode ser resumido da seguinte maneira:
+● Requisitar: se a requisição não pode ser atendida imediatamente, então o processo
+requisitante deve esperar até obter o recurso;
+● Usar: O processo pode operar sobre o recurso;
+● Liberar: O processo libera o recurso.
+Modelo cliente-servidor: os servidores mantêm recursos e servem pedidos de operações sobre
+esses recursos. Servidores podem ser clientes de outros servidores. Os próprios nomes ajudam a
+entender (servidor serve recursos e o cliente é quem solicita). Trata-se de uma arquitetura simples
+e permite distribuir sistemas centralizados muito diretamente, porém é pouco escalável, limitado
+pela capacidade do servidor e pela rede que o liga aos clientes. Ou seja, um único servidor não
+consegue atender milhares de clientes de forma satisfatória, por exemplo.
+Modelo peer-to-peer: todos os processos possuem papeis semelhantes, sem distinção entre
+clientes e servidores. As principais características são mais ampla distribuição de carga
+(computação e rede), maior escalabilidade, o sistema expande-se acrescentando mais pares, e a
+coordenação mais complicada que cliente-servidor.
+Componentes interagem entre si como “pares” por meio de chamadas/retorno numa rede. Não
+há hierarquia, como ocorre em um modelo cliente-servidor, e cada par pode interagir com
+qualquer outro. Exemplos de sistemas distribuídos em Peer-to-Peer (P2P) são abundantes, mas
+os atualmente mais conhecidos podem ser citados: BitTorrent, uTorrent, eMule, entre outros.
+Vamos ver algumas plataformas que dão suporte aos sistemas e aplicações distribuídas:
+● Java Messages: gestão de filas de mensagens da plataforma J2EE;
+● MSMQ: sistemas de filas de mensagens da Microsoft;
+● MQseries: sistemas de filas de mensagens da IBM;
+● Active Enterprise: plataforma de integração da fabricante Tibco;
+● Biztalk: Enterprise integration broker da Microsoft;
+São inúmeras as soluções tecnológicas para implementar a distribuição:
+● Utilização das interfaces de comunicação distribuída com sockets;
+● Plataformas Cliente-Servidor;
+● Brokers de Mensagens ou Message Oriented Middleware;
+● Sistemas de Invocação Remota de Objetos (ex.: RMI ou CORBA);
+● Sistemas Operacionais Distribuídos que permitam distribuição de todos os serviços do
+sistema;
+● Web Services.
+Arquitetura MVC (Model-View-Controller): é um padrão de design de software que separa a
+aplicação em três componentes principais: Modelo (Model), Visão (View) e Controlador
+(Controller).
+O componente Model (Modelo) é responsável por:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 12
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 13 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+● Gerenciar os dados da aplicação;
+● Regras de negócio;
+● Lógica de acesso e persistência de dados (banco de dados).
+O componente View (Visão) é responsável por:
+● A interface com o usuário;
+● Apresentar os dados;
+● Receber ações do usuário, geralmente através do Controller.
+O componente Controller (Controlador) é responsável por:
+● Intermediar a interação entre o usuário e a aplicação;
+● Receber e processar entradas do usuário;
+● Chamar o Model para atualizar ou buscar dados;
+● Determinar qual View será exibida.
+Fluxo de funcionamento MVC é o seguinte: O usuário interage com a interface (View) → A View
+envia o comando para o Controller → O Controller processa a solicitação, consulta/atualiza o
+Model → O Model altera ou recupera os dados → O Controller escolhe qual View deve ser
+apresentada → A View exibe as informações ao usuário.
+Algumas vantagens da arquitetura MVC são:
+● Separação clara de responsabilidades;
+● Manutenção facilitada;
+● Permite reutilização de componentes;
+● Testes unitários mais fáceis (Model pode ser testado separadamente da View).
+Algumas desvantagens são:
+● Pode ser complexo para aplicações muito pequenas;
+● Curva de aprendizado para quem não está familiarizado com separação de
+responsabilidades.
+Cluster x Grid
+Agora vamos ver um tópico BASTANTE ABORDADO em provas de concurso, os tipos de
+sistemas distribuídos: computação em cluster, computação em grade (grid) e computação em
+nuvem. Vamos focar nos dois primeiros, a seguir.
+Clusters são sistemas de processamento compostos por uma coleção de computadores
+autônomos, interconectados e que trabalham em conjunto para processar uma tarefa.
+Tipicamente na computação de cluster é utilizada programação paralela na qual um único
+programa é executado em paralelo. Dependendo do objetivo que se pretenda, podemos ter os
+seguintes tipos de cluster:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 13
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 14 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+● Cluster de alto desempenho: direcionado a aplicações bastante exigentes no que diz
+respeito ao processamento;
+● Cluster de alta disponibilidade: tem como objetivo permanecer ativo por um longo
+período e em plena condição de uso. Consegue detectar erros e se proteger de possíveis
+falhas;
+● Cluster de balanceamento de carga: controla a distribuição equilibrada do processamento.
+As tarefas de processamento são distribuídas o mais uniformemente possível entre os nós.
+As principais vantagens da utilização de clusters são:
+● custo-benefício: pode-se obter resultados tão bons quanto ou até superiores que um
+servidor sofisticado a partir de um conjunto de máquinas simples;
+● escalabilidade: é possível aumentar a capacidade de um cluster com a adição de nós ou
+remover máquinas para reparos sem interromper a aplicação;
+● facilidade de personalização para o atendimento da aplicação;
+● existência de opções de softwares sem custos de licenciamento para cluster.
+Resumindo, cluster é um agregado de computadores, um recurso de processamento utilizado em
+situações em que se exige a alocação exclusiva de um conjunto de recursos por longo período
+de tempo. Geralmente, existe um nó mestre que gerencia e divide as tarefas entre os demais nós
+(escravos).
+Por exemplo, um software para tentar quebrar uma senha por força bruta pode ser paralelizado
+em um cluster, sendo que o mestre envia para cada escravo uma fatia das possibilidades de
+senha (um recebe a fatia de AAAA... até AZZZ..., outro recebe de BAAA... até BZZZ..., e assim por
+diante, se algum escravo descobrir a senha, avisa ao mestre para que tome as providências de
+cancelar as tarefas dos demais). Para finalizar o exemplo, esse cluster possui 8 computadores do
+mesmo modelo, sistema operacional Linux e o programa foi feito em C, com uma biblioteca MPI
+(para programação paralela).
+Importante levar para o prova que um cluster é um sistema fortemente acoplado, ou seja, os
+computadores compartilham uma rede local, o mesmo sistema operacional em cada computador
+e há troca de mensagens entre eles. Note que foge um pouco do conceito geral de sistemas
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 14
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 15 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+distribuídos, ficando mais voltado para um sistema paralelo. Mas para efeito de concurso, os
+clusters são cobrados junto com os grids (que veremos na sequência).
+A computação em grid (grade – em português) possui uma estrutura de processamento
+descentralizada que não exige um tipo de controle central (não há um nó mestre), trabalhando
+em um ambiente cooperativo. Possui uma estrutura fracamente acoplada, com múltiplas
+máquinas interligadas através de uma rede de computadores. Por exemplo, milhares de
+máquinas no mundo, com sistemas operacionais diferentes, utilizadas para resolver cálculos para
+encontrar vida extraterrestre (já vimos nesta aula). Não há um requisito de alta disponibilidade
+dos equipamentos e a localização dos equipamentos é transparente para os usuários.
+1. (CEBRASPE/IPHAN/2018) Cluster e GRID possuem características semelhantes, como o
+multiprocessamento distribuído, mas se distinguem pelas seguintes razões: cluster é uma
+coleção de máquinas paralelas conectadas entre si que, por trabalharem juntas, fornecem alta
+disponibilidade e(ou) balanceamento de carga; o GRID, por sua vez, envolve a integração,
+gestão de recursos computacionais fracamente acoplados e geograficamente distribuídos.
+Comentários:
+Um belo resumo! Para o cluster pense em máquinas em uma mesma rede, numa mesma “sala”,
+são fortemente acoplados (mesmo sistema operacional, mesmo tipo de hardware). Os grids são
+espalhados pelo mundo, fracamente acoplados (sistemas operacionais e máquinas diferentes).
+Gabarito: Correta
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 15
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 16 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+2. (CEBRASPE/TRE-PE/2015) Os sistemas operacionais têm rotinas que não são executadas de
+forma linear, mas, sim, concorrentemente, em função de eventos assíncronos.
+Comentários:
+As rotinas do sistema operacional são executadas conforme as características das tarefas (jobs).
+Existem os jobs do tipo CPU bound e os I/O bound. Os eventos variam conforme a necessidade
+dos usuários (mais uso do processador ou de dispositivos de entrada/saída). Por isso, a assertiva
+afirmou que as rotinas são executadas em função de eventos assíncronos!
+Gabarito: Correta
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 16
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 17 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+Q C - M
+UESTÕES OMENTADAS ULTIBANCAS
+1. (IBFC / UFPB - 2025) O PVM (Parallel Virtual Machine) é uma biblioteca projetada para o
+desenvolvimento de programas paralelos e distribuídos. Sobre o PVM, assinale a alternativa correta.
+a) O PVM é utilizado exclusivamente para a execução de programas em máquinas homogêneas
+conectadas em rede
+b) No PVM, a comunicação entre tarefas ocorre exclusivamente por acesso direto ao hardware, sem
+troca de mensagens
+c) Um programa PVM é composto por tarefas que se comunicam por meio de troca de mensagens em
+uma máquina virtual paralela
+d) O PVM não exige um arquivo de configuração para definir as máquinas físicas que compõem a
+máquina virtual
+e) O PVM é utilizado apenas para executar tarefas sequenciais em máquinas isoladas
+Comentários:
+a) O PVM foi projetado justamente para permitir o uso de máquinas heterogêneas, ou seja, diferentes
+tipos de computadores (com diferentes arquiteturas e sistemas operacionais) trabalhando juntos como se
+fossem um único sistema paralelo.
+b) O PVM não faz comunicação direta via hardware. Ele utiliza um modelo de comunicação baseado em
+troca de mensagens, o que é típico em sistemas distribuídos.
+c) Essa é a descrição exata do funcionamento do PVM! Um programa PVM é formado por várias tarefas
+(processos), que podem estar distribuídas em diferentes computadores. Essas tarefas se comunicam por
+troca de mensagens. O conjunto de máquinas físicas interconectadas forma uma máquina virtual paralela,
+vista como uma única unidade de processamento.
+d) O PVM exige um arquivo de configuração, normalmente chamado hosts ou pvm_hosts, para especificar
+quais máquinas farão parte da máquina virtual paralela.
+e) Isso contradiz completamente o propósito do PVM! Ele foi criado justamente para execução paralela e
+distribuída, e não sequencial.
+Gabarito: Letra C
+2. (IV - UFG / IF-SE - 2024) O termo “middleware” refere-se a software de sistemas distribuídos que
+executa entre as aplicações e o sistema operacional. Dentre as funções do middleware, destaca-se a
+provisão de transparência em relação aos aspectos de distribuição para os usuários e desenvolvedores
+de aplicações. Nesse contexto, a chamada “transparência de acesso” refere-se
+a) à revelação de informações sobre os diferentes protocolos utilizados para acesso aos componentes
+de uma aplicação distribuída.
+b) à ocultação das diferenças entre os protocolos e formatos de dados utilizados para interação com os
+componentes de uma aplicação distribuída.
+c) ao mecanismo de autorização de acesso aos componentes de uma aplicação distribuída, o qual
+deve ser administrado de forma transparente para os usuários.
+d) à ocultação do fato de que os componentes de uma aplicação distribuída podem ser migrados de
+um computador para outro sem afetar seu acesso por parte dos clientes.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 17
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 18 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+Comentários:
+a) A transparência de acesso tem o objetivo oposto: ocultar detalhes técnicos da comunicação (como
+protocolos, formatos ou localização dos componentes).
+b) CORRETA - A transparência de acesso significa que o modo de acesso a um recurso remoto deve
+parecer igual ao de um recurso local. Ou seja, o middleware oculta diferenças de protocolos de
+comunicação (ex: TCP, HTTP, RPC), formatos de dados, mecanismos de invocação (local ou remota).
+Resumindo: O desenvolvedor acessa o componente como se estivesse na mesma máquina, mesmo que
+ele esteja em outro nó da rede.
+c) Isso se refere à transparência de segurança, não à de acesso.
+d) Isso descreve a transparência de migração (ou mobilidade), não a de acesso.
+Gabarito: Letra B
+3. (INSTITUTO MAIS / Prefeitura de Santana de Parnaíba-SP - 2023) É correto afirmar que um cache
+distribuído é um(a)
+a) alocação do espaço em disco da máquina do cliente, atuando como um repositório local para a
+aplicação.
+b) fornecimento com uma alta taxa de transferência e com uma latência baixa, armazenando os dados
+em memória centralizada e distribuída para ser acessada.
+c) banco de dados relacional, podendo ser escalado em uma visão vertical ou horizontal em uma
+cloud, atuando, assim, como um banco de dados centralizado e efetuando leitura em IO.
+d) aplicação centralizada com configurações e segurança dos dados da aplicação client side e server
+side.
+Comentários:
+a) Isso descreve um cache local.
+b) CORRETA - Um cache distribuído é uma camada de armazenamento em memória (RAM) que guarda
+dados frequentemente acessados para reduzir a latência e aumentar o desempenho de aplicações
+escaláveis. Ele é chamado de distribuído porque os dados são espalhados entre vários nós (servidores),
+todos os nós formam uma única estrutura lógica de cache. Há garantia de alta disponibilidade e resiliência
+(se um nó falhar, outros continuam atendendo).
+c) Um cache não é um banco de dados relacional!
+d) Essa descrição é genérica e não tem relação direta com o conceito de cache distribuído.
+Gabarito: Letra B
+4. (FAURGS / SES-RS - 2022) Em relação a Sistemas Distribuídos, assinale a alternativa que descreve a
+situação na qual um conjunto de processos está bloqueado permanentemente, isto é, os processos
+não conseguem prosseguir a execução, esperando um evento que somente outro processo do
+conjunto pode causar.
+a) Exclusão mútua
+b) Deadlock
+c) Clock Físico
+d) Timestamp
+e) Clock Lógico
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 18
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 19 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+Comentários:
+a) Exclusão mútua é uma condição (não um problema) em que apenas um processo por vez pode acessar
+um recurso compartilhado.
+b) CORRETA - O deadlock (interbloqueio) ocorre quando dois ou mais processos ficam bloqueados
+indefinidamente, esperando recursos que estão sendo retidos uns pelos outros. Em outras palavras,
+nenhum deles pode prosseguir, pois cada um aguarda um evento que só o outro pode causar.
+c) Refere-se ao relógio real do sistema, usado para sincronizar o tempo em sistemas distribuídos.
+d) Timestamp é uma marca temporal (um número ou registro de tempo) atribuída a eventos ou mensagens
+em sistemas distribuídos. Serve para ordenar eventos.
+e) Clock lógico é um mecanismo abstrato usado para ordenar eventos em sistemas distribuídos quando
+não há relógios físicos sincronizados (exemplo: algoritmo de Lamport).
+Gabarito: Letra B
+==9c109==
+5. (INSTITUTO AOCP / PC-ES - 2019) Se um servidor Web estiver sobrecarregado, basta agregar novos
+servidores e dividir a carga de processamento. Considerando o funcionamento dos principais serviços
+de rede, como é conhecido o esquema de agregação de servidores?
+a) SIP Apache.
+b) Divserver.
+c) Cluster.
+d) Upload.
+e) ARPANET.
+Comentários:
+Clusters são sistemas de processamento compostos por uma coleção de computadores autônomos,
+interconectados e que trabalham em conjunto para processar uma tarefa. Tipicamente na computação de
+cluster é utilizada programação paralela na qual um único programa é executado em paralelo.
+Dependendo do objetivo que se pretenda, podemos ter os seguintes tipos de cluster:
+● Cluster de alto desempenho: direcionado a aplicações bastante exigentes no que diz respeito ao
+processamento;
+● Cluster de alta disponibilidade: tem como objetivo permanecer ativo por um longo período e em
+plena condição de uso. Consegue detectar erros e se proteger de possíveis falhas;
+● Cluster de balanceamento de carga: controla a distribuição equilibrada do processamento. As
+tarefas de processamento são distribuídas o mais uniformemente possível entre os nós.
+Gabarito: Letra C
+6. (UFMG / UFMG - 2019) Um Cluster de Alta Disponibilidade é caracterizado por
+a) no máximo 2 servidores para redundância ou tolerância a falhas e fontes de energia redundantes,
+dentre outros dispositivos.
+b) diversos servidores para redundância ou tolerância a falhas e fontes de energia redundantes, dentre
+outros dispositivos.
+c) diversos servidores conectados por uma rede wifi e fontes de energia redundantes, dentre outros
+dispositivos.
+d) um único servidor com diversas fontes de energia redundantes ligados a um gerador para que esse
+servidor quase nunca desligue por falta de energia.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 19
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 20 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+Comentários:
+Cluster de alta disponibilidade: tem como objetivo permanecer ativo por um longo período e em plena
+condição de uso. Consegue detectar erros e se proteger de possíveis falhas.
+Ou seja, deve haver diversos servidores e fonte de energia redundante (geradores, fornecimento de
+energia por mais de uma empresa etc.).
+Gabarito: Letra B
+7. (UFLA / UFLA - 2018) O aumento da facilidade de acesso à Internet tem permitido uma grande
+disponibilização da informação. Para dar suporte a essa facilidade de acesso é necessária uma enorme
+infraestrutura de hardware e software. Considerando as características de computadores paralelos,
+analise as proposições a seguir:
+I. Um sistema de multiprocessamento simétrico pode ser composto por milhares de computadores com
+processadores e sistemas operacionais heterogêneos.
+II. Um sistema de processamento paralelo em massa visa resolver problemas que exigem capacidade de
+utilização de memória compartilhada usando um único conjunto de núcleos de processamento
+localizados em um mesmo computador.
+III. Um cluster de computadores é uma coleção de dois ou mais computadores usados para executar um
+dado problema podendo conter processadores multicore.
+IV. Um grid computing provê uma plataforma na qual recursos computacionais são organizados dentro de
+um ou mais conjuntos lógicos, as tarefas são divididas entre diversos computadores locais ou remotos
+formando um “super computador virtual”.
+Assinale a alternativa CORRETA:
+a) Somente as proposições I e II estão corretas.
+b) Somente as proposições II e III estão corretas.
+c) Somente as proposições III e IV estão corretas.
+d) Somente as proposições I e IV estão corretas.
+Comentários:
+(I) Não vimos nesta aula, mas não tem como garantir a simetria com milhares de computadores com
+processadores e sistemas operacionais distintos!
+(II) Um sistema de processamento paralelo (cluster) utiliza troca de mensagens, pois cada computador tem
+sua memória. Ex.: o mestre envia tarefas aos escravos (via troca de mensagens), os escravos realizam as
+tarefas e retornam com os resultados. E por aí vai...
+(III) Exato, um agregado de computadores (multicore ou não), utilizados para executar um dado problema
+(ex.: quebrar uma senha por força bruta).
+(IV) Grid é fracamente acoplado, geralmente “espalhado pelo mundo”, tendo os recursos computacionais
+organizados dentro de um ou mais conjuntos lógicos. A ideia é possuir um “super computador virtual”.
+Gabarito: Letra C
+8. (IBFC / EBSERH - 2017) Assinale a alternativa correta. Cluster é um conceito que está diretamente
+relacionado aos sistemas de alta disponibilidade. Existem vários tipos de cluster, no entanto há alguns
+que são mais conhecidos, como:
+a) cluster paralelo - cluster de alta disponibilidade - cluster de três camadas
+b) cluster de alto desempenho - cluster virtual - cluster matricial
+c) cluster paralelo - cluster virtual - cluster para balanceamento de carga
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 20
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 21 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+d) cluster de alto desempenho - cluster matricial - cluster de três camadas
+e) cluster de alto desempenho - cluster de alta disponibilidade - cluster para balanceamento de carga
+Comentários:
+Clusters são sistemas de processamento compostos por uma coleção de computadores autônomos,
+interconectados e que trabalham em conjunto para processar uma tarefa. Tipicamente na computação de
+cluster é utilizada programação paralela na qual um único programa é executado em paralelo.
+Dependendo do objetivo que se pretenda, podemos ter os seguintes tipos de cluster:
+● Cluster de alto desempenho: direcionado a aplicações bastante exigentes no que diz respeito ao
+processamento;
+● Cluster de alta disponibilidade: tem como objetivo permanecer ativo por um longo período de
+tempo e em plena condição de uso. Consegue detectar erros e se proteger de possíveis falhas;
+● Cluster de balanceamento de carga: controla a distribuição equilibrada do processamento. As
+tarefas de processamento são distribuídas o mais uniformemente possível entre os nós.
+Gabarito: Letra E
+9. (FUNCAB / MDA - 2014) São desvantagens dos sistemas distribuídos:
+a) dependência de hardware e custo maior de desenvolvimento.
+b) custo maior de desenvolvimento e maior probabilidade de ocorrência de falhas (bugs) no programa.
+c) dependência de sistemas operacionais e necessidade de maior processamento.
+d) necessidade de maior processamento e pouca disponibilidade.
+e) ausência de controle das suas operações e dependência do tipo de rede utilizada para ligar as
+localidades.
+Comentários:
+(A) Sistemas distribuídos são heterogêneos (plataformas de hardware e sistemas operacionais distintos). (B)
+Sistemas distribuídos possuem maior complexidade de desenvolvimento (mais chance de bugs) e maior
+custo. (C) Sistemas distribuídos não dependem de sistemas operacionais específicos. (D) Sistemas
+distribuídos estão mais disponíveis. (E) Sistemas distribuídos permitem controle das operações e não
+dependem do tipo de rede utilizada para ligar as localidades.
+Gabarito: Letra B
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 21
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 22 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+Q C - S D -
+UESTÕES OMENTADAS ISTEMAS ISTRIBUÍDOS
+CEBRASPE
+1. (CABRASPE/SEPLAG-CE/2024) Em relação a sistemas distribuídos, julgue o item seguinte.
+No padrão de arquitetura MVC (model-view-controller), os aplicativos são divididos em
+modelos, exibições e componentes; nesse padrão, as solicitações de usuário são
+encaminhadas para um controlador, que é responsável por trabalhar com o modelo para
+executar as ações do usuário, bem como por escolher a exibição a ser apresentada para o
+usuário.
+Comentários:
+Vamos analisar os 3 componentes da arquitetura MVC (Model-View-Controller):
+● Model (Modelo): Representa os dados e a lógica de negócios da aplicação;
+● View (Visão): Responsável pela apresentação da informação ao usuário;
+● Controller (Controlador): Recebe e processa as entradas do usuário, interage com o
+modelo para executar ações e escolhe a visualização adequada para apresentar os
+resultados.
+Gabarito: Correta
+2. (CABRASPE/CNJ/2024) A respeito de arquitetura distribuída de microsserviços, julgue o item
+a seguir.
+O desenvolvimento em microsserviços é a evolução de uma aplicação monolítica, em que
+cada microsserviço executa uma função ou um recurso.
+Comentários:
+O desenvolvimento em microsserviços consiste na divisão de uma aplicação em vários serviços
+pequenos (micro). Esses serviços “pequenos” são independentes e especializados, sendo que
+cada um executa uma função específica ou oferece um recurso isolado. Esse modelo é visto
+como uma evolução ou alternativa ao modelo monolítico, no qual toda a aplicação é
+implementada como um único bloco de código. No paradigma de microsserviços:
+● Cada serviço pode ser desenvolvido, implantado e escalado independentemente;
+● A comunicação entre os serviços ocorre geralmente via APIs ou mensageria;
+● Há uma maior ênfase na descentralização, resiliência e facilidade de manutenção.
+Gabarito: Correta
+3. (CEBRASPE/SEPLAG-CE/2024) Em relação a sistemas distribuídos, julgue o item seguinte.
+O termo middleware é usado para designar uma camada de software responsável pela
+interface com o usuário, como as camadas de apresentação e visualização.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 22
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 23 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+Comentários:
+Middleware refere-se a uma camada de software intermediária (faz o “meio de campo”) que
+facilita a comunicação, o gerenciamento de dados e a integração entre diferentes sistemas,
+aplicações ou componentes distribuídos.
+Middleware NÃO É responsável pela interface com o usuário. As camadas de apresentação e
+visualização fazem parte da interface do usuário, que fica na extremidade da aplicação.
+Gabarito: Errada
+4. (CEBRASPE/CTI/2024) Acerca de arquitetura do sistema de arquivos distribuído, julgue o
+item subsecutivo.
+O núcleo do Hadoop File System é um servidor executado em uma máquina chamada
+NameNode, que recebe e coordena todas as solicitações do sistema de arquivos.
+Comentários:
+A arquitetura do HDFS é composta por:
+● NameNode (nó mestre): Responsável por gerenciar a estrutura do sistema de arquivos,
+como diretórios e nomes de arquivos. Controla onde os blocos de dados estão
+armazenados, porém não armazena os dados em si. O NameNode é o ponto crítico do
+sistema, pois, se falhar, o sistema não funciona corretamente;
+● DataNode (nós de dados): Responsável pelo armazenamento dos blocos de dados. Os
+DataNodes realizam leituras e gravações de dados conforme instruções do NameNode.
+Também enviam relatórios regulares ao NameNode sobre o status dos dados;
+● Secondary NameNode: Ajuda o NameNode a manter backups dos metadados. Não é um
+backup direto, mas faz checkpoints periódicos.
+Gabarito: Correta
+5. (CEBRASPE/CTI/2024) Acerca de arquitetura do sistema de arquivos distribuído, julgue o
+item subsecutivo.
+O Hadoop MapReduce permite que os arquivos de entrada e saída sejam armazenados em
+um sistema de arquivos distribuído, de modo que várias máquinas leiam e gravem dados em
+paralelo.
+Comentários:
+O Hadoop MapReduce foi projetado para trabalhar com sistemas de arquivos distribuídos, como
+o HDFS (Hadoop Distributed File System). O funcionamento é o seguinte:
+● Arquivos de entrada são armazenados no HDFS e automaticamente divididos em blocos.
+Cada bloco pode ser processado por uma máquina diferente do cluster em paralelo;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 23
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 24 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+● O MapReduce executa a etapa de Map em várias máquinas simultaneamente, cada uma
+processando uma parte dos dados;
+● Os resultados intermediários são embaralhados e depois enviados para a etapa de
+Reduce, que também ocorre em paralelo;
+● O resultado final é gravado de volta no HDFS (ou outro sistema de arquivos distribuído).
+Gabarito: Correta
+6. (CEBRASPE/CTI/2024) Acerca de arquitetura do sistema de arquivos distribuído, julgue o
+item subsecutivo.
+Uma das desvantagens do sistema de arquivos distribuído Hadoop File System é a
+impossibilidade de conectá-lo ao sistema de arquivos local de uma máquina.
+==9c109==
+Comentários:
+O HDFS pode ser acessado e integrado ao sistema de arquivos local de uma máquina, embora
+existam algumas limitações.
+O que é possível fazer?
+● Transferência de arquivos entre o sistema local e o HDFS (permite enviar ou baixar
+arquivos, comandos put e get):
+hdfs dfs -put arquivo_local.txt /diretorio/hdfs/
+hdfs dfs -get /diretorio/hdfs/arquivo.txt arquivo_local.txt
+● Montagem do HDFS no sistema local, com ferramentas como FUSE (Filesystem in
+Userspace). Ex.: usando o Hadoop-FUSE, é possível montar /mnt/hdfs e navegar pelos
+arquivos como em qualquer diretório;
+● Acesso programático, através de linguagens como Java e Python (com PyArrow ou hdfs3),
+permitindo que aplicações leiam e escrevam diretamente no HDFS.
+Gabarito: Errada
+7. (CEBRASPE/CTI/2024) Acerca de arquitetura do sistema de arquivos distribuído, julgue o
+item subsecutivo.
+Apache Spark é um sistema de processamento de dados paralelos muito utilizado para
+aplicações de Big Data, porém ele não suporta operações algébricas.
+Comentários:
+O Spark oferece diversas operações algébricas sobre conjuntos de dados, principalmente através
+das abstrações de RDDs (Resilient Distributed Datasets) e DataFrames. Alguns exemplos de
+operações algébricas suportadas pelo Spark são:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 24
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 25 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+● Em RDDs:
+○ map: aplica uma função a cada elemento;
+○ filter: filtra elementos;
+○ reduce: reduz o conjunto com uma operação binária (como soma, multiplicação);
+○ union: união de conjuntos;
+○ intersection: interseção;
+○ cartesian: produto cartesiano;
+○ aggregate: agrega com operações associativas e comutativas;
+● Em DataFrames e Spark SQL:
+○ Projeções: seleção de colunas;
+○ Seleção: filtros (WHERE);
+○ Junções (JOIN): combina tabelas;
+○ Agrupamentos (GROUP BY): agrupamento seguido de agregações como SUM(),
+AVG();
+○ Ordenação (ORDER BY);
+○ Funções matemáticas: soma, média, entre outras.
+Gabarito: Errada
+8. (CEBRASPE/SEFAZ-CE/2021) A respeito de sistemas distribuídos, julgue o item a seguir.
+Middleware é um sistema que conecta outros recursos, abstraindo protocolos de
+comunicação e camadas de infraestrutura.
+Comentários:
+Middleware é uma camada de software localizada logicamente entre uma camada de nível mais
+alto (usuários e aplicações) e uma camada subjacente (frameworks e facilidades de comunicação).
+As principais funções da camada de middleware são:
+● Ocultar do usuário que a aplicação é executada em diferentes máquinas distribuídas
+geograficamente;
+● Ocultar a heterogeneidade dos sistemas operacionais (ex.: Windows, Linux etc.) e
+protocolos de comunicação subjacentes.
+Gabarito: Correta
+9. (CEBRASPE/IPHAN/2018) Cluster e GRID possuem características semelhantes, como o
+multiprocessamento distribuído, mas se distinguem pelas seguintes razões: cluster é uma
+coleção de máquinas paralelas conectadas entre si que, por trabalharem juntas, fornecem alta
+disponibilidade e(ou) balanceamento de carga; o GRID, por sua vez, envolve a integração,
+gestão de recursos computacionais fracamente acoplados e geograficamente distribuídos.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 25
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 26 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+Um belo resumo! Para o cluster, pense em máquinas em uma mesma rede, numa mesma “sala”,
+são fortemente acoplados (mesmo sistema operacional, mesmo tipo de hardware). Os grids são
+espalhados pelo mundo, fracamente acoplados (sistemas operacionais e máquinas diferentes).
+Gabarito: Correta
+10. (CEBRASPE/TRE-PE/2015) Os sistemas operacionais têm rotinas que não são executadas de
+forma linear, mas, sim, concorrentemente, em função de eventos assíncronos.
+Comentários:
+As rotinas do sistema operacional são executadas conforme as características das tarefas (jobs).
+Existem os jobs do tipo CPU bound e os I/O bound. Os eventos variam conforme a necessidade
+dos usuários (mais uso do processador ou de dispositivos de entrada/saída). Por isso, a assertiva
+afirmou que as rotinas são executadas em função de eventos assíncronos!
+Gabarito: Correta
+11. (CEBRASPE/TJ-DFT/2015) Nos sistemas implementados a partir do uso de uma arquitetura
+de componentes distribuídos, o middleware tem a responsabilidade de gerenciar a interação
+entre esses componentes.
+Comentários:
+Middleware: camada de software localizada logicamente entre uma camada de nível mais alto
+(usuários e aplicações) e uma camada subjacente (frameworks e facilidades de comunicação). As
+principais funções da camada de middleware são:
+● Ocultar do usuário que a aplicação é executada em diferentes máquinas distribuídas
+geograficamente;
+● Ocultar a heterogeneidade dos sistemas operacionais (ex.: Windows, Linux etc.) e
+protocolos de comunicação subjacentes.
+Gabarito: Correta
+12. (CEBRASPE/STJ/2015) A arquitetura orientada a serviços é forma de desenvolvimento de
+sistemas distribuídos em que os componentes de sistemas são serviços autônomos, razão por
+que, devido à interoperabilidade, as ligações entre os serviços devem ser rígidas para não
+provocar mudanças durante sua execução.
+Comentários:
+Não é o foco de nossa aula a arquitetura orientada a serviços. Mas como é um assunto
+pertinente, vamos ver... A arquitetura orientada a serviços é a forma de desenvolvimento de
+sistemas distribuídos em que os componentes são autônomos e as ligações entre os serviços
+devem ser flexíveis durante sua execução.
+Gabarito: Errada
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 26
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 27 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+Q C - S D - FGV
+UESTÕES OMENTADAS ISTEMAS ISTRIBUÍDOS
+1. (FGV/IBGE/2017) Keyse é gerente de um centro de dados que hospeda distintos tipos de
+aplicação. Recentemente Keyse recebeu uma solicitação de hospedagem de uma aplicação
+de missão crítica, a qual requer uma disponibilidade de 99,8% ao ano.
+Considerando V para as afirmativas verdadeiras e F para as falsas, analise as características do
+cluster para atender o requisito de alta disponibilidade do sistema.
+( ) capacidade de distribuir igualmente todo o tráfego de entrada entre todos os nós do cluster,
+para evitar a sobrecarga de requisições a qualquer um deles e o consequente travamento do
+cluster;
+( ) ter nós em espera, em quantidade suficiente, para assumir automaticamente a função de
+outro nó defeituoso;
+( ) realizar processamento da aplicação de forma paralela entre os vários nós do cluster;
+( ) monitoramento dos nós feito por eles mesmos, por uma rede diferente da rede de dados.
+A sequência correta é:
+A) V – F – V – F;
+B) F – V – F – V;
+C) V – V – V – F;
+D) V – V – F – F;
+E) F – F – V – V.
+Comentários:
+O foco do cluster é a alta disponibilidade, então vejamos:
+(F) Seria verdadeira se o foco fosse o balanceamento de carga!
+(V) Ter nós sobrando é importante para garantir a alta disponibilidade, no caso de falhas de
+outros
+(F) O foco é manter o funcionamento (alta disponibilidade) e não paralelizar a execução dos
+programas (o que seria o foco do alto desempenho).
+(V) O monitoramento dos nós é feito por eles mesmos, sem depender de “alguém de fora” e a
+rede utilizada é separada da rede de dados.
+Gabarito: B
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 27
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 28 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+Q C - S D - FCC
+UESTÕES OMENTADAS ISTEMAS ISTRIBUÍDOS
+1. (FCC/TRE-PE/2011) Arquitetura padrão proposta pelo Object Management Group (OMG)
+para estabelecer e simplificar a troca de dados entre sistemas distribuídos heterogêneos por
+meio de uma estrutura comum para o gerenciamento de objetos distribuídos que é
+conhecida como Object Manager Architecture (OMA). Trata-se de
+A) IDL.
+B) RPC.
+C) DCON.
+D) CORBA.
+E) COM.
+Comentários:
+Uma das possibilidades de invocação de métodos remotos em sistemas distribuídos é através do
+uso de Corba ou RMI. RMI é mais utilizado, por ser mais simples que Corba. Corba é a
+arquitetura padrão proposta pelo Object Management Group (OMG) para estabelecer e
+simplificar a troca de dados entre sistemas distribuídos heterogêneos por meio de uma estrutura
+comum para o gerenciamento de objetos distribuídos.
+Gabarito: D
+2. (FCC/TRT - 5ª Região (BA)/2022) No RabbitMQ, o nome dado a uma caixa postal interna que
+funciona como um grande buffer de mensagem limitado apenas pelos limites de memória e
+disco do host é
+A) producer.
+B) queue.
+C) consumer.
+D) broker.
+E) storage.
+Comentários:
+xxx
+Gabarito: B
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 28
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 29 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+L Q - M
+ISTA DE UESTÕES ULTIBANCAS
+1. (IBFC / UFPB - 2025) O PVM (Parallel Virtual Machine) é uma biblioteca projetada para o
+desenvolvimento de programas paralelos e distribuídos. Sobre o PVM, assinale a alternativa correta.
+a) O PVM é utilizado exclusivamente para a execução de programas em máquinas homogêneas
+conectadas em rede
+b) No PVM, a comunicação entre tarefas ocorre exclusivamente por acesso direto ao hardware, sem
+troca de mensagens
+c) Um programa PVM é composto por tarefas que se comunicam por meio de troca de mensagens em
+uma máquina virtual paralela
+d) O PVM não exige um arquivo de configuração para definir as máquinas físicas que compõem a
+máquina virtual
+e) O PVM é utilizado apenas para executar tarefas sequenciais em máquinas isoladas
+2. (IV - UFG / IF-SE - 2024) O termo “middleware” refere-se a software de sistemas distribuídos que
+executa entre as aplicações e o sistema operacional. Dentre as funções do middleware, destaca-se a
+provisão de transparência em relação aos aspectos de distribuição para os usuários e desenvolvedores
+de aplicações. Nesse contexto, a chamada “transparência de acesso” refere-se
+a) à revelação de informações sobre os diferentes protocolos utilizados para acesso aos componentes
+de uma aplicação distribuída.
+b) à ocultação das diferenças entre os protocolos e formatos de dados utilizados para interação com os
+componentes de uma aplicação distribuída.
+c) ao mecanismo de autorização de acesso aos componentes de uma aplicação distribuída, o qual
+deve ser administrado de forma transparente para os usuários.
+d) à ocultação do fato de que os componentes de uma aplicação distribuída podem ser migrados de
+um computador para outro sem afetar seu acesso por parte dos clientes.
+3. (INSTITUTO MAIS / Prefeitura de Santana de Parnaíba-SP - 2023) É correto afirmar que um cache
+distribuído é um(a)
+a) alocação do espaço em disco da máquina do cliente, atuando como um repositório local para a
+aplicação.
+b) fornecimento com uma alta taxa de transferência e com uma latência baixa, armazenando os dados
+em memória centralizada e distribuída para ser acessada.
+c) banco de dados relacional, podendo ser escalado em uma visão vertical ou horizontal em uma
+cloud, atuando, assim, como um banco de dados centralizado e efetuando leitura em IO.
+d) aplicação centralizada com configurações e segurança dos dados da aplicação client side e server
+side.
+4. (FAURGS / SES-RS - 2022) Em relação a Sistemas Distribuídos, assinale a alternativa que descreve a
+situação na qual um conjunto de processos está bloqueado permanentemente, isto é, os processos
+não conseguem prosseguir a execução, esperando um evento que somente outro processo do
+conjunto pode causar.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 29
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 30 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+a) Exclusão mútua
+b) Deadlock
+c) Clock Físico
+d) Timestamp
+e) Clock Lógico
+5. (INSTITUTO AOCP / PC-ES - 2019) Se um servidor Web estiver sobrecarregado, basta agregar novos
+servidores e dividir a carga de processamento. Considerando o funcionamento dos principais serviços
+de rede, como é conhecido o esquema de agregação de servidores?
+a) SIP Apache.
+b) Divserver.
+c) Cluster.
+d) Upload.
+e) ARPANET.
+==9c109==
+6. (UFMG / UFMG - 2019) Um Cluster de Alta Disponibilidade é caracterizado por
+a) no máximo 2 servidores para redundância ou tolerância a falhas e fontes de energia redundantes,
+dentre outros dispositivos.
+b) diversos servidores para redundância ou tolerância a falhas e fontes de energia redundantes, dentre
+outros dispositivos.
+c) diversos servidores conectados por uma rede wifi e fontes de energia redundantes, dentre outros
+dispositivos.
+d) um único servidor com diversas fontes de energia redundantes ligados a um gerador para que esse
+servidor quase nunca desligue por falta de energia.
+7. (UFLA / UFLA - 2018) O aumento da facilidade de acesso à Internet tem permitido uma grande
+disponibilização da informação. Para dar suporte a essa facilidade de acesso é necessária uma enorme
+infraestrutura de hardware e software. Considerando as características de computadores paralelos,
+analise as proposições a seguir:
+I. Um sistema de multiprocessamento simétrico pode ser composto por milhares de computadores com
+processadores e sistemas operacionais heterogêneos.
+II. Um sistema de processamento paralelo em massa visa resolver problemas que exigem capacidade de
+utilização de memória compartilhada usando um único conjunto de núcleos de processamento
+localizados em um mesmo computador.
+III. Um cluster de computadores é uma coleção de dois ou mais computadores usados para executar um
+dado problema podendo conter processadores multicore.
+IV. Um grid computing provê uma plataforma na qual recursos computacionais são organizados dentro de
+um ou mais conjuntos lógicos, as tarefas são divididas entre diversos computadores locais ou remotos
+formando um “super computador virtual”.
+Assinale a alternativa CORRETA:
+a) Somente as proposições I e II estão corretas.
+b) Somente as proposições II e III estão corretas.
+c) Somente as proposições III e IV estão corretas.
+d) Somente as proposições I e IV estão corretas.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 30
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 31 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+8. (IBFC / EBSERH - 2017) Assinale a alternativa correta. Cluster é um conceito que está diretamente
+relacionado aos sistemas de alta disponibilidade. Existem vários tipos de cluster, no entanto há alguns
+que são mais conhecidos, como:
+a) cluster paralelo - cluster de alta disponibilidade - cluster de três camadas
+b) cluster de alto desempenho - cluster virtual - cluster matricial
+c) cluster paralelo - cluster virtual - cluster para balanceamento de carga
+d) cluster de alto desempenho - cluster matricial - cluster de três camadas
+e) cluster de alto desempenho - cluster de alta disponibilidade - cluster para balanceamento de carga
+9. (FUNCAB / MDA - 2014) São desvantagens dos sistemas distribuídos:
+a) dependência de hardware e custo maior de desenvolvimento.
+b) custo maior de desenvolvimento e maior probabilidade de ocorrência de falhas (bugs) no programa.
+c) dependência de sistemas operacionais e necessidade de maior processamento.
+d) necessidade de maior processamento e pouca disponibilidade.
+e) ausência de controle das suas operações e dependência do tipo de rede utilizada para ligar as
+localidades.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 31
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 32 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+G
+ABARITO
+1. Letra C
+2. Letra B
+3. Letra B
+4. Letra B
+5. Letra C
+6. Letra B
+7. Letra C
+8. Letra E
+9. Letra B
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 32
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 33 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+L Q - S D - CEBRASPE
+ISTA DE UESTÕES ISTEMAS ISTRIBUÍDOS
+1. (CABRASPE/SEPLAG-CE/2024) Em relação a sistemas distribuídos, julgue o item seguinte.
+No padrão de arquitetura MVC (model-view-controller), os aplicativos são divididos em
+modelos, exibições e componentes; nesse padrão, as solicitações de usuário são
+encaminhadas para um controlador, que é responsável por trabalhar com o modelo para
+executar as ações do usuário, bem como por escolher a exibição a ser apresentada para o
+usuário.
+2. (CABRASPE/CNJ/2024) A respeito de arquitetura distribuída de microsserviços, julgue o item
+a seguir.
+O desenvolvimento em microsserviços é a evolução de uma aplicação monolítica, em que
+cada microsserviço executa uma função ou um recurso.
+3. (CEBRASPE/SEPLAG-CE/2024) Em relação a sistemas distribuídos, julgue o item seguinte.
+O termo middleware é usado para designar uma camada de software responsável pela
+interface com o usuário, como as camadas de apresentação e visualização.
+4. (CEBRASPE/CTI/2024) Acerca de arquitetura do sistema de arquivos distribuído, julgue o
+item subsecutivo.
+O núcleo do Hadoop File System é um servidor executado em uma máquina chamada
+NameNode, que recebe e coordena todas as solicitações do sistema de arquivos.
+5. (CEBRASPE/CTI/2024) Acerca de arquitetura do sistema de arquivos distribuído, julgue o
+item subsecutivo.
+O Hadoop MapReduce permite que os arquivos de entrada e saída sejam armazenados em
+um sistema de arquivos distribuído, de modo que várias máquinas leiam e gravem dados em
+paralelo.
+6. (CEBRASPE/CTI/2024) Acerca de arquitetura do sistema de arquivos distribuído, julgue o
+item subsecutivo.
+Uma das desvantagens do sistema de arquivos distribuído Hadoop File System é a
+impossibilidade de conectá-lo ao sistema de arquivos local de uma máquina.
+7. (CEBRASPE/CTI/2024) Acerca de arquitetura do sistema de arquivos distribuído, julgue o
+item subsecutivo.
+Apache Spark é um sistema de processamento de dados paralelos muito utilizado para
+aplicações de Big Data, porém ele não suporta operações algébricas.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 33
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 34 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+8. (CEBRASPE/SEFAZ-CE/2021) A respeito de sistemas distribuídos, julgue o item a seguir.
+Middleware é um sistema que conecta outros recursos, abstraindo protocolos de
+comunicação e camadas de infraestrutura.
+9. (CEBRASPE/IPHAN/2018) Cluster e GRID possuem características semelhantes, como o
+multiprocessamento distribuído, mas se distinguem pelas seguintes razões: cluster é uma
+coleção de máquinas paralelas conectadas entre si que, por trabalharem juntas, fornecem alta
+disponibilidade e(ou) balanceamento de carga; o GRID, por sua vez, envolve a integração,
+gestão de recursos computacionais fracamente acoplados e geograficamente distribuídos.
+10. (CEBRASPE/TRE-PE/2015) Os sistemas operacionais têm rotinas que não são executadas de
+forma linear, mas, sim, concorrentemente, em função de eventos assíncronos.
+11. (CEBRASPE/TJ-DFT/2015) Nos sistemas implementados a partir do uso de uma arquitetura
+==9c109==
+de componentes distribuídos, o middleware tem a responsabilidade de gerenciar a interação
+entre esses componentes.
+12. (CEBRASPE/STJ/2015) A arquitetura orientada a serviços é forma de desenvolvimento de
+sistemas distribuídos em que os componentes de sistemas são serviços autônomos, razão por
+que, devido à interoperabilidade, as ligações entre os serviços devem ser rígidas para não
+provocar mudanças durante sua execução.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 34
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 35 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+G
+ABARITO
+1- Correta
+5- Correta 9- Correta
+2- Correta
+6- Errada 10- Correta
+3- Errada
+7- Errada 11- Correta
+4- Correta
+8- Correta 12- Errada
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 35
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 36 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+L Q - S D - FGV
+ISTA DE UESTÕES ISTEMAS ISTRIBUÍDOS
+1. (FGV/IBGE/2017) Keyse é gerente de um centro de dados que hospeda distintos tipos de
+aplicação. Recentemente Keyse recebeu uma solicitação de hospedagem de uma aplicação
+de missão crítica, a qual requer uma disponibilidade de 99,8% ao ano.
+Considerando V para as afirmativas verdadeiras e F para as falsas, analise as características do
+cluster para atender o requisito de alta disponibilidade do sistema.
+( ) capacidade de distribuir igualmente todo o tráfego de entrada entre todos os nós do cluster,
+para evitar a sobrecarga de requisições a qualquer um deles e o consequente travamento do
+cluster;
+( ) ter nós em espera, em quantidade suficiente, para assumir automaticamente a função de
+outro nó defeituoso;
+( ) realizar processamento da aplicação de forma paralela entre os vários nós do cluster;
+( ) monitoramento dos nós feito por eles mesmos, por uma rede diferente da rede de dados.
+A sequência correta é:
+A) V – F – V – F;
+B) F – V – F – V;
+C) V – V – V – F;
+D) V – V – F – F;
+E) F – F – V – V.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 36
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 37 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+G
+ABARITO
+1- B
+==9c109==
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 37
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 38 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+L Q - S D - FCC
+ISTA DE UESTÕES ISTEMAS ISTRIBUÍDOS
+1. (FCC/TRE-PE/2011) Arquitetura padrão proposta pelo Object Management Group (OMG)
+para estabelecer e simplificar a troca de dados entre sistemas distribuídos heterogêneos por
+meio de uma estrutura comum para o gerenciamento de objetos distribuídos que é
+conhecida como Object Manager Architecture (OMA). Trata-se de
+A) IDL.
+B) RPC.
+C) DCON.
+D) CORBA.
+==9c109==
+E) COM.
+2. (FCC/TRT - 5ª Região (BA)/2022) No RabbitMQ, o nome dado a uma caixa postal interna que
+funciona como um grande buffer de mensagem limitado apenas pelos limites de memória e
+disco do host é
+A) producer.
+B) queue.
+C) consumer.
+D) broker.
+E) storage.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 38
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 39 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+G
+ABARITO
+1- D
+2- B
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 39
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 40 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+R A D
+ESILIÊNCIA E LTA ISPONIBILIDADE
+Assuntos que têm muito a ver com sistemas distribuídos é a resiliência e a alta disponibilidade de
+aplicações, que se refere à capacidade de um sistema continuar em funcionamento de maneira
+satisfatória, fornecendo serviços mesmo quando ocorrem falhas ou eventos atípicos. Isso envolve
+a capacidade de se recuperar automaticamente de falhas, lidar com altos volumes de tráfego e
+manter um desempenho aceitável sob condições adversas.
+Alguns princípios e práticas comumente utilizados para aumentar a resiliência de aplicações são:
+● Projeto para eventuais falhas: a ocorrência de possíveis falhas devem ser assumidas, então
+deve-se projetar o sistema para lidar com elas de forma elegante, sem interrupções
+significativas;
+● Redundância: envolve a replicação de componentes críticos (servidores, bancos de dados,
+entre outros) para que haja backups disponíveis em caso de falha;
+● Gestão de capacidade: envolve o monitoramento e ajuste dinâmico dos recursos de
+acordo com a necessidade de lidar com picos de tráfego ou demandas inesperadas;
+● Isolamento de falhas: envolve o projeto de componentes do sistema de forma que uma
+falha em um componente não afete os outros. Para isso, utiliza-se contêineres,
+microsserviços ou outras técnicas similares;
+● Respostas graciosas: envolve a implementação de mecanismos de fallback (veremos
+adiante) e degradação graciosa para garantir que partes essenciais do sistema possam
+continuar em funcionamento mesmo quando serviços secundários falharem;
+● Testes de resiliência: envolve a realização de testes de estresse e de recuperação para
+identificar vulnerabilidades, com o intuito de melhorar a capacidade do sistema de lidar
+com situações adversas.
+Cache
+No contexto de resiliência de aplicações, o uso de cache pode desempenhar um papel
+fundamental no tocante à melhoria de desempenho e à capacidade de resposta do sistema, além
+de contribuir para a resiliência de várias maneiras:
+● Redução da carga em recursos críticos: Com a utilização de cache para armazenar dados
+frequentemente acessados, há uma tendência de redução da carga em sistemas de
+armazenamento principal, como por exemplo, bancos de dados. Isso, além de melhorar o
+desempenho geral, também protege contra falhas ou picos de tráfego que poderiam
+sobrecarregar tais recursos;
+● Aumento da tolerância a falhas: Se houver falha de um serviço ou recurso externo, um
+cache bem projetado pode continuar a servir dados que foram previamente armazenados.
+Com isso, partes da aplicação podem manter o funcionamento, enquanto a falha é
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 40
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 41 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+resolvida;
+● Melhoria da disponibilidade e latência: Ao reduzir a dependência de serviços externos e
+ao armazenar dados localmente em cache, as aplicações podem reduzir a latência
+percebida pelos usuários finais. Com isso, mesmo quando ocorrer uma falha parcial, o
+sistema pode continuar fornecendo respostas rápidas;
+● Capacidade de suportar picos de tráfego: Durante picos de tráfego, um cache eficiente
+pode ajudar a absorver parte da carga extra, realizando uma distribuição entre os dados
+que já estiverem em cache e reduzindo a necessidade de acesso direto a recursos mais
+lentos;
+● Consistência e atualização de dados: Embora o cache melhore o desempenho e a
+resiliência, é importante considerar estratégias para garantir que os dados em cache sejam
+atualizados regularmente e consistentemente. Para isso, existem técnicas como expiração
+de cache, invalidação de cache e atualizações assíncronas.
+Fallback
+Fallback significa “retroceder”. No contexto de resiliência de aplicações, fallback refere-se a uma
+estratégia ou mecanismo alternativo que uma aplicação pode adotar quando ocorre uma falha ou
+quando um recurso esperado não está disponível. É uma técnica fundamental para garantir que a
+aplicação possa continuar a funcionar de maneira aceitável, mesmo diante de situações adversas.
+Algumas características sobre o uso de fallback na resiliência de aplicações são:
+● Substituição de funcionalidade: Quando ocorre uma falha de um serviço ou recurso
+principal, o fallback permite que a aplicação substitua essa funcionalidade por uma
+alternativa. Por exemplo, se um serviço de reservas estiver fora do ar, a aplicação pode
+implementar um fallback para usar um provedor de reservas secundário;
+● Degradação graciosa: O fallback pode ser usado para permitir uma degradação controlada
+do serviço, o que é melhor do que uma falha completa! Por exemplo, se um recurso para
+determinada funcionalidade específica não estiver disponível, a aplicação pode substituí-lo
+por uma versão mais simples ou uma mensagem de erro amigável, garantindo que partes
+essenciais da aplicação continuem em funcionamento;
+● Desempenho e latência: A implementação de fallback pode ajudar a melhorar o
+desempenho e reduzir a latência percebida pelos usuários. Ao invés de esperar um longo
+período por uma resposta de um serviço lento ou indisponível, a aplicação pode
+rapidamente recorrer a uma alternativa que ofereça uma resposta mais rápida;
+● Tolerância a falhas: Com o planejamento de estratégias de fallback, as aplicações podem
+aumentar sua tolerância a falhas, ou seja, mesmo quando ocorrerem problemas técnicos
+ou interrupções de serviços, a aplicação pode continuar operando de maneira limitada ou
+com funcionalidades essenciais, com a continuidade do serviço;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 41
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 42 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+● Monitoramento e gestão: Não adianta ter a implementação de fallback, se não houver o
+monitoramento e gerenciamento para garantir que eles sejam ativados apenas quando
+necessário e que não comprometam a integridade dos dados ou a segurança da
+aplicação. Por isso, as estratégias de fallback devem ser testadas regularmente.
+Circuitbrake
+No contexto de resiliência de aplicações, circuit breaker é um padrão de projeto utilizado para
+lidar com falhas em sistemas distribuídos ou serviços externos que uma aplicação depende. Tal
+padrão é inspirado em conceitos elétricos, onde um disjuntor (circuit breaker) interrompe o fluxo
+de eletricidade em caso de sobrecarga ou curto-circuito para proteger o sistema elétrico. Em
+relação à resiliência, o circuit breaker possui as seguintes características:
+● Monitoramento de falhas: Há um monitoramento das chamadas ou requisições feitas a um
+serviço externo. Se uma quantidade limite de falhas ocorrer dentro de um período
+definido, o circuit breaker muda para um estado “aberto”;
+● Abertura do circuito: Quando o circuit breaker está aberto, há um impedimento de
+chamadas adicionais ao serviço externo. Em vez disso, a aplicação pode retornar
+rapidamente com uma resposta alternativa (como um fallback, por exemplo) ou uma
+mensagem de erro amigável;
+● Retentativa: Após um período de tempo (timeout), o circuit breaker pode permitir que uma
+única requisição seja realizada ao serviço externo para verificar se ele está novamente
+disponível. Se a resposta for positiva, o circuit breaker pode ser redefinido para um estado
+fechado e voltar a permitir chamadas normais.
+Disaster Recovery
+No contexto de resiliência de aplicações, Disaster Recovery (Recuperação de Desastres) refere-se
+ao conjunto de políticas, procedimentos e tecnologias implementadas para restaurar
+rapidamente uma aplicação ou sistema após um incidente grave que cause uma interrupção
+significativa ou a incapacidade de operação normal. Os objetivos do Disaster Recovery são:
+● Minimização de Tempo de Inatividade: Reduzir ao máximo o tempo necessário para
+restaurar a funcionalidade completa da aplicação após um desastre;
+● Manutenção da Integridade dos Dados: Garantir que todos os dados críticos estejam
+protegidos e disponíveis após a recuperação;
+● Continuidade Operacional: Assegurar que a aplicação possa retomar suas operações
+normais o mais rápido possível, mesmo em circunstâncias adversas.
+Os componentes principais do Disaster Recovery são:
+● Backup de Dados: Cópias (backups) regulares e seguras dos dados críticos da aplicação
+são fundamentais. Podem ser utilizadas as estratégias de backup incremental, diferencial e
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 42
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 43 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+completo, com o armazenamento local e também geograficamente separado;
+● Replicação de Dados: Envolve a manutenção de cópias em tempo real (ou quase real) dos
+dados em diferentes locais físicos, ou na nuvem, para garantir a disponibilidade contínua;
+● Planos de Continuidade de Negócios: Envolve a documentação detalhada que define
+como a aplicação será restaurada, incluindo quais sistemas e dados prioritários devem ser
+recuperados primeiro e quais procedimentos devem ser seguidos;
+● Testes e Simulações: Testes de recuperação de desastres devem ser realizados
+regularmente para garantir que os planos sejam eficazes e que a equipe esteja
+familiarizada com os procedimentos de recuperação;
+● Redundância de Infraestrutura: Envolve a implementação de sistemas redundantes, como
+por exemplo, servidores e redes. Se a infraestrutura principal falhar, os sistemas
+==9c109==
+redundantes podem entrar em operação rapidamente.
+Contingência
+No contexto de resiliência de aplicações, contingência se refere à preparação e resposta
+planejada para situações adversas ou eventos inesperados. Essas situações ou eventos podem
+impactar a disponibilidade, desempenho ou funcionalidade da aplicação. São aspectos
+importantes da contingência:
+● Identificação de Riscos: Envolve a compreensão e avaliação dos potenciais riscos que
+podem afetar a aplicação. Exemplos: falhas de hardware, interrupções de rede, ataques
+cibernéticos, desastres naturais etc.;
+● Planejamento de Resposta: Envolve o desenvolvimento de procedimentos e protocolos
+claros para responder rapidamente a situações de emergência, o que inclui a definição de
+papéis e responsabilidades da equipe durante uma crise;
+● Redundância e Backup: Implementação de sistemas redundantes e backups regulares para
+garantir a disponibilidade contínua de dados e funcionalidades críticas da aplicação;
+● Testes de Contingência: Envolve a realização periódica de simulações e testes de
+contingência para garantir que os planos de resposta funcionem efetivamente e que a
+equipe esteja familiarizada para lidar com emergências reais;
+● Monitoramento e Alertas: Envolve a utilização de ferramentas e sistemas de
+monitoramento contínuo para detectar problemas potenciais precocemente e acionar
+alertas para que ações corretivas possam ser tomadas rapidamente.
+Balanceamento de Carga (NLB - Network Load Balancing)
+O balanceamento de carga é uma técnica que distribui requisições de clientes entre vários
+servidores, serviços ou destinos de rede, com o objetivo de:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 43
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 44 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+● aumentar disponibilidade (HA - High Availability);
+● melhorar desempenho;
+● escalar horizontalmente;
+● evitar sobrecarga de um único servidor.
+Trata-se de um dos pilares de infraestrutura moderna, tanto on-premises (local) quanto em cloud
+(nuvem). O balanceador (físico, virtual ou em software):
+● Recebe requisições de clientes (ex.: HTTP, HTTPS, TCP, UDP);
+● Escolhe um servidor backend (conforme um algoritmo);
+● Encaminha o tráfego para o servidor escolhido;
+● Se um servidor falhar, ele envia o tráfego para outro.
+Os principais algoritmos de balanceamento são:
+● Round Robin: Envia sequencialmente, fazendo uma “lista circular”: S1 → S2 → S3 → S1 →
+S2 → …;
+● Least Connections: Envia para o servidor com menos conexões ativas;
+● Least Response Time: Envia para o servidor com melhor tempo de resposta;
+● IP Hash: Usa o endereço IP do cliente para decidir o destino;
+● Weighted Round Robin / Weighted Least Connections: Permite dar mais peso para
+servidores mais potentes.
+Balanceamento de Carga Global de Servidores (GSLB)
+O Balanceamento de Carga Global de Servidores (GSLB - Global Server Load Balancing) é uma
+técnica avançada utilizada para distribuir o tráfego de rede (balanceamento) de forma eficiente
+entre múltiplos servidores ou data centers geograficamente distribuídos. Essa abordagem visa
+melhorar o desempenho e a disponibilidade, além de aprimorar a resiliência e a escalabilidade
+das aplicações e serviços. As funcionalidades e princípios do GSLB envolvem:
+● Redução da Latência: O GSLB pode direcionar os usuários para o servidor mais próximo
+geograficamente, fazendo com que a latência seja reduzida;
+● Balanceamento de Carga Dinâmico: O GSLB pode levar em consideração a carga atual
+dos servidores, a qualidade da rede e outros parâmetros dinâmicos para tomar decisões
+de roteamento;
+● Resiliência e Alta Disponibilidade: Quando ocorre uma falha em um servidor ou data
+center, o GSLB pode redirecionar automaticamente o tráfego para outros servidores ou
+locais que estejam operacionais, garantindo a continuidade do serviço;
+● Geodiversidade: Permite que aplicações globais sejam distribuídas entre múltiplas
+localizações geográficas. Com isso, há uma melhoria na resiliência contra desastres
+naturais, falhas regionais de rede ou problemas políticos que possam afetar a
+conectividade em determinada região;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 44
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 45 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+● Monitoramento e Saúde do Servidor: O GSLB frequentemente inclui recursos de
+monitoramento de saúde de servidor, com a verificação da disponibilidade e a capacidade
+dos servidores de lidar com o tráfego antes de direcionar novas solicitações para eles.
+Site Ativo x Ativo
+Um “Site Ativo x Ativo” (Active-Active Site) é uma arquitetura de alta disponibilidade em que
+múltiplos sites ou data centers estão totalmente operacionais e atendendo ao tráfego
+simultaneamente. Essa abordagem é projetada para melhorar a resiliência e a escalabilidade de
+aplicações e serviços online. Desta forma, o tráfego é distribuído de forma equilibrada entre
+esses diferentes locais. As características principais do modelo Active-Active são:
+● Redundância Geográfica: Consiste em ter múltiplos locais geograficamente distribuídos,
+cada um capaz de lidar com a carga total de trabalho. Com isso, há uma redução no risco
+de uma única falha de data center ou região afetar a disponibilidade do serviço;
+● Distribuição de Carga: O tráfego é distribuído de forma balanceada entre os diferentes
+sites ativos. Isso pode ser realizado através de técnicas como balanceamento de carga
+global (GSLB), para garantir que cada site receba uma carga proporcional ao seu poder de
+processamento e capacidade de rede;
+● Resiliência a Falhas: Em caso de falha em um dos sites ou data centers, o tráfego pode ser
+automaticamente redirecionado para os sites restantes que ainda estão operacionais. Isso
+garante a continuidade do serviço e minimiza o impacto percebido pelos usuários finais;
+● Escalabilidade Horizontal: A adição de novos sites ativos permite escalar horizontalmente a
+capacidade de processamento e a largura de banda disponível, conforme a demanda
+aumenta;
+● Atualizações e Manutenção: A arquitetura Active-Active facilita a realização de atualizações
+e manutenções sem interromper o serviço globalmente. Isso pode ser alcançado através
+da desativação de um site de cada vez, enquanto os outros continuam com o
+funcionamento normal.
+Failover
+Failover é uma solução redundante considerada sofisticada. Quando o equipamento principal
+falha, o equipamento redundante continua a responder a requisição, sem interromper a
+comunicação, sendo que para isso há a replicação de estados, ou seja as informações são
+replicadas/compartilhadas entre os dois equipamentos.
+Quando o componente principal falha, o sistema automaticamente transfere suas operações para
+um componente secundário ou de backup, garantindo a continuidade do serviço. Esse processo
+é comum em sistemas que exigem alta disponibilidade, como servidores, bancos de dados e
+redes. Os dois tipos principais de failover são:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 45
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 46 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+● Automático: O sistema detecta a falha e realiza a transferência de forma automática, sem
+intervenção manual;
+● Manual: Um operador precisa intervir para realizar a troca para o sistema de backup.
+Por exemplo, em um ambiente crítico, como um hospital, se um mecanismo de failover for
+implementado em um servidor de banco de dados, se o servidor principal falhar, um servidor
+secundário (de backup) assume as operações para evitar interrupções.
+Heartbeat
+Heartbeat (o “pulso de vida” do cluster) é o mecanismo de comunicação periódica entre os nós
+de um cluster para indicar que eles estão vivos, funcionais e conectados à rede/infraestrutura.
+Como o nome sugere, é, literalmente, um sinal de vida! Cada nó envia heartbeats
+constantemente aos outros nós (ou a um serviço central). Se o heartbeat pára, o nó é considerado
+suspeito ou offline. Esse mecanismo funciona da seguinte maneira (3 pontos a serem
+observados):
+1°) Normalmente há pelo menos dois canais redundantes para evitar que falhas de rede causem
+falsos positivos (split-brain). Esses canais podem ser:
+● Rede Ethernet 1 (UDP multicast/unicast);
+● Rede Ethernet 2 (redundância);
+● Serial links;
+● Canal SAN/Fibre Channel (sistemas mais antigos);
+● iDRAC/IPMI (para out-of-band heartbeat).
+2º) Intervalos e timeouts, com parâmetros básicos:
+● heartbeat interval: intervalo entre mensagens (ex.: 1 segundo);
+● deadtime / timeout: tempo sem heartbeat até considerar nó morto (ex.: 10 segundos);
+● link loss detection: detecção da perda total do canal.
+O cluster monitora o seguinte:
+● Se os heartbeats chegam atrasados;
+● Se há jitter (variação do atraso - latência - entre pacotes transmitidos em uma rede)
+excessivo;
+● Se a latência aumenta;
+● Se um canal caiu, mas outro continua funcionando.
+3º) Quando um nó para de responder, existem algumas possibilidades:
+● Ele realmente caiu (kernel panic, energia, RAM etc.);
+● Perdeu conectividade da rede principal;
+● Está sobrecarregado e atrasando heartbeats;
+● O processo de cluster morreu, mas o sistema continua ativo.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 46
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 47 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+O cluster não sabe qual é, então ele marca o nó como “unclean” (estado duvidoso) e aciona o
+fencing.
+Fencing
+Fencing é o processo de isolar, desligar, reiniciar ou cortar acesso de um nó suspeito para garantir
+que ele não possa acessar dados críticos (ex.: storage, filesystem, banco de dados). O objetivo é
+evitar split-brain.
+Split-brain ocorre quando dois nós do cluster acreditam que são os “donos” dos recursos e
+tentam operar ao mesmo tempo. As consequências disso são:
+● corrupção de dados em sistemas de arquivos compartilhados (GFS2, OCFS2);
+● bancos de dados quebrados (Oracle RAC, PostgreSQL HA);
+● duas VMs rodando com o mesmo disco;
+● perda de integridade total.
+Por isso o fencing é considerado fundamental em clusters “sérios”.
+Os tipos de fencing são:
+● STONITH (Shoot The Other Node In The Head): É o mais seguro. Significa desligar
+realmente o nó via: IPMI/iLO/iDRAC, PDU inteligente ou placa de gerenciamento remoto.
+Exemplo: O nó 2 parou de responder. O nó 1 pede para a PDU: “Desliga o nó 2 agora!”.
+Depois que o nó 2 está desligado de fato, o nó 1 assume recursos;
+● SCSI-3 Persistent Reservations (Fencing por storage): Usado muito em SAN e clusters de
+storage. O cluster “marca” qual nó tem direito de acesso ao disco. Se um nó falha, ele
+perde a reserva no storage e o nó saudável ganha o acesso exclusivo. Esse tipo evita que
+ambos escrevam no mesmo LUN ao mesmo tempo;
+● Fence por rede / software (casos raros): Desabilita a interface de rede do nó problemático,
+remove rota via switch e redireciona acesso SAN via zoning. São formas menos seguras
+(fail-open).
+Fencing ≠ failover! Failover é mover serviços para outro nó. Fencing garante que o nó original
+não atrapalhe o failover. Failover só ocorre após o fencing completado com sucesso.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 47
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 48 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+Q C - R - CEBRASPE
+UESTÕES OMENTADAS ESILIÊNCIA
+1. (CEBRASPE/SERPRO/2023) Quanto à resiliência de aplicações, referente à capacidade de um
+aplicativo de fornecer seus serviços normalmente mesmo diante de situações adversas, julgue
+o item a seguir.
+Arquiteturas de site ativo × ativo são utilizadas para garantir a continuidade dos negócios e
+fornecer aos usuários uma experiência ininterrupta.
+Comentários:
+Um “Site Ativo x Ativo” (Active-ActiveSite) é uma arquitetura de alta disponibilidade em que
+múltiplos sites ou data centers estão totalmente operacionais e atendendo ao tráfego
+simultaneamente. Essa abordagem é projetada para melhorar a resiliência e a escalabilidade de
+aplicações e serviços online. Desta forma, o tráfego é distribuído de forma equilibrada entre
+esses diferentes locais.
+Gabarito: Certo
+2. (CEBRASPE/MPO/2024) Julgue o item a seguir, relativo ao teste de estresse, a testes
+automatizados e à resiliência de aplicações.
+O uso de cache e a implementação de mecanismos de fallback são estratégias importantes
+para aumentar a resiliência de uma aplicação.
+Comentários:
+No contexto de resiliência de aplicações, o uso de cache pode desempenhar um papel
+fundamental no tocante à melhoria de desempenho e à capacidade de resposta do sistema, além
+de contribuir para a resiliência de várias maneiras.
+Fallbacksignifica “retroceder”. No contexto de resiliência de aplicações,fallbackrefere-se a uma
+estratégia ou mecanismo alternativo que uma aplicação pode adotar quando ocorre uma falha ou
+quando um recurso esperado não está disponível. É uma técnica fundamental para garantir que a
+aplicação possa continuar a funcionar de maneira aceitável, mesmo diante de situações adversas.
+Gabarito: Certo
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 48
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 49 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+L Q - R - CEBRASPE
+ISTA DE UESTÕES ESILIÊNCIA
+1. (CEBRASPE/SERPRO/2023) Quanto à resiliência de aplicações, referente à capacidade de um
+aplicativo de fornecer seus serviços normalmente mesmo diante de situações adversas, julgue
+o item a seguir.
+Arquiteturas de site ativo × ativo são utilizadas para garantir a continuidade dos negócios e
+fornecer aos usuários uma experiência ininterrupta.
+2. (CEBRASPE/MPO/2024) Julgue o item a seguir, relativo ao teste de estresse, a testes
+automatizados e à resiliência de aplicações.
+O uso de cache e a implementação de m==9c109==ecanismos de fallback são estratégias importantes
+para aumentar a resiliência de uma aplicação.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 49
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 50 ---
+Evandro Dalla Vecchia
+Aula 02 - Evandro Dalla Vecchia
+G
+ABARITO
+2- Certo
+1- Certo
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 50
+www.estrategiaconcursos.com.br 51
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA

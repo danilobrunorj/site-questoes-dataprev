@@ -1,0 +1,1886 @@
+
+--- PÁGINA 1 ---
+Aula 05 - Fernando
+Pedrosa
+DataPrev (Perfil 6: Gestão de Serviços
+de TIC) Governança e Gestão de TI -
+2026 (Pós-Edital)
+Autor:
+Paolla Ramos, Antonio Daud
+08 de Julho de 2026
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 2 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+Índice
+.1..). .I.S..O... .2..0..0..0..0.. .-. .T..e..o..r.i.a.............................................................................................................................................................3
+.2..). .I.S..O... .2..0..0..0..0.. .-. .M...a..p..a.. .M...e..n..t.a..l...............................................................................................................................................4..0
+.3..). .I.S..O... .2..0..0..0..0.. .-. .R...e..s.u..m...o........................................................................................................................................................4..1
+.4..). .I.S..O... .2..0..0..0..0.. .-. .Q...u..e..s..t.õ..e..s. .C...o..m...e..n..t.a..d..a..s.. .-. .F..G...V......................................................................................................................4..7
+.5..). .I.S..O... .2..0..0..0..0.. .-. .L..i.s..t.a.. .d..e.. .Q..u..e..s..t.õ..e..s.. .-. .F..G...V..............................................................................................................................5..2
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 2
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 3 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+Sumário
+ISO 20000 ......................................................................................................................................... 3
+Introdução e Conceitos Básicos .................................................................................................... 3
+Relação com Outras Normas ..................................................................................................... 4
+Estrutura da norma ..................................................................................................................... 4
+Conceitos Fundamentais ............................................................................................................ 8
+Benefícios da Norma ................................................................................................................ 11
+Requisitos Gerais ......................................................................................................................... 15
+Desenho e Transição de Serviços ................................................................................................ 21
+Processos de Fornecimento de Serviço .............................................................................. 26
+Gerenciamento de Nível de Serviço (SLM) ...................................................................... 26
+Relatos de Serviço ................................................................................................................ 27
+Gerenciamento de Continuidade e Disponibilidade de Serviço ................................ 27
+Gerenciamento da Capacidade ........................................................................................ 28
+Processos de Relacionamento .............................................................................................. 29
+Gerenciamento de Relações de Negócio (BRM) ............................................................ 29
+Gerenciamento de Fornecedores ..................................................................................... 30
+Processos de Resolução ......................................................................................................... 31
+Gerenciamento de Incidentes e Requisições de Serviço ............................................. 32
+Gerenciamento de Problemas .......................................................................................... 33
+Processos de Controle ............................................................................................................ 34
+Gerenciamento da Configuração ...................................................................................... 34
+1
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 3
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 4 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+Gerenciamento de Mudanças ........................................................................................... 35
+Gerenciamento de Liberação e Implantação ................................................................. 36
+2
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 4
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 5 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+ISO 20000
+FERNANDO PEDROSA - HTTPS://WWW.INSTAGRAM.COM/PROF.FERNANDOPEDROSA
+Introdução e Conceitos Básicos
+Olá, Coruja!
+Hoje vamos falar sobre a norma ISO/IEC 20000. Ela é uma norma internacional que especifica os
+requisitos para um sistema de gestão de serviços de TI, o famoso ITSM (Information Technology
+Service Management). Em outras palavras, ela define o que uma organização precisa ter e fazer
+para gerenciar seus serviços de TI de forma estruturada. Isso inclui estabelecer, implementar,
+operar, monitorar, revisar, manter e melhorar toda essa gestão. O objetivo final é garantir que os
+serviços entregues estejam alinhados tanto às necessidades do negócio quanto aos requisitos dos
+clientes.
+A história da norma começa no Reino Unido. A ISO/IEC 20000 foi publicada pela primeira vez em
+2005 e nasceu a partir de uma norma britânica chamada BS 15000, que foi uma das primeiras
+tentativas sérias de criar um padrão formal para gestão de serviços de TI. É importante lembrar
+que ITIL (Information Technology Infrastructure Library), aquele framework que todo mundo de TI
+conhece, também tem origem inglesa. Depois de 2005, a norma passou por revisões em 2011 e,
+mais recentemente, em 2018, incorporando mudanças do mercado, novas tecnologias e
+abordagens mais modernas de entrega de serviços. Ou seja, ela foi se atualizando para não ficar
+defasada.
+E por que a norma era necessária se o ITIL já existia? Boa pergunta.
+Antes da ISO/IEC 20000, o gerenciamento de serviços de TI era orientado principalmente por
+frameworks como o próprio ITIL, mas nenhum deles era uma norma formal reconhecida
+internacionalmente que permitisse a certificação de sistemas de gestão. Framework é uma coisa,
+norma certificável é outra bem diferente. O ITIL te diz "o que fazer", mas não existia um padrão
+internacional que dissesse "essa organização foi avaliada e atende aos requisitos". A ISO/IEC
+20000 veio para preencher exatamente esse vazio.
+Saiba Mais: Há uma distinção fundamental nas certificações: a ISO/IEC 20000 é uma
+norma para organizações; empresas são auditadas para provar que seus processos
+atendem aos requisitos. Já o ITIL fornece certificações para indivíduos (como
+Foundation, Specialist e Master), atestando o conhecimento do profissional sobre as
+boas práticas, mas não certifica a empresa em si.
+3
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 5
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 6 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+Relação com Outras Normas
+Pessoal, uma coisa importante: a ISO/IEC 20000 não vive num vácuo, ela conversa com outras
+normas e frameworks.
+A primeira conexão é com a ISO 9001, que é a norma clássica de Gestão da Qualidade. A diferença
+entre elas é que a ISO 9001 estabelece padrões de qualidade para processos em geral, de
+qualquer setor, enquanto a ISO/IEC 20000 foca especificamente nos serviços de TI. Elas não
+competem entre si. Na prática, as duas podem ser implementadas juntas, e quando isso acontece,
+a organização ganha uma gestão mais eficiente e com controle de qualidade bem mais abrangente.
+A segunda relação é com o ITIL, o famoso Information Technology Infrastructure Library. Vale
+lembrar que ITIL não é uma norma formal, é um conjunto de boas práticas. Acaba funcionando
+como o ponto de partida de quem quer implementar ITSM em conformidade com a ISO/IEC
+20000. ITIL entra no detalhe de como os processos devem ser executados no dia a dia, enquanto
+a ISO/IEC 20000 define os requisitos mínimos para garantir que esses processos sejam bem
+gerenciados.
+A terceira conexão é com a ISO/IEC 27001, que cuida da Segurança da Informação. Faz todo
+sentido essa integração, porque gerir serviços de TI inevitavelmente envolve gerir informação, e
+informação precisa estar protegida. A ISO/IEC 27001 estabelece os requisitos para montar um
+sistema de gestão de segurança da informação, e quando ela atua junto com a ISO/IEC 20000, o
+resultado é que os serviços de TI passam a atender não só às necessidades do negócio, mas
+também a requisitos sólidos de segurança.
+Estrutura da norma
+Perceba que a ISO/IEC 20000 não é um documento único e monolítico. Ela é dividida em partes,
+e as duas partes mais cobradas, as que você precisa ter na cabeça, são a Parte 1 e a Parte 2.
+A Parte 1 é o coração da norma. É ela que define os requisitos formais para um Sistema de Gestão
+de Serviços de TI de maneira prescritiva, ou seja, a norma te diz o quê precisa ser feito, mas não
+entra no detalhe de como você vai fazer isso. Por exemplo, é como um edital de concurso que lista
+as matérias da prova: ele não te explica o conteúdo, só te diz o que vai cair. A Parte 1 funciona
+igual, ela estabelece as obrigações, os critérios que a organização precisa atender para ter um
+sistema de gestão de serviços de TI considerado eficaz. É essa parte que serve de base para a
+certificação. Se uma empresa quer ser auditada e receber o selo ISO/IEC 20000, é em relação à
+Parte 1 que ela vai ser avaliada.
+Principais aspectos da Parte 1:
+4
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 6
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 7 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+Definição do escopo. A organização precisa deixar claro, de forma objetiva, quais serviços de TI
+estão dentro do seu sistema de gestão. Não dá para gerir o que você não sabe que existe. Junto
+disso, ela também precisa identificar quem são os clientes e as partes interessadas envolvidas nesse
+processo.
+Planejamento e a implementação. Não basta ter boa vontade, tem que planejar de verdade. Isso
+significa garantir que os recursos estejam disponíveis, que as responsabilidades estejam bem
+definidas e que existam procedimentos claros para gerenciar tanto a entrega quanto o
+desempenho dos serviços.
+Responsabilidade da gestão. Quem responde pelo sistema de gestão de serviços? A alta direção.
+É a cúpula da organização que precisa demonstrar comprometimento, fornecer liderança e dar o
+suporte necessário para que o sistema funcione e melhore continuamente.
+Desenho, transição, entrega e melhoria dos serviços. Essa parte trata do ciclo de vida completo
+do serviço. Ele nasce no desenho, passa pela transição quando vai para o ambiente de produção,
+entra em operação na fase de entrega e, ao longo de tudo isso, precisa ser continuamente
+melhorado. A organização não pode cuidar só de um pedaço desse ciclo e ignorar o resto. A norma
+exige uma visão de ponta a ponta.
+Revisão e auditoria. A norma exige que as organizações revisem periodicamente seus sistemas de
+gestão para garantir que tudo continue funcionando, que os processos permaneçam eficazes e que
+a organização siga em conformidade com os requisitos estabelecidos.
+Como já dissemos anteriormente, essa Parte 1 é certificável. Significa que, se a organização quiser
+exibir o selo ISO/IEC 20000, ela precisa estar em conformidade com absolutamente todos os
+requisitos descritos nessa parte da norma.
+Agora vamos para a Parte 2, que tem uma função bem diferente. Enquanto a Parte 1 diz o que
+deve ser feito, a Parte 2 explica como fazer. É basicamente um guia prático, um conjunto de
+diretrizes que complementa a Parte 1 e orienta as organizações sobre como colocar aqueles
+requisitos em prática no dia a dia.
+Principais aspectos da Parte 2:
+Melhores práticas. A Parte 2 se apoia em frameworks consagrados, como o ITIL, e em boas práticas
+amplamente reconhecidas no setor de TI. Pense nela como um manual prático que orienta as
+organizações a implementar os requisitos da norma de forma eficaz, dizendo não só o que fazer,
+mas como gerenciar esses processos direito.
+Flexibilidade na aplicação. Nem toda organização é igual. Uma multinacional com mil funcionários
+de TI tem necessidades completamente diferentes de uma empresa regional com dez pessoas na
+5
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 7
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 8 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+área. Por isso, a Parte 2 sugere abordagens adaptáveis, que podem ser moldadas conforme o
+contexto, o tamanho e o cenário de negócio de cada organização.
+Integração com outras normas. A Parte 2 oferece orientações sobre como combinar a ISO/IEC
+20000 com outras normas de gestão, especialmente a ISO 9001, que trata de Gestão da
+Qualidade, e a ISO/IEC 27001, que cuida de Segurança da Informação. Quando você integra
+sistemas de gestão que conversam entre si, evita retrabalho, aproveita processos em comum e
+ganha sinergia entre as áreas. É muito mais eficiente do que tratar cada norma como um mundo
+isolado.
+A Parte 2, vale destacar, não é certificável. Ou seja, nenhuma organização recebe um certificado
+por seguir ela. Ela existe apenas para dar aquelas orientações práticas que fazem a diferença na
+hora de colocar a Parte 1 em funcionamento de verdade, no dia a dia real da organização.
+ISO/IEC 20000-3
+Essa parte trata de definir o escopo do sistema de gestão de serviços de TI. É o escopo quem
+delimita o que entra e o que fica de fora da conformidade com a norma. A 20000-3 orienta
+organizações dos mais variados tipos a fazer essa definição de forma adequada, respeitando as
+exigências da ISO/IEC 20000.
+Uma das coisas que a Parte 3 faz muito bem é mostrar, com exemplos concretos, como delimitar
+o escopo do sistema de gestão. Definir o escopo significa decidir quais serviços e qual
+infraestrutura de TI vão entrar na jogada, e um erro nessa etapa pode comprometer tudo que vem
+depois. O guia apresenta situações reais para diferentes tipos de serviço e estrutura, o que facilita
+muito na hora de fazer essa delimitação.
+Tem ainda a questão da seleção dos serviços que precisam ser incluídos no sistema de gestão. O
+guia considera a complexidade da operação e a capacidade que a organização tem de absorver
+tudo isso. Não adianta nada uma empresa pequena tentar abraçar o mundo e incluir serviços que
+ela ainda não tem maturidade para gerir adequadamente, então o guia ajuda a calibrar esse escopo
+de forma responsável.
+Por fim, ele também orienta sobre como determinar se a norma se aplica ou não a cada parte da
+operação, levando em conta tanto o que é feito internamente quanto o que é terceirizado. Esse
+ponto é fundamental, porque hoje em dia boa parte dos serviços de TI passa por fornecedores
+externos. Saber o que entra, o que fica de fora e como tratar o que é terceirizado é uma das
+decisões mais delicadas de todo o processo de implementação.
+ISO/IEC 20000-4
+6
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 8
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 9 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+Essa é a parte da família dedicada ao Modelo de Avaliação de Processos. Essa norma define um
+modelo que serve para medir a maturidade e a capacidade dos processos de gestão de serviços
+de TI dentro de uma organização.
+Avaliar processos significa pegar os processos que a organização usa para gerenciar seus serviços
+de TI e compará-los com os requisitos estabelecidos lá na ISO/IEC 20000, verificando o quanto
+esses processos estão alinhados com o que a norma considera adequado de maneira formal,
+estrutura e com critérios bem definidos.
+A avaliação funciona por meio de níveis de maturidade. A ideia é que os processos de uma
+organização podem estar em estágios diferentes de desenvolvimento, desde algo completamente
+informal e caótico até processos altamente otimizados e bem documentados. Esses níveis
+permitem que a organização saiba exatamente onde ela está hoje, identifique os gaps, ou seja, as
+lacunas entre a situação atual e onde ela deveria estar, e a partir daí trace um caminho concreto
+de melhoria.
+Repare que a ISO/IEC 20000-4 não serve só para uma organização olhar para si mesma. Ela
+também funciona como ferramenta de benchmarking, ou seja, você pode usar os resultados da
+avaliação para comparar o desempenho da sua organização com o de outras empresas do mesmo
+setor. É uma lógica de "como estamos em relação à concorrência?" respondida com dados
+concretos.
+ISO/IEC 20000-5
+A ISO/IEC 20000-5 tem um papel bem específico e bastante prático. Ela fornece um modelo, um
+exemplo concreto de plano de implementação, para quem quer colocar em funcionamento um
+sistema de gestão de serviços de TI de acordo com a ISO/IEC 20000. Pense nela como um guia
+de "por onde começo?". Em vez de deixar a organização perdida diante de uma norma extensa,
+a 20000-5 mostra, na prática, como estruturar essa jornada de implementação passo a passo.
+Dentro do material, você vai encontrar um passo a passo bem detalhado que cobre o processo
+inteiro, do começo ao fim, desde o planejamento inicial até a auditoria interna e a certificação.
+Cada etapa está acompanhada de exemplos concretos de cronograma de implementação e de
+como distribuir os recursos disponíveis ao longo do caminho.
+Além disso, o material traz modelos de documentos reais. Políticas, procedimentos, registros, tudo
+aquilo que a norma exige e que, na prática, as organizações precisam ter em mãos para comprovar
+conformidade durante uma auditoria. Ter esses exemplos à disposição poupa um tempo enorme,
+porque você não precisa inventar a roda, só adaptar ao seu contexto.
+E tem mais um ponto importante que é a gestão de mudanças. Implementar um sistema de gestão
+certificado mexe com processos, com pessoas, com a cultura da organização. Não é uma virada
+7
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 9
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 10 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+de chave simples e, por isso, o material também orienta como conduzir essa transição de forma
+eficaz, garantindo que a mudança aconteça de verdade, e não só no papel.
+Conceitos Fundamentais
+Pessoal, antes de entrar nos processos e requisitos da ISO/IEC 20000, precisamos entender os
+conceitos que estão na base de tudo isso. São esses fundamentos que dão sentido à norma e
+orientam como uma organização deve pensar a gestão de serviços de TI.
+Serviço
+Serviço, dentro do contexto da norma, é a ação ou série de ações fornecidas por uma organização
+para atender às necessidades de um cliente ou usuário. Em TI, esse serviço raramente é uma coisa
+só. Na prática, ele é composto por um conjunto de elementos que trabalham juntos, como
+infraestrutura, software, pessoas e processos. Todos esses componentes precisam funcionar em
+harmonia para que o resultado chegue com valor ao cliente.
+Um serviço de TI pode ser algo simples, tipo um suporte técnico de primeiro nível, onde alguém
+liga reclamando que o computador não liga e um atendente resolve por telefone. Mas pode
+também ser algo bem mais robusto, como o gerenciamento completo de toda a infraestrutura de
+TI de uma empresa, com servidores, redes, segurança, backup, monitoramento e tudo mais. A
+norma trata os dois casos, porque o que importa é que, independentemente da complexidade,
+exista um compromisso claro com a entrega de valor para quem está do outro lado.
+8
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 10
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 11 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+Para que um serviço funcione como deve, ele precisa ser definido com clareza. E essa definição
+tem que cobrir três elementos fundamentais.
+O primeiro é o valor que aquele serviço entrega ao cliente. Em outras palavras, o que a pessoa
+ganha usando isso? Qual problema ela resolve, qual necessidade ela atende? Se você não
+consegue responder isso de forma direta, o serviço já começa mal.
+O segundo elemento são as funcionalidades e capacidades que esse serviço efetivamente fornece.
+Não o que ele promete, mas o que ele faz na prática.
+E o terceiro, que não pode faltar em hipótese nenhuma, são os chamados SLAs, os Acordos de
+Nível de Serviço. SLAs são os documentos que estabelecem as expectativas de desempenho e
+qualidade do serviço, tais como tempo de resposta, disponibilidade, prazo para resolução de
+incidentes, esse tipo de coisa. É o contrato que define o que o cliente pode cobrar e o que o
+fornecedor se compromete a entregar.
+Saiba Mais: Os Acordos de Nível de Serviço (SLA) podem ser estruturados de três
+formas principais: 1) Baseado no Serviço: um único acordo para um serviço específico
+entregue a todos os clientes (ex: um serviço de e-mail padrão); 2) Baseado no Cliente:
+um acordo individual que cobre todos os serviços utilizados por um cliente ou grupo de
+clientes específico; 3) Multinível: combina os dois anteriores com um nível corporativo,
+tratando de questões gerais da organização, evitando redundâncias nos documentos.
+Gerenciamento de Serviço
+Gerenciamento de serviço é o processo de garantir que os serviços de TI sejam planejados,
+projetados, entregues e gerenciados de forma a atender as expectativas do cliente e agregar valor
+ao negócio. Veja que são quatro verbos distintos: planejar, projetar, entregar e gerenciar.
+Importante lembrar que o valor de um serviço não é determinado apenas pela tecnologia. Uma
+empresa pode ter o parque tecnológico mais moderno do mundo, com servidores de última
+geração, rede de altíssima velocidade, tudo redundante e monitorado. Se tudo isso não melhorar
+as operações do negócio do cliente nem ajudar a organização a atingir seus objetivos, não vale
+nada. O valor está na capacidade do serviço de fazer diferença lá na ponta, no dia a dia de quem
+usa. O foco do gerenciamento de serviços moderno saiu do "o que a TI tem" e foi direto para "o
+que a TI entrega e por quê isso importa".
+Componentes do Gerenciamento de Serviço:
+Desenho. Antes de construir qualquer coisa, você precisa planejar. O Desenho é exatamente essa
+etapa, em que os serviços são pensados e estruturados para atender às necessidades dos clientes,
+9
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 11
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 12 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+tanto as de agora quanto as que ainda vão surgir. Trata-se de definir como o serviço vai funcionar,
+quais recursos vai exigir, como vai escalar no futuro.
+Transição. Aqui o serviço sai do mundo das ideias e vai para o mundo real, mas de forma
+controlada. Inclui tanto a implantação de serviços novos quanto mudanças em serviços que já
+existem. Essa etapa exige muito cuidado, pois colocar algo novo em produção sem controle é
+receita certa para quebrar o que já estava funcionando. A Transição existe justamente para evitar
+aquele cenário clássico de "mexeu aqui, quebrou ali".
+Operação. É o dia a dia do serviço rodando. Nessa fase, o objetivo é manter tudo funcionando de
+acordo com o que foi combinado nos SLAs, que são os Acordos de Nível de Serviço, aqueles
+contratos que definem o que o cliente pode esperar em termos de disponibilidade, tempo de
+resposta e qualidade. A Operação envolve suporte aos usuários e monitoramento contínuo,
+garantindo que, quando algo sair dos trilhos, alguém vai perceber e agir rápido.
+Melhoria contínua. Significa monitorar e revisar os serviços de forma permanente, sempre
+buscando otimizar o valor entregue ao cliente. É um processo sem fim, porque o negócio muda, o
+cliente muda, e os serviços precisam acompanhar esse ritmo.
+Governança de TI
+Governança de TI é a estrutura e os processos pelos quais uma organização garante que a TI não
+fique num mundo paralelo, desconectada do resto da empresa, mas que ela efetivamente sustente
+e amplie as estratégias e objetivos do negócio.
+A Governança de TI envolve um conjunto de responsabilidades e práticas executadas pela alta
+direção, junto com outros stakeholders relevantes. O objetivo final é garantir que a TI entregue o
+máximo de valor possível para a organização.
+A governança de TI gira em torno de dois grandes pilares.
+O primeiro é o alinhamento estratégico. A ideia é que a TI não pode viver no seu próprio
+mundinho, tomando decisões sem olhar para onde a empresa quer chegar. Tudo que a área de
+tecnologia faz, cada sistema implantado, cada serviço entregue, precisa estar integrado aos
+objetivos estratégicos da organização. A TI deixa de ser um setor isolado e passa a ser parte
+essencial da operação do negócio..
+O segundo pilar é responsabilidade e conformidade. A governança entra para garantir que alguém
+seja claramente responsável por cada decisão relacionada à tecnologia. Gerenciamento de riscos,
+adequação a regulamentos, cumprimento de padrões como a ISO/IEC 20000, tudo isso precisa ter
+um dono, alguém que responda quando as coisas derem errado ou quando um auditor bater na
+porta.
+10
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 12
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 13 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+Uma boa governança de TI inclui:
+• Tomada de decisão clara sobre investimentos em TI, priorizando projetos que gerem mais valor;
+• Gestão de riscos de TI, garantindo a segurança e a continuidade dos serviços;
+• Monitoração e controle contínuos para garantir que os serviços de TI entreguem os resultados
+esperados e agreguem valor ao negócio.
+A governança de TI anda de mãos dadas com dois frameworks que são velhos conhecidos nossos.
+O primeiro é o COBIT (Control Objectives for Information and Related Technologies), que traz um
+conjunto estruturado de objetivos e controles para gerenciar e governar a TI de forma alinhada aos
+objetivos do negócio. O segundo é o ITIL, que foca especificamente na gestão dos serviços de TI,
+oferecendo boas práticas para que esses serviços sejam planejados, entregues e melhorados de
+forma consistente. Os dois são complementares e, juntos, formam uma base sólida para qualquer
+estrutura séria de governança de TI.
+Benefícios da Norma
+A obtenção da certificação ISO/IEC 20000 proporciona uma série de benefícios estratégicos,
+táticos e operacionais para as organizações que desejam aperfeiçoar a gestão dos seus serviços de
+TI. Mais do que uma simples certificação formal, a norma funciona como um modelo de referência
+para estruturar, controlar, monitorar e melhorar continuamente os serviços prestados, garantindo
+maior qualidade, previsibilidade e alinhamento com os objetivos institucionais.
+Em termos práticos, a ISO/IEC 20000 contribui para que a área de TI deixe de atuar apenas de
+forma reativa, resolvendo problemas à medida que eles surgem, e passe a operar com processos
+mais maduros, integrados e orientados à geração de valor. Isso é importante em organizações nas
+quais os serviços de tecnologia são essenciais para a continuidade do negócio, para o atendimento
+ao cliente, para a conformidade regulatória e para a execução da estratégia organizacional.
+Veja alguns dos seus benefícios.
+Melhoria na Qualidade dos Serviços
+A norma estabelece requisitos para que os serviços sejam planejados, entregues, monitorados e
+melhorados de forma sistemática. Com isso, a organização passa a contar com processos mais
+claros, responsabilidades mais bem definidas e critérios objetivos para avaliar se os serviços estão,
+de fato, atendendo às necessidades dos usuários e do negócio.
+A padronização dos processos é um ponto central nesse benefício. Quando a organização adota
+práticas consistentes e documentadas, reduz-se a dependência de ações improvisadas ou
+baseadas apenas na experiência individual dos profissionais. Isso torna a entrega dos serviços mais
+previsível e confiável, pois os procedimentos passam a ser conhecidos, repetíveis e controláveis.
+11
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 13
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 14 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+Outro aspecto relevante é o monitoramento contínuo dos serviços. A ISO/IEC 20000 estimula a
+definição de indicadores, metas, níveis de serviço e mecanismos de acompanhamento do
+desempenho. Dessa forma, a organização consegue identificar falhas, gargalos e desvios antes que
+eles causem impactos maiores aos usuários. Em vez de perceber os problemas apenas depois de
+reclamações ou interrupções críticas, a TI passa a atuar de maneira mais preventiva.
+Além disso, a norma fortalece a cultura de melhoria contínua. Por meio de ciclos de avaliação,
+correção e aperfeiçoamento, a organização passa a revisar periodicamente seus serviços e
+processos, buscando formas de aumentar a qualidade, reduzir falhas e adaptar a prestação de
+serviços às novas necessidades do negócio. Esse ponto é fundamental porque os serviços de TI
+não são estáticos, eles precisam acompanhar mudanças tecnológicas, novas demandas dos
+clientes, alterações regulatórias e transformações na estratégia organizacional.
+Saiba Mais: A qualidade em serviços de TI é julgada por dimensões técnicas e
+relacionais. Tecnicamente, avalia-se a Robustez (resistência a falhas), a Funcionalidade
+(atendimento aos requisitos) e a Performance (tempo de resposta). Do ponto de vista
+do cliente, utiliza-se frequentemente as dimensões: Confiabilidade (exatidão),
+Responsividade (prontidão), Segurança (conhecimento/cortesia), Empatia (atenção
+personalizada) e Aspectos Tangíveis (aparência física e materiais).
+Aumento da Eficiência Operacional
+A ISO/IEC 20000 também contribui diretamente para o aumento da eficiência operacional da área
+de TI. Ao organizar os processos de gestão de serviços, a norma ajuda a reduzir desperdícios,
+eliminar atividades redundantes, melhorar a utilização dos recursos e tornar a operação mais ágil e
+controlada.
+Um dos efeitos mais perceptíveis é a redução do retrabalho. Em ambientes nos quais os processos
+não são padronizados, é comum que incidentes sejam tratados de formas diferentes, mudanças
+sejam implementadas sem avaliação adequada ou solicitações sejam encaminhadas de maneira
+desorganizada. Isso gera erros, atrasos e necessidade de refazer atividades. Com processos
+definidos, responsabilidades claras e registros adequados, a organização reduz a ocorrência dessas
+falhas e melhora o aproveitamento do tempo das equipes.
+A norma também favorece a automação e a integração de processos. Uma gestão de serviços bem
+estruturada permite que atividades repetitivas sejam automatizadas, como abertura de chamados,
+classificação de incidentes, escalonamento, notificações, aprovações e geração de relatórios. Isso
+diminui a dependência de controles manuais, acelera a resposta da TI e aumenta a confiabilidade
+das informações utilizadas para a tomada de decisão.
+Outro benefício importante está no gerenciamento de mudanças. Alterações em sistemas,
+infraestrutura, aplicações ou serviços podem gerar riscos significativos se forem realizadas sem
+12
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 14
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 15 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+planejamento e controle. A ISO/IEC 20000 contribui para que as mudanças sejam avaliadas,
+aprovadas, testadas, comunicadas e implementadas de maneira estruturada. Com isso, reduzem-
+se as chances de interrupções inesperadas, indisponibilidades, falhas de segurança ou impactos
+negativos sobre os usuários.
+A eficiência operacional também se manifesta na melhor coordenação entre equipes. Em muitas
+organizações, áreas como suporte, infraestrutura, desenvolvimento, segurança e fornecedores
+atuam de forma isolada. A adoção da ISO/IEC 20000 incentiva uma visão integrada da prestação
+de serviços, favorecendo a colaboração, a troca de informações e a eliminação de silos
+operacionais. Como resultado, os problemas são resolvidos com mais rapidez e os serviços são
+entregues com maior consistência.
+Melhor Alinhamento entre TI e Negócios
+Outro benefício fundamental da ISO/IEC 20000 é o melhor alinhamento entre os serviços de TI e
+os objetivos de negócio. A norma reforça a ideia de que a TI não deve ser vista apenas como uma
+área técnica, responsável por equipamentos, sistemas e suporte, mas como uma área prestadora
+de serviços que deve gerar valor para a organização.
+Esse alinhamento começa pela definição clara dos serviços oferecidos e dos níveis de serviço
+esperados. Por meio de acordos de nível de serviço, catálogos de serviços e mecanismos de
+comunicação com as partes interessadas, a organização consegue tornar mais transparentes as
+responsabilidades da TI e as expectativas dos usuários. Isso reduz conflitos, evita promessas irreais
+e melhora a percepção dos clientes internos e externos sobre a qualidade dos serviços.
+A norma também contribui para uma melhor priorização dos recursos. Como os serviços passam a
+ser avaliados em função de sua relevância para o negócio, a TI consegue direcionar esforços para
+aquilo que realmente agrega valor. Projetos, melhorias, investimentos e ações corretivas podem
+ser priorizados com base em critérios mais objetivos, como criticidade do serviço, impacto para o
+usuário, risco para a organização e contribuição para os objetivos estratégicos.
+Além disso, a ISO/IEC 20000 fortalece a confiança entre a área de TI e a alta administração.
+Quando a TI demonstra que possui processos controlados, indicadores confiáveis, práticas de
+melhoria contínua e capacidade de entregar serviços com qualidade, a alta gestão passa a enxergá-
+la como uma parceira estratégica. Isso facilita a aprovação de investimentos, melhora a governança
+e amplia a participação da TI nas decisões corporativas.
+Maior Controle, Governança e Transparência
+A certificação ISO/IEC 20000 também proporciona maior controle sobre os serviços de TI. A norma
+exige que a organização defina processos, papéis, responsabilidades, políticas, procedimentos e
+13
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 15
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 16 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+mecanismos de avaliação. Isso fortalece a governança da TI, pois torna mais claro quem decide,
+quem executa, quem monitora e quem responde pelos resultados.
+Esse controle é especialmente relevante em ambientes complexos, nos quais existem múltiplos
+serviços, sistemas críticos, fornecedores externos, diferentes unidades de negócio e exigências
+regulatórias. Com uma gestão de serviços estruturada, a organização consegue acompanhar
+melhor o desempenho dos serviços, controlar riscos, documentar decisões e demonstrar
+conformidade com requisitos internos e externos.
+A transparência também é ampliada. Indicadores, relatórios, registros de incidentes, mudanças,
+problemas, níveis de serviço e resultados de auditorias permitem que a gestão tenha uma visão
+mais objetiva da situação da TI. Isso facilita a tomada de decisão e reduz a dependência de
+percepções subjetivas ou informações fragmentadas.
+Aumento da Satisfação dos Clientes e Usuários
+Ao melhorar a qualidade, a previsibilidade e a comunicação dos serviços, a ISO/IEC 20000 tende
+a aumentar a satisfação dos clientes e usuários. Quando os usuários sabem quais serviços estão
+disponíveis, quais prazos podem esperar, como solicitar atendimento e como acompanhar suas
+demandas, a relação com a TI se torna mais clara e profissional.
+Além disso, a redução de falhas, a melhoria no tempo de resposta e a maior estabilidade dos
+serviços contribuem diretamente para uma melhor experiência do usuário. Serviços mais confiáveis
+reduzem interrupções no trabalho, aumentam a produtividade e diminuem a frustração causada
+por problemas recorrentes.
+A satisfação também decorre do tratamento mais adequado de incidentes e solicitações. Com
+processos bem definidos, os chamados são registrados, classificados, priorizados, acompanhados
+e solucionados de forma mais organizada. Isso aumenta a sensação de controle e melhora a
+percepção de qualidade do atendimento.
+Redução de Riscos e Maior Continuidade dos Serviços
+A ISO/IEC 20000 ajuda a reduzir riscos associados à prestação de serviços de TI. A ausência de
+processos formais pode gerar falhas operacionais, indisponibilidades, mudanças malsucedidas,
+perda de informações, descumprimento de contratos e impactos financeiros. Ao estabelecer
+controles para a gestão de serviços, a norma contribui para prevenir esses problemas.
+A continuidade dos serviços também é beneficiada. A organização passa a planejar melhor como
+lidar com incidentes, interrupções e situações críticas, reduzindo o impacto de falhas sobre as
+atividades do negócio. Isso é particularmente importante para serviços essenciais, cuja
+indisponibilidade pode comprometer o atendimento ao público, a operação interna, a receita ou
+a imagem institucional.
+14
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 16
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 17 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+Vantagem Competitiva e Reconhecimento de Mercado
+A certificação ISO/IEC 20000 pode representar uma vantagem competitiva, especialmente para
+organizações que prestam serviços de TI a clientes externos ou participam de processos de
+contratação nos quais certificações internacionais são valorizadas. A certificação demonstra que a
+organização segue um padrão reconhecido mundialmente para a gestão de serviços.
+Esse reconhecimento pode aumentar a credibilidade perante clientes, parceiros, órgãos
+reguladores e investidores. Em muitos casos, a certificação funciona como evidência de maturidade
+organizacional, capacidade de controle e compromisso com a qualidade. Para fornecedores de
+serviços de TI, ela pode ser um diferencial em licitações, contratos corporativos e negociações
+comerciais.
+Requisitos Gerais
+A ISO/IEC 20000 estabelece requisitos para a implementação, manutenção e melhoria de um
+Sistema de Gestão de Serviços, conhecido como SGS. Esse sistema tem como objetivo garantir
+que os serviços de TI sejam planejados, entregues, monitorados e melhorados de maneira
+organizada, controlada e alinhada às necessidades da organização e de seus clientes.
+Os requisitos gerais da norma funcionam como a base de sustentação do gerenciamento de
+serviços. Eles tratam de aspectos como responsabilidade da alta direção, governança sobre
+processos executados por terceiros, controle da documentação, gestão de recursos e melhoria
+contínua. Em outras palavras, antes de tratar dos processos específicos de gestão de serviços, a
+norma exige que a organização tenha uma estrutura gerencial mínima capaz de sustentar esses
+processos de forma eficaz.
+A ideia é que a gestão de serviços não pode depender apenas de boas intenções, de iniciativas
+isoladas ou da experiência individual dos profissionais. Ela precisa estar formalmente incorporada
+à organização, com responsabilidades definidas, objetivos claros, recursos suficientes,
+documentação controlada e mecanismos permanentes de avaliação e melhoria.
+Responsabilidade da Direção
+A alta direção possui papel essencial na implementação e manutenção do Sistema de Gestão de
+Serviços. Isso ocorre porque a adoção da ISO/IEC 20000 não deve ser vista apenas como uma
+iniciativa técnica da área de TI, mas como uma decisão organizacional. Para que o SGS funcione
+adequadamente, é necessário que a liderança apoie, acompanhe e direcione a gestão dos serviços.
+15
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 17
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 18 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+O comprometimento da alta direção é um dos pontos mais importantes. A liderança deve
+demonstrar, de forma prática, que considera a gestão de serviços uma prioridade. Isso envolve
+fornecer recursos adequados, aprovar políticas, acompanhar resultados, apoiar a melhoria contínua
+e garantir que os serviços de TI estejam alinhados às necessidades do negócio.
+A direção deve atuar para que o SGS tenha condições reais de funcionamento. Isso inclui
+disponibilizar pessoas qualificadas, ferramentas apropriadas, orçamento, infraestrutura e
+autoridade suficiente para que os responsáveis pela gestão de serviços possam executar suas
+atividades.
+Outro ponto relevante é a definição da política e dos objetivos de gestão de serviços. A política
+representa a orientação geral da organização em relação à prestação de serviços. Ela deve indicar
+os princípios que guiam a gestão dos serviços, como foco no cliente, melhoria contínua, qualidade,
+conformidade, disponibilidade, segurança e geração de valor.
+Já os objetivos devem ser claros, mensuráveis e compatíveis com a estratégia organizacional. Por
+exemplo, a organização pode estabelecer objetivos relacionados à redução do tempo médio de
+atendimento de incidentes, ao aumento da disponibilidade de serviços críticos, à melhoria da
+satisfação dos usuários ou à redução de falhas decorrentes de mudanças mal planejadas.
+A direção também deve assegurar a comunicação interna sobre a importância do SGS. Todos os
+envolvidos precisam compreender que a gestão de serviços não é apenas um conjunto de
+burocracias, mas um mecanismo para melhorar a qualidade, a previsibilidade e a eficiência da
+prestação de serviços. Quando essa comunicação é bem realizada, a organização tende a
+desenvolver uma cultura mais orientada à qualidade e à responsabilidade.
+Governança de Processos Operados por Outras Partes
+A norma também trata da governança sobre processos operados por outras partes. Esse requisito
+é especialmente importante porque muitas organizações dependem de fornecedores, prestadores
+de serviço, parceiros ou unidades externas para entregar parte dos serviços de TI.
+É comum, por exemplo, que uma organização terceirize atividades como suporte técnico, operação
+de infraestrutura, hospedagem em nuvem, desenvolvimento de sistemas, monitoramento de redes,
+segurança da informação ou atendimento de primeiro nível. Mesmo nesses casos, a
+responsabilidade pela qualidade do serviço perante o cliente continua sendo da organização que
+mantém o Sistema de Gestão de Serviços.
+Esse é um ponto fundamental: terceirizar a execução de uma atividade não significa terceirizar a
+responsabilidade final pelo serviço. A organização certificada precisa garantir que os processos
+executados por terceiros estejam em conformidade com os requisitos do SGS e com os níveis de
+serviço acordados.
+16
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 18
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 19 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+Para isso, é necessário definir claramente os papéis, responsabilidades e obrigações de cada parte.
+A organização deve estabelecer contratos, acordos de nível de serviço, indicadores de
+desempenho, mecanismos de acompanhamento e critérios de avaliação dos fornecedores. Esses
+instrumentos permitem verificar se os serviços prestados por terceiros estão atendendo aos
+padrões exigidos.
+A gestão de contratos e SLAs assume papel central nesse contexto. Os acordos devem especificar
+o que será entregue, em que prazo, com qual nível de qualidade, quais indicadores serão
+utilizados, quais responsabilidades cabem a cada parte e quais consequências podem ocorrer em
+caso de descumprimento. Isso reduz ambiguidades e evita conflitos entre a organização e seus
+fornecedores.
+Além disso, a norma exige monitoramento contínuo. A organização não deve apenas assinar
+contratos e presumir que os fornecedores estão cumprindo suas obrigações. É necessário
+acompanhar periodicamente o desempenho, analisar relatórios, verificar indicadores, realizar
+reuniões de acompanhamento e, quando necessário, promover auditorias ou avaliações formais.
+Esse monitoramento é importante para identificar falhas, atrasos, riscos e desvios de qualidade.
+Caso um fornecedor não esteja cumprindo o nível de serviço acordado, a organização deve adotar
+ações corretivas, revisar acordos, ajustar processos ou, em casos mais graves, reconsiderar a
+relação contratual.
+Gerenciamento de Documentação
+O gerenciamento de documentação é outro requisito essencial da ISO/IEC 20000. Um Sistema de
+Gestão de Serviços precisa ser sustentado por informações documentadas, pois são elas que
+formalizam políticas, processos, procedimentos, responsabilidades, registros e evidências de
+conformidade.
+A documentação tem a função de tornar a gestão de serviços mais clara, padronizada e auditável.
+Quando os processos estão documentados, a organização reduz a dependência de conhecimento
+informal ou de práticas transmitidas apenas verbalmente. Isso facilita o treinamento de equipes, a
+execução consistente das atividades e a verificação do cumprimento dos requisitos da norma.
+Entre os documentos relevantes podem estar a política de gestão de serviços, o escopo do SGS,
+o catálogo de serviços, os acordos de nível de serviço, os procedimentos de gerenciamento de
+incidentes, mudanças, problemas, configuração, continuidade, capacidade, disponibilidade,
+segurança da informação, entre outros.
+A documentação padronizada também favorece a previsibilidade operacional. Se todos seguem
+procedimentos definidos, a organização consegue entregar serviços de forma mais uniforme. Isso
+17
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 19
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 20 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+é especialmente relevante em ambientes com equipes grandes, turnos diferentes, unidades
+distribuídas ou fornecedores externos.
+Outro aspecto importante é o controle de versão. Documentos desatualizados podem gerar erros,
+retrabalho e inconsistências. Por isso, a organização deve garantir que as versões corretas estejam
+disponíveis para quem precisa utilizá-las. Quando um procedimento é alterado, por exemplo, é
+necessário controlar a versão, comunicar a mudança e evitar que equipes continuem usando
+orientações antigas.
+O controle de acesso também é relevante. Nem todos os documentos devem estar disponíveis
+para qualquer pessoa, especialmente quando envolvem informações sensíveis, dados de clientes,
+configurações de infraestrutura, planos de continuidade, segurança da informação ou contratos. A
+organização deve definir quem pode acessar, alterar, aprovar e distribuir cada tipo de documento.
+Além disso, a documentação precisa ser revisada periodicamente. Processos mudam, serviços
+evoluem, tecnologias são substituídas e requisitos de negócio podem ser alterados. Se a
+documentação não acompanha essas mudanças, ela perde utilidade e pode deixar de refletir a
+realidade da organização.
+Gerenciamento de Recursos
+A norma exige que a organização gerencie adequadamente os recursos necessários para o
+funcionamento do Sistema de Gestão de Serviços. Esses recursos incluem pessoas, competências,
+infraestrutura, tecnologia, ferramentas, informações, orçamento e demais elementos
+indispensáveis à entrega dos serviços.
+O primeiro ponto é a alocação adequada de recursos. A alta direção deve assegurar que o SGS
+tenha condições reais de operação. Não é possível exigir qualidade, cumprimento de níveis de
+serviço e melhoria contínua se a organização não disponibiliza recursos suficientes para isso.
+Esses recursos podem ser financeiros, humanos ou tecnológicos. Recursos financeiros são
+necessários para manter infraestrutura, contratar ferramentas, capacitar equipes, adquirir soluções
+e sustentar melhorias. Recursos humanos envolvem quantidade adequada de profissionais,
+definição de papéis e disponibilidade de pessoas capacitadas. Recursos tecnológicos incluem
+sistemas, redes, servidores, plataformas, ferramentas de monitoramento, ferramentas de gestão de
+chamados e demais componentes utilizados na prestação de serviços.
+Outro ponto essencial é o desenvolvimento de competências. A norma exige que as pessoas
+envolvidas na gestão e operação dos serviços tenham competência adequada para desempenhar
+suas funções. Isso significa que a organização deve identificar as competências necessárias, avaliar
+lacunas e promover capacitação quando necessário.
+18
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 20
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 21 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+Essa capacitação pode envolver treinamentos técnicos, treinamentos em processos, certificações,
+orientações internas, aprendizagem prática e atualização contínua. Em um ambiente de TI, esse
+aspecto é particularmente importante, pois tecnologias, ameaças, ferramentas e práticas de
+mercado mudam rapidamente.
+A gestão de competências também contribui para reduzir erros operacionais. Profissionais mal
+treinados tendem a executar procedimentos de forma inadequada, registrar informações
+incompletas, classificar incidentes incorretamente, implementar mudanças sem o devido controle
+ou deixar de seguir padrões estabelecidos. Por isso, a capacitação é diretamente relacionada à
+qualidade dos serviços.
+O gerenciamento da infraestrutura também faz parte da gestão de recursos. A organização precisa
+garantir que os ativos tecnológicos utilizados na prestação dos serviços sejam adequados,
+disponíveis, confiáveis e mantidos de forma apropriada. Isso envolve manutenção, atualização,
+monitoramento, substituição de equipamentos obsoletos, gestão de capacidade e controle de
+disponibilidade.
+Estabelecimento e Melhoria do SGS
+A ISO/IEC 20000 exige que o Sistema de Gestão de Serviços seja estabelecido de forma planejada,
+estruturada e compatível com o contexto da organização. Isso significa que a organização deve
+definir o escopo do SGS, identificar os serviços abrangidos, estabelecer processos,
+responsabilidades, objetivos, indicadores e mecanismos de controle.
+O planejamento do SGS é uma etapa essencial. Antes de implementar processos, a organização
+precisa compreender suas necessidades, seus clientes, seus riscos, suas oportunidades e seus
+objetivos. Esse planejamento ajuda a evitar que a gestão de serviços seja implantada de forma
+desconectada da realidade organizacional.
+A identificação de riscos e oportunidades é especialmente relevante. A organização deve avaliar
+fatores que podem afetar a capacidade de entregar serviços de forma adequada. Entre os riscos,
+podem estar indisponibilidade de sistemas, falhas de fornecedores, falta de pessoal qualificado,
+incidentes de segurança, mudanças mal executadas, ausência de documentação ou dependência
+excessiva de profissionais específicos. Entre as oportunidades, podem estar automação, melhoria
+de processos, adoção de novas ferramentas, capacitação da equipe e revisão de acordos de nível
+de serviço.
+A norma também enfatiza a melhoria contínua. O SGS não deve ser estático. Ele precisa evoluir
+conforme mudam as necessidades dos clientes, os objetivos do negócio, as tecnologias utilizadas
+e o desempenho dos serviços. Para isso, a organização deve monitorar resultados, analisar dados,
+identificar não conformidades e implementar ações de melhoria.
+19
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 21
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 22 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+O ciclo PDCA é associado a essa lógica de melhoria. No planejamento, a organização define o que
+pretende alcançar e como fará isso. Na execução, implementa os processos e ações planejadas.
+Na verificação, monitora indicadores, realiza auditorias e avalia resultados. Na ação, corrige desvios
+e promove melhorias.
+As auditorias internas são instrumentos importantes nesse processo. Elas permitem verificar se o
+SGS está sendo executado conforme planejado, se os requisitos da norma estão sendo atendidos
+e se existem falhas que precisam ser corrigidas. A auditoria não deve ser vista apenas como uma
+atividade de fiscalização, mas como uma oportunidade de aprendizado e aprimoramento.
+Além das auditorias, a revisão pela direção também é fundamental. A alta administração deve
+avaliar periodicamente o desempenho do SGS, a adequação dos objetivos, a satisfação dos
+clientes, os resultados dos indicadores, os riscos, as oportunidades e a necessidade de mudanças.
+Essa revisão garante que o sistema continue relevante e alinhado à estratégia organizacional.
+A melhoria contínua pode ser impulsionada por diversas fontes: feedback dos clientes, reclamações
+de usuários, análise de incidentes recorrentes, resultados de auditorias, desempenho dos
+fornecedores, mudanças tecnológicas, análise de capacidade, indisponibilidades, falhas de
+segurança e oportunidades de automação.
+20
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 22
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 23 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+Desenho e Transição de Serviços
+O desenho e a transição de serviços representam uma etapa essencial dentro da gestão de serviços
+de TI, pois tratam do momento em que novos serviços são concebidos, modificados,
+desenvolvidos, testados e colocados em operação. Na ISO/IEC 20000, essa etapa tem grande
+importância porque busca assegurar que qualquer serviço novo ou alterado seja introduzido de
+maneira planejada, controlada e alinhada às necessidades do negócio e dos clientes.
+Em termos práticos, a organização não deve simplesmente criar ou alterar serviços de TI de forma
+improvisada. Antes de disponibilizar um novo sistema, modificar uma aplicação, alterar uma
+infraestrutura, migrar um serviço para a nuvem ou implantar uma nova solução tecnológica, é
+necessário avaliar requisitos, riscos, impactos, recursos necessários, níveis de serviço,
+responsabilidades, testes, comunicação, treinamento e suporte.
+A lógica da norma é evitar que mudanças ou novos serviços sejam colocados em produção sem
+controle adequado, pois isso pode gerar indisponibilidade, falhas operacionais, insatisfação dos
+usuários, aumento de incidentes, descumprimento de acordos de nível de serviço e prejuízos ao
+negócio.
+Alinhamento com as Necessidades de Negócio
+Um dos pontos mais importantes do desenho de serviços é o alinhamento com as necessidades
+de negócio. A ISO/IEC 20000 parte da premissa de que os serviços de TI devem existir para
+entregar valor à organização e aos seus clientes. Portanto, não basta que um serviço seja
+tecnicamente sofisticado; ele precisa atender a uma necessidade concreta.
+Esse alinhamento começa com a compreensão dos requisitos do negócio. A organização deve
+identificar o que se espera do serviço, quais problemas ele deve resolver, quais oportunidades
+deve explorar e quais resultados pretende apoiar. Por exemplo, um novo sistema de atendimento
+ao cliente pode ter como objetivo reduzir o tempo de resposta, melhorar a satisfação do usuário,
+integrar canais digitais e aumentar a rastreabilidade das solicitações.
+Também é necessário compreender as expectativas dos clientes e usuários. Um serviço pode
+parecer adequado sob a ótica técnica, mas fracassar se não atender às reais necessidades de quem
+o utiliza. Por isso, a etapa de desenho deve envolver diálogo com as partes interessadas, análise
+de requisitos, definição de níveis de serviço e validação das expectativas.
+O alinhamento com o negócio também evita desperdício de recursos. Sem esse cuidado, a TI pode
+investir tempo, orçamento e equipe em soluções que não são prioritárias ou que não produzem
+21
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 23
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 24 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+valor relevante. Com a ISO/IEC 20000, a organização tende a tratar os serviços de TI como
+componentes estratégicos, e não apenas como entregas técnicas isoladas.
+Minimização de Riscos
+Outro objetivo essencial do desenho e da transição de serviços é minimizar riscos. Toda
+implantação ou alteração em um serviço de TI pode gerar impactos negativos se não for bem
+planejada. Esses impactos podem incluir indisponibilidade, perda de dados, falhas de segurança,
+incompatibilidades técnicas, aumento de chamados, rejeição dos usuários e interrupção de
+processos de negócio.
+Por isso, a norma enfatiza a necessidade de identificar, avaliar e tratar riscos antes da entrada do
+serviço em operação. A organização deve analisar o que pode dar errado, qual seria o impacto de
+cada evento e quais medidas devem ser adotadas para reduzir a probabilidade ou a gravidade
+desses problemas.
+A minimização de riscos envolve, por exemplo, testes prévios, planos de contingência, janelas de
+implantação, comunicação aos usuários, procedimentos de retorno, treinamento das equipes e
+validação pós-implantação. Esses mecanismos aumentam a segurança da transição e reduzem a
+chance de falhas graves.
+Planejamento de Serviços Novos ou Modificados
+O planejamento é a primeira etapa estruturada do desenho e da transição de serviços. Seu papel
+é definir, com clareza, o que será entregue, por que será entregue, quais requisitos deverão ser
+atendidos e como o serviço será colocado em operação.
+O planejamento deve começar pela identificação dos requisitos. Esses requisitos podem ser
+funcionais ou não funcionais. Os requisitos funcionais descrevem o que o serviço deve fazer. Por
+exemplo: registrar chamados, emitir relatórios, processar pagamentos, autenticar usuários ou
+armazenar documentos. Já os requisitos não funcionais descrevem as condições de qualidade do
+serviço, como desempenho, disponibilidade, segurança, escalabilidade, usabilidade, continuidade
+e conformidade.
+Essa distinção é importante porque um serviço pode cumprir suas funções básicas e, ainda assim,
+ser inadequado. Por exemplo, um sistema pode permitir o cadastro de usuários, mas ser lento,
+inseguro ou indisponível nos horários de maior demanda.
+Também devem ser definidos os recursos necessários para a entrega e a operação do serviço. Isso
+inclui pessoas, infraestrutura, ferramentas, fornecedores, orçamento, competências,
+documentação e suporte. Um serviço não deve ser planejado apenas até o momento da
+implantação, mas também considerando sua sustentação contínua.
+22
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 24
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 25 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+Outro aspecto relevante é a definição dos acordos de nível de serviço. Os SLAs estabelecem as
+expectativas formais de desempenho do serviço, como tempo de resposta, disponibilidade, prazos
+de atendimento, horários de suporte, critérios de prioridade e metas de resolução. Esses acordos
+ajudam a tornar a relação entre a TI e os clientes mais objetiva e transparente.
+O planejamento também deve contemplar riscos e contingências. A organização precisa prever
+possíveis falhas durante ou após a implementação e definir como reagirá caso ocorram. Isso pode
+envolver planos de retorno, ambientes de teste, cópias de segurança, equipes de plantão,
+comunicação emergencial e critérios para suspender ou reverter uma implantação.
+Desenho e Desenvolvimento de Serviços Novos ou Modificados
+Após o planejamento, passa-se ao desenho e ao desenvolvimento do serviço. Nessa etapa, a
+organização transforma os requisitos definidos em uma solução concreta, capaz de ser implantada
+e operada com qualidade.
+O desenho deve contemplar a solução tecnológica, mas não se limitar a ela. Naturalmente, é
+necessário definir arquiteturas, sistemas, componentes de infraestrutura, integrações, bancos de
+dados, redes, ambientes, requisitos de segurança e mecanismos de monitoramento. No entanto,
+o serviço também depende de processos, pessoas, fornecedores, documentação e suporte.
+Um bom desenho de serviço considera a viabilidade técnica e operacional. Isso significa verificar
+se a organização possui capacidade para implementar, manter e evoluir o serviço. Um serviço pode
+ser tecnicamente interessante, mas inviável se exigir recursos que a organização não possui,
+competências inexistentes na equipe ou custos incompatíveis com o valor gerado.
+A escalabilidade também deve ser considerada. Serviços de TI podem crescer em volume de
+usuários, transações, dados ou integrações. Se o desenho não levar isso em conta, o serviço pode
+funcionar bem no início, mas apresentar degradação de desempenho à medida que a demanda
+aumenta.
+Além disso, devem ser desenhados os processos operacionais associados ao serviço. É necessário
+definir como incidentes serão tratados, como mudanças futuras serão aprovadas, como o serviço
+será monitorado, quais registros serão mantidos, como será feita a gestão de problemas, como
+ocorrerá a continuidade do serviço e quem será responsável por cada atividade.
+Os testes e a validação também são elementos centrais. Antes da implantação em produção, o
+serviço deve ser testado para verificar se atende aos requisitos definidos. Esses testes podem incluir
+desempenho, segurança, disponibilidade, recuperação, integração, usabilidade e aceitação pelo
+usuário.
+23
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 25
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 26 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+A validação reduz o risco de que falhas sejam descobertas apenas depois da entrada em operação.
+Quanto mais cedo um problema é identificado, menor tende a ser o custo de correção e menor o
+impacto sobre o negócio.
+Transição de Serviços
+A transição de serviços é a etapa em que o serviço novo ou modificado passa do ambiente de
+desenvolvimento, teste ou preparação para o ambiente de produção. É o momento em que a
+solução passa a ser efetivamente utilizada pelos clientes ou usuários finais.
+Essa etapa deve ser cuidadosamente controlada. A organização deve garantir que a implantação
+ocorra de forma planejada, aprovada, comunicada e monitorada. A transição não deve ser tratada
+como uma simples instalação técnica, mas como um processo de mudança organizacional e
+operacional.
+O gerenciamento de mudanças exerce papel fundamental nesse momento. Antes de implantar um
+serviço ou alteração, é necessário avaliar impactos, riscos, recursos, dependências e autorizações.
+Uma mudança formalmente analisada reduz a probabilidade de interrupções não planejadas e
+aumenta a previsibilidade da operação.
+O gerenciamento de liberação e implantação também é relevante. A liberação corresponde ao
+conjunto de componentes autorizados para implantação, enquanto a implantação envolve a efetiva
+colocação desses componentes no ambiente operacional. Essa etapa pode incluir instalação de
+software, configuração de infraestrutura, migração de dados, ativação de integrações, atualização
+de procedimentos e disponibilização do serviço aos usuários.
+Em muitos casos, a implantação pode ser gradual. A organização pode optar por liberar o serviço
+para um grupo piloto, uma unidade específica, um conjunto limitado de usuários ou uma janela
+controlada. Essa estratégia ajuda a identificar problemas antes de uma expansão completa.
+Testes Pós-Implementação
+Mesmo após a entrada em produção, a organização deve verificar se o serviço está funcionando
+conforme o planejado. Os testes pós-implementação servem para confirmar se a implantação foi
+bem-sucedida e se o serviço atende aos requisitos e níveis de serviço definidos.
+Essa verificação pode incluir análise de desempenho real, disponibilidade, registros de erro,
+chamados abertos, satisfação dos usuários, comportamento das integrações e aderência aos SLAs.
+É comum que determinados problemas só apareçam no ambiente de produção, em razão de
+volume real de uso, condições de rede, integrações externas ou comportamentos não previstos
+nos testes.
+24
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 26
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 27 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+Os testes pós-implementação permitem identificar rapidamente falhas e adotar ações corretivas.
+Além disso, ajudam a confirmar se o serviço está pronto para operação contínua ou se ainda precisa
+de ajustes antes de ser considerado plenamente estabilizado.
+Treinamento e Suporte
+A transição de serviços também exige preparação das equipes e dos usuários. Um serviço novo ou
+alterado pode falhar não apenas por problemas técnicos, mas também porque as pessoas não
+sabem como utilizá-lo, operá-lo ou suportá-lo.
+Por isso, é necessário treinar as equipes responsáveis pelo atendimento, suporte, monitoramento
+e manutenção do serviço. Essas equipes devem compreender o funcionamento da solução, os
+procedimentos operacionais, os critérios de prioridade, os canais de escalonamento, os riscos
+conhecidos e as orientações para lidar com incidentes.
+Os usuários finais também podem precisar de orientação. Dependendo da complexidade do
+serviço, a organização deve disponibilizar manuais, comunicados, treinamentos, perguntas
+frequentes, vídeos explicativos ou canais de apoio. Isso facilita a adoção do serviço e reduz a
+quantidade de chamados decorrentes de dúvidas básicas.
+O suporte durante o período de transição é especialmente importante. Logo após a implantação,
+é natural que ocorram dúvidas, ajustes e pequenos incidentes. Uma estrutura de suporte adequada
+contribui para estabilizar o serviço e preservar a confiança dos usuários.
+Revisão Pós-Implementação
+A revisão pós-implementação é uma etapa de aprendizado. Depois que o serviço entra em
+operação, a organização deve avaliar se a transição atingiu os resultados esperados, se os riscos
+foram adequadamente controlados e se surgiram problemas relevantes.
+Essa revisão pode examinar questões como: o serviço foi implantado dentro do prazo? Os níveis
+de serviço foram atendidos? Houve incidentes significativos? Os usuários foram adequadamente
+comunicados? Os treinamentos foram suficientes? O plano de implantação funcionou? As equipes
+estavam preparadas? Os fornecedores cumpriram suas responsabilidades?
+O objetivo não é apenas identificar falhas, mas gerar aprendizado para futuras implantações. A
+organização pode registrar lições aprendidas, atualizar procedimentos, melhorar modelos de
+planejamento, ajustar critérios de teste ou aperfeiçoar a comunicação com os usuários.
+A seguir, vamos ver os processos que aparecem na ISO 20000 em suas respectivas categorias.
+25
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 27
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 28 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+Processos de Fornecimento de Serviço
+Esta categoria reúne processos que tratam de definir o que será entregue, medir desempenho,
+garantir que o serviço estará disponível quando necessário, controlar custos e dimensionar
+adequadamente os recursos. Em conjunto, eles materializam a promessa feita ao cliente,
+transformando os requisitos de serviço em entrega contínua e mensurável.
+Gerenciamento de Nível de Serviço (SLM)
+Provedor e cliente devem acordar os serviços a serem fornecidos e manter um catálogo de serviços
+que inclua as interdependências entre serviços e componentes. Para cada serviço, um ou mais ANS
+devem ser firmados, contemplando metas, características de carga de trabalho e exceções, sempre
+considerando os requisitos do serviço.
+==9c109==
+Saiba Mais: O Portfólio de Serviços representa o conjunto total de serviços gerenciados
+pelo provedor e é dividido em três partes: o Pipeline (Funil), que contém serviços em
+consideração ou desenvolvimento; o Catálogo de Serviços, que lista os serviços ativos
+e disponíveis para os clientes; e os Serviços Retirados, que são aqueles que saíram de
+operação. A ISO 20000 exige que todos esses estados sejam mantidos para garantir a
+visibilidade do ciclo de vida completo.
+O provedor deve analisar criticamente, em intervalos planejados, os serviços e ANS junto ao
+cliente. Mudanças em requisitos documentados, catálogo, ANS e demais acordos devem ser
+controladas pelo processo de gerenciamento de mudanças, e o catálogo deve ser mantido
+alinhado a essas mudanças.
+O desempenho e as tendências em relação às metas devem ser monitorados periodicamente, com
+resultados registrados e analisados para identificar causas de não conformidades e oportunidades
+de melhoria. Para componentes fornecidos por grupos internos ou pelo próprio cliente, deve existir
+um acordo documentado definindo atividades e interfaces, com monitoramento equivalente do
+desempenho.
+Glossário:
+• ANS (Acordo de Nível de Serviço): acordo documentado entre provedor e cliente que
+identifica serviços e metas de serviço.
+• Catálogo de serviços: documento que descreve os serviços oferecidos e suas
+interdependências com componentes.
+• Meta de serviço: nível-alvo de desempenho acordado no ANS.
+26
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 28
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 29 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+Relatos de Serviço
+Cada relato deve ter sua identidade, propósito, audiência, frequência e fontes de dados
+documentados e aprovados pelo provedor e partes interessadas.
+Os relatos são produzidos a partir das informações de prestação de serviços e das atividades do
+SGS, e devem incluir no mínimo: desempenho em relação às metas; informações sobre eventos
+significativos (incidentes graves, implantações, acionamento de plano de continuidade);
+características de carga de trabalho; não conformidades identificadas e suas causas; informações
+de tendência; e medições de satisfação do cliente e reclamações. Com base nas conclusões dos
+relatos, o provedor deve tomar decisões e ações, comunicando-as às partes interessadas.
+Gerenciamento de Continuidade e Disponibilidade de Serviço
+O provedor deve avaliar e documentar riscos à continuidade e disponibilidade, e acordar com
+cliente e partes interessadas os requisitos correspondentes, considerando planos de negócio, ANS
+e riscos. Os requisitos acordados devem incluir, no mínimo, direitos de acesso, tempos de resposta
+e disponibilidade ponta a ponta.
+Devem ser criados, implementados e mantidos planos de continuidade e disponibilidade —
+controlados pelo processo de mudanças — contendo procedimentos para interrupção significativa,
+metas de disponibilidade quando o plano é acionado, requisitos de recuperação e retorno às
+condições normais. Planos, listas de contato e BDGC devem permanecer acessíveis mesmo quando
+os locais normais estiverem indisponíveis.
+Saiba Mais: Para garantir a eficácia contra desastres e mudanças tecnológicas, a ISO
+20000 exige que os planos de continuidade e disponibilidade de serviços sejam
+revisados em intervalos planejados, tipicamente com uma periodicidade mínima anual,
+ou sempre que houver mudanças significativas no ambiente de TI que possam invalidar
+as estratégias de recuperação anteriores.
+Os planos podem ser combinados em um único documento. Toda requisição de mudança deve
+ter seu impacto avaliado sobre esses planos. A disponibilidade deve ser monitorada e comparada
+às metas, indisponibilidades não planejadas investigadas e ações tomadas. Os planos devem ser
+testados contra seus respectivos requisitos e retestados após mudanças significativas no ambiente,
+com resultados registrados, análises críticas após cada teste ou acionamento, e deficiências
+tratadas.
+Glossário
+• Continuidade do serviço: capacidade de gerenciar riscos e eventos que poderiam
+impactar seriamente serviços, mantendo-os nos níveis acordados.
+27
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 29
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 30 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+• Disponibilidade: habilidade do serviço ou componente desempenhar sua função em um
+instante ou período acordado (geralmente expressa em proporção/percentual).
+• BDGC: Base de Dados de Gerenciamento de Configuração.
+• Ponta a ponta: disponibilidade medida ao longo de todo o fluxo do serviço, do início ao
+fim do uso pelo cliente.
+Saiba Mais: A gestão de disponibilidade utiliza indicadores fundamentais: o MTBF
+(Mean Time Between Failures) mede a confiabilidade, sendo o tempo total de operação
+dividido pelo número de falhas; o MTTR (Mean Time To Repair) mede a
+manutenibilidade, sendo a média do tempo gasto para restaurar o serviço. A
+Disponibilidade (%) é calculada como: (Tempo Operacional / Tempo Total Acordado) x
+100. Por exemplo, uma disponibilidade de 99,99% permite apenas cerca de 52,5
+minutos de indisponibilidade por ano.
+Orçamento e Contabilização para Serviços
+Deve existir uma interface definida entre o orçamento e a contabilização do processo de serviços
+e os demais processos de gestão financeira. Políticas e procedimentos documentados devem
+cobrir: orçamento e contabilização de componentes (ativos com licenças, recursos compartilhados,
+custos indiretos, capital e despesas operacionais, fornecedores externos, pessoal e instalações);
+divisão de custos indiretos e alocação de diretos para chegar a um custo global por serviço; e
+controle financeiro eficaz com aprovações.
+Os custos devem entrar no orçamento para permitir controle e tomada de decisão. O provedor
+deve monitorar e reportar custos contra o orçamento, analisar previsões e gerenciar despesas.
+Informações financeiras devem ser fornecidas ao processo de gerenciamento de mudanças para
+apoiar o cálculo de custo das requisições. O escopo deste processo exclui cobranças, embora
+alguns provedores cobrem por seus serviços.
+Gerenciamento da Capacidade
+O provedor deve identificar e acordar com cliente e partes interessadas os requisitos de
+capacidade e desempenho. Deve criar, implementar e manter um plano de capacidade
+considerando recursos humanos, técnicos, de informação e financeiros, com mudanças controladas
+pelo processo de mudanças.
+O plano deve incluir, no mínimo: demanda atual e prevista; impacto esperado dos requisitos
+acordados de disponibilidade, continuidade e níveis de serviço; prazos, limites e custos para
+atualização; impacto potencial de mudanças legais, regulamentares, contratuais ou
+organizacionais; impacto de novas tecnologias e técnicas; e procedimentos para análise preditiva.
+28
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 30
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 31 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+O provedor deve monitorar o uso de capacidade, analisar os dados e ajustar o desempenho,
+garantindo capacidade suficiente para atender aos requisitos acordados.
+Saiba Mais: O Gerenciamento de Demanda visa entender, antecipar e influenciar a
+demanda do cliente por serviços. Embora utilize previsões, planejamento e Acordos de
+Nível de Serviço (SLA) para sincronizar a capacidade com a necessidade do negócio, é
+fundamental reconhecer que essas ferramentas não podem eliminar completamente a
+incerteza, exigindo flexibilidade do provedor de serviços para lidar com flutuações
+inesperadas.
+Processos de Relacionamento
+Esta categoria cuida das interfaces do provedor com seus clientes e com seus fornecedores.
+Enquanto os processos de fornecimento miram a entrega, os de relacionamento miram as pessoas
+e organizações nas duas pontas: garantir que o provedor compreenda o ambiente de negócio do
+cliente e responda a ele, e que os fornecedores que sustentam parte da cadeia entreguem o que
+foi contratado. É onde se constrói confiança e alinhamento ao longo do tempo.
+Gerenciamento de Relações de Negócio (BRM)
+O provedor deve identificar e documentar clientes, usuários e partes interessadas. Para cada
+cliente, deve designar um indivíduo responsável pelo gerenciamento do relacionamento e da
+satisfação.
+Mecanismos de comunicação devem ser estabelecidos para promover o entendimento do
+ambiente de negócios e dos requisitos para serviços novos ou modificados, habilitando o provedor
+a responder. Junto com o cliente, o provedor deve analisar criticamente o desempenho dos
+serviços em intervalos planejados.
+Mudanças em requisitos documentados devem ser controladas pelo processo de mudanças, e
+mudanças em ANS coordenadas com o gerenciamento de nível de serviço. A definição de uma
+reclamação contra um serviço deve ser acordada com o cliente, e deve existir procedimento
+documentado para gerenciá-las — registrando, investigando, agindo, relatando e fechando-as,
+com escalonamento oferecido quando os canais normais não resolverem. A satisfação do cliente
+deve ser medida em intervalos planejados a partir de amostra representativa, e os resultados
+analisados para identificar melhorias.
+Benefícios:
+29
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 31
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 32 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+● Maior satisfação dos clientes devido à compreensão clara das necessidades e
+expectativas.
+● Melhor alinhamento estratégico entre TI e o negócio, resultando em serviços que
+agregam mais valor.
+● Melhoria contínua dos serviços de TI, baseada em feedback ativo dos clientes.
+Glossário
+• Parte interessada: pessoa ou grupo com interesse específico no desempenho ou sucesso
+do provedor (clientes, proprietários, gerência, fornecedores, parceiros etc.).
+• Cliente: organização ou parte de organização que recebe um serviço, podendo ser interno
+ou externo ao provedor.
+• Reclamação contra serviço: manifestação formal cuja definição é previamente acordada
+com o cliente.
+Gerenciamento de Fornecedores
+O provedor pode usar fornecedores para operar partes dos processos de gerenciamento de
+serviços. Para cada fornecedor, deve-se designar um indivíduo responsável pelo relacionamento,
+contrato e desempenho. Provedor e fornecedor devem firmar um contrato documentado que
+contenha ou referencie: escopo dos serviços; dependências entre serviços, processos e partes;
+requisitos a serem cumpridos; metas dos serviços; interfaces entre processos operados pelo
+fornecedor e outras partes; integração das atividades do fornecedor com o SGS; características de
+cargas de trabalho; exceções contratuais e seu tratamento; autoridades e responsabilidades;
+relatos e comunicações; bases para cobrança; e atividades de término normal ou antecipado,
+incluindo transferência.
+Os níveis de serviço do fornecedor devem dar suporte e alinhar com os ANS entre provedor e
+cliente. Papéis entre fornecedores-líderes e subcontratados devem ser documentados, com o
+provedor verificando se os líderes gerenciam seus subcontratados. O desempenho do fornecedor
+deve ser monitorado e medido contra metas e obrigações em intervalos planejados, com registros
+e análises para identificar causas de não conformidades e oportunidades de melhoria, garantindo
+também que o contrato reflita os requisitos atuais.
+Mudanças contratuais devem ser controladas pelo processo de mudanças. Deve existir
+procedimento documentado para gerir desacordos contratuais. O escopo exclui a seleção e
+contratação inicial de fornecedores.
+30
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 32
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 33 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+Benefícios:
+● Maior controle sobre a qualidade dos serviços fornecidos por terceiros.
+● Mitigação de riscos associados à dependência de fornecedores externos.
+● Otimização de custos e maior eficiência por meio de contratos bem gerenciados.
+● Melhoria contínua dos serviços fornecidos, com base em revisões regulares e feedback.
+Glossário
+• Fornecedor: organização externa ao provedor, regida por contrato, que contribui com
+desenho, transição, entrega e melhoria de serviços ou processos.
+• Fornecedor-líder: fornecedor principal designado que pode subcontratar outros
+fornecedores sob sua responsabilidade.
+• Fornecedor subcontratado: contratado pelo fornecedor-líder e gerido por ele, não
+diretamente pelo provedor de serviço.
+Processos de Resolução
+Esta categoria trata da resposta a eventos que afetam ou poderiam afetar a operação normal dos
+serviços.
+Cobre desde interrupções e dúvidas operacionais do dia a dia até a investigação das causas-raiz
+por trás de problemas recorrentes. O objetivo é restaurar a normalidade rapidamente quando algo
+dá errado e, simultaneamente, atacar as causas subjacentes para evitar repetições.
+31
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 33
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 34 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+Gerenciamento de Incidentes e Requisições de Serviço
+Deve existir procedimento documentado para todos os incidentes, definindo: registro, definição
+de prioridade, classificação, atualização dos registros, escaladas, resolução e encerramento.
+Procedimento documentado equivalente deve existir para requisições de serviço, do registro ao
+encerramento.
+Incidentes e requisições devem ser geridos conforme esses procedimentos. Ao priorizar, o
+provedor deve considerar impacto e urgência.
+O pessoal envolvido deve ter acesso a informações relevantes, incluindo procedimentos de
+requisições, erros conhecidos, resoluções de problemas e BDGC; informações sobre sucesso ou
+falha de liberações também devem alimentar este processo. O cliente deve ser mantido informado
+do progresso; se as metas não puderem ser cumpridas, cliente e partes interessadas devem ser
+informados, com escalonamento conforme o procedimento. A definição de incidente grave deve
+ser documentada e acordada com o cliente: incidentes graves são classificados e geridos por
+procedimento próprio, comunicados à alta direção, que designa um responsável; após a
+restauração do serviço, são analisados criticamente para identificar melhorias.
+Saiba Mais: É importante notar a diferença entre o framework ITIL e a norma ISO 20000.
+Enquanto o ITIL prevê o Gerenciamento de Eventos (monitoração de mudanças de
+estado), a ISO 20000 foca nos Incidentes e Requisições. Na norma, as atividades de
+monitoração são requisitos transversais presentes na gestão de segurança e
+disponibilidade, mas não constituem um processo de resolução isolado com esse nome.
+Benefícios:
+● Redução do impacto nos negócios, restaurando rapidamente a operação dos serviços.
+● Aumento da satisfação dos usuários pela comunicação transparente e pela resolução
+rápida de problemas.
+● Maior eficiência operacional, com categorização e priorização adequadas de incidentes e
+requisições.
+Glossário:
+• Incidente: interrupção não planejada de um serviço, redução de sua qualidade ou evento
+que ainda não impactou o cliente.
+• Requisição de serviço: solicitação de informação, aconselhamento, acesso a um serviço ou
+modificação pré-aprovada.
+32
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 34
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 35 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+• Incidente grave: incidente cuja definição é acordada com o cliente, gerenciado por
+procedimento próprio e comunicado à alta direção.
+• Escalada: ação de elevar o tratamento de um incidente a um nível superior conforme o
+procedimento.
+Saiba Mais: Na ISO 20000, embora a monitoração seja essencial para detectar
+vulnerabilidades, o tratamento de qualquer quebra de segurança que afete o serviço
+deve obrigatoriamente seguir o fluxo do Gerenciamento de Incidentes. Isso garante
+que incidentes de segurança tenham o mesmo rigor de registro, priorização,
+escalonamento e resolução que os incidentes técnicos comuns.
+Gerenciamento de Problemas
+Deve haver procedimento documentado para identificar problemas e minimizar ou evitar o impacto
+de incidentes e problemas, definindo: identificação, registro, alocação de prioridade, classificação,
+atualização dos registros, escaladas, resolução e fechamento. Problemas devem ser geridos por
+esse procedimento.
+O provedor deve analisar dados e tendências de incidentes e problemas para identificar causas-
+raiz e ações preventivas potenciais. Problemas que exijam mudanças em um IC devem ser
+resolvidos via requisição de mudança.
+Quando a causa-raiz for identificada mas o problema não puder ser permanentemente resolvido,
+o provedor deve identificar ações para reduzir ou eliminar o impacto sobre os serviços, e os erros
+conhecidos devem ser registrados. A eficácia da resolução deve ser monitorada, analisada
+criticamente e reportada. Informações atualizadas sobre erros conhecidos e resoluções devem ser
+fornecidas ao gerenciamento de incidentes e requisições.
+Benefícios:
+● Prevenção de incidentes recorrentes, reduzindo a interrupção dos serviços.
+● Melhoria da qualidade dos serviços, ao eliminar as causas subjacentes dos problemas.
+● Redução de custos a longo prazo, ao minimizar o tempo e os recursos necessários para
+lidar com incidentes repetitivos.
+● Aumento da estabilidade do ambiente de TI, resultando em menos interrupções
+inesperadas.
+Glossário:
+33
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 35
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 36 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+• Problema: causa-raiz de um ou mais incidentes (normalmente desconhecida ao se criar o
+registro inicial).
+• Erro conhecido: problema que tem causa-raiz identificada ou método de
+redução/eliminação de impacto via solução de contorno identificada.
+• Causa-raiz: origem fundamental do problema, alvo das investigações.
+Processos de Controle
+Esta categoria garante que se saiba o que existe no ambiente (configuração), que toda alteração
+nesse ambiente seja avaliada e autorizada (mudanças), e que as alterações cheguem à produção
+de forma controlada e reversível (liberação e implantação). É a base que dá rastreabilidade,
+previsibilidade e segurança operacional para todos os demais processos.
+Gerenciamento da Configuração
+Deve existir definição documentada de cada tipo de IC. A informação registrada para cada IC deve
+assegurar controle eficaz e incluir, no mínimo: descrição; relacionamentos com outros IC;
+relacionamentos com componentes de serviço; situação; versão; localidade; requisições de
+mudança associadas; e problemas e erros conhecidos associados. IC devem ser identificados de
+forma única e registrados na BDGC, que deve ser gerenciada para assegurar confiabilidade e
+precisão, com controle de acesso para atualizações.
+Deve haver procedimento documentado para registro, controle e rastreamento de versões,
+mantendo a integridade conforme requisitos de serviço e riscos. O provedor deve auditar os
+registros da BDGC em intervalos planejados e agir sobre deficiências. Informações da BDGC
+devem alimentar o processo de mudanças para avaliação de requisições.
+Mudanças em IC devem ser rastreáveis e auditáveis. Antes da implantação de uma liberação, uma
+base de referência de configuração dos IC afetados deve ser extraída. Cópias-mestre dos IC
+registrados devem ser armazenadas em bibliotecas seguras, incluindo documentação, licenças,
+software e, quando disponíveis, imagens de hardware. Deve existir interface definida com o
+gerenciamento de ativos financeiros — cujo gerenciamento está fora do escopo deste processo.
+Benefícios:
+● Maior visibilidade e controle sobre a infraestrutura de TI.
+● Redução de incidentes relacionados a mudanças não documentadas ou configurações
+incorretas.
+● Apoio à resolução de problemas, facilitando a identificação de dependências entre CIs.
+34
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 36
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 37 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+Glossário
+• IC (Item de Configuração): elemento que precisa ser controlado para entregar um serviço.
+• BDGC (Base de Dados de Gerenciamento de Configuração): dados que registram
+atributos e relacionamentos dos IC ao longo do ciclo de vida.
+• Base de referência de configuração: informação de configuração formalmente designada
+em momento específico da vida do serviço ou componente.
+• Componente de serviço: unidade única do serviço que, combinada com outras, entrega o
+serviço completo (pode consistir em um ou mais IC).
+Gerenciamento de Mudanças
+Deve existir política de gerenciamento de mudanças definindo: IC sob controle do processo; e
+critérios para determinar mudanças com potencial de impacto significativo. Remoção de serviço e
+transferência de serviço para cliente ou outra parte devem ser classificadas como mudanças de
+impacto significativo. Deve haver procedimento documentado para registrar, classificar, avaliar e
+aprovar requisições, e a definição de mudança emergencial deve ser documentada e acordada
+com o cliente, com procedimento próprio. Todas as mudanças em serviços ou componentes
+devem ser criadas via requisição de mudança com escopo definido.
+Requisições devem ser registradas, classificadas e avaliadas usando informações do processo e de
+outros processos: as de impacto significativo seguem pelo processo de desenho e transição de
+serviços novos ou modificados; as demais seguem pelo processo de mudanças. Decisões sobre
+aceitação devem considerar riscos, impactos, requisitos, benefícios para o negócio, viabilidade
+técnica e impacto financeiro. Mudanças aprovadas devem ser desenvolvidas e testadas. Um
+cronograma de mudanças deve ser estabelecido e comunicado, servindo de base para
+planejamento e implantação de liberações.
+Atividades para reverter ou remediar mudanças sem sucesso devem ser planejadas e, quando
+possível, testadas, e a reversão ou remediação deve ocorrer quando a mudança falhar. Mudanças
+sem sucesso devem ser investigadas e ações acordadas. A BDGC deve ser atualizada após
+implantação bem-sucedida. O provedor deve analisar criticamente a eficácia das mudanças e agir
+junto às partes interessadas. As requisições devem ser analisadas em intervalos planejados para
+detectar tendências e identificar melhorias.
+Benefícios:
+● Redução de interrupções e incidentes causados por mudanças não controladas.
+● Melhor gerenciamento de riscos, com análise cuidadosa de impactos e mitigação de
+problemas potenciais.
+35
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 37
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 38 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+● Maior previsibilidade e confiança nas mudanças, resultando em um ambiente mais estável.
+Glossário:
+• Requisição de mudança: proposta de mudança em serviço, componente ou no SGS (inclui
+prover serviço novo ou remover serviço).
+• Mudança emergencial: mudança cuja definição é acordada com o cliente e gerida por
+procedimento específico.
+• Cronograma de mudanças: documento com detalhes das mudanças aprovadas e datas
+propostas de implantação, base para planejamento de liberações.
+Gerenciamento de Liberação e Implantação
+O provedor deve estabelecer e acordar com o cliente uma política de liberação declarando
+frequência e tipos de liberações. A implantação de serviços ou componentes novos ou modificados
+deve ser planejada com cliente e partes interessadas, coordenada com o processo de mudanças e
+incluir referências a requisições de mudança, erros conhecidos e problemas sendo encerrados pela
+mudança. O planejamento deve incluir datas, entregáveis e métodos de implantação.
+A definição de liberação emergencial deve ser documentada e acordada com o cliente, com
+procedimento próprio que tenha interface com o de mudanças emergenciais. Liberações devem
+ser construídas e testadas antes da implantação em ambiente de teste de aceitação controlada.
+Os critérios de aceitação devem ser acordados com cliente e partes interessadas, e a liberação
+verificada contra esses critérios antes da implantação; se não forem alcançados, as partes decidem
+sobre as ações e a implantação.
+A liberação deve ser implantada de forma a manter a integridade de hardware, software e demais
+componentes. Atividades de reversão ou remediação de uma implantação sem sucesso devem ser
+planejadas e, quando possível, testadas, executando-se a reversão quando aplicável, com
+investigação posterior. Sucesso ou falha das liberações deve ser monitorado e analisado, com
+mensurações incluindo incidentes relacionados no período seguinte à implantação e avaliações de
+impacto no cliente; resultados são registrados e analisados para identificar melhorias. Informações
+sobre sucesso, falhas e datas futuras de liberação devem alimentar os processos de mudanças e
+de incidentes e requisições.
+Benefícios:
+● Implantação controlada de novas versões e atualizações, minimizando o risco de
+interrupções no serviço.
+● Redução de falhas na produção, com a garantia de que os itens foram adequadamente
+testados antes da liberação.
+36
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 38
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 39 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+● Maior satisfação dos usuários, com lançamentos de novas funcionalidades ou correções de
+bugs bem gerenciadas e comunicadas.
+Glossário:
+• Liberação: agrupamento de um ou mais IC, novos ou modificados, implantados em
+produção como resultado de uma ou mais mudanças.
+• Liberação emergencial: liberação cuja definição é acordada com o cliente, com
+procedimento próprio interligado a mudanças emergenciais.
+• Ambiente de teste de aceitação controlada: ambiente segregado usado para criação e
+testes da liberação antes da implantação em produção.
+• Critérios de aceitação: condições previamente acordadas que a liberação deve atender
+para ser aprovada para implantação.
+37
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 39
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 40 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 40
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 41 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+R - ISO 20000
+ESUMO
+FERNANDO PEDROSA - HTTPS://WWW.INSTAGRAM.COM/PROF.FERNANDOPEDROSA
+Visão Geral — ISO/IEC 20000
+A ISO/IEC 20000 é a norma internacional que especifica requisitos para um Sistema
+de Gestão de Serviços de TI (SGS/ITSM), cobrindo estabelecimento, implementação,
+operação, monitoramento, revisão e melhoria contínua dos serviços. Publicada em
+2005, evoluída da BS 15000; revisões em 2011 e 2018.
+Relação com Outras Normas
+• ISO 9001: gestão da qualidade geral — pode ser implementada em conjunto com a 20000
+• ITIL: conjunto de boas práticas (não norma formal) — base para implementação dos processos
+da 20000; detalha o "como", enquanto a 20000 define o "o que"
+• ISO/IEC 27001: segurança da informação — integração garante serviços seguros e conformes
+PEGADINHA: O ITIL não é uma norma certificável — é um framework de boas
+práticas. Já a ISO/IEC 20000 Parte 1 é certificável. A Parte 2 não é certificável.
+Estrutura da Norma
+Parte 1 — Requisitos (Certificável)
+• Define o que deve ser feito — caráter prescritivo
+• Escopo: definição clara dos serviços, clientes e partes interessadas
+• Planejamento e implementação: alocação de recursos, responsabilidades e procedimentos
+• Responsabilidade da gestão: alta direção garante liderança e melhoria contínua
+• Ciclo de vida completo: desenho, transição, operação e melhoria
+• Revisão e auditoria periódicas obrigatórias
+Parte 2 — Diretrizes (Não Certificável)
+• Define como atender aos requisitos — guia prático
+• Baseada em melhores práticas (ITIL e outros frameworks)
+• Flexível para diferentes tamanhos e contextos organizacionais
+• Orienta integração com ISO 9001 e ISO/IEC 27001
+1
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 41
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 42 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+Demais Partes
+• 20000-3: guia para definição de escopo e aplicabilidade para diferentes tipos de organização
+• 20000-4: modelo de avaliação de maturidade e capacidade dos processos (benchmarking)
+• 20000-5: exemplo de plano de implementação — passo a passo com cronogramas e documentos
+Conceitos Fundamentais
+Serviço e Valor
+• Serviço: ação fornecida para atender necessidades do cliente, composta por infraestrutura,
+software, pessoas e processos
+• O valor não é determinado apenas pela tecnologia, mas pela capacidade de melhorar operações
+e atingir objetivos organizacionais
+• Serviço deve incluir: valor ao cliente, funcionalidades/capacidades, e SLA definido
+Componentes do Gerenciamento de Serviço
+• Desenho: planejamento para necessidades atuais e futuras
+• Transição: implementação controlada de serviços novos ou modificados
+• Operação: manutenção conforme SLAs, suporte e monitoramento
+• Melhoria contínua: revisão e otimização constantes do valor entregue
+Governança de TI
+• Garante que a TI sustente e amplie estratégias e objetivos empresariais
+• Alinhamento estratégico: TI integrada aos objetivos do negócio, não isolada
+• Responsabilidade e conformidade: decisões claras, gestão de riscos, conformidade com
+normas
+• Relacionada a frameworks como COBIT e ITIL
+Requisitos Gerais do SGS
+Responsabilidade da Direção
+• Alta direção deve demonstrar comprometimento com o SGS e fornecer recursos adequados
+• Definir política de gestão de serviços com objetivos mensuráveis e alinhados à estratégia
+• Comunicar a importância do SGS a todos os níveis da organização
+Governança de Processos por Terceiros
+• A organização certificada mantém responsabilidade final mesmo quando processos são
+terceirizados
+• SLAs com fornecedores externos devem estar alinhados aos requisitos do SGS
+2
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 42
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 43 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+• Auditorias regulares e KPIs para monitorar desempenho de terceiros
+Documentação e Recursos
+• Documentação padronizada com controle rigoroso de versão e acesso
+• Revisão regular de procedimentos, políticas, SLAs e registros operacionais
+• Alocação adequada de recursos: financeiros, humanos e tecnológicos
+• Treinamento contínuo dos colaboradores envolvidos na gestão e operação
+Melhoria Contínua — Ciclo PDCA
+• Plan: planejar melhorias, identificar riscos e oportunidades
+• Do: implementar ações planejadas
+• Check: monitorar e medir resultados
+• Act: ajustar processos com base nos resultados
+O ciclo PDCA é a base da melhoria contínua na ISO/IEC 20000. Auditorias internas e
+revisões pela direção são obrigatórias para manter o SGS eficaz.
+Desenho e Transição de Serviços
+Fases do Processo
+• Planejamento: identificação de requisitos funcionais e não funcionais, definição de recursos,
+SLAs, plano de riscos e contingências
+• Desenho e desenvolvimento: arquiteturas técnicas, processos operacionais, testes de
+desempenho/segurança/usabilidade
+• Transição: mudança formal aprovada antes da implementação; implantação gradual; testes pós-
+implementação
+Controles na Transição
+• Gerenciamento de mudanças governa todo processo de transição
+• Liberação e implantação devem ser graduais para detecção rápida de problemas
+• Treinamento das equipes de suporte e dos usuários finais
+• Revisão pós-implementação obrigatória para avaliar eficácia e identificar melhorias
+Processos de Fornecimento de Serviço
+Gerenciamento de Nível de Serviço (SLM)
+• Define e monitora SLAs: tempo de resposta, resolução, disponibilidade, suporte
+• Monitoramento contínuo para identificação proativa de desvios
+• Revisões periódicas dos SLAs para mantê-los alinhados ao negócio
+3
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 43
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 44 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+• Ações corretivas obrigatórias quando desempenho fica abaixo do acordado
+Relatos de Serviço
+• Relatórios periódicos comparando desempenho com SLAs
+• Inclui KPIs: disponibilidade, tempo de resposta, tempo de resolução de incidentes
+• Transparência para clientes internos e externos — constrói confiança
+Gerenciamento de Continuidade e Disponibilidade
+• Continuidade: planos de contingência para manter ou restaurar serviços críticos após
+falhas/desastres; testes periódicos dos planos
+• Disponibilidade: monitoramento de infraestrutura, manutenção preventiva e balanceamento
+de carga para reduzir inatividade
+• Objetivo: minimizar impacto de falhas e aumentar resiliência dos serviços
+Orçamento e Contabilização
+• Planejamento financeiro prevendo custos operacionais, manutenção, pessoal e infraestrutura
+• Controle contínuo de gastos versus orçamento previsto
+• Alocação de custos por serviço ou unidade de negócio — transparência no uso de recursos
+Gerenciamento da Capacidade
+• Planejamento proativo: prever crescimento da demanda e garantir recursos disponíveis
+• Monitoramento contínuo de servidores, redes e armazenamento
+• Ajustes e escalabilidade conforme necessidade, mantendo desempenho dentro dos SLAs
+Processos de Relacionamento
+Gerenciamento de Relações de Negócio (BRM)
+• Interface entre TI e unidades de negócio/clientes internos e externos
+• Identificação de novas demandas e oportunidades de melhoria dos serviços
+• Reuniões regulares para discutir desempenho, SLAs e satisfação dos clientes
+• Gestão de expectativas: garantir que clientes entendam limites e capacidades da TI
+• Agente de melhoria contínua com base em feedback ativo
+Gerenciamento de Fornecedores
+• Seleção criteriosa de fornecedores com base em capacidade técnica e financeira
+• Definição de SLAs com fornecedores (qualidade, prazos, suporte, manutenção)
+• Monitoramento contínuo: taxa de falhas, tempo de resposta, disponibilidade
+• Gestão ativa de contratos com revisões periódicas
+• Gestão de riscos: planos de contingência para falhas de fornecedores
+4
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 44
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 45 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+DIFERENCIAL: No BRM o foco é o cliente interno/externo e o alinhamento estratégico.
+No Gerenciamento de Fornecedores o foco é o parceiro externo e o cumprimento
+contratual. Ambos exigem revisões periódicas e melhoria contínua.
+Processos de Resolução
+Gerenciamento de Incidentes
+• Incidente: qualquer evento que interrompe ou reduz a qualidade do serviço de TI
+• Objetivo: restaurar o serviço o mais rápido possível — pode usar workaround (solução
+temporária)
+• Categorização e priorização por impacto no negócio e urgência
+• Suporte multinível: 1º nível (simples/comuns), 2º e 3º níveis (complexos/especializados)
+• Comunicação contínua com usuários sobr==9c109==e progresso e prazos
+Gerenciamento de Requisições de Serviço
+• Requisição: solicitação de rotina (reset de senha, acesso a sistema, instalação de software) —
+não é falha ou interrupção
+• Processamento eficiente, podendo ser padronizado e automatizado
+• Catálogo de serviços lista requisições disponíveis com tempos de resposta previstos
+PEGADINHA: Incidente = interrupção ou degradação do serviço (restaurar
+rapidamente). Requisição de serviço = pedido de rotina sem falha. Problema = causa
+raiz de um ou mais incidentes (eliminar definitivamente).
+Gerenciamento de Problemas
+• Problema: causa raiz subjacente de um ou mais incidentes recorrentes ou críticos
+• Pode ser reativo (após incidentes) ou proativo (identificando tendências antes de incidentes)
+• RCA (Root Cause Analysis): análise profunda para identificar a causa real, não apenas os
+sintomas
+• Implementação de workaround enquanto solução permanente é desenvolvida
+• Banco de dados de problemas conhecidos: registra causas, sintomas e soluções para agilizar
+resoluções futuras
+Processos de Controle
+Gerenciamento de Configuração
+• CI (Item de Configuração): qualquer componente gerenciado (hardware, software, redes,
+documentação, licenças)
+• CMDB: repositório central com informações detalhadas de todos os CIs, suas relações, histórico
+de mudanças e status
+5
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 45
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 46 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+• Documentação das relações entre CIs para avaliar impacto de mudanças ou falhas
+• Controle rigoroso de versões para evitar incompatibilidades
+Gerenciamento de Mudanças
+• Mudança padrão: pré-aprovada, processo simples
+• Mudança emergencial: aprovação e execução rápidas
+• Mudança normal: planejamento completo com análise de impacto e plano de contingência
+• CAB (Change Advisory Board): comitê responsável por avaliar e aprovar mudanças
+• Comunicação com todas as partes interessadas antes da implementação
+• Revisão pós-implementação obrigatória para avaliar sucesso e impactos imprevistos
+Gerenciamento de Liberação e Implantação
+• Planejamento: definição de escopo, itens liberados (novas funcionalidades, correções,
+atualizações) e cronograma
+• Testes em ambientes separados (teste e homologação) antes do ambiente de produção
+• Implantação coordenada para minimizar tempo de inatividade
+• Verificação pós-implantação: confirma funcionamento correto e alcance dos objetivos
+• Plano de rollback: retorno à versão anterior em caso de problemas críticos
+SEQUÊNCIA DOS PROCESSOS DE CONTROLE: Configuração (documentar o ambiente)
+→ Mudança (controlar alterações com aprovação formal via CAB) → Liberação e
+Implantação (entregar ao ambiente de produção com testes e rollback). Esses
+processos são interdependentes.
+Benefícios da Norma
+• Melhoria da qualidade: padronização de processos, monitoramento contínuo, ciclo PDCA
+• Eficiência operacional: redução de retrabalho, automatização, controle rigoroso de mudanças
+• Alinhamento TI-negócio: SLAs transparentes, priorização por valor, maior confiança da alta
+gestão
+• Controle sobre terceiros: monitoramento de fornecedores com SLAs e auditorias regulares
+• Prevenção de incidentes: eliminação de causas raiz via gerenciamento de problemas
+6
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 46
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 47 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+Questões Comentadas
+1. (FGV - 2026 - Analista Judiciário (TJ RJ)/Tecnologia da Informação/Analista de Gestão de TIC)
+Durante o expediente, o sistema de e-mails corporativo ficou fora do ar por duas horas, afetando a
+comunicação entre setores. Em virtude de a empresa estar de acordo com a norma ISO/IEC 20000, o
+gestor de TI acionou o processo de gerenciamento de incidentes, conforme previsto.
+Nessa situação, o incidente relatado deve ser:
+a) atualizado em seu registro com base em seu impacto;
+b) categorizado, podendo até ser postergado em caso de baixo prejuízo financeiro;
+c) registrado, categorizado e resolvido com base em procedimentos definidos;
+d) classificado, devendo-se manter o gestor de TI informado caso seja considerado grave;
+e) analisado, e deve ser implementada uma possível solução de contorno, de forma a reduzir prejuízos.
+Comentários:
+(a) Errado. Só atualizar o registro com base no impacto é insuficiente — o processo completo exige muito
+mais do que isso; (b) Errado. A norma não prevê postergação de incidentes com base em prejuízo
+financeiro. Todo incidente precisa ser tratado; (c) Correto. A ISO/IEC 20000 define que incidentes devem
+ser registrados, categorizados e resolvidos seguindo procedimentos previamente estabelecidos — esse é o
+fluxo completo do gerenciamento de incidentes; (d) Errado. Manter o gestor informado apenas nos casos
+graves não reflete o processo completo exigido pela norma; (e) Errado. Analisar e implementar contorno
+são etapas válidas, mas a alternativa omite o registro e a categorização, que são etapas essenciais do
+processo.
+Gabarito: Letra C
+2. (FGV - 2024 - Auditor Federal de Finanças e Controle (STN)/Tecnologia da Informação/Operação e
+Infraestrutura) No contexto da norma ISO/IEC 20000:2018 para a gestão de serviços de Tecnologia
+da Informação, assinale a afirmativa correta.
+a) A ISO/IEC 20000:2018 substitui a norma ISO/IEC 27001, unificando a gestão de serviços de TI e
+segurança da informação em um único padrão
+b) A ISO/IEC 20000-1 é a parte da norma que descreve as melhores práticas para a gestão de serviços,
+enquanto a ISO/IEC 20000-2 foca exclusivamente nos requisitos técnicos para sistemas de TI.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 47
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 48 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+c) A ISO/IEC 20000:2018 é dividida em duas partes, onde a ISO/IEC 20000-1 descreve os requisitos
+para desenvolver e implementar um sistema de Gestão de TI e a ISO/IEC 20000-2 descreve as melhores
+práticas para a gestão de serviços.
+d) Antes de ser atualizada para a ISO/IEC 20000:2018, esta norma era conhecida como ISO/IEC 31000,
+focando principalmente em riscos de gestão de TI.
+e) A ISO/IEC 20000:2018 é uma norma que se aplica apenas às organizações de TI que operam dentro
+da União Europeia, dada a sua origem como BS 15000.
+Comentários:
+(a) Errado. A ISO/IEC 20000 e a ISO/IEC 27001 são normas distintas e independentes — uma trata de gestão
+de serviços de TI e a outra de segurança da informação. Não há substituição entre elas;
+(b) Errado. A ISO/IEC 20000-2 não foca em requisitos técnicos de TI. Na verdade, ela traz orientações e
+boas práticas para apoiar a aplicação da parte 1;
+(c) Correto. Exatamente isso! A ISO/IEC 20000-1 define os requisitos para o sistema de gestão de serviços
+de TI, enquanto a ISO/IEC 20000-2 traz as melhores práticas para apoiar a implementação desses
+requisitos;
+(d) Errado. A norma anterior à ISO/IEC 20000:2018 era a própria ISO/IEC 20000:2011, não a ISO/IEC
+31000 — que é uma norma totalmente diferente, voltada para gestão de riscos;
+(e) Errado. Apesar de ter origem na norma britânica BS 15000, a ISO/IEC 20000 é uma norma internacional
+e se aplica a organizações de TI do mundo todo, sem restrição geográfica.
+Gabarito: Letra C
+3. (FGV - 2024 - Analista de Tecnologia da Informação (DATAPREV)/Gestão de Serviços de TIC) Uma
+empresa que é uma provedora de serviços de TI está sendo contratada por um órgão público para
+atuar seguindo a norma ISO 20000. No momento, ela está atuando nos Processos de Entrega de
+Serviços, sendo que o foco atual é no endereçamento das necessidades de negócio, incluindo-se a
+avaliação da aplicação dos upgrades previstos no serviço de requisições de mudança, e também nos
+efeitos de novas tecnologias e técnicas, na habilidade de satisfazer as demandas acordadas,
+tornando o TI mais resiliente, alinhado e pronto. Nesse caso, ela está trabalhando no subprocesso de
+Gerenciamento de
+a) Capacidade.
+b) Disponibilidade.
+c) Orçamento.
+d) Problemas
+e) Segurança da Informação.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 48
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 49 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+(a) Correto. O Gerenciamento de Capacidade é exatamente o subprocesso que cuida das necessidades de
+negócio, avalia upgrades, analisa novas tecnologias e garante que o serviço consiga atender às demandas
+acordadas — deixando o TI mais resiliente e alinhado; (b) Errado. Disponibilidade foca em garantir que o
+serviço esteja acessível quando necessário, não em avaliar upgrades e novas tecnologias para atender
+demandas futuras; (c) Errado. Orçamento trata da gestão financeira dos serviços, sem relação direta com a
+avaliação de capacidade técnica e tecnológica descrita no enunciado; (d) Errado. Gerenciamento de
+Problemas busca identificar e eliminar causas raiz de incidentes, o que é bem diferente de planejar
+capacidade e avaliar novas tecnologias; (e) Errado. Segurança da Informação foca na proteção dos dados e
+ativos, não no planejamento de capacidade para atender às demandas de negócio.
+Gabarito: Letra A
+4. (FGV - 2024 - Analista de Políticas Públicas e Gestão Governamental (SEPLAG Niterói)/Gestão de
+Tecnologia da Informação e Comunicação) O Acordo de Nível de Serviço (Service Level Agreement –
+SLA) é um acordo formal, realizado entre o provedor de serviços de TI e o cliente. Descreve o serviço
+de TI, documenta as metas de nível de serviço acordadas e especifica as responsabilidades do
+provedor de serviço de TI e do cliente. Os SLA podem ser de diversos tipos, como por exemplo, SLA
+baseados no serviço, no cliente ou multinível.
+Assinale a opção que indica o momento em que o SLA baseado no serviço é elaborado.
+a) Quando se deseja atender às demandas, no nível corporativo, da provedora de serviços de TI.
+b) Quando as possíveis melhorias no fornecimento de serviços pelo provedor de serviços de TI forem
+identificadas.
+c) Quando um único serviço de TI é entregue para todos os clientes de um determinado provedor de e-
+mail eletrônico.
+d) Quando o cliente usa mais de um serviço do provedor de serviços de TI. O acordo é formalizado em
+um só documento.
+e) Quando as informações sobre o desempenho e a alteração do serviço prestado pelo provedor de TI
+são disponibilizadas para os clientes.
+Comentários:
+(a) Errado. Esse cenário descreve o SLA multinível, que atua no nível corporativo para atender demandas
+gerais da organização provedora; (b) Errado. Identificar melhorias no fornecimento de serviços faz parte de
+processos de melhoria contínua, não da elaboração de um SLA baseado no serviço; (c) Correto. O SLA
+baseado no serviço é exatamente isso: um único acordo para um serviço específico entregue a todos os
+clientes, como um serviço de e-mail, sem distinção entre eles; (d) Errado. Quando o cliente usa vários
+serviços e tudo é formalizado num só documento, estamos falando do SLA baseado no cliente, não no
+serviço; (e) Errado. Disponibilizar informações sobre desempenho e alterações do serviço está relacionado
+à gestão e comunicação do serviço, não ao tipo de SLA baseado no serviço.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 49
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 50 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+Gabarito: Letra C
+5. (FGV - 2023 - Auditor do Estado (CGE SC)/Ciências da Computação) Uma requisição de serviço
+(Service Request) é uma requisição de um usuário, ou de um representante autorizado do usuário,
+que inicia uma ação de serviço (Service Action) aceita como parte da entrega de serviços. Algumas
+requisições de serviço podem acarretar mudanças em serviços e componentes, independente da
+complexidade para cumprir a requisição.
+Um gestor, interessado em otimizar o cumprimento das requisições de serviço, pode
+a) não fixar os tempos de cumprimento da requisição, para que seja evitado, ou mitigado, o impacto no
+Acordo de Nível de Serviço.
+==9c109==
+b) limitar a padronização das requisições para tratar suas especificidades e reduzir a ocorrência de
+incidentes.
+c) estabelecer políticas para o cumprimento de requisições de serviço sem aprovação, para simplificar o
+fluxo de cumprimento de requisições.
+d) redirecionar solicitações de mudança para requisições de serviço, possibilitando o cumprimento
+combinado das solicitações (Capacity and Performance Management - Gestão do Desempenho e da
+Capacidade).
+e) planejar e elaborar um calendário de lançamento de serviços (Release Schedule) para reduzir o
+tempo de implantação de novos serviços.
+Comentários:
+(a) Errado. Não fixar tempos de cumprimento vai na contramão da otimização — sem prazos definidos, fica
+impossível medir desempenho e garantir o ANS; (b) Errado. Limitar a padronização aumenta a
+complexidade e dificulta o cumprimento eficiente das requisições, sendo o oposto do que se busca; (c)
+Correto. Estabelecer políticas que permitam o cumprimento sem aprovação para requisições de baixo risco
+simplifica o fluxo, reduz burocracia e agiliza a entrega — exatamente o que um gestor focado em otimização
+busca; (d) Errado. Redirecionar mudanças para requisições de serviço mistura processos distintos e pode
+gerar confusão e riscos no gerenciamento; (e) Errado. O calendário de lançamentos é uma prática de
+Release Management, não de otimização do cumprimento de requisições de serviço.
+Gabarito: Letra C
+6. (FGV - 2009 - Atividades Técnicas de Complexidade Gerencial (MEC)/Gerente de Projetos/"2008")
+ISO/IEC 20000 constitui o novo standard de gestão de serviços de tecnologias de informação e foi
+publicado para endereçar o fornecimento destes serviços e a sua contribuição para o sucesso do
+negócio.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 50
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 51 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+No ISO/IEC 20000, o CMDB – Configuration Management DataBase - é definido como um banco de
+dados que contem todos os detalhes relevantes para cada item de configuração e seus
+relacionamentos, enquanto o ITIL v3 é definido como um BD para armazenar os registros de:
+a) atendimentos no Help Desk.
+b) log resultante do gerenciamento.
+c) situações de risco na organização.
+d) relatórios de controle da qualidade.
+e) configuração ao longo do ciclo de vida.
+Comentários:
+(a) Errado. Help Desk é relacionado ao suporte de incidentes, não ao escopo do CMDB no ITIL v3; (b)
+Errado. Logs de gerenciamento não definem o CMDB — esse conceito pertence a outras ferramentas de
+monitoramento; (c) Errado. Situações de risco são tratadas no gerenciamento de riscos, fora do escopo do
+CMDB; (d) Errado. Relatórios de qualidade fazem parte de processos de garantia, não do CMDB; (e)
+Correto. No ITIL v3, o CMDB é definido como um banco de dados que armazena registros de configuração
+ao longo de todo o ciclo de vida dos itens — ou seja, ele rastreia cada CI desde sua criação até sua
+descontinuação.
+Gabarito: Letra E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 51
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 52 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+Lista de Questões
+1. (FGV - 2026 - Analista Judiciário (TJ RJ)/Tecnologia da Informação/Analista de Gestão de TIC)
+Durante o expediente, o sistema de e-mails corporativo ficou fora do ar por duas horas, afetando a
+comunicação entre setores. Em virtude de a empresa estar de acordo com a norma ISO/IEC 20000, o
+gestor de TI acionou o processo de gerenciamento de incidentes, conforme previsto.
+Nessa situação, o incidente relatado deve ser:
+a) atualizado em seu registro com base em seu impacto;
+b) categorizado, podendo até ser postergado em caso de baixo prejuízo financeiro;
+c) registrado, categorizado e resolvido com base em procedimentos definidos;
+d) classificado, devendo-se manter o gestor de TI informado caso seja considerado grave;
+e) analisado, e deve ser implementada uma possível solução de contorno, de forma a reduzir prejuízos.
+2. (FGV - 2024 - Auditor Federal de Finanças e Controle (STN)/Tecnologia da Informação/Operação e
+Infraestrutura) No contexto da norma ISO/IEC 20000:2018 para a gestão de serviços de Tecnologia
+da Informação, assinale a afirmativa correta.
+a) A ISO/IEC 20000:2018 substitui a norma ISO/IEC 27001, unificando a gestão de serviços de TI e
+segurança da informação em um único padrão
+b) A ISO/IEC 20000-1 é a parte da norma que descreve as melhores práticas para a gestão de serviços,
+enquanto a ISO/IEC 20000-2 foca exclusivamente nos requisitos técnicos para sistemas de TI.
+c) A ISO/IEC 20000:2018 é dividida em duas partes, onde a ISO/IEC 20000-1 descreve os requisitos
+para desenvolver e implementar um sistema de Gestão de TI e a ISO/IEC 20000-2 descreve as melhores
+práticas para a gestão de serviços.
+d) Antes de ser atualizada para a ISO/IEC 20000:2018, esta norma era conhecida como ISO/IEC 31000,
+focando principalmente em riscos de gestão de TI.
+e) A ISO/IEC 20000:2018 é uma norma que se aplica apenas às organizações de TI que operam dentro
+da União Europeia, dada a sua origem como BS 15000.
+3. (FGV - 2024 - Analista de Tecnologia da Informação (DATAPREV)/Gestão de Serviços de TIC) Uma
+empresa que é uma provedora de serviços de TI está sendo contratada por um órgão público para
+atuar seguindo a norma ISO 20000. No momento, ela está atuando nos Processos de Entrega de
+Serviços, sendo que o foco atual é no endereçamento das necessidades de negócio, incluindo-se a
+avaliação da aplicação dos upgrades previstos no serviço de requisições de mudança, e também nos
+efeitos de novas tecnologias e técnicas, na habilidade de satisfazer as demandas acordadas,
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 52
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 53 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+tornando o TI mais resiliente, alinhado e pronto. Nesse caso, ela está trabalhando no subprocesso de
+Gerenciamento de
+a) Capacidade.
+b) Disponibilidade.
+c) Orçamento.
+d) Problemas
+e) Segurança da Informação.
+4. (FGV - 2024 - Analista de Políticas Públicas e Gestão Governamental (SEPLAG Niterói)/Gestão de
+Tecnologia da Informação e Comunicação) O Acordo de Nível de Serviço (Service Level Agreement –
+SLA) é um acordo formal, realizado entre o provedor de serviços de TI e o cliente. Descreve o serviço
+de TI, documenta as metas de nível de serviço acordadas e especifica as responsabilidades do
+==9c109==
+provedor de serviço de TI e do cliente. Os SLA podem ser de diversos tipos, como por exemplo, SLA
+baseados no serviço, no cliente ou multinível.
+Assinale a opção que indica o momento em que o SLA baseado no serviço é elaborado.
+a) Quando se deseja atender às demandas, no nível corporativo, da provedora de serviços de TI.
+b) Quando as possíveis melhorias no fornecimento de serviços pelo provedor de serviços de TI forem
+identificadas.
+c) Quando um único serviço de TI é entregue para todos os clientes de um determinado provedor de e-
+mail eletrônico.
+d) Quando o cliente usa mais de um serviço do provedor de serviços de TI. O acordo é formalizado em
+um só documento.
+e) Quando as informações sobre o desempenho e a alteração do serviço prestado pelo provedor de TI
+são disponibilizadas para os clientes.
+5. (FGV - 2023 - Auditor do Estado (CGE SC)/Ciências da Computação) Uma requisição de serviço
+(Service Request) é uma requisição de um usuário, ou de um representante autorizado do usuário,
+que inicia uma ação de serviço (Service Action) aceita como parte da entrega de serviços. Algumas
+requisições de serviço podem acarretar mudanças em serviços e componentes, independente da
+complexidade para cumprir a requisição.
+Um gestor, interessado em otimizar o cumprimento das requisições de serviço, pode
+a) não fixar os tempos de cumprimento da requisição, para que seja evitado, ou mitigado, o impacto no
+Acordo de Nível de Serviço.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 53
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 54 ---
+Paolla Ramos, Antonio Daud
+Aula 05 - Fernando Pedrosa
+b) limitar a padronização das requisições para tratar suas especificidades e reduzir a ocorrência de
+incidentes.
+c) estabelecer políticas para o cumprimento de requisições de serviço sem aprovação, para simplificar o
+fluxo de cumprimento de requisições.
+d) redirecionar solicitações de mudança para requisições de serviço, possibilitando o cumprimento
+combinado das solicitações (Capacity and Performance Management - Gestão do Desempenho e da
+Capacidade).
+e) planejar e elaborar um calendário de lançamento de serviços (Release Schedule) para reduzir o
+tempo de implantação de novos serviços.
+6. (FGV - 2009 - Atividades Técnicas de Complexidade Gerencial (MEC)/Gerente de Projetos/"2008")
+ISO/IEC 20000 constitui o novo standard de gestão de serviços de tecnologias de informação e foi
+publicado para endereçar o fornecimento destes serviços e a sua contribuição para o sucesso do
+negócio.
+No ISO/IEC 20000, o CMDB – Configuration Management DataBase - é definido como um banco de
+dados que contem todos os detalhes relevantes para cada item de configuração e seus
+relacionamentos, enquanto o ITIL v3 é definido como um BD para armazenar os registros de:
+a) atendimentos no Help Desk.
+b) log resultante do gerenciamento.
+c) situações de risco na organização.
+d) relatórios de controle da qualidade.
+e) configuração ao longo do ciclo de vida.
+Gabaritos
+1. Letra C
+2. Letra C
+3. Letra A
+4. Letra C
+5. Letra C
+6. Letra E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 54
+www.estrategiaconcursos.com.br 55
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA

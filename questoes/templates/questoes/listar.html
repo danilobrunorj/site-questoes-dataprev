@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Banco de Questões - Dataprev</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f4f6f9; margin: 0; padding: 20px; color: #333; }
+        .container { max-width: 900px; margin: auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1 { color: #2c3e50; border-bottom: 2px solid #ecf0f1; padding-bottom: 10px; }
+        .filtros { background: #ecf0f1; padding: 15px; border-radius: 6px; margin-bottom: 25px; display: flex; gap: 20px; flex-wrap: wrap; }
+        .filtro-grupo label { font-weight: bold; display: block; margin-bottom: 5px; font-size: 14px; }
+        .filtro-grupo select { padding: 8px; border-radius: 4px; border: 1px solid #bdc3c7; min-width: 200px; }
+        .questao-card { background: #fff; border: 1px solid #e1e8ed; border-radius: 6px; padding: 20px; margin-bottom: 20px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+        .questao-header { font-size: 13px; color: #7f8c8d; margin-bottom: 10px; font-weight: bold; }
+        .enunciado { font-size: 15px; line-height: 1.6; margin-bottom: 15px; white-space: pre-line; }
+        .alternativas { list-style-type: none; padding: 0; margin-bottom: 15px; }
+        .alternativa { padding: 8px 12px; margin-bottom: 8px; background: #f8f9fa; border: 1px solid #dcdde1; border-radius: 4px; cursor: pointer; transition: 0.2s; }
+        .alternativa:hover { background: #e8f4fd; border-color: #3498db; }
+        .acoes { margin-top: 15px; }
+        .btn-responder { background: #3498db; color: white; border: none; padding: 8px 16px; border-radius: 4px; cursor: pointer; font-weight: bold; }
+        .btn-responder:hover { background: #2980b9; }
+        .gabarito-comentario { display: none; margin-top: 15px; padding: 15px; background: #eaf2f8; border-left: 4px solid #2980b9; border-radius: 4px; }
+        .correta { background: #d4edda !important; border-color: #28a745 !important; color: #155724; font-weight: bold; }
+        .incorreta { background: #f8d7da !important; border-color: #dc3545 !important; color: #721c24; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Banco de Questões - Dataprev</h1>
+
+    <!-- FORMULÁRIO DE FILTROS -->
+    <form method="GET" action="" class="filtros">
+        <div class="filtro-grupo">
+            <label for="assunto">Filtrar por Assunto:</label>
+            <select name="assunto" id="assunto" onchange="this.form.submit()">
+                <option value="Todos">Todos os Assuntos</option>
+                {% for a in assuntos %}
+                    <option value="{{ a.id }}" {% if assunto_selecionado == a.id %}selected{% endif %}>{{ a.nome }}</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div class="filtro-grupo">
+            <label for="banca">Filtrar por Banca:</label>
+            <select name="banca" id="banca" onchange="this.form.submit()">
+                <option value="Todas">Todas as Bancas</option>
+                {% for b in bancas %}
+                    <option value="{{ b }}" {% if banca_selecionada == b %}selected{% endif %}>{{ b }}</option>
+                {% endfor %}
+            </select>
+        </div>
+    </form>
+
+    <h2>Questões Encontradas ({{ questoes|length }})</h2>
+
+    {% if questoes %}
+        {% for q in questoes %}
+        <div class="questao-card" id="q-{{ q.id }}">
+            <div class="questao-header">
+                Questão {{ q.numero }} | Banca: {{ q.prova.banca }} | Assunto: {{ q.prova.assunto.nome }}
+            </div>
+            
+            <div class="enunciado">{{ q.enunciado }}</div>
+
+            <ul class="alternativas">
+                <li class="alternativa" onclick="marcarAlternativa(this, 'A', '{{ q.gabarito }}')">A) {{ q.alternativa_a }}</li>
+                <li class="alternativa" onclick="marcarAlternativa(this, 'B', '{{ q.gabarito }}')">B) {{ q.alternativa_b }}</li>
+                <li class="alternativa" onclick="marcarAlternativa(this, 'C', '{{ q.gabarito }}')">C) {{ q.alternativa_c }}</li>
+                <li class="alternativa" onclick="marcarAlternativa(this, 'D', '{{ q.gabarito }}')">D) {{ q.alternativa_d }}</li>
+                {% if q.alternativa_e %}
+                <li class="alternativa" onclick="marcarAlternativa(this, 'E', '{{ q.gabarito }}')">E) {{ q.alternativa_e }}</li>
+                {% endif %}
+            </ul>
+
+            <div class="acoes">
+                <button class="btn-responder" onclick="revelarResposta('{{ q.id }}')">Responder / Ver Comentário</button>
+            </div>
+
+            <div class="gabarito-comentario" id="comentario-{{ q.id }}">
+                <p><strong>Gabarito Oficial:</strong> <span style="color: #27ae60; font-weight: bold;">{{ q.gabarito }}</span></p>
+                <p><strong>Comentário do Professor:</strong></p>
+                <p>{{ q.comentario }}</p>
+            </div>
+        </div>
+        {% endfor %}
+    {% else %}
+        <p>Nenhuma questão cadastrada com esses filtros.</p>
+    {% endif %}
+</div>
+
+<script>
+    function marcarAlternativa(elemento, letraEscolhida, gabaritoReal) {
+        let card = elemento.closest('.questao-card');
+        let alternativas = card.querySelectorAll('.alternativa');
+        
+        // Remove seleções anteriores na mesma questão
+        alternativas.forEach(alt => {
+            alt.classList.remove('correta', 'incorreta');
+        });
+
+        // Normaliza o gabarito para maiúsculo para comparar
+        let gabaritoLimpo = gabaritoReal.trim().toUpperCase();
+
+        if (letraEscolhida.toUpperCase() === gabaritoLimpo || gabaritoLimpo.includes(letraEscolhida)) {
+            element.classList.add('correta');
+        } else {
+            elemento.classList.add('incorreta');
+            // Mostra qual era a correta
+            alternativas.forEach(alt => {
+                if (alt.textContent.trim().startsWith(gabaritoLimpo)) {
+                    alt.classList.add('correta');
+                }
+            });
+        }
+    }
+
+    function revelarResposta(id) {
+        let blocoComentario = document.getElementById('comentario-' + id);
+        if (blocoComentario.style.display === 'block') {
+            blocoComentario.style.display = 'none';
+        } else {
+            blocoComentario.style.display = 'block';
+        }
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,2274 @@
+
+--- PÁGINA 1 ---
+Aula 01 - Evandro
+Dalla Vecchia
+DataPrev (Perfil 6: Gestão de Serviços
+de TIC) Arquitetura de Computadores -
+2026 (Pós-Edital)
+Autor:
+Evandro Dalla Vecchia
+08 de Julho de 2026
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 2 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+Índice
+.1..). .V..i.r.t.u..a..l.i.z.a..ç..ã..o.. .-. .C...o..n..c..e..i.t.o..s. .-.. .T..e..o..r.i.a......................................................................................................................................3
+.2..). .V..i.r.t.u..a..l.i.z.a..ç..ã..o.. .-. .C...o..n..c..e..i.t.o..s. .-.. .Q..u..e..s..t.õ..e..s.. .C...o..m...e..n..t.a..d..a..s. .-.. .F..G...V...............................................................................................2..0
+.3..). .V..i.r.t.u..a..l.i.z.a..ç..ã..o.. .-. .C...o..n..c..e..i.t.o..s. .-.. .L..is..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s.. .-. .F..G...V.......................................................................................................2..9
+.4..). .T..i.p..o..s. .d..e.. .H...y..p..e..r.v..i.s.o..r.. .(.T..i.p..o..s.. .1.. .e.. .2..). .-. .T..e..o..r.i.a.......................................................................................................................3..5
+.5..). .T..i.p..o..s. .d..e.. .H...y..p..e..r.v..i.s.o..r.. .(.T..i.p..o..s.. .1.. .e.. .2..). .-. .Q...u..e..s..t.õ..e..s. .C...o..m...e..n..t.a..d..a..s.. .-. .F..G...V..................................................................................3..8
+.6..). .T..i.p..o..s. .d..e.. .H...y..p..e..r.v..i.s.o..r.. .(.T..i.p..o..s.. .1.. .e.. .2..). .-. .L..i.s..t.a.. .d..e.. .Q..u..e..s..t.õ..e..s.. .-. .F..G...V..........................................................................................4..2
+.7..). .H..y..p..e..r.v..i.s..o..r. .n..a.. .A..r.q..u..i.t.e..t.u..r.a.. .x..8..6.. .(.T...o..t.a..l .x.. .P...a..r.a..v..ir..t.u..a..li.z..a..ç..ã..o..). .-. .T..e..o..r..ia..................................................................................4..6
+.8..). .H..y..p..e..r.v..i.s..o..r. .n..a.. .A..r.q..u..i.t.e..t.u..r.a.. .x..8..6.. .(.T...o..t.a..l .x.. .P...a..r.a..v..ir..t.u..a..li.z..a..ç..ã..o..). .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .F..G...V.............................................5..0
+.9..). .H..y..p..e..r.v..i.s..o..r. .n..a.. .A..r.q..u..i.t.e..t.u..r.a.. .x..8..6.. .(.T...o..t.a..l .x.. .P...a..r.a..v..ir..t.u..a..li.z..a..ç..ã..o..). .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s.t.õ..e..s.. .-. .F...G..V.....................................................5..2
+.1..0..). .V..M...w...a..r.e.. .-. .T..e..o..r.i.a.............................................................................................................................................................5..4
+.1..1..). .V..M...w...a..r.e.. .-. .Q...u..e..s..t.õ..e..s. .C...o..m...e..n..t.a..d..a..s.. .-. .F..G...V........................................................................................................................6..3
+.1..2..). .V..M...w...a..r.e.. .-. .L..i.s..t.a.. .d..e.. .Q..u..e..s..t.õ..e..s.. .-. .F..G...V................................................................................................................................6..4
+.1..3..). .H..y..p..e..r.-.V... .-. .T..e..o..r.i.a.............................................................................................................................................................6..6
+.1..4..). .H..y..p..e..r.-.V... .-. .Q...u..e..s..t.õ..e..s. .C...o..m...e..n..t.a..d..a..s.. .-. .F..G...V........................................................................................................................7..5
+.1..5..). .H..y..p..e..r.-.V... .-. .L..i.s..t.a.. .d..e.. .Q..u..e..s..t.õ..e..s.. .-. .F..G...V................................................................................................................................7..6
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 2
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 3 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+VIRTUALIZAÇÃO - CONCEITOS
+Sabemos que os sistemas computacionais basicamente são compostos por hardware, sistema
+operacional e aplicações (softwares), sendo que o hardware executa as operações solicitadas pelas
+aplicações através do sistema operacional (S.O.):
+Com esse cenário, para que uma aplicação funcione é necessário que tenha sido compilada para
+um sistema operacional e processador específicos. Ou seja, deve respeitar o conjunto de instruções
+e o conjunto de chamadas de sistema do sistema operacional, o que traz uma redução na
+interoperabilidade. Por exemplo, não é possível executar diretamente em um processador Intel
+uma aplicação compilada para um processador da Apple.
+Qual a solução? Uma camada de virtualização, na qual é criada uma interface de acordo com as
+necessidades.
+Os componentes de uma virtualização são a máquina virtual (interface) e o hypervisor ou monitor
+de máquina virtual (camada de virtualização em si). Abaixo podemos ver uma máquina física com
+três máquinas virtuais.
+De outra forma, podemos dizer que as três partes básicas de uma virtualização são:
+● Sistema real, nativo ou hospedeiro (host system): possui os recursos reais de hardware e
+software do sistema, ex.: processador Intel com S.O. Windows;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 3
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 4 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+● Camada de virtualização, hypervisor ou monitor (VMM - Virtual Machine Monitor):
+disponibiliza as interfaces virtuais e provê suporte às máquinas virtuais;
+● Sistema virtual ou sistema convidado (guest system): executa sobre o sistema virtualizado,
+vários sistemas virtuais podem coexistir sobre o mesmo sistema real, ex.: uma VM Linux
+Ubuntu e uma VM Windows XP rodando sobre um sistema operacional Windows Server
+2012.
+A tecnologia que envolve o conceito de virtualização pode ser aplicada em:
+● Servidores;
+● Storage;
+● Rede;
+● Aplicações.
+Parece que pode ser aplicada em tudo, não é? Errado...não é possível aplicar a virtualização em
+periféricos!
+Se uma máquina física necessitar ser desligada para manutenção, por exemplo, há a opção de
+realizar a migração viva (live migration), que é um processo que move as VMs de um hypervisor
+para outro sem ocorrer desligamento dessas máquinas, garantindo a continuidade de negócios.
+Em relação aos níveis de virtualização, temos:
+● Nível de hardware: camada de virtualização localizada diretamente sobre o hardware (sem
+um sistema operacional);
+● Nível de sistema operacional: partições lógicas em uma plataforma, sendo que cada
+partição é vista como uma máquina isolada. Localizado entre o S.O. e as aplicações;
+● Nível de linguagem de programação: a camada de virtualização é um programa de
+aplicação (dificilmente cobrado em concurso).
+Throughput: Refere-se à quantidade de dados ou operações que podem ser processadas com
+sucesso em um determinado período de tempo. Trata-se de uma medida importante da eficiência
+e desempenho do sistema. Existem vários fatores que podem afetar o throughput em ambientes
+virtualizados, como por exemplo:
+● Recursos do Hardware: A capacidade do hardware subjacente (processadores, memória
+RAM, armazenamento etc.) influencia diretamente no throughput;
+● Hypervisor: A escolha do hypervisor desempenha um papel crucial, pois diferentes
+hipervisores possuem abordagens diferentes para a virtualização, o que pode impactar no
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 4
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 5 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+desempenho;
+● Configuração da Máquina Virtual (VM): A alocação adequada de recursos (processador,
+memória RAM etc.) para as máquinas virtuais é fundamental para otimizar o throughput;
+● Rede: A largura de banda da rede pode ser um fator limitante para o throughput,
+principalmente em ambientes onde as VMs necessitam se comunicar entre si ou acessar
+recursos externos;
+● Carga de Trabalho: O tipo de carga de trabalho que está em execução nas VMs pode
+impactar significativamente no throughput;
+● Otimizações do Sistema Operacional: Configurações específicas do sistema operacional
+hospedeiro e das VMs podem influenciar no throughput.
+Comunicação das VMs
+Em ambientes de virtualização, as VMs podem se comunicar de diversas maneiras, dependendo
+dos requisitos e da configuração do ambiente. Alguns dos tipos comuns de comunicação entre
+máquinas virtuais são:
+● Comunicação Interna (host-only - dentro do mesmo host):
+○ Barramento Interno: Algumas soluções permitem a criação de barramentos internos,
+onde várias VMs no mesmo host podem se comunicar diretamente entre si, sem a
+necessidade de passar pela rede física;
+○ Comutador Virtual: Um comutador (ex.: switch) virtual dentro do host permite que as
+VMs se comuniquem entre si usando o tráfego de rede interno ao host;
+● Comunicação na Mesma Rede Física:
+○ Rede Local (LAN - Local Area Network): As VMs podem se comunicar usando uma
+rede local virtualizada, onde cada VM recebe um endereço IP na mesma faixa de
+endereços, como se fosse uma rede física tradicional;
+○ Switch Virtual: Permite que as VMs compartilhem o mesmo segmento de rede física,
+permitindo a comunicação direta entre elas;
+● Comunicação através da Rede Física:
+○ Bridge de Rede: As VMs podem se comunicar através de uma ponte de rede que
+conecta a rede virtual à rede física. Cada VM pode ter seu próprio endereço IP na
+rede física;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 5
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 6 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+○ Roteamento Virtual: Roteadores virtuais podem ser utilizados para permitir que VMs
+em diferentes sub-redes se comuniquem através da rede física;
+● Comunicação em Nuvem:
+○ Rede Privada Virtual (VPN - Virtual Private Network): As VMs se comunicam por meio
+de VPNs, garantindo comunicação segura entre instâncias em diferentes partes da
+infraestrutura de nuvem;
+○ Serviços de Mensagens ou Filas: Podem ser utilizados para facilitar a comunicação
+assíncrona entre VMs;
+● Comunicação entre Hosts:
+○ Cluster e Migração de VM: Em ambientes de cluster, VMs podem se comunicar entre
+hosts, permitindo migração de VMs entre servidores físicos sem interrupção;
+○ Redes de Armazenamento Compartilhadas: VMs podem acessar dados
+compartilhados através de redes de armazenamento, facilitando a comunicação e o
+compartilhamento de recursos.
+Snapshot
+Em ambientes virtualizados, um snapshot é uma imagem instantânea do estado atual de uma VM
+ou de um sistema de armazenamento. Basicamente, é uma cópia dos dados e do estado da VM
+em um determinado instante. Os snapshots são úteis por diversas razões, incluindo backup
+(bastante comum), recuperação rápida, teste de configurações e reversão de alterações. Alguns
+pontos importantes sobre snapshots em virtualização são:
+● Backup Rápido: É criada uma cópia instantânea do estado atual da VM, incluindo todos os
+dados do disco e a configuração da máquina virtual. Trata-se de um método rápido e
+eficiente de backup;
+● Testes e Desenvolvimento: Snapshots são úteis para criar pontos de restauração antes de
+realizar alterações significativas, como instalar novos aplicativos, fazer atualizações de
+sistema operacional ou realizar experimentos diversos. Se algo der errado, é possível
+reverter rapidamente para o estado anterior;
+● Consolidação de Snapshots: Em alguns ambientes de virtualização, é possível ter vários
+snapshots ao longo do tempo. Em certos momentos é importante consolidar ou remover
+snapshots antigos para evitar impactos no desempenho e economizar espaço em disco;
+● Clonagem de VMs: Alguns sistemas de virtualização permitem a criação de clones de VMs
+a partir de snapshots, o que é útil para replicar ambientes de teste ou criar cópias de VMs
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 6
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 7 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+para distribuição;
+● Suporte ao VSS (Volume Shadow Copy Service): Em sistemas operacionais Windows, os
+snapshots podem se integrar ao VSS;
+Embora os snapshots sejam considerados uma ótima solução, é importante gerenciá-los para evitar
+um impacto negativo no desempenho da VM e ocupar espaço significativo em disco ao longo do
+tempo.
+Virtualização de Desktop
+A virtualização de desktop (VDI - Virtual Desktop Infrastructure) é uma tecnologia que permite aos
+usuários acessarem ambientes de desktop virtuais hospedados em servidores centralizados. Ou
+seja, em vez de dependerem de computadores físicos locais, os usuários acessam seus desktops
+virtualizados (remotamente) através de dispositivos finais (notebooks, tablets ou thin clients). As
+principais características sobre a virtualização de desktop são:
+● Desktops Virtuais: Os desktops tradicionais são transformados em máquinas virtuais (VMs)
+hospedadas em servidores. Cada usuário recebe acesso a uma instância única e
+personalizada de um sistema operacional e aplicativos;
+● Acesso Remoto: Os usuários podem acessar seus desktops virtuais de qualquer lugar,
+bastando ter uma conexão à internet. Isso facilita bastante o trabalho remoto e a mobilidade,
+pois os usuários não ficam vinculados a um dispositivo físico específico;
+● Centralização e Gerenciamento: A virtualização de desktop centraliza o gerenciamento de
+desktops em servidores, o que facilita as atualizações e a manutenção. Isso também
+simplifica o provisionamento de novos desktops e a implementação de políticas de
+segurança;
+● Eficiência de Recursos: A tecnologia permite uma melhor utilização dos recursos de
+hardware, visto que diversos desktops podem ser executados em um único servidor físico.
+Como consequência, pode resultar em economia de energia, espaço e custos de
+manutenção;
+● Segurança: Os dados e aplicativos ficam armazenados nos servidores centralizados, o que
+reduz o risco de perda de dados em caso de roubo ou falha de hardware local. Além disso,
+as políticas de segurança podem ser aplicadas de forma consistente em todos os desktops
+virtuais;
+● Flexibilidade e Escalabilidade: A virtualização de desktop oferece flexibilidade para
+adicionar ou remover desktops conforme necessário (lembra o conceito de elasticidade).
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 7
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 8 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+Isso é extremamente útil em ambientes com mudanças frequentes no número de usuários;
+● Recursos de Desempenho: Dependendo da implementação, os usuários podem gozar de
+desempenho semelhante ao de desktops tradicionais, devido aos avanços em tecnologias
+de virtualização e de redes;
+● Requisitos de Rede: A virtualização de desktop pode exigir uma infraestrutura de rede
+robusta para conseguir oferecer uma experiência de usuário semelhante à de desktops
+locais. Um bom desempenho depende muito da largura de banda e da latência da rede.
+Remote Desktop (Área de Trabalho Remota): É uma tecnologia que permite a um usuário acessar
+e interagir com o ambiente de trabalho de um computador remotamente. É muito útil para suporte
+técnico, administração de sistemas, trabalho remoto etc. Alguns tópicos importantes sobre Remote
+Desktop são: ==9c109==
+● Acesso Remoto: Permite que um usuário acesse um computador remotamente, visualizando
+e interagindo como se estivesse fisicamente presente na máquina;
+● Protocolos de Comunicação: Geralmente são usados os protocolos Remote Desktop
+Protocol (RDP) da Microsoft, VNC (Virtual Network Computing), entre outros. Tais protocolos
+facilitam a transmissão eficiente de dados entre o computador local e o remoto;
+● Suporte Técnico/Trabalho Remoto: Um dos principais usos do Remote Desktop, pois
+permite que os técnicos visualizem e resolvam problemas nos computadores dos usuários
+sem a necessidade de estar fisicamente presentes no local. O mesmo serve para as
+organizações que usam soluções de Remote Desktop para os seus funcionários;
+● Segurança: O acesso remoto geralmente é protegido por autenticação e criptografia para
+garantir a segurança dos dados transmitidos pela rede. Outras medidas de segurança
+também costumam ser implementadas, como senhas fortes, autenticação de dois fatores,
+entre outras;
+● Conexões Locais e pela Internet: O acesso remoto pode ser feito em uma rede local (LAN)
+ou através da internet (WAN). Para conexões pela internet, é fundamental garantir medidas
+de segurança robustas;
+● Sistemas Operacionais Compatíveis: O Remote Desktop é suportado por diversos sistemas
+operacionais, como por exemplo o Windows, Linux e MacOS. Com isso é possível a
+interoperabilidade entre diferentes plataformas;
+● Configuração e Permissões: É necessário configurar o sistema para permitir o acesso remoto
+e conceder as permissões apropriadas. Em organizações, isso geralmente é feito por
+administradores de sistemas.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 8
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 9 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+De acordo com o sistema operacional, as especificidades do acesso remoto podem variar. Por
+exemplo, no Windows a funcionalidade de Área de Trabalho Remota é comum e pode ser
+configurada nas configurações do sistema, sem precisar instalar um novo software.
+Administração e Configuração
+A administração e a configuração do Remote Desktop variam de acordo com o sistema operacional
+utilizado. Vamos ver alguns detalhes da configuração do Remote Desktop no Windows (uma
+plataforma comumente utilizada para isso), abaixo:
+● Configuração do Computador Remoto (Alvo):
+○ Verificação da versão do Windows: é importante verificar se a versão do Windows no
+computador de destino suporta o Remote Desktop (ex.: edições Professional ou
+Enterprise);
+○ Ativação do acesso remoto: deve-se permitir o acesso remoto (configurações do
+sistema → Propriedades → Configurações avançadas do sistema → Guia “Remoto”
+→ Marcar a opção "Permitir conexões remotas com este computador";
+○ Configuração de Usuários Permitidos: deve-se selecionar quais usuários terão
+permissão para se conectar remotamente.
+● Configuração do Computador Local (Origem):
+○ Abrindo o Cliente de Área de Trabalho Remota: pode-se digitar “Conexão de Área
+de Trabalho Remota” na barra de pesquisa ou executar o comando “mstsc” no
+prompt de comando;
+○ Inserindo o Endereço do Computador Remoto: deve-se inserir o endereço IP ou o
+nome do computador remoto na caixa “Computador” na janela do Cliente de Área
+de Trabalho Remota;
+○ Conectando-se ao Computador Remoto: basta clicar em “Conectar” e inserir as
+credenciais (login e senha) do usuário remoto quando solicitado.
+Algumas considerações importantes:
+● O firewall deve estar configurado para permitir o tráfego de Remote Desktop;
+● Geralmente, para se conectar remotamente, os usuários precisam ter privilégios de
+administrador no computador de destino;
+● O Remote Desktop Protocol (RDP) geralmente usa a porta 3389, portanto ela deve estar
+aberta no firewall.
+Análise de Desempenho da Rede
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 9
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 10 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+A análise de desempenho da rede é fundamental ao se utilizar o Remote Desktop, pois se houver
+lentidão no tráfego da rede, a experiência do usuário fica prejudicada. Alguns fatores e estratégias
+a serem considerados para avaliar e otimizar o desempenho da rede ao usar o Remote Desktop
+são:
+● Largura de Banda da Rede: Conexões de alta velocidade geralmente proporcionam melhor
+desempenho, portanto é importante verificar a largura de banda disponível entre o
+computador local e remoto;
+● Latência da Rede: Latência é o tempo de resposta entre o envio e o recebimento de dados.
+Ela afeta a capacidade de resposta da conexão. O ideal é buscar a redução da latência tanto
+quanto possível para melhorar a experiência do usuário;
+● Estabilidade da Conexão: é importante se certificar que a conexão de rede seja estável, pois
+interrupções frequentes podem resultar em desconexões ou atrasos na transmissão de
+dados;
+● Utilização da Rede por Outros Dispositivos: é importante avaliar a carga da rede,
+principalmente se outros dispositivos estiverem usando a mesma conexão. Atividades que
+utilizem muita largura de banda (ex.: streaming de vídeo) podem impactar o desempenho
+do Remote Desktop;
+● Uso de QoS (Quality of Service): se possível, o ideal é que sejam configuradas políticas de
+QoS para priorizar o tráfego do Remote Desktop, o que pode ajudar em uma experiência
+mais estável;
+● Configurações de Resolução e Cor: se houver problemas no desempenho, uma solução que
+pode ajudar é reduzir a resolução e a profundidade de cor. Com isso, a quantidade de dados
+transmitidos pela rede diminui;
+● Compactação de Dados: há a opção de compactação de dados no cliente de Área de
+Trabalho Remota, sendo importante a verificação se ela está habilitada;
+● Protocolo de Área de Trabalho Remota (RDP): é importante verificar se está sendo utilizada
+a versão mais recente do protocolo RDP, pois novas versões geralmente trazem melhorias
+de desempenho e de segurança;
+● VPN (Virtual Private Network): Se uma VPN estiver sendo utilizada, é importante avaliar a
+latência e o desempenho da VPN, pois em alguns casos pode ser necessário otimizar as
+configurações da VPN;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 10
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 11 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+● Monitoramento Contínuo: sempre é recomendável a utilização de ferramentas de
+monitoramento de rede para identificar gargalos e problemas de desempenho ao longo do
+tempo. Trata-se de uma resolução proativa de possíveis problemas.
+Gerenciamento de Usuários
+O gerenciamento de usuários envolve a administração das permissões de acesso e configurações
+relacionadas aos usuários que utilizarão o serviço Remote Desktop. Algumas diretrizes para esse
+gerenciamento são:
+● Permissões de Acesso Remoto: O administrador tem o “poder” de dar as permissões
+adequadas para acessar o serviço de área de trabalho remota;
+● Políticas de Grupo: Políticas de grupo são utilizadas para configurar e padronizar as
+configurações de segurança, acesso e outras configurações relacionadas ao Remote
+Desktop em diversos computadores;
+● Configuração de Perfil de Usuário: Perfis de usuário são configurados para garantir que as
+configurações, preferências e permissões específicas de cada usuário sejam aplicadas
+corretamente durante as sessões de área de trabalho remota;
+● Concessão de Privilégios Administrativos: Devem ser atribuídos apenas aos usuários que
+realmente necessitam deles, minimizando os riscos de segurança;
+● Restrições de Acesso por Horário: Quando houver recursos de restrição de acesso por
+horário, são ótimas opções para controlar quando os usuários podem se conectar
+remotamente, o que é útil para ambientes em que o acesso deve ter essa limitação;
+● Monitoramento de Atividade: Há ferramentas de monitoramento para rastrear a atividade
+dos usuários durante as sessões de área de trabalho remota, o que é útil para fins de
+segurança e conformidade;
+● Revogação de Acesso: Usuários que não precisam mais do serviço de Remote Desktop
+devem ter seus acessos revogados imediatamente, o que ajuda nas questões relacionadas
+à segurança;
+● Autenticação Multifator (MFA - Multi Factor Authentication): Útil para reforçar a segurança
+durante o processo de login remoto, exigindo múltiplos métodos de autenticação (dois ou
+mais);
+● Auditoria de Acesso: Importante ativar a auditoria de acesso para registrar eventos
+relacionados ao uso do Remote Desktop, sendo útil para análises de segurança e
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 11
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 12 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+conformidade;
+● Instruções e Treinamento: Além dos fatores técnicos, é muito importante pensar no fator
+humano! Por isso, deve haver a preocupação em fornecer instruções claras e treinamento
+aos usuários sobre como usar o Remote Desktop de maneira segura e eficaz.
+Administração, Logs de Serviços e Análise de Desempenho
+A administração e a análise de logs de serviços são partes fundamentais/críticas na manutenção e
+solução de problemas de sistemas, incluindo o Remote Desktop. Algumas orientações sobre como
+lidar com isso são mostrados abaixo:
+● Gerenciamento de Serviços (Windows): Existe a ferramenta “services.msc” para visualizar e
+gerenciar os serviços instalados no sistema;
+● Gerenciamento de Serviços (Linux): Existe o comandos/ferramentas, como por exemplo o
+systemctl, para gerenciar serviços. Exemplo de uso: sudo systemctl start|stop|restart
+nome_do_servico;
+● Configuração de Serviços: Os serviços possuem arquivos de configuração, então o
+administrador deve saber ajustar configurações específicas. No Linux, tais arquivos
+geralmente estão localizados no diretório /etc;
+● Monitoramento de Desempenho (Windows): Existem ferramentas, como o “Task Manager”;
+● Monitoramento de Desempenho (Linux): Existem comandos, como o top, para monitorar o
+desempenho dos serviços em tempo real;
+● Logs de Serviços (Windows): Uma boa fonte é o “Visualizador de Eventos”;
+● Logs de Serviços (Linux): Geralmente estão no diretório /var/log/;
+● Análise de Logs (Linux): Existem alguns comandos para visualizar e analisar os logs, como
+por exemplo tail, cat, grep, journalctl, entre outros;
+● Análise de Logs (Windows): O próprio “Visualizador de Eventos” pode ser utilizado para
+analisar os logs do sistema operacional, segurança e aplicativos;
+● Configuração de Logs: Pode-se configurar a rotação de logs, evitando que eles aumentem
+indefinidamente. No Linux, isso pode ser feito através da configuração em arquivos como
+/etc/logrotate.conf;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 12
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 13 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+● Ferramentas de Análise de Logs: Alguns exemplos de ferramentas para analisar grandes
+volumes de logs são o ELK Stack (Elasticsearch, Logstash, Kibana), Splunk, entre outros;
+● Alertas e Notificações: Eventos críticos podem ser configurados para gerar log. Assim, é
+possível visualizar de forma mais rápida os problemas considerados mais graves.
+Exemplos de Hypervisor
+Nesta aula não vimos os conceitos relacionados aos tipos de hypervisor (se são do tipo 1 ou 2, ou
+se aplicam a virtualização total ou a paravirtualização). Veremos essas classificações em uma aula
+específica sobre os tipos de hypervisor! Por enquanto, basta sabermos alguns exemplos de
+hypervisor existentes (muitos já cobrados em provas de concurso).
+Alguns exemplos de aplicações que implementam o hypervisor tipo 2 são: Virtualbox, VMware
+Player, VMware Server (anteriormente VMware GSX Server – descontinuado, pode ser encontrado
+em questões antigas) (Windows e outros sistemas operacionais); e QEMU (Linux).
+Alguns exemplos de implementações do hypervisor tipo 1 são: VMWare ESX Server, Microsoft
+Hyper-V e Citrix XenServer.
+Emulador
+O conceito de emulador é bem simples: é um software que permite que um software feito para
+uma arquitetura seja executado em outra. Um exemplo clássico são os emuladores de videogame,
+como o emulador Stella (emulador do videogame Atari):
+OpenShift
+O OpenShift é uma plataforma de orquestração de contêineres baseada em Kubernetes. Ele vai
+além do Kubernetes “puro” ao fornecer:
+● Gerenciamento de contêineres e aplicações: Automatiza implantação, escalonamento e
+monitoramento de aplicações em contêineres;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 13
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 14 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+● Pipeline de CI/CD (Continuous Integration, Continuous Delivery) integrado: Ferramentas
+integradas para automação do desenvolvimento, teste e deploy;
+● Interface Web e CLI: Permite gerenciar projetos e recursos tanto via interface gráfica quanto
+linha de comando;
+● Segurança e compliance: Inclui políticas de segurança, controle de acesso baseado em
+funções (RBAC) e integração com LDAP/AD;
+● Suporte a ambientes híbridos: Pode rodar on-premises ou na nuvem, facilitando migrações.
+Consolidação de Servidores
+A consolidação de servidores refere-se ao processo de otimização e redução do número de
+servidores em um ambiente de tecnologia da informação (TI). Essa prática tem o objetivo de
+melhorar a eficiência operacional, reduzir custos, economizar energia e espaço físico, além de
+simplificar a gestão de recursos de TI. As características importantes sobre a consolidação de
+servidores são:
+● Redução da quantidade de servidores: A ideia é combinar cargas de trabalho de vários
+servidores em um único servidor mais poderoso. Isso pode ser feito através da virtualização,
+sendo que várias máquinas virtuais são executadas em um único servidor físico;
+● Virtualização: A tecnologia de virtualização desempenha um papel crucial na consolidação
+de servidores. Ela permite que diferentes sistemas operacionais e aplicativos compartilhem
+o mesmo hardware físico, aumentando a utilização dos recursos e tornando mais fácil a
+administração;
+● Eficiência energética: Ao reduzir a quantidade de servidores físicos, ocorre uma diminuição
+no consumo de energia e nos custos associados. Isso colabora para práticas mais
+sustentáveis e econômicas;
+● Espaço físico: Menos servidores físicos significam menos espaço ocupado em data centers,
+o que pode resultar em economias significativas em termos de custos imobiliários e de
+refrigeração;
+● Simplificação da gestão: Com menos servidores para gerenciar, a administração de TI se
+torna mais simples. A manutenção, as atualizações e o monitoramento são mais eficientes;
+● Redução de custos: Geralmente ocorre uma redução nos custos operacionais e de
+manutenção. Embora existam investimentos iniciais em hardware e virtualização, os
+benefícios a longo prazo costumam superar tais custos;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 14
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 15 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+● Resiliência e redundância: É importante garantir que a consolidação de servidores não
+comprometa a resiliência e a redundância do ambiente. Estratégias adequadas de backup,
+recuperação e tolerância a falhas devem ser implementadas para garantir a continuidade
+dos serviços.
+Virtualização x Container
+Um container é uma unidade de software leve e portátil que encapsula um aplicativo, suas
+dependências e bibliotecas, permitindo que ele seja executado de maneira consistente em
+diferentes ambientes. São considerados uma forma de virtualização a nível de sistema operacional
+com a simplificação do empacotamento e a implantação de aplicativos. Alguns
+conceitos/características são mostrados a seguir:
+● Namespace: mecanismo que engloba recursos do sistema em uma abstração. É um dos
+mecanismos fundamentais usados para isolar os recursos do sistema, criando uma espécie
+de “abstração” ou “sandbox” em que o processo do container opera. É uma parte crucial
+da tecnologia de containers, como Docker e Kubernetes, permitindo que vários containers
+compartilhem o mesmo kernel do sistema operacional, sem interferir uns nos outros;
+● Isolamento: Containers utilizam recursos do sistema operacional hospedeiro e compartilham
+o mesmo kernel, mas são isolados uns dos outros, o que proporciona eficiência e rapidez
+em comparação com máquinas virtuais tradicionais (que possuem diferentes kernels);
+● Portabilidade: Containers são projetados para serem executados de maneira consistente em
+qualquer ambiente que suporte containers. Isso facilita a implantação consistente de
+aplicativos em diferentes nuvens, servidores ou estações de trabalho;
+● Imagens de Container: As aplicações em containers são empacotadas em imagens de
+container, incluindo o código do aplicativo, suas dependências e configurações. Tais
+imagens são utilizadas para criar instâncias de containers em tempo de execução;
+● Orquestração de Containers: Ferramentas de orquestração (coordenação automatizada de
+vários componentes ou serviços) como Kubernetes, Docker Swarm e Amazon ECS, são
+frequentemente utilizadas para gerenciar e escalar containers em ambientes de produção;
+● Rápida Inicialização: Containers podem ser iniciados e interrompidos rapidamente,
+diferentemente das VMs tradicionais;
+● Microsserviços: Containers são frequentemente utilizados para implementar arquiteturas de
+microsserviços, sendo que diferentes partes de uma aplicação são desenvolvidas,
+implantadas e escaladas independentemente umas das outras;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 15
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 16 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+● Docker: É uma das plataformas mais populares para criação, distribuição e execução de
+containers, oferecendo ferramentas para criar e gerenciar imagens de container, além de
+facilitar a execução de aplicativos em ambientes “containerizados”.
+Virtualização e Alta Disponibilidade
+Como vimos, a virtualização se refere à criação de ambientes virtuais, com a utilização de software
+para simular hardware. A alta disponibilidade (HA - High Availability) é o conjunto de práticas e
+tecnologias implementadas para garantir que um sistema continue funcionando, mesmo com falhas
+de hardware ou software. A ideia principal é a minimização do tempo de inatividade. Vejamos
+como a virtualização apoia a alta disponibilidade (HA), abaixo:
+● Redundância: Com a virtualização, é mais fácil criar máquinas virtuais (VMs) redundantes que
+podem ser rapidamente migradas ou ativadas em caso de falha de hardware;
+● Live Migration: Muitas plataformas de virtualização (VMware, Hyper-V, entre outras)
+oferecem a funcionalidade de “live migration”, que permite mover VMs de um servidor
+físico para outro sem a interrupção do serviço. Isso é extremamente útil para manutenção
+programada ou quando há a necessidade do balanceamento de carga entre servidores;
+● Cluster de Alta Disponibilidade: São clusters de servidores físicos que compartilham a carga
+das VMs. Se um servidor no cluster falhar, as VMs podem ser automaticamente reiniciadas
+em outro servidor disponível, garantindo a continuidade;
+● Monitoramento e Failover Automático: Muitas soluções de virtualização possuem sistemas
+integrados para monitorar o estado das máquinas físicas e VMs. Se uma falha for detectada,
+eles podem acionar um “failover”, movendo ou reiniciando as VMs afetadas em outro nó
+do cluster.
+Benefícios da Virtualização para a Alta Disponibilidade (HA)
+Alguns benefícios da virtualização uma alta disponibilidade são:
+● Economia de custos: A virtualização permite maximizar o uso do hardware, evitando a
+necessidade de servidores físicos dedicados para cada aplicação;
+● Resiliência: A capacidade de fazer migração de VMs e reiniciar sistemas automaticamente
+em caso de falhas aumenta a resiliência da infraestrutura;
+● Flexibilidade: A virtualização permite ajustar os recursos disponíveis para cada VM de forma
+dinâmica, ajudando a manter o desempenho mesmo diante de falhas.
+Ferramentas e Tecnologias Comuns
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 16
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 17 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+Algumas das ferramentas e tecnologias comuns são:
+● VMware vSphere: Solução bastante conhecida, inclui suporte nativo a HA e migração ao
+vivo;
+● Microsoft Hyper-V: Integrado ao Windows Server, oferece HA e migração ao vivo;
+● KVM (Kernel-based Virtual Machine): Solução de virtualização baseada em Linux, com várias
+opções de ferramentas de alta disponibilidade (HA).
+Infraestrutura Hiperconvergente (HCI)
+Antes de começar a falar sobre HCI, é importante lembrar o que é uma infraestrutura tradicional.
+Em um data center tradicional, a infraestrutura é dividida em camadas separadas:
+● Servidores (computação): onde os sistemas e aplicações são executados;
+● Armazenamento (storage): onde os dados são armazenados, geralmente em equipamentos
+separados como SAN (Storage Area Network) ou NAS;
+● Rede: responsável pela comunicação entre os servidores e o armazenamento.
+Esses componentes são gerenciados separadamente e exigem equipamentos e especialistas
+diferentes para manter tudo funcionando. Isso pode gerar complexidade, alto custo e dificuldade
+de expansão.
+Conceito e Funcionamento da Infraestrutura Hiperconvergente
+A Infraestrutura Hiperconvergente (HCI – Hyper-Converged Infrastructure) é uma evolução da
+virtualização e da convergência de sistemas. Ela une computação, armazenamento e rede em um
+único sistema integrado, controlado por software.
+No lugar de servidores, storages e redes separados, a HCI junta tudo em blocos (nós), que são
+servidores comuns, com discos internos e conectados por rede. Quem coordena tudo isso é o
+software de virtualização.
+Vejamos um exemplo com 3 servidores físicos (nós):
+● Cada nó possui processador, memória RAM, discos SSD ou HDD;
+● A infraestrutura hiperconvergente combina todos esses recursos e apresenta tudo isso como
+um único grande sistema;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 17
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 18 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+● O software faz o trabalho de gerenciar e distribuir os recursos de forma automática e
+eficiente;
+● Os discos de todos nós são combinados em um “pool” único de armazenamento;
+● O sistema cria máquinas virtuais (VMs) que podem ser executadas em qualquer nó;
+● Se um nó falhar, outro assume automaticamente suas funções, garantindo uma alta
+disponibilidade.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 18
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 19 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+Papel da Virtualização na HCI
+A virtualização é a base da infraestrutura hiperconvergente. Ela é usada para:
+● Virtualizar a computação, com a criação de máquinas virtuais (ex.: VMware ESXi, Microsoft
+Hyper-V, ou KVM);
+● Virtualizar o armazenamento, transformando vários discos físicos em um único sistema de
+armazenamento distribuído;
+● Virtualizar a rede, permitindo a criação de redes e conexões entre máquinas virtuais sem
+depender de switches físicos dedicados.
+Resumindo: Tudo é gerenciado por software, o que é chamado Software-Defined Infrastructure
+(Infraestrutura Definida por Software).
+Principais Vantagens da HCI
+As principais vantagens da HCI são:
+● Simplicidade: Tudo é gerenciado a partir de um painel central, facilitando o controle e a
+manutenção;
+● Escalabilidade: Para aumentar a capacidade, basta adicionar um nó (servidor) ao cluster. O
+sistema automaticamente reconhece e distribui os recursos;
+● Alta disponibilidade e tolerância a falhas: Se um servidor falhar, as VMs são automaticamente
+movidas para outro, sem interromper o serviço;
+● Melhor uso dos recursos: O software distribui processamento, memória e armazenamento
+de forma inteligente;
+● Redução de custos e espaço físico: Menos equipamentos separados (servidor + storage +
+rede), o que resulta em menos consumo de energia e menos espaço no data center.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 19
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 20 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+QUESTÕES COMENTADAS - FGV
+1. (FGV/PC-MG/2025) As tecnologias de virtualização permitem executar sistemas operacionais
+e aplicativos de maneira isolada, utilizando recursos como emuladores, máquinas virtuais e
+paravirtualização.
+Assinale a opção que descreve corretamente uma característica específica da paravirtualização.
+A) Cria uma cópia completa de hardware físico para executar sistemas operacionais não
+modificados.
+B) Permite que o sistema operacional convidado seja modificado para interagir diretamente com o
+hipervisor, melhorando o desempenho.
+C) É mais eficiente que as máquinas virtuais, pois utiliza hardware físico sem qualquer camada
+intermediária.
+D) Substitui completamente a necessidade de hipervisores em sistemas operacionais modernos.
+E) É utilizada exclusivamente para emular sistemas operacionais que não foram projetados para a
+arquitetura do hardware subjacente.
+Comentários:
+A) Isso descreve a virtualização completa.
+B) CORRETA - Na paravirtualização, o sistema operacional convidado é adaptado para colaborar
+com o hipervisor, reduzindo o overhead de virtualização.
+C) Isso se aproxima do conceito de bare metal.
+D) A paravirtualização ainda depende do hipervisor para gerenciar recursos e isolamento.
+E) Isso descreve emulação.
+Gabarito: B
+2. (FGV/TCE-PI/2025) Uma das soluções mais interessantes utilizadas atualmente nos servidores
+é a construção de sistemas por meio de contêineres. Contêineres são unidades leves e
+portáteis que empacotam uma aplicação e suas dependências (bibliotecas, configurações etc.),
+permitindo que ela seja executada de forma consistente em qualquer ambiente.
+Diante desse contexto, assinale a opção que indica uma característica específica de máquinas
+virtuais (VMs) em comparação aos contêineres.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 20
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 21 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+A) Inicialização mais rápida das instâncias.
+B) Maior isolamento do sistema operacional.
+C) Uso mais eficiente dos recursos do sistema.
+D) Maior portabilidade entre diferentes ambientes.
+E) Compartilhamento do kernel do sistema operacional do host.
+Comentários:
+A) Contêineres inicializam muito mais rápido que VMs, porque não precisam carregar um sistema
+operacional completo.
+B) CORRETA - Máquinas virtuais (VMs) executam um sistema operacional completo e isolado do
+host, oferecendo maior isolamento entre instâncias, enquanto contêineres compartilham o kernel
+do host.
+C): Contêineres usam recursos de forma mais eficiente, por serem mais leves.
+D) Contêineres são mais portáteis, pois empacotam apenas a aplicação e dependências, sem exigir
+sistema operacional completo.
+E) Isso é característica de contêineres.
+Gabarito: B
+3. (FGV/TCE-PI/2025) Assinale a opção que indica os 3 elementos principais da virtualização.
+A) VMM, kernel e máquina física.
+B) Container, hipervisor e bare-metal.
+C) Guest system, firmware e supervisor.
+D) Guest monitor, hipervisor e máquina virtual.
+E) Sistema hospedeiro, hipervisor e sistema virtualizado.
+Comentários:
+Os três elementos principais da virtualização são:
+● Sistema hospedeiro (Host): O sistema operacional ou hardware físico que fornece recursos
+(CPU, memória, armazenamento) para a virtualização;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 21
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 22 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+● Hipervisor (VMM - Virtual Machine Monitor): Software que cria, gerencia e isola máquinas
+virtuais, permitindo que vários sistemas convidados usem o mesmo hardware;
+● Sistema virtualizado (Guest): Sistema operacional ou aplicação que roda dentro da máquina
+virtual criada pelo hipervisor, isolado do host e de outras VMs.
+Gabarito: E
+4. (FGV/Prefeitura de Caraguatatuba-SP/2024) Você foi designado para implementar um
+ambiente virtualizado em um data center para otimizar recursos e facilitar a administração de
+servidores.
+Considerando os tipos de virtualização disponíveis, assinale o tipo indicado para criar
+ambientes isolados e independentes, p==9c109== ermitindo a execução de diferentes sistemas
+operacionais em uma única máquina física.
+A) Virtualização de Aplicações
+B) Virtualização de Armazenamento
+C) Virtualização de Rede
+D) Virtualização de Servidores
+E) Virtualização de Desktops
+Comentários:
+A virtualização de servidores permite criar máquinas virtuais isoladas dentro de um único servidor
+físico, cada uma com seu próprio sistema operacional e recursos dedicados. Por exemplo, Linux e
+Windows rodando simultaneamente no mesmo hardware.
+As outras alternativas se referem a virtualizações específicas, mas não criam ambientes completos
+de sistemas operacionais isolados. Vejamos:
+● Virtualização de Aplicações: executa aplicações isoladas, mas compartilha o sistema
+operacional;
+● Virtualização de Armazenamento: abstrai discos e volumes;
+● Virtualização de Rede: abstrai interfaces e topologias de rede;
+● Virtualização de Desktops: entrega desktops (não servidores) remotos a usuários.
+Gabarito: D
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 22
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 23 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+5. (FGV/Prefeitura de Macaé-RJ/2024) A virtualização é um dos recursos mais utilizados na área
+de computação, tanto nas empresas quanto nos computadores pessoais. Assinale a afirmativa
+correta sobre a virtualização.
+A) Permite que múltiplos sistemas operacionais sejam instalados e executados simultaneamente
+em uma única máquina física, mas não pode isolar aplicativos em diferentes ambientes virtuais.
+B) É uma tecnologia que permite a execução de sistemas operacionais em hardware físico dedicado
+e não permite a criação de ambientes virtuais sobrepostos.
+C) Utiliza uma camada de software chamada hipervisor para criar e gerenciar múltiplas máquinas
+virtuais, permitindo que elas compartilhem recursos do hardware físico.
+D) É uma técnica que requer hardware especializado e não pode ser realizada em computadores
+comuns sem chips específicos de virtualização.
+E) Compromete a segurança do sistema, pois não há controle sobre o isolamento de máquinas
+virtuais e pode permitir que uma máquina virtual comprometa a segurança de outras.
+Comentários:
+A) Virtualização também pode isolar aplicativos, especialmente com contêineres.
+B) A virtualização não exige hardware dedicado. Ou seja, o mesmo hardware físico é
+compartilhado.
+C) CORRETA - A virtualização permite executar vários sistemas operacionais simultaneamente em
+um único hardware físico. O hipervisor é o software que cria e gerencia essas máquinas virtuais,
+alocando recursos como CPU, memória e armazenamento. Cada máquina virtual é isolada,
+garantindo segurança e estabilidade.
+D) Chips de virtualização ajudam a melhorar o desempenho, mas eles não são obrigatórios.
+E) O isolamento proporcionado pelo hipervisor impede que uma VM comprometa outras.
+Gabarito: C
+6. (FGV/EPE/2024) A virtualização é a tecnologia que permite a criação de versões virtuais de
+recursos físicos, como servidores e redes, aumentando a eficiência e a utilização dos recursos.
+Assinale a opção que apresenta a tecnologia que empacota uma aplicação e todas as suas
+dependências, permitindo a execução consistente em diferentes ambientes, compartilhando o
+kernel do sistema operacional do host, propiciando maior eficiência e leveza.
+A) Máquina Virtual
+B) Kebernetes
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 23
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 24 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+C) Container
+D) Hipervisor
+E) Docker
+Comentários:
+A) Máquina Virtual cria um sistema operacional completo virtualizado, mais pesado que containers.
+B) Kubernetes é uma plataforma de orquestração de containers.
+C) CORRETA - Containers são unidades leves que empacotam uma aplicação junto com todas as
+suas dependências (bibliotecas, configurações etc.). Eles compartilham o kernel do sistema
+operacional do host, o que os torna mais eficientes e leves do que máquinas virtuais.
+D) Hipervisor é o software que gerencia VMs.
+E) Docker é uma tecnologia popular de containerização.
+Gabarito: C
+7. (FGV/DPE-RS/2023) A DPE/RS está aprimorando sua infraestrutura de rede com soluções de
+virtualização, visando a melhoria da gestão e da disponibilidade de recursos computacionais.
+No departamento Sete foi adotada a solução de virtualização de aplicações VSoft, que executa
+as aplicações virtualizadas inteiramente no servidor. Com o VSoft, os usuários interagem
+apenas com determinada aplicação, sem instalar qualquer componente, acessando a interface
+gráfica da aplicação diretamente do navegador web local. Logo, o VSoft é uma solução de
+virtualização do tipo:
+A) transmissão de aplicação;
+B) virtualização de desktop local;
+C) virtualização de aplicação local;
+D) infraestrutura de desktop virtual;
+E) virtualização de aplicação baseada em servidor.
+Comentários:
+A) Transmissão de aplicação é um termo genérico.
+B) Virtualização de desktop local significa que o desktop é virtualizado no próprio computador do
+usuário.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 24
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 25 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+C) Virtualização de aplicação local é a situação em que a aplicação é executada no computador do
+usuário.
+D) Infraestrutura de desktop virtual (VDI) envolve virtualização de desktops completos, não apenas
+aplicações.
+E) CORRETA - No cenário descrito, as aplicações são executadas inteiramente no servidor, e o
+usuário apenas interage com a interface gráfica da aplicação, geralmente via navegador ou cliente
+leve. Isso caracteriza virtualização de aplicação baseada em servidor, ou seja:
+● O software não é instalado no computador do usuário;
+● Apenas a interface da aplicação é transmitida;
+● O processamento ocorre no servidor, garantindo centralização, controle e segurança.
+Gabarito: E
+8. (FGV/MPE-GO/2022) O Departamento de TI de uma empresa de e-commerce especializada
+em materiais para prática de surf está substituindo seus equipamentos. Foram adquiridos
+novos servidores, interconectados entre si, para implementação de virtualização. O
+Departamento de TI utilizará um hypervisor para criação das máquinas virtuais para execução
+dos sistemas utilizados pela empresa.
+Uma das funcionalidades do hypervisor de virtualização adotado pelo Departamento de TI é
+permitir
+A) compartilhamento dos recursos físicos do servidor com as máquinas virtuais que serão
+executadas no equipamento, permitindo que os respectivos sistemas operacionais interajam
+diretamente com o hardware.
+B) acesso e gerenciamento de todos os dispositivos de armazenamento da rede, instalados em
+servidores individuais ou em equipamentos de armazenamento independentes, como um único
+dispositivo de armazenamento para as máquinas virtuais.
+C) criação de um cluster de servidores, onde seus recursos de computação serão compartilhados
+entre as máquinas virtuais de forma a garantir um ambiente de alta disponibilidade e com maior
+tolerância a falhas.
+D) manutenção de uma réplica das máquinas virtuais em outro servidor, para que seja utilizada
+caso o servidor principal sofra uma falha que cause a sua indisponibilidade, com o objetivo de
+aumentar a segurança do ambiente.
+E) atuação como uma interface entre a máquina virtual e o hardware físico do servidor, a fim de
+garantir às máquinas virtuais o acesso aos recursos físicos do servidor que precisa para executar de
+forma segura, sem que uma máquina virtual interfira nos recursos de outras.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 25
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 26 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+Podemos dizer que as três partes básicas de uma virtualização são:
+● Sistema real, nativo ou hospedeiro (host system): possui os recursos reais de hardware e
+software do sistema, ex.: processador Intel com S.O. Windows;
+● Camada de virtualização, hypervisor ou monitor (VMM - Virtual Machine Monitor):
+disponibiliza as interfaces virtuais e provê suporte às máquinas virtuais;
+● Sistema virtual ou sistema convidado (guest system): executa sobre o sistema virtualizado,
+vários sistemas virtuais podem coexistir sobre o mesmo sistema real, ex.: uma VM Linux
+Ubuntu e uma VM Windows XP rodando sobre um sistema operacional Windows Server
+2012.
+Gabarito: E
+9. (FGV/PGE-RO/2015) Virtualização de servidores é uma estratégia que vem sendo utilizada em
+centros de processamento de dados como meio para simplificar a administração dos recursos
+computacionais. Em relação à virtualização de servidores, analise as afirmativas a seguir:
+I - Elimina os problemas comuns de segurança relacionados a sistema operacional
+desatualizado.
+II - Reduz o consumo de energia dos centros de processamento de dados.
+III - Permite a alocação dinâmica de dispositivos e portas.
+Está correto o que se afirma em:
+A) somente I;
+B) somente II;
+C) somente III;
+D) somente II e III;
+E) I, II e III.
+Comentários:
+I - ERRADA - Se o sistema operacional estiver desatualizado, seja em VM ou não, isso seria uma
+ótima porta para invasores! Ou seja, péssimo para questões de segurança!
+II - CORRETA - Como mais servidores (em VMs) utilizam um único hardware, há uma redução no
+consumo de energia dos centros de processamento de dados.
+III - CORRETA - Assim como ocorre em um servidor "normal", o servidor virtualizado também
+permite a alocação dinâmica de dispositivos e portas.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 26
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 27 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+Gabarito: D
+10. (FGV/DPE-RO/2015) A possibilidade de executar múltiplos sistemas operacionais
+simultaneamente em um computador, aproveitando completamente a capacidade de
+processamento e memória disponíveis, é um dos principais atrativos da virtualização de
+sistemas. A condição necessária para virtualização de mais de um sistema operacional (SO)
+convidado (guest) diferente sobre um mesmo sistema hospedeiro (host), sem perdas
+significativas de desempenho em relação à execução não virtualizada é:
+A) SOs convidados devem ser do mesmo fabricante do SO hospedeiro;
+B) SO hospedeiro deve implementar uma interface de paravirtualização;
+C) CPU do hospedeiro deve ser compatível com instruções SSE2 ou superior;
+D) SOs convidados devem usar menor quantidade de memória que a usada pelo SO hospedeiro;
+E) CPU do hospedeiro deve ser compatível com arquitetura dos SOs convidados.
+Comentários:
+Toda conversão (ou camada adicional para fazer alguma coisa) afeta o desempenho. No momento
+em que o processador do hospedeiro possui compatibilidade com a arquitetura dos sistemas
+operacionais convidados, não há a necessidade de conversões, logo não há perdas significativas
+de desempenho em relação à execução não virtualizada.
+Gabarito: E
+11. (FGV/PROCEMPA/2014) Em um ambiente de servidores virtualizados, as máquinas virtuais e
+suas correspondentes reais são tipicamente denominadas
+A) Nível 0 e convidado.
+B) Convidado e hospedeiro.
+C) Nível 0 e hospedeiro.
+D) Hospedeiro e Nível 0.
+E) Hospedeiro e convidado.
+Comentários:
+Podemos dizer que as três partes básicas de uma virtualização são:
+● Sistema real, nativo ou hospedeiro (host system): possui os recursos reais de hardware e
+software do sistema, ex.: processador Intel com S.O. Windows;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 27
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 28 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+● Camada de virtualização, hypervisor ou monitor (VMM - Virtual Machine Monitor):
+disponibiliza as interfaces virtuais e provê suporte às máquinas virtuais;
+● Sistema virtual ou sistema convidado (guest system): executa sobre o sistema virtualizado,
+vários sistemas virtuais podem coexistir sobre o mesmo sistema real, ex.: uma VM Linux
+Ubuntu e uma VM Windows XP rodando sobre um sistema operacional Windows Server
+2012.
+Gabarito: B
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 28
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 29 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+LISTA DE QUESTÕES - FGV
+1. (FGV/PC-MG/2025) As tecnologias de virtualização permitem executar sistemas operacionais
+e aplicativos de maneira isolada, utilizando recursos como emuladores, máquinas virtuais e
+paravirtualização.
+Assinale a opção que descreve corretamente uma característica específica da paravirtualização.
+A) Cria uma cópia completa de hardware físico para executar sistemas operacionais não
+modificados.
+B) Permite que o sistema operacional convidado seja modificado para interagir diretamente com o
+hipervisor, melhorando o desempenho.
+C) É mais eficiente que as máquinas virtuais, pois utiliza hardware físico sem qualquer camada
+intermediária.
+D) Substitui completamente a necessidade de hipervisores em sistemas operacionais modernos.
+E) É utilizada exclusivamente para emular sistemas operacionais que não foram projetados para a
+arquitetura do hardware subjacente.
+2. (FGV/TCE-PI/2025) Uma das soluções mais interessantes utilizadas atualmente nos servidores
+é a construção de sistemas por meio de contêineres. Contêineres são unidades leves e
+portáteis que empacotam uma aplicação e suas dependências (bibliotecas, configurações etc.),
+permitindo que ela seja executada de forma consistente em qualquer ambiente.
+Diante desse contexto, assinale a opção que indica uma característica específica de máquinas
+virtuais (VMs) em comparação aos contêineres.
+A) Inicialização mais rápida das instâncias.
+B) Maior isolamento do sistema operacional.
+C) Uso mais eficiente dos recursos do sistema.
+D) Maior portabilidade entre diferentes ambientes.
+E) Compartilhamento do kernel do sistema operacional do host.
+3. (FGV/TCE-PI/2025) Assinale a opção que indica os 3 elementos principais da virtualização.
+A) VMM, kernel e máquina física.
+B) Container, hipervisor e bare-metal.
+C) Guest system, firmware e supervisor.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 29
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 30 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+D) Guest monitor, hipervisor e máquina virtual.
+E) Sistema hospedeiro, hipervisor e sistema virtualizado.
+4. (FGV/Prefeitura de Caraguatatuba-SP/2024) Você foi designado para implementar um
+ambiente virtualizado em um data center para otimizar recursos e facilitar a administração de
+servidores.
+Considerando os tipos de virtualização disponíveis, assinale o tipo indicado para criar
+ambientes isolados e independentes, permitindo a execução de diferentes sistemas
+operacionais em uma única máquina física.
+A) Virtualização de Aplicações
+B) Virtualização de Armazenamento
+C) Virtualização de Rede
+D) Virtualização de Servidores
+E) Virtualização de Desktops
+5. (FGV/Prefeitura de Macaé-RJ/2024) A virtualização é um dos recursos mais utilizados na área
+de computação, tanto nas empresas quanto nos computadores pessoais. Assinale a afirmativa
+correta sobre a virtualização.
+A) Permite que múltiplos sistemas operacionais sejam instalados e executados simultaneamente
+em uma única máquina física, mas não pode isolar aplicativos em diferentes ambientes virtuais.
+B) É uma tecnologia que permite a execução de sistemas operacionais em hardware físico dedicado
+e não permite a criação de ambientes virtuais sobrepostos.
+C) Utiliza uma camada de software chamada hipervisor para criar e gerenciar múltiplas máquinas
+virtuais, permitindo que elas compartilhem recursos do hardware físico.
+D) É uma técnica que requer hardware especializado e não pode ser realizada em computadores
+comuns sem chips específicos de virtualização.
+E) Compromete a segurança do sistema, pois não há controle sobre o isolamento de máquinas
+virtuais e pode permitir que uma máquina virtual comprometa a segurança de outras.
+6. (FGV/EPE/2024) A virtualização é a tecnologia que permite a criação de versões virtuais de
+recursos físicos, como servidores e redes, aumentando a eficiência e a utilização dos recursos.
+Assinale a opção que apresenta a tecnologia que empacota uma aplicação e todas as suas
+dependências, permitindo a execução consistente em diferentes ambientes, compartilhando o
+kernel do sistema operacional do host, propiciando maior eficiência e leveza.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 30
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 31 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+A) Máquina Virtual
+B) Kebernetes
+C) Container
+D) Hipervisor
+E) Docker
+7. (FGV/DPE-RS/2023) A DPE/RS está aprimorando sua infraestrutura de rede com soluções de
+virtualização, visando a melhoria da gestão e da disponibilidade de recursos computacionais.
+No departamento Sete foi adotada a solução de virtualização de aplicações VSoft, que executa
+as aplicações virtualizadas inteiramente no servidor. Com o VSoft, os usuários interagem
+apenas com determinada aplicação, sem instalar qualquer componente, acessando a interface
+gráfica da aplicação diretamente do naveg==9c109== ador web local. Logo, o VSoft é uma solução de
+virtualização do tipo:
+A) transmissão de aplicação;
+B) virtualização de desktop local;
+C) virtualização de aplicação local;
+D) infraestrutura de desktop virtual;
+E) virtualização de aplicação baseada em servidor.
+8. (FGV/MPE-GO/2022) O Departamento de TI de uma empresa de e-commerce especializada
+em materiais para prática de surf está substituindo seus equipamentos. Foram adquiridos
+novos servidores, interconectados entre si, para implementação de virtualização. O
+Departamento de TI utilizará um hypervisor para criação das máquinas virtuais para execução
+dos sistemas utilizados pela empresa.
+Uma das funcionalidades do hypervisor de virtualização adotado pelo Departamento de TI é
+permitir
+A) compartilhamento dos recursos físicos do servidor com as máquinas virtuais que serão
+executadas no equipamento, permitindo que os respectivos sistemas operacionais interajam
+diretamente com o hardware.
+B) acesso e gerenciamento de todos os dispositivos de armazenamento da rede, instalados em
+servidores individuais ou em equipamentos de armazenamento independentes, como um único
+dispositivo de armazenamento para as máquinas virtuais.
+C) criação de um cluster de servidores, onde seus recursos de computação serão compartilhados
+entre as máquinas virtuais de forma a garantir um ambiente de alta disponibilidade e com maior
+tolerância a falhas.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 31
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 32 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+D) manutenção de uma réplica das máquinas virtuais em outro servidor, para que seja utilizada
+caso o servidor principal sofra uma falha que cause a sua indisponibilidade, com o objetivo de
+aumentar a segurança do ambiente.
+E) atuação como uma interface entre a máquina virtual e o hardware físico do servidor, a fim de
+garantir às máquinas virtuais o acesso aos recursos físicos do servidor que precisa para executar de
+forma segura, sem que uma máquina virtual interfira nos recursos de outras.
+9. (FGV/PGE-RO/2015) Virtualização de servidores é uma estratégia que vem sendo utilizada em
+centros de processamento de dados como meio para simplificar a administração dos recursos
+computacionais. Em relação à virtualização de servidores, analise as afirmativas a seguir:
+I - Elimina os problemas comuns de segurança relacionados a sistema operacional
+desatualizado.
+II - Reduz o consumo de energia dos centros de processamento de dados.
+III - Permite a alocação dinâmica de dispositivos e portas.
+Está correto o que se afirma em:
+A) somente I;
+B) somente II;
+C) somente III;
+D) somente II e III;
+E) I, II e III.
+10. (FGV/DPE-RO/2015) A possibilidade de executar múltiplos sistemas operacionais
+simultaneamente em um computador, aproveitando completamente a capacidade de
+processamento e memória disponíveis, é um dos principais atrativos da virtualização de
+sistemas. A condição necessária para virtualização de mais de um sistema operacional (SO)
+convidado (guest) diferente sobre um mesmo sistema hospedeiro (host), sem perdas
+significativas de desempenho em relação à execução não virtualizada é:
+A) SOs convidados devem ser do mesmo fabricante do SO hospedeiro;
+B) SO hospedeiro deve implementar uma interface de paravirtualização;
+C) CPU do hospedeiro deve ser compatível com instruções SSE2 ou superior;
+D) SOs convidados devem usar menor quantidade de memória que a usada pelo SO hospedeiro;
+E) CPU do hospedeiro deve ser compatível com arquitetura dos SOs convidados.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 32
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 33 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+11. (FGV/PROCEMPA/2014) Em um ambiente de servidores virtualizados, as máquinas virtuais e
+suas correspondentes reais são tipicamente denominadas
+A) Nível 0 e convidado.
+B) Convidado e hospedeiro.
+C) Nível 0 e hospedeiro.
+D) Hospedeiro e Nível 0.
+E) Hospedeiro e convidado.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 33
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 34 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+GABARITO
+1. B
+2. B
+3. E
+4. D
+5. C
+6. C
+7. E
+8. E
+9. D
+10. E
+11. B
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 34
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 35 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+TIPOS DE HYPERVISOR (TIPOS 1 E 2)
+Para ajudar no entendimento, pense assim: “tipo 1” é mais “baixo nível”, mais próximo do
+hardware. Também é conhecido por nativo ou baremetal (pense no seguinte: “metal” lembra
+hardware). Subindo um pouco temos o “tipo 2”. Tranquilo? Então vamos lá...
+O hypervisor tipo 1 (baremetal) roda diretamente sobre o hardware, controlando o hardware e o
+acesso ao sistema operacional convidado (guest). Seu papel é compartilhar os recursos de
+hardware entre as VMs de forma que elas pensem ter recursos exclusivos (processador, memórias,
+mídias de armazenamento e dispositivos de E/S). Ele pode ser considerado como se fosse o sistema
+operacional, pois é o único programa que funciona no modo núcleo e, lembrando, não existe um
+sistema operacional abaixo dele, ele roda diretamente sobre o hardware!
+Existem dois subtipos do baremetal:
+● Hypervisor monolítico: necessita de grande quantidade de código entre o hardware e as
+VMs, pois emula todo o hardware para a as VMs. Os drivers estão no próprio hypervisor
+(como se fosse um S.O. com todos os drivers necessários);
+● Hypervisor microkernelizado: utiliza drivers em cada VM, tendo o hypervisor como única
+camada entre o S.O. guest e o hardware. Ou seja, cada VM que “se vire” em buscar os
+drivers necessários, o hypervisor fica mais enxuto, tornando-se mais seguro (superfície
+mínima de ataque).
+Alguns exemplos de implementações do hypervisor tipo 1 são: VMWare ESX Server, Microsoft
+Hyper-V e Citrix XenServer.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 35
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 36 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+Agora vamos para o tipo 2 (hosted). Bom, se o tipo 1 é aquele mais próximo do hardware, o tipo
+2 é um pouco acima...é o hypervisor que funciona como uma aplicação que fornece um ambiente
+de execução para outras aplicações. Isso mesmo, uma aplicação que suporta outras aplicações!
+Agora é necessário um sistema operacional nativo, afinal trata-se de uma aplicação!
+A camada de virtualização é composta por um sistema operacional convidado (guest),
+possivelmente diferente do sistema operacional nativo, por exemplo: rodar o Linux em uma
+máquina com sistema operacional Windows. Também é criado um hardware virtual sobre os
+recursos de hardware oferecidos pelo sistema operacional nativo.
+==9c109==
+Alguns exemplos de aplicações que implementam o hypervisor tipo 2 são: Virtualbox, VMware
+Player, VMware Server (anteriormente VMware GSX Server – descontinuado, pode ser encontrado
+em questões antigas) (Windows e outros sistemas operacionais); e QEMU (Linux).
+MODOS DE OPERAÇÃO
+Os modos de operação de um hypervisor indicam como o sistema operacional convidado (guest)
+interage com o hardware subjacente e com o hypervisor. A seguir veremos os modos mais comuns.
+HVM (Hardware Virtual Machine)
+No modo HVM, o sistema operacional guest utiliza virtualização assistida por hardware (ex.: Intel
+VT-x ou AMD-V). O hypervisor usa instruções especiais de hardware para criar ambientes isolados.
+O sistema operacional guest não precisa de modificações. Existe o suporte para drivers de
+paravirtualização (PV) pode ser adicionado para melhorar o desempenho (ex.: disco e rede).
+Como vantagens possui suporte completo a sistemas operacionais não modificados, como
+Windows, e uma melhor compatibilidade geral.
+Como desvantagem, pode ser mais lento em comparação com PV puro, especialmente se não
+houver drivers PV otimizados.
+PV (Paravirtualization)
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 36
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 37 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+No modo PV, o sistema operacional guest é modificado para interagir diretamente com o
+hypervisor. Não depende de virtualização assistida por hardware. As chamadas de sistema (syscalls)
+são redirecionadas ao hypervisor por meio de uma API especial.
+Como vantagens possui melhor desempenho em hardware sem suporte a virtualização e o uso
+mais eficiente de recursos como CPU e memória.
+Como desvantagem, exige alterações no kernel do sistema operacional, limitando o suporte a
+determinados sistemas operacionais. Por exemplo, Windows não é suportado.
+PVHVM (Paravirtualization on HVM)
+Esse modo combina os benefícios de HVM e PV, permitindo que o sistema operacional guest HVM
+utilize drivers PV para operações otimizadas. O guest roda como uma máquina virtual HVM (não
+modificado). Drivers PV são utilizados para melhorar o desempenho de componentes como rede
+e disco.
+Como vantagens, possui alto desempenho com melhor compatibilidade (ex.: Windows com drivers
+PV) e requer virtualização assistida por hardware.
+A principal desvantagem é que necessita de configuração para habilitar os drivers PV.
+PVH (Paravirtualization Hardware)
+É um modo mais moderno que combina características de PV e HVM, sendo projetado para ser
+mais leve. Utiliza virtualização assistida por hardware, mas elimina partes redundantes do HVM. Foi
+introduzido no Xen e outros hipervisores modernos.
+Como vantagens, possui melhor desempenho que PV ou HVM em muitos casos, e possui suporte
+para sistema operacional guest com kernel modificado para PV.
+A principal desvantagem é o suporte limitado em comparação com PVHVM.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 37
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 38 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+QUESTÕES COMENTADAS - FGV
+1. (FGV/TCE-PI/2025) Hipervisores são gerenciadores de máquinas virtuais que criam e executam
+máquinas virtuais, permitindo que múltiplos sistemas operacionais sejam executados
+simultaneamente em uma única máquina física, cada um em sua própria máquina virtual.
+Alguns tipos de hipervisores são executados sobre um sistema operacional hospedeiro e se
+comportam como aplicações. Eles não se beneficiam do suporte direto ao hardware e,
+portanto, têm desempenho inferior aos outros.
+Assinale a opção que apresenta o hipervisor em questão.
+A) Tipo 0.
+B) Tipo 1.
+C) Tipo 2.
+D) Firmware.
+E) Bare-metal.
+Comentários:
+A) Não existe uma classificação “Tipo 0”.
+B) Tipo 1 é o hipervisor bare-metal, instalado diretamente sobre o hardware, sem depender de um
+sistema operacional hospedeiro.
+C) CORRETA - Tipo 2 roda sobre um sistema operacional hospedeiro, funciona como aplicação e
+tem desempenho inferior por não acessar diretamente o hardware.
+D) Não corresponde a uma classificação de hipervisor.
+E) Bare-metal é sinônimo de hipervisor Tipo 1.
+Gabarito: C
+2. (FGV/MF/2024) A virtualização permite que um único computador seja o hospedeiro de
+múltiplas máquinas virtuais.
+O monitor de máquina virtual, também denominando hipervisor tipo 1, é uma abordagem de
+virtualização que
+A) o sistema operacional hospedeiro oferece todos drivers para acesso aos dispositivos de E/S.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 38
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 39 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+B) é executada diretamente sobre o hardware (bare metal) sem suporte a recursos de sistema
+operacional subjacente.
+C) usa o sistema operacional e o sistema de arquivos do hospedeiro para criar processos e
+armazenar arquivos.
+D) depende das abstrações oferecidas pelo sistema operacional subjacente para executar
+instruções privilegiadas.
+E) exige que os sistemas operacionais das máquinas virtuais hóspedes e do hospedeiro sejam
+iguais.
+Comentários:
+A) Isso descreve o hipervisor tipo 2, que depende do sistema operacional hospedeiro para drivers
+e E/S.
+B) CORRETA - O hipervisor tipo 1 (bare metal) roda diretamente sobre o hardware, sem precisar
+de sistema operacional hospedeiro, gerenciando diretamente as máquinas virtuais.
+C) Essa é a definição do hipervisor tipo 2.
+D) Isso também descreve o tipo 2.
+E) Não há essa exigência na virtualização. Por exemplo, pode-se ter Windows instalado no
+hospedeiro e Linux em uma VM nesta máquina.
+Gabarito: B
+3. (FGV/AL-MA/2023) A virtualização desempenha um papel fundamental na infraestrutura de TI
+moderna, oferecendo uma série de benefícios e vantagens. A importância da virtualização
+reside principalmente na capacidade de otimizar o uso de recursos de hardware, simplificar a
+administração de sistemas e fornecer maior flexibilidade e escalabilidade. Nesse contexto,
+assinale a opção que descreve corretamente a diferença entre um hipervisor tipo 1 e um
+hipervisor tipo 2.
+A) Um hipervisor tipo 1 é executado diretamente no hardware físico, enquanto um hipervisor tipo
+2 é executado como um aplicativo em cima de um sistema operacional hospedeiro.
+B) Um hipervisor tipo 2 é executado diretamente no hardware físico, enquanto um hipervisor tipo
+1 é executado como um aplicativo em cima de um sistema operacional hospedeiro.
+C) Um hipervisor tipo 1 é projetado exclusivamente para virtualizar servidores, enquanto um
+hipervisor tipo 2 é projetado para virtualizar desktops e laptops.
+D) Um hipervisor tipo 1 suporta apenas virtualização completa, enquanto um hipervisor tipo 2
+suporta apenas virtualização parcial.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 39
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 40 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+E) Um hipervisor tipo 2 pode suportar paravirtualização enquanto o hipervisor tipo 1 não é capaz.
+Comentários:
+A) CORRETA
+Tipo 1 (bare metal): lembre-se que o “apelido” lembra “metal”, então roda diretamente no
+hardware.
+Tipo 2 (hosted): roda sobre um sistema operacional hospedeiro, como uma aplicação.
+B) Inverteu os conceitos.
+C) Não existe exclusividade quanto ao tipo de hardware. Tanto servidores quanto desktops podem
+usar ambos, embora o tipo 1 seja mais comum==9c109== em data centers.
+D) Ambos podem suportar a virtualização completa. Virtualização parcial não é conhecida na
+literatura (com esse nome).
+E) O tipo 1 pode suportar paravirtualização (ex.: Xen).
+Gabarito: A
+4. (FGV/AL-RO/2018) Sobre virtualização, analise as afirmações a seguir.
+I. Arquitetura tipo hosted requer que o sistema operacional convidado seja igual ao sistema
+operacional hospedeiro.
+II. O hypervisor da arquitetura tipo bare-metal é caracterizado pelo isolamento elétrico entre
+as partições.
+III. Arquitetura bare-metal apresenta um desempenho superior em relação ao tipo hosted.
+Está correto o que se afirma em
+A) I, somente.
+B) II, somente.
+C) III, somente.
+D) I e II, somente.
+E) I, II e III.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 40
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 41 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+(I) Não tem essa de exigir que os sistemas operacionais convidado e hospedeiro sejam iguais. Um
+pode ser Linux e o outro Windows, por exemplo. (II) O hypervisor da arquitetura tipo baremetal
+(tipo 1) é aquele que roda direto sobre o hardware, não tem nada a ver com isolamento elétrico!
+(III) Arquitetura baremetal apresenta um desempenho superior em relação ao tipo hosted, pois tem
+uma “camada” a menos, não necessita de um sistema operacional na máquina hospedeira.
+Gabarito:C
+5. (FGV/MPE-BA/2017) O hypervisor tipo I, ou nativo, executa diretamente sobre o hardware de
+uma máquina real e as máquinas virtuais operam sobre ele. São exemplos de hypervisor nativo:
+A) Xen e VMware ESXi;
+B) QEMU e VirtualBox;
+C) Xen e QEMU;
+D) VirtualBox e VMware ESXi;
+E) QEMU e VMware ESXi.
+Comentários:
+Alguns exemplos de implementações do hypervisor tipo 1 (bare metal) são: VMWare ESX Server,
+Microsoft Hyper-V e Citrix XenServer.
+Gabarito: A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 41
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 42 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+LISTA DE QUESTÕES - FGV
+1. (FGV/TCE-PI/2025) Hipervisores são gerenciadores de máquinas virtuais que criam e executam
+máquinas virtuais, permitindo que múltiplos sistemas operacionais sejam executados
+simultaneamente em uma única máquina física, cada um em sua própria máquina virtual.
+Alguns tipos de hipervisores são executados sobre um sistema operacional hospedeiro e se
+comportam como aplicações. Eles não se beneficiam do suporte direto ao hardware e,
+portanto, têm desempenho inferior aos outros.
+Assinale a opção que apresenta o hipervisor em questão.
+A) Tipo 0.
+B) Tipo 1.
+C) Tipo 2.
+D) Firmware.
+E) Bare-metal.
+2. (FGV/MF/2024) A virtualização permite que um único computador seja o hospedeiro de
+múltiplas máquinas virtuais.
+O monitor de máquina virtual, também denominando hipervisor tipo 1, é uma abordagem de
+virtualização que
+A) o sistema operacional hospedeiro oferece todos drivers para acesso aos dispositivos de E/S.
+B) é executada diretamente sobre o hardware (bare metal) sem suporte a recursos de sistema
+operacional subjacente.
+C) usa o sistema operacional e o sistema de arquivos do hospedeiro para criar processos e
+armazenar arquivos.
+D) depende das abstrações oferecidas pelo sistema operacional subjacente para executar
+instruções privilegiadas.
+E) exige que os sistemas operacionais das máquinas virtuais hóspedes e do hospedeiro sejam
+iguais.
+3. (FGV/AL-MA/2023) A virtualização desempenha um papel fundamental na infraestrutura de TI
+moderna, oferecendo uma série de benefícios e vantagens. A importância da virtualização
+reside principalmente na capacidade de otimizar o uso de recursos de hardware, simplificar a
+administração de sistemas e fornecer maior flexibilidade e escalabilidade. Nesse contexto,
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 42
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 43 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+assinale a opção que descreve corretamente a diferença entre um hipervisor tipo 1 e um
+hipervisor tipo 2.
+A) Um hipervisor tipo 1 é executado diretamente no hardware físico, enquanto um hipervisor tipo
+2 é executado como um aplicativo em cima de um sistema operacional hospedeiro.
+B) Um hipervisor tipo 2 é executado diretamente no hardware físico, enquanto um hipervisor tipo
+1 é executado como um aplicativo em cima de um sistema operacional hospedeiro.
+C) Um hipervisor tipo 1 é projetado exclusivamente para virtualizar servidores, enquanto um
+hipervisor tipo 2 é projetado para virtualizar desktops e laptops.
+D) Um hipervisor tipo 1 suporta apenas virtualização completa, enquanto um hipervisor tipo 2
+suporta apenas virtualização parcial.
+E) Um hipervisor tipo 2 pode suportar paravirtu==9c109== alização enquanto o hipervisor tipo 1 não é capaz.
+4. (FGV/AL-RO/2018) Sobre virtualização, analise as afirmações a seguir.
+I. Arquitetura tipo hosted requer que o sistema operacional convidado seja igual ao sistema
+operacional hospedeiro.
+II. O hypervisor da arquitetura tipo bare-metal é caracterizado pelo isolamento elétrico entre
+as partições.
+III. Arquitetura bare-metal apresenta um desempenho superior em relação ao tipo hosted.
+Está correto o que se afirma em
+A) I, somente.
+B) II, somente.
+C) III, somente.
+D) I e II, somente.
+E) I, II e III.
+5. (FGV/MPE-BA/2017) O hypervisor tipo I, ou nativo, executa diretamente sobre o hardware de
+uma máquina real e as máquinas virtuais operam sobre ele. São exemplos de hypervisor nativo:
+A) Xen e VMware ESXi;
+B) QEMU e VirtualBox;
+C) Xen e QEMU;
+D) VirtualBox e VMware ESXi;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 43
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 44 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+E) QEMU e VMware ESXi.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 44
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 45 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+GABARITO
+1. C
+2. B
+3. A
+4. C
+5. A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 45
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 46 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+HYPERVISOR NA ARQUITETURA X86 (TOTAL X
+PARAVIRTUALIZAÇÃO)
+Um grande problema na virtualização consiste no que fazer quando um sistema convidado executa
+instruções privilegiadas, já que tais instruções são exclusivas do sistema nativo (questão de
+segurança).
+Para entender melhor esse problema do privilégio da execução das instruções, é importante
+compreender como funciona a arquitetura x86. Ela provê quatro modos de operação para o
+processador: “anéis de proteção” – rings 0 a 3, ou CLP (Current Privilege Level). Nos sistemas
+operacionais mais conhecidos (Windows e Linux, por exemplo), apenas dois modos são utilizados:
+o ring 0 (maiores privilégios de execução) é usado pelo S.O., e o ring 3 (menor privilégio) é usado
+pelos processos de usuário.
+Quando um processo de usuário tenta executar uma instrução privilegiada, ocorre uma exceção
+(trap), que deve ser tratada. Porém, a arquitetura x86 possui algumas instruções sensíveis que não
+são privilegiadas em termos de arquitetura, mas são privilegiadas na prática e podem acessar o
+processador diretamente sem gerar traps. Esse era um grande problema, que foi resolvido pela
+VMWare através de técnicas de translação binária. Essas técnicas possibilitam que o hypervisor
+rode no ring 0, enquanto o S.O. é movido para um nível de usuário com mais privilégios que o ring
+3, mas com menos privilégios que o hypervisor no ring 0, ou seja, entre 1 e 2.
+Na arquitetura x86 a virtualização pode ser classificada em três tipos:
+● Virtualização total baseada em translação binária;
+● Paravirtualização ou virtualização assistida pelo S.O.;
+● Virtualização assistida pelo hardware.
+Virtualização Total
+Na virtualização total ocorre uma completa abstração do sistema físico e a criação de um sistema
+virtual completo. Não é necessário realizar qualquer modificação no sistema operacional ou na
+aplicação que está rodando nessa modalidade. Com esse tipo de virtualização a migração de VMs
+entre máquinas físicas é facilitada, visto que há uma total independência das aplicações e dos
+recursos físicos.
+Outro aspecto positivo é uma maior segurança, pois existe um isolamento entre as máquinas
+virtuais. Mas um ponto negativo é o desempenho, já que o hypervisor controla todo processo e
+toda a chamada ao hardware é realizada sob sua supervisão. A “imitação” de cada hardware
+também é algo complexo, pois é feito com base em hardwares genéricos, o que também interfere
+no desempenho.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 46
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 47 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+A virtualização total combina as técnicas de translação binária e execução direta, conforme é
+mostrado na figura abaixo. O sistema operacional convidado é totalmente abstraído e isolado do
+hardware, não requer qualquer modificação e roda no ring 1.
+A figura abaixo deixa mais clara a arquitetura de uma virtualização total. Podemos dar um destaque
+que o S.O. convidado é original (sem modificações). Podemos ter n VMs e cada uma com n
+aplicações.
+Alguns exemplos de soluções de virtualização total são VMware Workstation, VMware ESXi,
+Microsoft Hyper-V, entre outros.
+Paravirtualização
+Para contornar as desvantagens elencadas na virtualização completa, surgiu a paravirtualização. A
+VM enxerga uma abstração do hardware que não é idêntica ao hardware físico. Os dispositivos de
+hardware são acessados por drivers do próprio hypervisor. Essa comunicação é feita por meio de
+hiperchamadas (hypercalls), que substituem certas instruções privilegiadas que, em virtualização
+completa, precisam ser emuladas.
+O benefício principal é a redução do overhead causado pela emulação de instruções, resultando
+em melhor desempenho do sistema convidado em comparação à virtualização total, onde o
+sistema operacional convidado não é modificado. Ou seja, que fique bem claro: um “problema” é
+que a paravirtualização requer modificação no sistema operacional convidado (o que pressupõe
+acesso ao código-fonte) → É essencial saber disso para a grande maioria das questões sobre esse
+assunto!
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 47
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 48 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+Um exemplo de solução de paravirtualização é o Xen Open Source, que virtualiza o processador e
+a memória, utilizando o kernel modificado do Linux e virtualizando a E/S com drivers de dispositivos
+personalizados.
+O sistema operacional convidado é modificado para chamar a máquina virtual sempre que for
+executar uma instrução sensível. As instruções de usuário podem ser executadas diretamente no
+processador nativo, sem qualquer modificação. A máquina virtualizada faz chamadas diretamente
+ao hypervisor e não necessita do hardware completo virtualizado. As hypercalls são chamadas que
+substituem uma chamada de uma instrução sensível por uma chamada de um tratador de
+interrupção de software (trap):
+==9c109==
+A figura abaixo deixa mais clara a arquitetura de uma paravirtualização. Podemos dar um destaque
+que o S.O. convidado é modificado. Podemos ter n VMs e cada uma com n aplicações.
+A virtualização assistida por hardware raramente é cobrada em provas de concurso, então vamos
+ver bem superficialmente...
+Para um melhor desempenho, os fabricantes Intel e AMD investiram em extensões na arquitetura
+x86 para o suporte a virtualização. Isso praticamente eliminou as vantagens da paravirtualização
+que tinham a grande desvantagem de ter que modificar o sistema operacional para funcionar!
+No nível do processador, tanto a Intel (IVT - Intel Virtualization Technology) como a AMD (AMD-V
+- AMD-Virtualization), fizeram um esforço para alterar os modos de operação do processador (rings
+0 a 3). O hypervisor passou a rodar em um anel abaixo do ring 0, criado especificamente para
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 48
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 49 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+melhorar o desempenho de servidores x86 virtualizados. O que isso quer dizer? Significa que o
+hypervisor passou a ter total prioridade sobre o sistema operacional:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 49
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 50 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+QUESTÕES COMENTADAS - FGV
+1. (FGV/Prefeitura de Manaus-AM/2022) Com relação ao conceito de paravirtualização, é correto
+afirmar que, nesse tipo de virtualização,
+A) só é possível executá-la se as extensões de virtualização de hardware Intel VT ou AMD-V forem
+habilitadas na BIOS.
+B) o hardware é completamente emulado e o SO do hóspede pode executar sem modificações.
+C) ela acontece no nível do SO, não sendo necessária emulação do hardware da máquina.
+D) o SO do hóspede é modificado para chamar o hypervisor apenas quando precisar executar
+instruções privilegiadas.
+==9c109==
+E) a emulação do hardware é parcial, e o SO do hóspede não precisa de modificações.
+Comentários:
+A) A paravirtualização não depende dessas extensões. Ela modifica o S.O. hóspede para chamar o
+hipervisor diretamente, independente do suporte de virtualização do processador.
+B) Isso descreve virtualização total.
+C) O nível do S.O. é modificado, mas o ponto-chave da paravirtualização é que o S.O. hóspede é
+explicitamente modificado para usar hiperchamadas.
+D) CORRETA - Esta é a essência da paravirtualização: o hóspede sabe que está virtualizado e faz
+chamadas ao hipervisor em pontos críticos, melhorando desempenho.
+E) A paravirtualização exige modificação do S.O.
+Gabarito: D
+2. (FGV/TJ-PI/2015) Um sistema virtualizado estava apresentando problemas de desempenho.
+Para melhorar, foi sugerido o uso de um sistema operacional hóspede modificado
+especificamente para rodar no hypervisor. Nesse caso, trata-se do uso da técnica de:
+A) virtualização completa;
+B) paravirtualização;
+C) virtualização por pseudo-código;
+D) simulação;
+E) emulação.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 50
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 51 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+Quando há modificações no sistema operacional hóspede (convidado), trata-se de
+paravirtualização.
+Gabarito: B
+3. (FGV/PROCEMPA/2014) O uso de recursos de virtualização presentes em processadores
+modernos, como VT-x e AMD-V, caracteriza a
+A) virtualização de entrada e saída
+B) virtualização executada por CPU.
+C) emulação por CPU.
+D) virtualização assistida por hardware.
+E) paravirtualização.
+Comentários:
+Virtualização assistida por hardware:
+Para um melhor desempenho, os fabricantes Intel e AMD investiram em extensões na arquitetura
+x86 para o suporte a virtualização. Isso praticamente eliminou as vantagens da paravirtualização
+que tinham a grande desvantagem de ter que modificar o sistema operacional para funcionar!
+No nível do processador, tanto a Intel (IVT - Intel Virtualization Technology) como a AMD (AMD-V
+- AMD-Virtualization), fizeram um esforço para alterar os modos de operação do processador (rings
+0 a 3). O hypervisor passou a rodar em um anel abaixo do ring 0, criado especificamente para
+melhorar o desempenho de servidores x86 virtualizados. O que isso quer dizer? Significa que o
+hypervisor passou a ter total prioridade sobre o sistema operacional:
+Gabarito: D
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 51
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 52 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+LISTA DE QUESTÕES - FGV
+1. (FGV/Prefeitura de Manaus-AM/2022) Com relação ao conceito de paravirtualização, é correto
+afirmar que, nesse tipo de virtualização,
+A) só é possível executá-la se as extensões de virtualização de hardware Intel VT ou AMD-V forem
+habilitadas na BIOS.
+B) o hardware é completamente emulado e o SO do hóspede pode executar sem modificações.
+C) ela acontece no nível do SO, não sendo necessária emulação do hardware da máquina.
+D) o SO do hóspede é modificado para chamar o hypervisor apenas quando precisar executar
+instruções privilegiadas.
+==9c109==
+E) a emulação do hardware é parcial, e o SO do hóspede não precisa de modificações.
+2. (FGV/TJ-PI/2015) Um sistema virtualizado estava apresentando problemas de desempenho.
+Para melhorar, foi sugerido o uso de um sistema operacional hóspede modificado
+especificamente para rodar no hypervisor. Nesse caso, trata-se do uso da técnica de:
+A) virtualização completa;
+B) paravirtualização;
+C) virtualização por pseudo-código;
+D) simulação;
+E) emulação.
+3. (FGV/PROCEMPA/2014) O uso de recursos de virtualização presentes em processadores
+modernos, como VT-x e AMD-V, caracteriza a
+A) virtualização de entrada e saída
+B) virtualização executada por CPU.
+C) emulação por CPU.
+D) virtualização assistida por hardware.
+E) paravirtualização.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 52
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 53 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+GABARITO
+1. D
+2. B
+3. D
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 53
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 54 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+VMWARE
+Quando falamos de produtos, temos que buscar informações nos sites e documentos elaborados
+por seus fabricantes, além de “pescar” o que os examinadores andam cobrando nas provas! Vamos
+ver o que temos sobre o VMWare...
+vSphere
+O VMware vSphere é uma plataforma de virtualização completa, com um conjunto abrangente de
+serviços de infraestrutura e aplicativos. Essa plataforma de virtualização permite que os usuários
+virtualizem aplicativos de dimensionamento vertical e horizontal com confiança, redefine o
+significado de disponibilidade e simplifica o data center virtual. O resultado é uma infraestrutura
+altamente disponível, resiliente e sob demanda que é a base de qualquer ambiente de nuvem.
+Abaixo podemos ver uma figura que resume os serviços e na sequência veremos com mais
+detalhes.
+O produto VMware VirtualCenter (visto na parte de serviços de gerenciamento da figura acima)
+fornece um gerenciamento, automação operacional, otimização de recursos e alta disponibilidade
+a ambientes de TI de forma centralizada, simples, eficiente, segura e confiável. Essa é a
+propaganda do fabricante, claro!
+Vamos aos recursos oferecidos pelo vSphere (alguns já cobrados em provas de concurso):
+● A arquitetura do VMware vSphere Hypervisor fornece uma camada de virtualização de alto
+desempenho, robusta e comprovada na produção, permitindo que várias máquinas virtuais
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 54
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 55 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+(VMs) compartilhem recursos de hardware com desempenho que pode corresponder ao
+throughput original e, em alguns casos, excedê-lo;
+● O VMware vSphere Virtual Symmetric Multiprocessing permite a utilização de VMs
+ultrapotentes, que tenham até 128 CPUs virtuais;
+● O VMware vSphere Virtual Machine File System (VMFS) permite que as VMs acessem
+dispositivos de armazenamento compartilhados (Fibre Channel, iSCSI, entre outros) e é uma
+importante tecnologia habilitadora para outros componentes do vSphere, como o VMware
+vSphere Storage vMotion;
+● As APIs de armazenamento do VMware vSphere fornecem integração com soluções
+compatíveis terceirizadas de proteção de dados, múltiplos caminhos e array de disco;
+● O VMware vSphere Thin Provisioning fornece alocação dinâmica de capacidade de
+armazenamento compartilhado, permitindo que as organizações de TI implementem uma
+estratégia de armazenamento hierárquico e que reduzam as despesas com armazenamento
+em até 50%;
+● O VMware vSphere vMotion possibilita a migração em tempo real de máquinas virtuais
+entre servidores e switches virtuais, sem interrupção para usuários ou a perda de serviço,
+eliminando a necessidade de programar tempo de inatividade de aplicativos para
+manutenção planejada do servidor (figura abaixo);
+● O VMware vSphere Storage vMotion permite a migração em tempo real de discos da
+máquina virtual sem interromper os usuários, eliminando a necessidade de programar o
+tempo de inatividade de aplicativos para manutenção planejada do armazenamento ou
+durante as migrações de armazenamento;
+● O VMware vSphere High Availability (HA) permite a reinicialização automática, em poucos
+minutos e com um excelente custo-benefício para todos os aplicativos, no caso de falhas de
+hardware ou do sistema operacional;
+● O VMware vSphere Fault Tolerance (FT) fornece disponibilidade contínua de qualquer
+aplicativo no caso de falha de hardware, sem perda de dados nem tempo de inatividade
+(para cargas de trabalho de até 4 vCPUs);
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 55
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 56 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+● O VMware vSphere Data Protection é uma solução de backup e replicação. Fornece backups
+de armazenamento eficiente por meio de eliminação de duplicação de comprimento
+variável, recuperação rápida e replicação otimizada;
+● O VMware vShield Endpoint protege as máquinas virtuais com a transferência de soluções
+antivírus e antimalware sem a necessidade de agentes dentro da máquina virtual;
+● O VMware vSphere Virtual Volumes permite abstração para dispositivos de armazenamento
+externos (SAN e NAS), tornando-os capazes de reconhecer VMs;
+● O VMware vSphere Storage Policy-Based Management permite o gerenciamento comum
+entre camadas de armazenamento e automação de classe de serviço de armazenamento
+dinâmico por meio de um plano de controle orientado por políticas.
+Abaixo podemos ver componentes adicionais disponíveis na edição Enterprise (e já teve
+componente cobrado em prova de concurso, mesmo sendo da edição Enterprise!):
+● O VMware vSphere Distributed Resource Scheduler (DRS) fornece balanceamento de carga
+dinâmico e independente de hardware, bem como a alocação de recursos para VMs em um
+cluster, utilizando a automação orientada por políticas para reduzir a complexidade do
+gerenciamento e cumprir SLAs (Service Level Agreements) (figura abaixo);
+● O VMware vSphere Distributed Power Management automatiza a eficiência de energia nos
+clusters do vSphere Distributed Resource Scheduler, otimizando continuamente o consumo
+de energia do servidor dentro de cada cluster;
+● O VMware vSphere Reliable Memory coloca componentes essenciais do vSphere (como o
+hypervisor) nas regiões de memória identificadas como “confiáveis” no hardware com
+suporte. Isso protege ainda mais os componentes de erros de memória que não podem ser
+corrigidos;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 56
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 57 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+O VMware vSphere Big Data Extensions executa o Hadoop no vSphere para obter utilização,
+confiabilidade e agilidade mais avançadas. Esse componente oferece suporte a várias distribuições
+do Hadoop e permite que a TI implante, execute e gerencie cargas de trabalho do Hadoop em
+uma plataforma comum sem interrupções.
+ESXi
+O VMware ESXi (anteriormente ESX) é um hypervisor de nível empresarial tipo 1 (bare metal)
+utilizado em servidores de grande porte, desenvolvido para implantar e servir computadores
+virtuais. Como hypervisor tipo 1, o ESXi não é um software aplicativo instalado em um sistema
+operacional. Em vez disso, ele inclui e integra componentes vitais do sistema operacional, como
+um núcleo.
+Após a versão 4.1, o ESX foi renomeado para ESXi. O ESXi substitui o Service Console (um sistema
+==9c109==
+operacional rudimentar) por um sistema operacional mais integrado. O ESX/ESXi é o principal
+componente do conjunto de software VMware Infrastructure. O nome ESX originou-se como uma
+abreviação de Elastic Sky X, e o “i” significa “integrated”.
+Command Line Interface (CLI)
+Há um conjunto de comandos vSphere que permite a execução de tarefas de administração das
+VMs. No Linux, a instalação padrão armazena os arquivos nas seguintes localizações:
+● Scripts vSphere CLI: /usr/bin;
+● Aplicações PERL vSphere SDK: /usr/lib/vmware-vcli/apps;
+● Exemplos de scripts vSphere SDK para PERL: /usr/share/doc/vmware-vcli/samples.
+Em uma instalação padrão no Windows, os comandos CLI vSphere são colocados em C:\Program
+Files\VMware\VMware vSphere CLI\bin.
+Existe uma infinidade de comandos e não teria lógica ver todos! O importante é tentar entender a
+estrutura deles, para não cair em alguma pegadinha na prova! Abaixo podemos ver uma lista de
+quase todos os “grupos” de comandos, sendo que cada um tem uma lista de parâmetros possíveis.
+Na sequência veremos alguns exemplos e seus significados para termos uma ideia de sua estrutura.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 57
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 58 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+esxcli network: Namespace de rede para o gerenciamento de redes virtuais, incluindo switches
+virtuais e interfaces de rede. Podemos ver alguns exemplos e seus significados abaixo.
+network firewall get (cid:0) lê o status do firewall.
+network ip dns search list (cid:0) lista os domínios de busca atualmente configurados no host ESXi
+na ordem em que eles serão utilizados quando ocorrer a busca.
+network vswitch standard list (cid:0) lista os switches virtuais correntes no host ESXi.
+esxcli storage: inclui os comandos do núcleo do armazenamento e outros comandos de
+gerenciamento de armazenamento. Podemos ver alguns exemplos e seus significados abaixo.
+storage core adapter stats get (cid:0) lista o status para os HBA (Host Bus Adapters) SCSI no
+sistema.
+storage filesystem list (cid:0) lista os volumes disponíveis no host, incluindo as partições VMFS,
+NAS e VFAT.
+storage core device detached list (cid:0) lista todos os dispositivos que foram “desanexados”
+(detached) manualmente pela alteração dos seus estados no sistema.
+VMware NSX
+VMware NSX é uma plataforma de virtualização de rede que permite a criação e gerenciamento
+de redes definidas por software (SDN - Software Defined Networking). Essa plataforma foi
+projetada para fornecer uma infraestrutura de rede flexível e segura em ambientes virtualizados,
+fazendo com que as redes sejam tratadas da mesma forma que os servidores virtuais. As principais
+características do VMware NSX são mostradas a seguir.
+Virtualização de Rede
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 58
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 59 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+Enquanto o vSphere virtualiza recursos de computação, o NSX virtualiza a rede, permitindo que as
+operações de roteamento, comutação, firewall e balanceamento de carga sejam tratadas como
+software. Ou seja, as redes podem ser configuradas, gerenciadas e automatizadas por software,
+independentemente do hardware físico subjacente.
+Principais Funcionalidades
+As principais funcionalidades são:
+● Roteamento lógico (Logical Routing): Proporciona roteamento entre diferentes redes virtuais
+sem a necessidade de hardware físico dedicado;
+● Comutação lógica (Logical Switching): Cria sub-redes virtualizadas que podem se expandir
+por data centers;
+● Firewall distribuído (Distributed Firewall): Protege cargas de trabalho com uma política de
+firewall baseada em software que pode ser aplicada em cada máquina virtual;
+● Segurança e microsegmentação: Isolamento e proteção de diferentes partes da rede com
+políticas de segurança altamente específicas. A micro-segmentação é um dos maiores
+destaques do NSX;
+● VPN e balanceamento de carga: Suporte integrado para VPNs e balanceamento de carga
+sem a necessidade de dispositivos físicos;
+● Integração com nuvens e ambientes multi-nuvem: Pode ser integrado a nuvens públicas,
+como AWS e Microsoft Azure, permitindo um ambiente de rede híbrido.
+Automação e Agilidade
+O NSX permite automação de muitas tarefas de rede, incluindo a criação de redes, aplicação de
+políticas de segurança e provisionamento de novos serviços.
+Segurança Avançada
+Voltando ao assunto micro-segmentação, uma das maiores vantagens do NSX é a segurança
+aprimorada por meio dela. Cada carga de trabalho pode ter suas próprias políticas de segurança,
+reduzindo a superfície de ataque.
+NSX-T e NSX-V
+Em relação a essas duas versões, temos que:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 59
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 60 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+● NSX-V (NSX for vSphere): É a versão mais antiga do NSX, fortemente integrada ao VMware
+vSphere;
+● NSX-T: É uma evolução do NSX, sendo independente de vSphere. Foi projetada para
+suportar ambientes heterogêneos e multi-nuvem, como Kubernetes e OpenStack.
+VMware vCenter Server
+É uma solução centralizada para gerenciamento de ambientes VMware vSphere. Essa solução
+facilita o gerenciamento de hosts ESXi e máquinas virtuais (VMs), oferecendo uma interface de
+administração centralizada. As principais funções são:
+● Criação e gerenciamento de VMs e clusters de hosts;
+● Gerenciamento de recursos, tais como CPU, memória e rede;
+● Implementação de alta disponibilidade (HA - High Availability) e Distributed Resource
+Scheduler (DRS);
+● Integração com VMware NSX e vRealize para operações e automação.
+VMware vCloud Director
+É uma ferramenta de gerenciamento de cloud que permite que provedores ofereçam infraestrutura
+como serviço (IaaS - Infrastructure as a Service) para múltiplos clientes, com separação segura. As
+principais funções são:
+● Criação e gerenciamento de data centers virtuais para clientes distintos;
+● Implementação de ambientes multiclientes, com controle granular de acesso e recursos;
+● Portal de autosserviço para usuários criarem e gerenciarem suas próprias VMs, redes e
+armazenamento;
+● Integração com NSX para fornecer redes segmentadas e seguras.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 60
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 61 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+VMware vRealize Automation (vRA)
+É uma plataforma de automação de infraestrutura que permite a implementação e gestão de
+ambientes híbridos e multi-cloud com automação e políticas centralizadas. As principais funções
+são:
+● Criação de fluxos de trabalho automatizados para provisionamento de infraestrutura;
+● Orquestração (processo de automatizar e coordenar tarefas e processos em sistemas de TI)
+de automação para ambientes multi-cloud;
+● Permite o autoatendimento e governança através de um portal onde os usuários podem
+solicitar e gerenciar seus recursos;
+● Aplicação de políticas de conformidade e quotas.
+VMware vRealize Log Insight
+É uma ferramenta de análise e gestão de logs para ambientes VMware e de terceiros. Ela ajuda a
+identificar problemas e tendências por meio da análise centralizada de logs. As principais funções
+são:
+● Coleta e centralização de logs de servidores, redes e infraestrutura;
+● Análise em tempo real para a detecção de anomalias e possíveis falhas;
+● Dashboards (ferramentas gráficas que exibem informações e métricas-chave em um painel
+unificado) personalizáveis para visualização e análise de logs;
+● Integração com vRealize Operations para monitoramento proativo.
+VMware vRealize Operations (vROps)
+É uma plataforma de gerenciamento de operações que fornece monitoramento de desempenho,
+capacidade e “saúde” do ambiente virtualizado. As principais funções são:
+● Monitoramento proativo de infraestrutura com alertas baseados em políticas;
+● Planejamento de capacidade e otimização de recursos;
+● Análise preditiva (dados, algoritmos estatísticos e técnicas de aprendizado de máquina para
+identificar padrões e prever resultados futuros) e resolução automatizada de problemas;
+● Integração com outras ferramentas VMware, como vCenter e NSX, para insights
+(percepções) completos.
+VMware vRealize Orchestrator (vRO)
+É uma ferramenta de orquestração (processo de automatizar e coordenar tarefas e processos em
+sistemas de TI) de fluxo de trabalho que permite criar automações complexas em ambientes
+VMware e com integração com ferramentas de terceiros. As principais funções são:
+● Criação e execução de fluxos de trabalho automatizados e complexos;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 61
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 62 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+● Integração com vCenter, vRealize Automation e outras soluções VMware;
+● Suporte para automação de tarefas repetitivas e gerenciamento de configuração;
+● Biblioteca de workflows (sequências de tarefas ou processos organizados para alcançar um
+objetivo específico) pré-definidos para diversas funções de gerenciamento de infraestrutura.
+Referência Bibliográfica
+VMWare. Disponível em <https://www.vmware.com>.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 62
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 63 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+QUESTÕES COMENTADAS - FGV
+1. (FGV/TCE-PA/2024) Uma empresa possui uma aplicação comercial disponível na internet. Essa
+aplicação opera 24 horas por dia e está hospedada em um provedor que possui infraestrutura
+de virtualização da VMWare.
+Em um determinado dia, o servidor onde estava sendo executada a máquina virtual
+responsável pela aplicação desta empresa sofreu uma sobrecarga de energia e parou de
+funcionar repentinamente. Uma funcionalidade da infraestrutura de virtualização da VMWare
+permitiu que esta aplicação fosse rapidamente reiniciada em outro servidor.
+Diante do exposto, a funcionalidade VMWare que permitiu que essa máquina virtual fosse
+reiniciada em outro servidor nas condições apresentadas foi
+A) VMWare vMotion.
+B) VMWare DRS (Distributed Resourse Scheduler).
+C) VMWare HA (High Availability).
+D) VMWare HotSwap.
+E) ESXi (Elastic Sky X Integrated).
+Comentários:
+A) O vMotion permite a migração a quente de máquinas virtuais entre hosts sem desligá-las. Como
+o host sofreu uma falha repentina (parou de funcionar), então não houve como migrar “ao vivo”.
+B) O VMWare DRS distribui automaticamente as VMs entre hosts para balancear carga de recursos.
+Ele atua de forma preventiva, não como recuperação de falhas.
+C) CORRETA - O VMWare HA (High Availability) detecta quando um host falha e reinicia
+automaticamente as VMs em outros hosts do cluster. É exatamente o cenário descrito, ou seja, o
+host caiu e a VM foi reiniciada em outro servidor.
+D) VMWare HotSwap refere-se à capacidade de substituir componentes (ex.: discos, fontes de
+energia) sem desligar o equipamento.
+E) ESXi (Elastic Sky X Integrated) é o próprio hipervisor tipo 1 da VMware.
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 63
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 64 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+LISTA DE QUESTÕES - FGV
+1. (FGV/TCE-PA/2024) Uma empresa possui uma aplicação comercial disponível na internet. Essa
+aplicação opera 24 horas por dia e está hospedada em um provedor que possui infraestrutura
+de virtualização da VMWare.
+Em um determinado dia, o servidor onde estava sendo executada a máquina virtual
+responsável pela aplicação desta empresa sofreu uma sobrecarga de energia e parou de
+funcionar repentinamente. Uma funcionalidade da infraestrutura de virtualização da VMWare
+permitiu que esta aplicação fosse rapidamente reiniciada em outro servidor.
+Diante do exposto, a funcionalidade VMWare que permitiu que essa máquina virtual fosse
+reiniciada em outro servidor nas condições==9c109== apresentadas foi
+A) VMWare vMotion.
+B) VMWare DRS (Distributed Resourse Scheduler).
+C) VMWare HA (High Availability).
+D) VMWare HotSwap.
+E) ESXi (Elastic Sky X Integrated).
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 64
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 65 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+GABARITO
+1. C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 65
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 66 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+HYPER-V
+O Hyper-V foi lançado pela primeira vez junto com o Windows Server 2008 e está disponível sem
+custo adicional para todos os Windows Server e Windows 8 e posteriores. Nas versões anteriores
+ao Windows 8, era utilizado o Windows Virtual PC como componente de virtualização para clientes
+do Windows NT.
+Hyper-V é uma tecnologia que permite a
+virtualização do hardware em um computador
+físico. Ou seja, é possível criar e gerenciar
+computadores virtuais e seus recursos, onde
+cada máquina virtual (VM) é considerada um
+sistema isolado (o conceito clássico de VM,
+como já vimos). O Hyper-V é utilizado em
+conjunto com a tecnologia VDI (Virtual
+Desktop Infrastructure).
+O Hyper-V é baseado no hypervisor, uma
+camada adicional entre os recursos físicos e
+virtuais, responsável pelo gerenciamento, para
+que os recursos de hardware da máquina
+sejam distribuídos eficientemente entre as
+VMs.
+A arquitetura do Hyper-V é mostrada na figura abaixo.
+A partição é a unidade básica de isolamento suportada pelo hypervisor. Uma partição é composta
+por um espaço de endereço físico e um ou mais processadores virtuais. Além disso, a uma partição
+podem ser atribuídos os recursos de hardware específico (memória, dispositivos e ciclos de CPU)
+e as permissões de determinados direitos de acesso.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 66
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 67 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+A partição parent (pai) é uma partição que cria partições filho (child) e contém uma pilha de
+virtualização (Virtualization Stack) para controlar as partições filhas. A partição child (filha) é o
+software rodando dentro de uma partição. O hóspede pode consistir em um sistema operacional
+cheio de recursos ou um kernel pequeno, para fins especiais.
+Além dos conceitos acima, alguns outros são:
+● Hypercalls: servem para a comunicação ente as camadas das partições com o hypervisor;
+● Virtualization Stack (Pilha de Virtualização): os componentes de virtualização hospedados na
+partição pai são mencionados coletivamente como a pilha de virtualização. A pilha de
+virtualização é executada na partição pai e faz acesso direto ao hardware do computador
+host. Na implementação do Microsoft Hyper-V do modelo hypervisor tipo 1, a pilha de
+virtualização é composta pelos seguintes componentes:
+o Virtual Machine Management Service;
+o Virtual Machine Worker Service;
+o Virtual Devices (Dispositivos Virtuais);
+o Virtualization Infrastructure Driver (VID): interface no nível do kernel da partição pai
+para o hypervisor do Windows usando interfaces de API definidas (hypercalls). O VID
+fornece serviços para as interfaces de gerenciamento administrativo e de trabalho em
+execução no modo de usuário e se comunica com o hypervisor do Windows para
+coordenar a execução de máquinas virtuais;
+o Windows Hypervisor Interface Library;
+o Virtualization Service Providers (VSP);
+o Virtual Machine Bus (VMBus);
+● Virtual Machine Bus (VMBus): canal de comunicação entre a partição pai e as partições filhas.
+O objetivo do VMBus é fornecer um mecanismo de comunicação altamente otimizado entre
+as partições virtuais, diferente de outras técnicas que são mais lentas devido à maior
+sobrecarga que impõe a emulação;
+● Virtualization Services Providers (VSP): estão hospedados na partição pai e proporcionam
+uma forma de publicação de serviços para partições filho, fornecendo recursos de I/O
+relacionados com os Virtualization Service Clients (VSCs) rodando nas partições filho. VSPs
+são o ponto de extremidade do servidor e VSCs são o ponto de extremidade do cliente que
+viabilizam as comunicações cliente/servidor para troca de informações sobre as
+funcionalidades dos dispositivos. Todas as comunicações entre os VSPs e os VSCs são feitas
+sobre o VMBus;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 67
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 68 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+● Integration Services: conjunto de utilitários no Microsoft Hyper-V, projetado para aprimorar
+o desempenho do sistema operacional convidado de uma máquina virtual. O Hyper-V
+Integration Services otimiza os drivers dos ambientes virtuais para fornecer aos usuários
+finais uma melhor experiência (parece papo de vendedor, né?). Resumindo: são serviços que
+permitem que a máquina virtual se comunique com o host Hyper-V;
+● Virtualization Services Clients (VSC): são dispositivos sintéticos que residem na partição filha
+que usam recursos de hardware fornecidos pelos VSPs na partição pai, comunicando sobre
+o VMBus. VSCs são automaticamente disponibilizados para a instalação quando os
+Integration Services (serviços de Integração) estão instalados na partição filha, permitindo
+que o sistema operacional virtualizado utilize dispositivos de hardware sintéticos
+(dispositivos virtuais mapeados diretamente para os dispositivos físicos). Sem o Integration
+Services instalado, uma partição filha só pode usar dispositivos emulados (drivers projetados
+para suportar sistemas operacionais antigos);
+● Checkpoint (ponto de verificação): é uma captura instantânea do estado do sistema
+(semelhante ao backup). Um log de recuperação controla os dados do evento que entraram
+no sistema desde o último ponto de verificação;
+● Processor compatibility mode: recurso introduzido no Windows Server 2008 R2. O modo de
+compatibilidade do processador permite mover uma máquina virtual (VM) em execução ou
+salvar o estado entre hosts de virtualização que usam diferentes gerações de processadores.
+A partir da arquitetura apresentada acima, vamos ver a seguir alguns recursos oferecidos pelo
+Hyper-V.
+Amplo suporte a sistemas Operacionais: executa, simultaneamente, diferentes tipos de sistemas
+operacionais (32 bits e 64 bits). Ex.: Windows e algumas distribuições Linux (Suse, Red Hat, entre
+outras distribuições);
+Extensibilidade: O Hyper-V tem como base os padrões de interface Windows Management
+Instrumentation (WMI) e as interfaces de programação de aplicativo (APIs) para permitir que,
+independente de fornecedores de software, os desenvolvedores criem rapidamente ferramentas
+personalizadas, utilitários e melhorias para a plataforma de virtualização;
+Balanceamento de Carga (Network Load Balancing): O Hyper-V inclui capacidades de switch virtual
+que fornecem a possibilidade de usar o Windows Network Load Balancing (NLB) para serviço de
+balanceamento de carga em máquinas virtuais rodando em servidores diferentes;
+Arquitetura Microkernelizada: O Hyper-V tem um hypervisor com microkernel de 64 bits que
+permite que a plataforma forneça uma ampla gama de dispositivos de suporte (drivers), um melhor
+desempenho e maior segurança;
+Virtualização Assistida por Hardware: O Hyper-V exige e usa as tecnologias de virtualização por
+hardware Intel VT ou AMD-V;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 68
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 69 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+Arquitetura de Hardware Compartilhado: O Hyper-V inclui as arquiteturas de Virtualization Service
+Provider (VSP) e Virtualization Service Client (VSC), o que proporciona maior acesso e utilização dos
+recursos de hardware, como discos, rede e vídeo;
+Migração Rápida (Quick Migration): O Hyper-V oferece a possibilidade de migrar uma máquina
+virtual em execução de um computador físico para outro com um mínimo de paralisação,
+alavancando capacidades de alta disponibilidade do Windows Server com as ferramentas de
+gerenciamento do System Center;
+Migração com o CmdLet Move-VM: O cmdlet Move-VM move uma máquina virtual (VM) de um
+host Hyper-V para outro sem precisar desligar a VM (live migration, se configurado), ou apenas
+transfere os arquivos de armazenamento para outro local, dependendo dos parâmetros. A sintaxe
+básica é:
+Move-VM -Name <NomeVM> -DestinationHost <NomeDoHostDestino>
+Exemplo para mover uma VM para outro host (live migration):
+Move-VM -Name "VMTeste01" -DestinationHost "HyperV-Host02"
+→ Isso move a VM VMTeste01 para o host HyperV-Host02
+Escalabilidade: O Hyper-V inclui suporte para múltiplos processadores e núcleos no host e melhoria
+da memória dentro de máquinas virtuais. Tal suporte permite que ambientes de virtualização sejam
+dimensionados para suportar um grande número de VMs em um determinado host, continuando
+a potencializar a rápida migração para a escalabilidade em vários hosts. O Hyper-V R2 provê mais
+dois recursos de escalabilidade para sua infraestrutura:
+● Suporte para mais de 64 CPUs lógicas no pool de processadores do host: Além disso, o
+Hyper-V pode suportar até quatro processadores lógicos por máquina virtual, permitindo
+que os sistemas operacionais de servidor possam utilizar-se do recurso de
+multiprocessamento para aplicações que precisem do recurso;
+● Suporte ao Core Parking: Permite que um núcleo (core) sem uso entre em estado inativo,
+economizando energia.
+Suporte a Multiprocessadores Simétricos: O Hyper-V oferece suporte para até quatro
+processadores em um ambiente de máquina virtual, a fim de tirar vantagem de aplicações
+multithreaded em execução em uma máquina virtual;
+Snapshots de Máquinas Virtuais: O Hyper-V oferece a capacidade de tirar snapshots de uma
+máquina virtual em execução para que seja possível voltar ao estado anterior, melhorando soluções
+de backup e recuperação de desastres;
+Live Migration: Presente a partir do Hyper-V R2, o Live Migration permite mover uma VM de um
+servidor Hyper-V para outro sem cair a conexão da rede e sem qualquer tempo de inatividade
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 69
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 70 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+percebido pelo usuário ou a interrupção de outros serviços que o desempenho possa retardar por
+alguns segundos;
+O SMB 3.0 trouxe recursos como SMB Transparent Failover, SMB Multichannel e criptografia,
+permitindo que discos e configurações de VMs sejam armazenados em compartilhamentos SMB
+de forma altamente disponível e com suporte a Live Migration;
+Cluster Shared Volumes: É um recurso de Failover Clustering disponível no Windows Server 2008
+R2 que fornece um único e consistente namespace para que todos os nós do cluster vejam o
+mesmo armazenamento. CSVs são altamente recomendados para cenários de Live Migration;
+Suporte para Unidades de Armazenamento Hot-Swap: Na versão R2 do Hyper-V, pode-se
+adicionar ou remover discos rígidos virtuais (VHDs) e discos pass through de uma VM em execução
+sem a necessidade de desligar e reiniciar a mesma;
+Modo de Compatibilidade de Processadores: Este modo (presente no Hyper-V R2) permite a
+migração de uma VM entre máquinas host com a mesma arquitetura de processador (AMD ou
+Intel). Isso torna mais fácil a atualização da infraestrutura de hosts Hyper-V, simplificando a
+migração das VMs de máquinas host rodando em hardware antigo a máquinas host rodando em
+um hardware mais novo;
+Desempenho: O Hyper-V pode prover diversos recursos para aprimorar seu desempenho. Dentre
+eles, podemos destacar o suporte a 384 VMs com processador virtual simples, 256 VMs com
+processador virtual dual e 128 VMs com processadores virtuais quad.
+Remote FX: Os usuários são capazes de trabalhar remotamente em um ambiente de desktop
+Windows Aero, assistir vídeo full-motion, desfrutar de animações Silverlight, e executar aplicativos
+3D dentro de uma VM Hyper-V;
+Dynamic Memory: Permite uma maior densidade (escalabilidade) de servidores e estações virtuais
+por servidor físico, sem degradar o desempenho do servidor host. Abaixo podemos ver uma figura
+com o controle deslizante do Dynamic Memory, onde se escolhe mais desempenho ou maior
+escalabilidade
+Para a instalação do Hyper-V é necessário habilitar a "role" hyper-V no Windows Server. Tendo
+como exemplo o Windows Server 2008, os requisitos do sistema para viabilizar a habilitação do
+Hyper-V são:
+● Windows Server 2008 Standard, Enterprise ou Datacenter Server x64 Edition;
+● Suporte à Virtualização Assistida por Hardware (Intel VT ou AMD-V);
+● O Suporte ao Data Execution Protection (DEP) deve estar habilitado no hardware – AMD NX
+bit (no execute bit) ou Intel XD bit (execute disable bit).
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 70
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 71 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+Para instalar a "role" Hyper-V, basta ir em "Server Manager", através das Ferramentas
+Administrativas (Administrative Tools):
+Depois é só clicar em Adicionar Funções (Add Roles), escolher a opção Hyper-V em "Roles" e
+seguir o tradicional "Next", "Next" do Windows...
+Entrada/Saída e Armazenamento
+O Hyper-V oferece três tipos de controladores virtuais: IDE, SCSI e adaptadores de barramento de
+host virtual (HBAs).
+IDE: Os controladores IDE expõem discos IDE para a máquina virtual. O controlador IDE é emulado
+e é o único controlador que está disponível para VMs convidadas que executam uma versão mais
+antiga do Windows sem a máquina virtual Integration Services. A E/S de disco executada usando
+o driver de filtro IDE que é fornecida com a máquina virtual Integration Services é significativamente
+melhor do que o desempenho de E/S de disco fornecido com o controlador IDE emulado.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 71
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 72 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+SCSI (controlador SAS): Os controladores SCSI expõem discos SCSI para a máquina virtual, e cada
+controlador SCSI virtual pode dar suporte a até 64 dispositivos. Na verdade, com VMs de geração
+2, é o único tipo de controlador possível. Introduzido no Windows Server 2012 R2, esse controlador
+é relatado como SAS para dar suporte a VHDX compartilhado.
+HBAs de Fibre Channel virtual: Os HBAs podem ser configurados para permitir o acesso direto
+para máquinas virtuais a Fibre Channel e Fibre Channel LUNs FCoE (Ethernet). Discos de Fibre
+Channel virtual ignoram o sistema de arquivos NTFS na partição raiz, o que reduz o uso da CPU de
+E/S de armazenamento.
+Discos virtuais: Os discos podem ser expostos às máquinas virtuais por meio dos controladores
+virtuais. Esses discos podem ser discos rígidos virtuais que são abstrações de arquivo de um disco
+ou um disco de passagem no host.
+Discos rígidos virtuais: Há dois formatos de disco rígido virtual, VHD e VHDX. Cada um desses
+formatos dá suporte a três tipos de arquivos de disco rígido virtual. Veremos a seguir cada um
+deles.
+Formato VHD: era o único formato de disco rígido virtual com suporte do Hyper-V em versões
+anteriores. Introduzido no Windows Server 2012, o formato VHD foi modificado para permitir um
+melhor alinhamento, o que resulta em um desempenho significativamente melhor em novos discos
+de setor grande.
+Qualquer VHD movido de uma versão anterior não é convertido automaticamente para esse novo
+formato de VHD aprimorado. Para converter em um novo formato VHD, existe um comando do
+Windows PowerShell:
+Convert-VHD –Path E:\vms\testvhd\test.vhd –DestinationPath E:\vms\testvhd\test-
+converted.vhd
+Formato VHDX: é um novo formato de disco rígido virtual introduzido no Windows Server 2012,
+que permite criar discos virtuais de alto desempenho resilientes de até 64 terabytes. Os benefícios
+desse formato incluem:
+● Suporte para capacidade de armazenamento de disco rígido virtual de até 64 terabytes;
+● Proteção contra dados corrompidos durante falhas de energia, registrando alterações de
+estruturas de metadados VHDX;
+● Capacidade de armazenar metadados personalizados sobre um arquivo, que um usuário
+pode querer registrar, como versão do sistema operacional ou patches aplicados.
+Ao atualizar para o Windows Server 2016, a Microsoft recomenda a conversão de todos os arquivos
+VHD para o formato VHDX devido a esses benefícios.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 72
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 73 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+Discos de passagem: O VHD em uma máquina virtual pode ser mapeado diretamente para um
+disco físico ou LUN (número de unidade lógica), em vez de para um arquivo VHD. O benefício é
+que essa configuração ignora o sistema de arquivos NTFS na partição raiz, o que reduz o uso da
+CPU de e/s de armazenamento. O risco é que os discos físicos ou LUNs podem ser mais difíceis de
+se mover entre máquinas que arquivos VHD. Discos de passagem devem ser evitados devido às
+limitações introduzidas com cenários de migração de máquina virtual.
+Comutador/switch virtual
+Um comutador (switch) virtual do Hyper-V fornece a capacidade de conectar máquinas virtuais
+(VMs) a redes que são externas ao host do Hyper-V, incluindo a intranet e a Internet. Também é
+possível se conectar a redes virtuais no servidor que executa o Hyper-V ao implantar a rede definida
+pelo software (SDN).
+==9c109==
+O comutador virtual Hyper-V é um comutador de rede Ethernet de camada 2 baseado em software
+que está disponível no Hyper-V Manager quando se instala a função de servidor Hyper-V. Ele inclui
+recursos gerenciados e extensíveis programaticamente para conectar VMs a redes virtuais e à rede
+física. Além disso, o Comutador Virtual Hyper-V fornece imposição de política para níveis de
+segurança, de isolamento e de serviço. Um detalhe: o Comutador Virtual Hyper-V dá suporte
+apenas a Ethernet e não dá suporte a quaisquer outras tecnologias de LAN (rede local) com fio,
+como Infiniband e Fibre Channel.
+Abaixo podemos ver a ilustração de uma VM tem uma NIC (interface de rede) virtual que está
+conectada ao switch virtual do Hyper-V por meio de uma porta de switch.
+Alguns dos principais recursos incluídos no Switch Virtual Hyper-V são:
+● Proteção de envenenamento ARP/ND (falsificação): fornece proteção contra uma VM mal-
+intencionada usando a falsificação do ARP (protocolo de resolução de endereço) para roubar
+endereços IP de outras VMS. Fornece proteção contra ataques que podem ser iniciados
+para IPv6 usando falsificação ND (Neighbor Discovery - Descoberta de Vizinhos);
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 73
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 74 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+● Proteção do DHCP Guard: protege contra uma VM mal-intencionada que representa a si
+mesma como um servidor DHCP para ataques Man-In-The-Middle;
+● ACLs de porta: fornece a filtragem de tráfego com base nos endereços/intervalos de
+controle de acesso à mídia (endereços MAC) ou endereços IP, o que permite configurar o
+isolamento de rede virtual;
+● Modo de tronco para uma VM: permite que os administradores configurem uma VM
+específica como uma solução de virtualização e direcionam o tráfego de várias VLANs para
+essa VM;
+● Monitoramento de tráfego de rede: permite que os administradores revisem o tráfego que
+está atravessando o comutador de rede;
+● VLAN isolada (privada): permite a segregação do tráfego em várias VLANs (Virtual LANs)
+para estabelecer mais facilmente comunidades de locatário isoladas.
+Backup
+O System Center Data Protection Manager (DPM) protege as máquinas virtuais do Hyper-V ao fazer
+backup dos dados das máquinas virtuais. É possível realizar backup dos dados em nível de host
+Hyper-V para habilitar a recuperação de dados em nível de VM ou de arquivo, ou fazer backup em
+nível de convidado para habilitar a recuperação em nível de aplicativo.
+O DPM pode executar um host ou um backup em nível de convidado das VMs do Hyper-V. No
+nível do host, o agente de proteção do DPM é instalado no servidor host ou no cluster do Hyper-
+V e protege todos os arquivos de dados e VMs em execução no host. No nível do convidado, o
+agente é instalado em cada máquina virtual e protege a carga de trabalho presente no
+computador.
+Os dois métodos têm vantagens e desvantagens, como veremos a seguir.
+Os backups em nível de host são flexíveis porque eles funcionam independentemente do tipo de
+sistema operacional em execução nos computadores convidados e não exigem a instalação do
+agente de proteção do DPM em cada VM. Se implantar novamente o nível de host, é possível
+recuperar uma VM, ou os arquivos e pastas (recuperação em nível de item).
+O nível de convidado será útil se for desejada a proteção de cargas de trabalho específicas em
+execução em uma VM. No nível do host, é possível recuperar uma VM inteira ou arquivos
+específicos, mas não será possível recuperar no contexto de um aplicativo específico. Por exemplo,
+para recuperar itens específicos do SharePoint de uma VM com backup, deve-se fazer backup da
+VM em nível de convidado.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 74
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 75 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+QUESTÕES COMENTADAS - FGV
+1. (FGV/IBGE/2016) Um analista de suporte utilizou o novo formato suportado pelo serviço
+Hyper-V do Windows Server 2012 para configurar os discos virtuais de um servidor. Nesse
+caso, a capacidade máxima de armazenamento e o nome do novo formato são,
+respectivamente:
+A) 64 TB e VHDX;
+B) 128 TB e VHDX;
+C) 256 TB e VHD;
+D) 512 TB e VHD;
+E) 1024 TB e VHDX.
+Comentários:
+Formato VHDX: é um novo formato de disco rígido virtual introduzido no Windows Server 2012,
+que permite criar discos virtuais de alto desempenho resilientes de até 64 terabytes. Os benefícios
+desse formato incluem:
+● Suporte para capacidade de armazenamento de disco rígido virtual de até 64 terabytes;
+● Proteção contra dados corrompidos durante falhas de energia, registrando alterações de
+estruturas de metadados VHDX;
+● Capacidade de armazenar metadados personalizados sobre um arquivo, que um usuário
+pode querer registrar, como versão do sistema operacional ou patches aplicados.
+Gabarito: A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 75
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 76 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+LISTA DE QUESTÕES - FGV
+1. (FGV/IBGE/2016) Um analista de suporte utilizou o novo formato suportado pelo serviço
+Hyper-V do Windows Server 2012 para configurar os discos virtuais de um servidor. Nesse
+caso, a capacidade máxima de armazenamento e o nome do novo formato são,
+respectivamente:
+A) 64 TB e VHDX;
+B) 128 TB e VHDX;
+C) 256 TB e VHD;
+D) 512 TB e VHD;
+E) 1024 TB e VHDX.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 76
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 77 ---
+Evandro Dalla Vecchia
+Aula 01 - Evandro Dalla Vecchia
+GABARITO
+1. A
+==9c109==
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Arquitetura de Computadores - 2026 (Pós-Edital) 77
+www.estrategiaconcursos.com.br 78
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA

@@ -1,0 +1,3222 @@
+
+--- PÁGINA 1 ---
+Aula 08 - André Castro
+DataPrev (Perfil 6: Gestão de Serviços
+de TIC) Redes de Computadores - 2026
+(Pós-Edital)
+Autor:
+André Castro
+08 de Julho de 2026
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 2 ---
+André Castro
+Aula 08 - André Castro
+Índice
+.1..). .M...P..L..S.. .-.. .T..e..o..r.i.a....................................................................................................................................................................4
+.2..). .M...P..L..S.. .-.. .Q..u..e..s..t.õ..e..s.. .C...o..m...e..n..t.a..d..a..s. .-.. .C..e..b..r.a..s..p..e.....................................................................................................................1..2
+.3..). .M...P..L..S.. .-.. .Q..u..e..s..t.õ..e..s.. .C...o..m...e..n..t.a..d..a..s. .-.. .F..C..C..............................................................................................................................1..8
+.4..). .M...P..L..S.. .-.. .Q..u..e..s..t.õ..e..s.. .C...o..m...e..n..t.a..d..a..s. .-.. .F..G...V.............................................................................................................................2..4
+.5..). .M...P..L..S.. .-.. .Q..u..e..s..t.õ..e..s.. .C...o..m...e..n..t.a..d..a..s. .-.. .C..e..s..g..r.a..n..r.i.o...................................................................................................................2..8
+.6..). .M...P..L..S.. .-.. .L..is..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s.. .-. .C..e..b..r..a..s.p..e.............................................................................................................................3..0
+.7..). .M...P..L..S.. .-.. .L..is..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s.. .-. .F..C...C.....................................................................................................................................3..4
+.8..). .M...P..L..S.. .-.. .L..is..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s.. .-. .F..G...V.....................................................................................................................................3..8
+.9..). .M...P..L..S.. .-.. .L..is..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s.. .-. .C..e..s..g..r.a..n..r..io...........................................................................................................................4..1
+.1..0..). .P..r.o..t.o..c..o..l.o..s.. .e.. .T..e..c..n..o..lo..g..i.a..s.. .d..a.. .C...a..m...a..d..a.. .d..e.. .T..r.a..n..s..p..o..r.t.e.. .-. .T..e..o..r..ia.......................................................................................4..3
+.1..1..). .P..r.o..t.o..c..o..l.o..s.. .e.. .T..e..c..n..o..lo..g..i.a..s.. .d..a.. .C...a..m...a..d..a.. .d..e.. .T..r.a..n..s..p..o..r.t.e.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .C...e..b..r.a..s..p..e.........................................4..7
+.1..2..). .P..r.o..t.o..c..o..l.o..s.. .e.. .T..e..c..n..o..lo..g..i.a..s.. .d..a.. .C...a..m...a..d..a.. .d..e.. .T..r.a..n..s..p..o..r.t.e.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .F..C...C..................................................4..8
+.1..3..). .P..r.o..t.o..c..o..l.o..s.. .e.. .T..e..c..n..o..lo..g..i.a..s.. .d..a.. .C...a..m...a..d..a.. .d..e.. .T..r.a..n..s..p..o..r.t.e.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .F..G...V..................................................4..9
+.1..4..). .P..r.o..t.o..c..o..l.o..s.. .e.. .T..e..c..n..o..lo..g..i.a..s.. .d..a.. .C...a..m...a..d..a.. .d..e.. .T..r.a..n..s..p..o..r.t.e.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s.t.õ..e..s.. .-. .C...e..b..r.a..s..p..e.................................................5..0
+.1..5..). .P..r.o..t.o..c..o..l.o..s.. .e.. .T..e..c..n..o..lo..g..i.a..s.. .d..a.. .C...a..m...a..d..a.. .d..e.. .T..r.a..n..s..p..o..r.t.e.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s.t.õ..e..s.. .-. .F...C..C..........................................................5..1
+.1..6..). .P..r.o..t.o..c..o..l.o..s.. .e.. .T..e..c..n..o..lo..g..i.a..s.. .d..a.. .C...a..m...a..d..a.. .d..e.. .T..r.a..n..s..p..o..r.t.e.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s.t.õ..e..s.. .-. .F...G..V..........................................................5..2
+.1..7..). .T..C..P... .-. .T..e..o..r.i.a...................................................................................................................................................................5..3
+.1..8..). .T..C..P... .-. .Q...u..e..s..t.õ..e..s. .C...o..m...e..n..t.a..d..a..s.. .-. .C...e..b..r.a..s..p..e.....................................................................................................................6..7
+.1..9..). .T..C..P... .-. .Q...u..e..s..t.õ..e..s. .C...o..m...e..n..t.a..d..a..s.. .-. .F..C...C..............................................................................................................................7..3
+.2..0..). .T..C..P... .-. .Q...u..e..s..t.õ..e..s. .C...o..m...e..n..t.a..d..a..s.. .-. .F..G...V..............................................................................................................................8..1
+.2..1..). .T..C..P... .-. .Q...u..e..s..t.õ..e..s. .C...o..m...e..n..t.a..d..a..s.. .-. .C...e..s.g..r..a..n..r.i.o...................................................................................................................8..5
+.2..2..). .T..C..P... .-. .L..i.s..t.a.. .d..e.. .Q..u..e..s..t.õ..e..s.. .-. .C...e..b..r.a..s..p..e.............................................................................................................................8..7
+.2..3..). .T..C..P... .-. .L..i.s..t.a.. .d..e.. .Q..u..e..s..t.õ..e..s.. .-. .F..C...C......................................................................................................................................9..1
+.2..4..). .T..C..P... .-. .L..i.s..t.a.. .d..e.. .Q..u..e..s..t.õ..e..s.. .-. .F..G...V......................................................................................................................................9..7
+.2..5..). .T..C..P... .-. .L..i.s..t.a.. .d..e.. .Q..u..e..s..t.õ..e..s.. .-. .C...e..s..g..r.a..n..r.i.o.........................................................................................................................1..0..0
+.2..6..). .U..D...P.. .-. .T...e..o..r.i.a................................................................................................................................................................1..0..3
+.2..7..). .U..D...P.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .C...e..b..r.a..s..p..e...................................................................................................................1..0..6
+.2..8..). .U..D...P.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .F...C..C............................................................................................................................1..0..9
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 2
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 3 ---
+André Castro
+Aula 08 - André Castro
+Índice
+.2..9..). .U..D...P.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s. .-.. .C..e..b..r.a..s..p..e...........................................................................................................................1..1..1
+.3..0..). .U..D...P.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s. .-.. .F..C..C....................................................................................................................................1..1..3
+.3..1..). .S..C...T..P.. .-. .T...e..o..r.i.a..............................................................................................................................................................1..1..5
+.3..2..). .S..C...T..P.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .F...G..V..........................................................................................................................1..1..7
+.3..3..). .S..C...T..P.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s. .-.. .F..G...V.................................................................................................................................1..1..9
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 3
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 4 ---
+André Castro
+Aula 08 - André Castro
+MPLS (MULTIPROTOCOL LABEL SWITCHING)
+O protocolo MPLS (MultiProtocol Label Switching) surgiu como alternativa de implementação ao
+protocolo IP puro pelos fabricantes para buscar garantir certa otimização no roteamento dos pacotes na
+rede, com critérios de QoS. ,0
+Diversas operadoras utilizam essa tecnologia como forma de prover capacidade de tratar tráfegos
+específicos para serviços específicos demandados pelos clientes.
+Diz-se que é um protocolo que implementa engenharia de tráfego, pois ele é capaz de criar rotas virtuais
+específicas com o devido controle da qualidade do enlace, como o controle da taxa de bits, podendo ser
+constante ou com uma linha de base de taxa mínima.
+Sua principal característica é que o roteamento não é mais feito baseado nos endereços IP de destino, mas
+sim em uma indexação nas tabelas de roteamento que surgem a partir de rótulos inseridos à frente do
+cabeçalho de rede, conforme veremos adiante.
+Justamente pelo fato da inserção desse cabeçalho, muitos consideram o protocolo MPLS de camada 2,5,
+devido à inserção do cabeçalho entre os cabeçalhos de camada 2 e 3 do modelo OSI. Percebam que esse
+modelo de camadas do MPLS como intermediário é para a tecnologia Ethernet ou outras implementações
+genéricas.
+O MPLS pode ser utilizado também com tecnologias ATM e FrameRelay. Nesse caso, ele utiliza campos já
+existentes na estrutura dessas tecnologias, sendo considerado, portanto, sua atuação a nível da camada de
+enlace.
+Por esse motivo, dizemos que o MPLS pode atuar tanto na camada de enlace como de forma
+intermediária entre as camadas de rede e enlace.
+CABEÇALHO MPLS
+Um detalhe muito importante sobre o MPLS é o fato dele ser genérico e universal. Ou seja, independe das
+camadas de enlace, rede e outras, dependendo apenas do suporte ao protocolo MPLS por parte dos
+roteadores ou comutadores diversos para o estabelecimento de uma rede MPLS.
+Entretanto, vamos esclarecer um ponto: o posicionamento do cabeçalho MPLS depende da tecnologia
+utilizada na camada 2. Como exemplo, temos que para o ATM, utiliza-se os campos VPI/VCI para inserção
+do cabeçalho. Nas redes Frame Relay, utiliza-se o campo DLCI e no caso do Ethernet, temos a inserção fora
+do cabeçalho da camada 2, trazendo o contexto de protocolo de camada 2,5.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 4
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 5 ---
+André Castro
+Aula 08 - André Castro
+O cabeçalho padrão MPLS possui 4 campos básicos e um tamanho de 4 bytes, conforme figura a seguir:
+● Label Value (20 bits) – Campo mais importante do cabeçalho. Possui a informação do
+índice que será usado para roteamento dos pacotes na rede MPLS.
+● Exp ou QoS (3 bits) – Utilizado para definir classes de serviço. Assim como o protocolo
+802.1p, utiliza 3 bits, possibilitando a criação de 8 classes diferente.
+● S (1 bit) – Indica o empilhamento de rótulos e qual o rótulo superior.
+● TTL (8 bits) – Utilizado para indicar prazo de sobrevivência do pacote. Se chegar a “0”,
+o pacote será descartado. É capaz de sustentar até 255 saltos. Impede que pacotes
+fiquem em loop na rede.
+No roteamento dos pacotes, que pode ser feito tanto por switch (ou outro comutador) quanto por roteador,
+desde que suportem o protocolo MPLS, conforme dito, usa-se as tabelas de índices de rótulos para
+encaminhamento. Tal característica aumenta o desempenho do encaminhamento dos pacotes, uma vez
+que não há mais o processamento do cabeçalho IP e consultas a tabelas de roteamento tradicionais.
+Esses dispositivos atualizam os rótulos a cada salto. Dessa forma, dizemos que o rótulo MPLS tem
+significado local e não global. Outro ponto a se acrescentar é a possibilidade de utilização do mesmo
+identificador de rótulo em subredes diferentes de forma diferenciada, pois cada elemento dessa “subrede”
+interpretará o rótulo de uma maneira distinta conforme engenharia de tráfego específica.
+É importante definir também o conceito de FEC (Forwarding Equivalence Class), pois já vi sendo cobrado
+em algumas provas. Esse termo pode ser entendido facilmente quando comparamos com o circuito
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 5
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 6 ---
+André Castro
+Aula 08 - André Castro
+permanente do modelo ATM, em que várias células utilizam o mesmo identificador de VPI e
+“compartilham” o circuito virtual.
+No caso do MPLS, vários pacotes podem utilizar o mesmo rótulo em um mesmo enlace ou “subrede”. Dessa
+forma, diz-se que eles pertencem a mesma FEC. Acrescenta-se o fato de pertencerem à mesma classe de
+serviço, logo, serão tratados pelos mesmos critérios de priorização. As FEC’s podem ser definidas com base
+nos endereços, rotas ou serviços requeridos.
+Os rótulos são acrescentados e retirados pelos roteadores de borda que servem como ponto de entrada e
+saída da rede MPLS. Mais uma vez, reforça o conceito de transparência e independência de protocolos e
+redes.
+Importante destacar também o papel de dois protocolos de sinalização, quais sejam:
+Responsável pela distribuição dos
+L DP (label distribution protocol) ró tulos. É utilizado pelos roteadores de
+borda da rede, que veremos a seguir.
+RSVPTE (Resource reSerVation Protocolo responsável por checar o
+Protocol with Tunneling es tabelecimento do circuito até a saída
+Extensions) da rede.
+A figura abaixo representa visualmente o funcionamento de uma rede MPLS:
+Analisando ainda a figura acima, podemos extrair outros conceitos que são cobrados em prova.
+Os roteadores intermediários da rede MPLS são conhecidos como LSR (Label Switch Router). Esses
+roteadores só possuem a capacidade de interpretar os rótulos e realizar a comutação conforme já
+abordamos.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 6
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 7 ---
+André Castro
+Aula 08 - André Castro
+Já os roteadores de borda da rede, são chamados de Label Edge Router (LER). Esses equipamentos
+funcionam como pontos de entrada e saída da rede, devendo, portanto, interpretar tanto o protocolo MPLS
+e o protocolo externo à rede MPLS. Logo, estes são responsáveis pela inserção e retirada dos rótulos, na
+entrada e na saída, respectivamente.
+FGV - 2017 - MPE-BA - Analista Técnico – Tecnologia
+Em relação à tecnologia MPLS, analise as afirmativas a seguir.
+I. É uma tecnologia WAN que se encaixa na camada de transporte do modelo OSI.
+II. Para determinar o encaminhamento dos pacotes, rótulos de enlaces virtuais são adicionados a
+eles.
+III. Assim como no protocolo IP, o MPLS introduz um campo TTL para evitar que o pacote fique
+em loop eternamente na rede.
+Está correto somente o que se afirma em:
+A I;
+B II;
+C III;
+D I e II;
+E II e III.
+Comentário:
+Vamos aos itens:
+I – Trata-se de um protocolo que está localizado entre as camadas 2 e 3 da arquitetura TCP/IP, logo,
+não há o que se falar em protocolo da camada de transporte. INCORRETO
+II – Conforme vimos, são utilizadas as labels ou rótulos no processo. CORRETO
+III – De fato, há esse recurso previsto na estrutura de campo do MPLS, com a mesma finalidade.
+CORRETO
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 7
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 8 ---
+André Castro
+Aula 08 - André Castro
+Gabarito: E
+Outro termo que aparece é o Next Hop Label Forwarding Entry (NHLFE). Em cada roteador da rede MPLS,
+há um mapeamento do FEC e do próximo nó correspondente ao tráfego dessa classe. Essa entrada na tabela
+de mapeamento é conhecida como NHLFE. Cada FEC deve possuir pelo menos um mapeamento NHLFE,
+podendo existir caminhos alternativos ou redundantes, ou seja, pode-se ter mais de um NHLFE por FEC.
+Além dos termos que vimos, temos ainda o LSP (Label Switch Path). Esse nada mais é do que o caminho
+criado virtualmente que servirá como rota para a definição das informações dos rótulos. Utiliza-se como
+referência de definição a classificação dos pacotes de acordo com o FEC.
+O LSP pode ser determinado de duas formas:
+==9c109==
+Hop-by-hop - Também conhecido como LSP independente. Cada nó LSR verifica o rótulo e vincula a um
+FEC, definindo, portanto, o caminho e informando aos nós vizinhos.
+Explicit Routing - Também conhecido como LSP ordenado. Determina-se previamente um caminho
+específico a ser seguido pelo pacote de acordo com o FEC na entrada da rede.
+Por fim, é importante destacar o papel das LIB’s (Label Information Bases), que são as tabelas de fato que
+residem nos roteadores que permitem o encaminhamento dos pacotes a partir das informações de origem
+e FEC.
+Uma outra característica do MPLS que é muito interessante é a capacidade de hierarquização de redes
+MPLS. Ou seja, pode-se ter uma rede MPLS dentro de uma outra rede MPLS. Para que essa diferenciação
+seja efetuada, pode-se utilizar o recurso conhecido como pilha (stack) no MPLS.
+O seu funcionamento é muito simples e isso é um fator muito positivo em redes MPLS. Operacionalmente
+falando, simplesmente inclui-se novos rótulos MPLS em sequência, sendo cada rótulo inserido e retirado
+em cada rede MPLS que o pacote for passar.
+Mas professor, como os equipamentos saberão qual rótulo deve ser analisado e retirado?
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 8
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 9 ---
+André Castro
+Aula 08 - André Castro
+A resposta está no campo “S” de 1 bit do cabeçalho MPLS. Quando o bit está com valor “1”, indica que ele
+é o rótulo superior o qual deverá ser retirado e analisado, os demais possuem valor “0”, pois são rótulos
+inferiores na hierarquia.
+FGV - 2022 - TJ-DFT - Analista Judiciário - Suporte em Tecnologia da Informação
+Um órgão público possui algumas unidades distantes geograficamente umas das outras e está
+pesquisando soluções que sejam confiáveis e que suportem criptografia para conectar as
+unidades entre si.
+Sobre as tecnologias MPLS (Multi-Protocol Label Switching) e SDWAN (Software-Defined Wide
+Area Network), é correto afirmar que:
+A as duas tecnologias podem coexistir numa mesma rede;
+B o desempenho da aplicação é sempre previsível na tecnologia SD-WAN;
+C a tecnologia MPLS opera na camada de transporte da arquitetura TCP/IP;
+D a tecnologia SD-WAN consegue usar criptografia ponta a ponta, mas o MPLS não suporta;
+E em relação ao tráfego de dados, o MPLS distribui os dados por diversos caminhos, e a SD-WAN
+utiliza sempre o mesmo caminho.
+Comentário:
+Apesar da questão abordar parte de SD-WAN, vamos focar nos quesitos de MPLS. Vamos aos itens:
+a) O SD-WAN é uma tecnologia da camada de enlace que atua com diversos protocolos, ou seja, é
+agnóstico aos demais protocolos que atuam em conjunto com ele, e da mesma forma o MPLS.
+CORRETO
+b) Como todo protocolo, há uma interdependência entre eles, logo, não há o que se falar nessa
+garantia. INCORRETO
+c) Atua entre as camadas de enlace e de rede. INCORRETO
+d) Ambos suportam recursos de criptografia. INCORRETO
+e) Ambos possuem processos de escolha de rotas. INCORRETO
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 9
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 10 ---
+André Castro
+Aula 08 - André Castro
+Gabarito: A
+FGV - 2021 - TCE-AM - Auditor Técnico de Controle Externo - Tecnologia da Informação - 2ª dia
+Um dos padrões usados para redes de longa distância é o protocolo MPLS.
+Em relação a esse protocolo, é correto afirmar que:
+A os dispositivos de borda do domínio MPLS são denominados LSR (Label Switch Router);
+B os rótulos empregados nos pacotes possuem tamanho variável e são usados para determinar o
+roteamento dentro da rede MPLS;
+C o caminho de um pacote (LSP) é determinado pela classe de equivalência (FEC) atribuída a ele
+quando entra na rede MPLS;
+D para a criação de túneis em rede MPLS, é necessária a alteração do cabeçalho IP do pacote;
+E o protocolo LDP, que permite que roteadores se comuniquem para a troca de informações sobre
+o mapeamento de rótulos, utiliza a porta TCP/464.
+Comentário:
+Vamos aos itens:
+b) Roteadores de borda da rede, são chamados de Label Edge Router (LER). INCORRETO
+b) O cabeçalho padrão MPLS possui um tamanho de 4 bytes. INCORRETO
+c) CORRETO
+d) Depende da tecnologia utilizada na camada 2. INCORRETO
+e) Executam na porta UDP 646 e a sessão é mantida na porta TCP 646. INCORRETO
+Gabarito: C
+CESPE – TRE-GO/Técnico Judiciário – Programação de Sistemas/2015
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 10
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 11 ---
+André Castro
+Aula 08 - André Castro
+As redes MPLS (multiprotocol label switching) são normalmente comercializadas por operadoras de
+telecomunicação e oferecem a capacidade de priorizar tráfegos de voz e dados, de acordo com a
+demanda da organização que optar por esse serviço.
+Comentário:
+Questão bem simples e objetiva. As operadoras, através do uso do MPLS, são capazes de fornecer qualidade
+de comunicação suficiente para serviços diferenciados.
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 11
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 12 ---
+André Castro
+Aula 08 - André Castro
+Q C – MPLS - CESPE
+UESTÕES OMENTADAS
+1. CEBRASPE (CESPE) - AIS (EMPREL)/EMPREL/Softwares Básicos/2023
+Em engenharia de tráfego, existe tecnologia de rede de computadores que permite a um
+operador suplantar o roteamento IP normal e obrigar que uma parte do tráfego dirigido a um
+dado destino siga por um caminho, e que outra parte do tráfego dirigido ao mesmo destino siga
+por outro, por critérios de desempenho. Trata-se
+a) da MPLS.
+b) dos padrões IEEE 802.11.
+c) do WPA2.
+d) do WEP.
+e) do WPA.
+Comentários:
+Questão bem básica aplicando o conceito de QoS por meio de engenharia de tráfego, a partir
+de redes MPLS. Todos os outros itens dizem respeito a redes sem fio e seus mecanismos de
+segurança.
+Gabarito: A
+2. CESPE – TRE-GO/Técnico Judiciário – Programação de Sistemas/2015
+As redes MPLS (multiprotocol label switching) são normalmente comercializadas por operadoras
+de telecomunicação e oferecem a capacidade de priorizar tráfegos de voz e dados, de acordo
+com a demanda da organização que optar por esse serviço.
+Comentário:
+Questão bem simples e objetiva. As operadoras, através do uso do MPLS, são capazes de
+fornecer qualidade de comunicação suficiente para serviços diferenciados.
+Gabarito: C
+3. (CESPE - AJ TRT17/Apoio Especializado/Tecnologia da Informação/2013) Os pacotes
+encaminhados em uma rede MPLS utilizam rótulos ao invés de um endereço de destino;
+dessa forma, em um roteador, o rótulo funciona como um índice para uma tabela interna,
+que ajuda a descobrir a interface de saída correta do roteador.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 12
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 13 ---
+André Castro
+Aula 08 - André Castro
+Comentários:
+Descrição precisa e bem objetiva da forma operacional do MPLS no encaminhamento de
+pacotes.
+Gabarito: C
+4. (CESPE – ANAC/Analista Administrativo – Área 5/2012) A rede de longa distância MPLS
+(multiprotocol label switching), forma rápida e veloz de encaminhamento seguro de
+pacotes, acrescenta um rótulo à frente de cada pacote, de forma que o encaminhamento
+desse pacote é feito de acordo com o rótulo, e não com o endereço de destino.
+Comentários:
+Reforçando a questão anterior e o fato da utilização do rótulo (índices) para encaminhamento dos
+pacotes.
+Gabarito: C
+5. (CESPE – TJ(AC)/Analista de Suporte/2012) A MPLS encaminha os pacotes de acordo com
+endereço de destino contido no cabeçalho.
+Comentários:
+Conforme já vimos.
+Gabarito: E
+6. (CESPE - AJ (STF)/Apoio Especializado/Análise de Sistemas de Informação /2013) MPLS
+(multiprotocol label switching) é um exemplo de serviço orientado a conexão em que os
+pacotes IP são inseridos em um cabeçalho MPLS com um rótulo.
+Comentários:
+Não é bem assim né pessoal. Como vimos, o MPLS é um protocolo de camada 2,5 , ou seja, o
+próprio protocolo recebe o pacote IP e acrescenta um cabeçalho com a informação de rótulo
+para o devido tráfego na rede. Além disso, por ser baseada nesses rótulos, não há o que se falar
+de orientação à conexão.
+Gabarito: E
+7. (CESPE – Telebras/Engenheiro de Telecomunicações/2013) Ao se configurar o MPLS,
+deve-se definir o protocolo de transporte gerador das informações de etiqueta do MPLS,
+sendo o UDP o padrão indicado, dada sua velocidade de transmissão.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 13
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 14 ---
+André Castro
+Aula 08 - André Castro
+Como vimos, o MPLS independe de protocolo da camada de rede, muito menos dos protocolos
+da camada de transporte.
+Gabarito: E
+8. (CESPE – TRE-GO/Técnico Judiciário – Programação de Sistemas/2015) As redes MPLS
+(multiprotocol label switching) são normalmente comercializadas por operadoras de
+telecomunicação e oferecem a capacidade de priorizar tráfegos de voz e dados, de
+acordo com a demanda da organização que optar por esse serviço.
+Comentários:
+Questão bem simples e objetiva. As operadoras, através do uso do MPLS, são capazes de
+fornecer qualidade de comunicação suficiente para serviços diferenciados.
+==9c109==
+Gabarito: C
+9. (CESPE – Banco da Amazônia/Técnico Científico – Produção e Infraestrutura/2012) O
+cabeçalho MPLS deve ser inserido entre os cabeçalhos da camada de rede e da camada
+de transporte.
+Comentários:
+Atenção pessoal para não perdermos questão atoa. O cabeçalho é inserido entre a camada de
+enlace e de rede.
+Gabarito: E
+10. (CESPE – TJ-RO/Analista Judiciário – Analista de Sistemas Suporte/2012) Entre as
+características do MPLS (multiprotocol label switching), inclui-se
+A) suporte nativo de balanceamento de carga com o algoritmo round-robin.
+B) falta de suporte ao tráfego de transferência de arquivo via FTP (file transfer protocol).
+C) suporte nativo SFTP (secure file transfer protocol).
+D) aumento da velocidade de repasse de pacotes entre roteadores IP
+(Internet protocol), devidamente habilitados para esse uso.
+E) tamanho máximo do quadro ethernet de 480 bytes.
+Comentários:
+Conforme vimos, o fato de se utilizar os rótulos como base de referência para encaminhamento,
+redes MPLS aumentam o desempenho e velocidade de encaminhamento dos pacotes por não
+haver processamento de cabeçalho IP e consultas às tabelas de roteamento.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 14
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 15 ---
+André Castro
+Aula 08 - André Castro
+Gabarito: D
+11. (CESPE – TJ-ES/Analista Judiciário – Análise de Suporte/201) A partir da inserção do
+cabeçalho MPLS no pacote IP, a comutação de rótulos presente nas redes MPLS visa
+permitir roteamento rápido concomitantemente com qualidade de serviço.
+Comentários:
+Para reforçarmos o aprendizado em relação à questão anterior. Vale ressaltar que o ganho em
+velocidade de comutação em nada prejudica a implementação de QOS em redes MPLS.
+Gabarito: C
+12. (CESPE – Banco da Amazônia/Técnico Científico/2012) Um quadro melhorado com
+MPLS somente pode ser enviado entre roteadores habilitados para MPLS ou habilitados
+para IP.
+Comentários:
+Pessoal, muito cuidado. Para tratar os rótulos MPLS, os comutadores (usualmente roteadores)
+devem estar habilitados para MPLS. O termo “ou” invalidou a assertiva, pois somente estar
+habilitado para IP não é suficiente. O que acontece na prática, é que os roteadores de borda, ou
+seja, de entrada e saída da rede MPLS são habilitados para MPLS “E” IP.
+Gabarito: E
+13. (CESPE – Banco da Amazônia/Técnico Científico – Tecnologia da Informação/2010) O
+MPLS é uma tecnologia que não deve ser utilizada em conjunto com o ATM, pois o ATM
+suporta PVC e o MPLS, não.
+Comentários:
+Mais uma questão explorando a independência de protocolo do MPLS. Ele pode funcionar tanto
+com ATM quanto Ethernet, ou ainda outros protocolos.
+Gabarito: E
+14. (CESPE – Banco da Amazônia/Técnico Científico – Tecnologia da Informação/2010) O
+MPLS permite o uso de roteamento hierárquico. Para tanto, é possível utilizar vários
+conjuntos de etiquetas, funcionando como uma pilha (stack) no MPLS.
+Comentários:
+Conforme vimos! Utiliza-se o campo “S” do cabeçalho MPLS para tal.
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 15
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 16 ---
+André Castro
+Aula 08 - André Castro
+15. (CESPE – TCU/Analista de Controle Externo – TI/2009) O MPLS não dispõe de
+mecanismo de pilha da etiqueta que permita realizar uma operação hierárquica no
+domínio MPLS.
+Comentários:
+Para reforçarmos o aprendizado igual à questão anterior.
+Gabarito: E
+16. (CESPE – Banco da Amazônia/Técnico Científico – TI/2010) O MPLS suporta
+engenharia de tráfego e permite a classificação dos pacotes em diferentes classes de
+serviço.
+Comentários:
+Conforme vimos, essa é uma das grandes vantagens da utilização do MPLS.
+Gabarito: C
+17. (CESPE – TCU/Analista de Controle Externo/2009) Entre outros benefícios, o uso do
+MPLS viabiliza a engenharia de tráfego e facilita a formação de VPNs IP, além de suportar
+múltiplos protocolos, tecnologias e tipos de tráfego.
+Comentários:
+Todas essas são características do protocolo MPLS. A dúvida ficaria na implementação de VPNs,
+o que de fato permite. Veremos com mais detalhes na sessão de VPN.
+Gabarito: C
+18. (CESPE – TCU/Analista de Controle Externo – TI/2009) A etiqueta MPLS tem
+comprimento de 3 bytes, tendo, entre outros, um campo Label (20 bits) e um campo TTL
+(8 bits), este último com função diferente do campo homônimo do cabeçalho IP.
+Comentários:
+Relembrando a estrutura do cabeçalho:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 16
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 17 ---
+André Castro
+Aula 08 - André Castro
+Logo, a etiqueta possui 4 bytes e não 3. Se a gente não lembrasse com certeza, bastaria
+realizarmos um cálculo simples e verificaríamos a incoerência. Se temos 20 bits de LABEL e mais
+8 bits de TTL, só nesses campos já teríamos 28 bits, que é maior que 3 bytes (24 bits).
+Gabarito: E
+19. (CESPE – TCU/Analista de Controle Externo – TI/2009) A etiqueta MPLS pode ser
+inserida tanto como informação de enlace como entre os cabeçalhos de camadas 2 e 3.
+Comentários:
+Como vimos, depende com qual tecnologia será utilizada. Se com ATM ou FrameRelay, tem-se
+sua atuação a nível da camada de enlace. Com os demais, incluindo Ethernet, tem-se a sua
+atuação intermediária entre a cada de enlace e rede.
+Gabarito: C
+20. (CESPE – TCU/AUFC/2015) MPLS (multiprotocol label switching) são redes de
+comutação de pacotes por circuitos virtuais que possuem rótulos de tamanhos fixos e
+utilizam o IP para endereçar e rotear os pacotes.
+Comentários:
+Essa questão teve o gabarito alterado mediante recurso. Foi dado como C e posteriormente,
+passou-se para errado. Percebemos a coerência do CESPE com questões anteriores bem como
+com a própria estrutura de funcionamento do MPLS que vimos. Ao inserir o rótulo, o que importa
+são os índices para roteamento e não mais os endereços IP.
+Gabarito: E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 17
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 18 ---
+André Castro
+Aula 08 - André Castro
+Q C – MPLS - FCC
+UESTÕES OMENTADAS
+1. (FCC – TJ-AP / Analista Judiciário – Tecnologia da Informação/2014) O MPLS
+(MultiProtocol Label Switching) é um protocolo de roteamento baseado em pacotes rotulados, e
+que possui algumas vantagens com relação ao processo de roteamento IP. Uma das
+características do MPLS é
+A) que a análise do cabeçalho da camada de rede do pacote é realizada em cada roteador para a
+escolha da melhor rota.
+B) o encaminhamento de pacotes de maior prioridade apenas pela rede de maior velocidade,
+como a ATM.
+C) a utilização sempre de rotas com menor tempo de transmissão, o que lhe confere maior
+desempenho.
+D) que o encaminhamento dos pacotes poder ser realizado apenas por comutadores no lugar de
+roteadores.
+E) a utilização de apenas rotas com roteadores de alto desempenho, para não prejudicar a
+qualidade de serviço fim a fim.
+Comentários:
+Vamos aos itens:
+A) A análise do cabeçalho só é feita na entrada da rede para inserção do rótulo. Para tanto,
+deve-se avaliar o serviço e as informações de endereços do pacote. Para os roteadores
+intermediários na rede, tais informações são transparentes. INCORRETO
+B) O encaminhamento dos pacotes considera mais aspectos como qualidade do serviço para
+determinar as rotas. INCORRETO
+C) Mesmo argumento da alternativa acima. INCORRETO
+D) Conforme visto, não se deve utilizar obrigatoriamente roteadores. Basta que os switches ou
+comutadores suportem a tecnologia. CORRETO
+E) A definição dos tipos de equipamentos fica a carga do fornecedor de serviço considerando os
+aspectos de qualidade desejáveis na rede. INCORRETO
+Gabarito: D
+2. (FCC-TRF 1ª Região/Técnico Judiciário – Operação de Computador/2011) Em relação ao
+MPLS é INCORRETO afirmar que
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 18
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 19 ---
+André Castro
+Aula 08 - André Castro
+A) é indiferente ao tipo de dados transportados.
+B) é possível realizar QoS (Quality of Service).
+C) prioriza o tráfego dos pacotes multimídia.
+D) prioriza o tráfego dos pacotes de voz.
+E) se beneficia das consultas às tabelas de Routing.
+Comentários:
+Conforme vimos, o MPLS é plenamente capaz de tratar a diferenciação de tráfego, ou seja,
+implementar QOS, incluindo priorização de tráfego de voz e multimídia. Além disso, independe
+das camadas superiores e inferiores. O que nos leva ao erro da alternativa “e” uma vez que se
+==9c109==
+utilizam tabelas de rótulos, e não de roteamento.
+Gabarito: E
+3. (FCC – MPU – Analista de Informática – Suporte Técnico/2007) Sobre os componentes de
+uma rede MPLS, é correto afirmar:
+A) O FEC (Forwarding Equivalence Class) caracteriza um grupo de pacotes de nível 3 que são
+tratados da mesma maneira; todos os pacotes seguem o mesmo caminho e tem a mesma
+prioridade.
+B) Os rótulos (Label) MPLS estão sempre localizados na mesma posição do pacote, independente
+da tecnologia utilizada para o transporte dos dados, ou seja, se a tecnologia contempla um
+campo para rótulo, o rótulo MPLS é encapsulado no cabeçalho nativo do protocolo.
+C) Um LSR (Label Switched Router) é um nó MPLS que tem a capacidade de encaminhar pacotes
+com o nível 2 nativo, sendo um dos tipos do LSR o nó LSR de encapsulamento, cuja função é
+encapsular uma rede MPLS em um nó que não implementa esta funcionalidade.
+D) O NHLFE (Next Hop Forwarding Entry) é utilizado pelo nó MPLS para encaminhar pacotes,
+desde que exista um único NHLFE para cada FEC que flui através do nó.
+E) O LSR vincula um rótulo a um FEC somente se for o nó de saída para o FEC na rede MPLS ou
+se ainda não recebeu uma vinculação para aquele FEC do próximo nó.
+Comentários:
+Vimos que o FEC é exatamente o recurso de classificação do tráfego de modo a agregar em um
+mesmo critério diversos pacotes da rede MPLS. Dessa forma, recebem o mesmo rótulo
+implicando em um mesmo trajeto ao longo da rede.
+Comentando os demais itens:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 19
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 20 ---
+André Castro
+Aula 08 - André Castro
+B) A questão acaba se contradizendo no seu texto, certo? Temos que há certa dependência do
+protocolo utilizado, cabendo ao MPLS se adequar a cada tecnologia e inserir seus rótulos nos
+campos ou espaços devidos.
+C) O encaminhamento se dá a partir dos rótulos, não sendo, portanto, o pacote nível 2 nativo.
+Além disso, o responsável por efetuar o encapsulamento é o nó LER, na entrada da rede.
+Lembrando que nesse caso, o encapsulamento se dá ainda na camada de nível 3, pois temos um
+roteador IP na borda de entrada.
+D) Vimos que podemos ter mais de um NHLFE por FEC, como caminhos alternativos ou
+redundantes. Além disso, a sigla está errada (Next Hop Label Forwarding Entry).
+E) O mapeamento de um rótulo a determinado FEC se dá na entrada da rede MPLS a partir dos
+nós LER.
+Gabarito: A
+4. (FCC – TRF – 1ª Região/Técnico Judiciário – Operação de Computador/2011) A rede
+MPLS se distingue de tecnologias WAN tradicionais por utilizar uma pilha de rótulos anexada aos
+pacotes. Nesse contexto é INCORRETO afirmar que
+A) o rótulo é um identificador curto, de tamanho fixo e significado local.
+B) no rótulo, o campo EXP define a classe de serviço a que um pacote pertence.
+C) os roteadores analisam os rótulos juntamente com os cabeçalhos para poderem encaminhar os
+pacotes.
+D) o campo TTL tem a função de contar por quantos roteadores o pacote passou.
+E) se o pacote passar por mais de 255 roteadores, ele é descartado para evitar possíveis loops.
+Comentários:
+Na alternativa C temos a afirmação de que os roteadores ou comutadores intermediários
+consideram para encaminhamento as informações do rótulo e dos cabeçalhos. Vimos que o único
+parâmetro considerado na rede MPLS são os rótulos. A partir destes e das entradas nas tabelas
+de encaminhamento que os pacotes são trafegados.
+Os demais itens abordam as características do cabeçalho MPLS e seus campos:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 20
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 21 ---
+André Castro
+Aula 08 - André Castro
+● Label Value (20 bits) – Campo mais importante do cabeçalho. Possui a informação do
+índice que será usado para roteamento dos pacotes na rede MPLS.
+● Exp ou QoS (3 bits) – Utilizado para definir classes de serviço. Assim como o protocolo
+802.1p, utiliza 3 bits, possibilitando a criação de 8 classes diferente.
+● S (1 bit) – Indica o empilhamento de rótulos e qual o rótulo superior.
+Gabarito: C
+5. (FCC – TRF – 1ª Região/Analista Judiciário – Área de Apoio Especializado/2014) O
+MultiProtocol Label Switching - MPLS fornece potencialidades da Engenharia de Tráfego às
+redes baseadas em pacotes e tem como um de seus objetivos aumentar e melhorar a velocidade
+de encaminhamento de pacotes nas redes públicas. Utiliza uma etiqueta de tamanho fixo
+reduzido para fornecer uma representação de forma abreviada do cabeçalho do pacote IP. No
+encaminhamento de pacotes MPLS,
+A) a decisão de roteamento baseia-se exclusivamente no endereço, não permitindo outros
+parâmetros como QoS e VPN.
+B) os suportes unicast e multicast necessitam de muitos algoritmos complexos de
+encaminhamento.
+C) a análise do cabeçalho IP por completo ocorre somente na borda da rede quando a etiqueta é
+determinada.
+D) o campo Label da etiqueta MPLS, de 32 bits, carrega o cabeçalho e os endereços IP de
+origem e destino.
+E) as etiquetas MPLS utilizam apenas os campos Label, Data e Control.
+Comentários:
+Vamos aos itens:
+A) A decisão reside nas informações do rótulo, contemplando alguns aspectos de QOS na
+classificação dos pacotes. Além disso, pode-se inclusive implementar VPN em redes MPLS.
+INCORRETO
+B) As implementações dos recursos de UNICAST e MULTICAST são muito práticas para o MPLS,
+não necessitando de algoritmos complexos. INCORRETO
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 21
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 22 ---
+André Castro
+Aula 08 - André Castro
+C) Conforme vimos. O responsável por essa função são os roteadores classificados como LER.
+CORRETO
+D) Verificamos na questão anterior a estrutura do cabeçalho MPLS. Não há informações de IP de
+origem e destino. INCORRETO
+E) Mais uma vez uma análise errada do cabeçalho MPLS. INCORRETO
+Gabarito: C
+6. (FCC – Câmara Municipal de São Paulo – SP/Consultor Técnico Legislativo –
+Informática/2014) MPLS (MultiProtocol Label Switching) acrescenta um rótulo na frente de cada
+pacote e o encaminhamento é baseado no rótulo, em vez do endereço de destino. Como os
+pacotes IP não foram projetados para circuitos virtuais, não existe um campo disponível para os
+números de circuito virtual dentro do cabeçalho IP. Em uma conexão, roteador a roteador,
+usando PPP como protocolo de enquadramento, o formato do quadro, incluindo os cabeçalhos
+PPP, MPLS, IP e TCP pode ser visto a seguir:
+O cabeçalho MPLS genérico tem quatro campos. O mais importante é o campo
+A) QoS que indica a classe de serviço.
+B) index, que faz a descoberta da interface de saída.
+C) S, relacionado ao empilhamento de vários rótulos.
+D) TTL que indica quantas outras vezes mais o pacote pode ser encaminhado.
+E) rótulo, que mantém o índice.
+Comentários:
+Pessoal, sem o campo rótulo (Label) não seria possível realizar a comutação dos pacotes na rede
+MPLS, certo? Logo, este é o campo mais importante do cabeçalho. Os demais são campos
+complementares e auxiliares na implementação de QOS e controle.
+Gabarito: E
+7. (FCC – TRT – 5ª Região (BA) /Analista Judiciário – TI/2013) A seleção de rotas se refere ao
+método utilizado para selecionar um Label Switched Path - LSP para uma Forwarding
+Equivalence Class - FEC em particular. A arquitetura do protocolo MPLS provê suporte para duas
+opções de seleção de rotas: hop by hop Routing e
+A) path analysis routing.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 22
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 23 ---
+André Castro
+Aula 08 - André Castro
+B) data exchange routing.
+C) explicit routing.
+D) least effort routing.
+E) dynamic path routing.
+Comentários:
+Conforme vimos, o Explicit Routing (LSP ordenado) é a alternativa em relação ao hop-by-hop (LSP
+independente).
+Gabarito: C
+8. (FCC – TRE-PE/Analista Judiciário – Análise de Sistemas/2011) Em MPLS, o rótulo é um
+identificador de significado global, o que requer de cada roteador a avaliação do cabeçalho que
+contém esse rótulo para poder encaminhar os pacotes.
+Comentários:
+O rótulo só faz sentido em uma rede MPLS. Vale lembrar, que rótulos iguais podem implicar em
+tratamentos diferenciados quando se trata de redes MPLS distintas.
+Gabarito: E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 23
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 24 ---
+André Castro
+Aula 08 - André Castro
+Q C – MPLS- FGV
+UESTÕES OMENTADAS
+1. (FGV - Ana (DPE RS)/DPE RS/Apoio Especializado (TI)/Infraestrutura e Redes/2023)
+Walace está analisando um novo protocolo para uso na rede de sua empresa para o tráfego da
+Internet. Esse protocolo deixou o roteamento mais flexível. Além de bem rápido, também
+acrescenta rótulos na frente de cada pacote e efetua seu encaminhamento pelo protocolo. Outra
+característica importante evidenciada por Walace foi que o protocolo trabalha entre a camada
+de rede IP e o protocolo da camada de enlace.
+O protocolo identificado por Walace é o(a):
+a) MPLS;
+b) TCP;
+c) HTTPS;
+d) Ethernet;
+e) PPP.
+Comentários:
+Temos duas características importantes que é o posicionamento do MPLS entre a camada de
+rede e enlace, bem como a utilização de rótulos à frente dos pacotes para identificação de fluxos
+e práticas de QoS.
+Gabarito: A
+2. FGV - 2017 - MPE-BA - Analista Técnico – Tecnologia
+Em relação à tecnologia MPLS, analise as afirmativas a seguir.
+I. É uma tecnologia WAN que se encaixa na camada de transporte do modelo OSI.
+II. Para determinar o encaminhamento dos pacotes, rótulos de enlaces virtuais são
+adicionados a eles.
+III. Assim como no protocolo IP, o MPLS introduz um campo TTL para evitar que o pacote
+fique em loop eternamente na rede.
+Está correto somente o que se afirma em:
+A I;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 24
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 25 ---
+André Castro
+Aula 08 - André Castro
+B II;
+C III;
+D I e II;
+E II e III.
+Comentário:
+Vamos aos itens:
+I – Trata-se de um protocolo que está localizado entre as camadas 2 e 3 da arquitetura
+TCP/IP, logo, não há o que se falar em protocolo da camada de transporte. INCORRETO
+II – Conforme vimos, são utilizadas as labels ou rótulos no processo. CORRETO
+III – De fato, há esse recurso previsto na estrutura de campo do MPLS, com a mesma
+finalidade. CORRETO
+Gabarito: E
+3. FGV - 2022 - TJ-DFT - Analista Judiciário - Suporte em Tecnologia da Informação
+Um órgão público possui algumas unidades distantes geograficamente umas das outras e
+está pesquisando soluções que sejam confiáveis e que suportem criptografia para conectar
+as unidades entre si.
+Sobre as tecnologias MPLS (Multi-Protocol Label Switching) e SDWAN (Software-Defined
+Wide Area Network), é correto afirmar que:
+A as duas tecnologias podem coexistir numa mesma rede;
+B o desempenho da aplicação é sempre previsível na tecnologia SD-WAN;
+C a tecnologia MPLS opera na camada de transporte da arquitetura TCP/IP;
+D a tecnologia SD-WAN consegue usar criptografia ponta a ponta, mas o MPLS não
+suporta;
+E em relação ao tráfego de dados, o MPLS distribui os dados por diversos caminhos, e a
+SD-WAN utiliza sempre o mesmo caminho.
+Comentário:
+Apesar da questão abordar parte de SD-WAN, vamos focar nos quesitos de MPLS. Vamos
+aos itens:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 25
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 26 ---
+André Castro
+Aula 08 - André Castro
+a) O SD-WAN é uma tecnologia da camada de enlace que atua com diversos protocolos, ou
+seja, é agnóstico aos demais protocolos que atuam em conjunto com ele, e da mesma forma o
+MPLS. CORRETO
+b) Como todo protocolo, há uma interdependência entre eles, logo, não há o que se falar
+nessa garantia. INCORRETO
+c) Atua entre as camadas de enlace e de rede. INCORRETO
+d) Ambos suportam recursos de criptografia. INCORRETO
+e) Ambos possuem processos de escolha de rotas. INCORRETO
+Gabarito: A
+==9c109==
+4. FGV - 2021 - TCE-AM - Auditor Técnico de Controle Externo - Tecnologia da
+Informação - 2ª dia
+Um dos padrões usados para redes de longa distância é o protocolo MPLS.
+Em relação a esse protocolo, é correto afirmar que:
+A os dispositivos de borda do domínio MPLS são denominados LSR (Label Switch Router);
+B os rótulos empregados nos pacotes possuem tamanho variável e são usados para
+determinar o roteamento dentro da rede MPLS;
+C o caminho de um pacote (LSP) é determinado pela classe de equivalência (FEC) atribuída
+a ele quando entra na rede MPLS;
+D para a criação de túneis em rede MPLS, é necessária a alteração do cabeçalho IP do
+pacote;
+E o protocolo LDP, que permite que roteadores se comuniquem para a troca de
+informações sobre o mapeamento de rótulos, utiliza a porta TCP/464.
+Comentário:
+Vamos aos itens:
+a) Roteadores de borda da rede, são chamados de Label Edge Router (LER). INCORRETO
+b) O cabeçalho padrão MPLS possui um tamanho de 4 bytes. INCORRETO
+c) CORRETO
+d) Depende da tecnologia utilizada na camada 2. INCORRETO
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 26
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 27 ---
+André Castro
+Aula 08 - André Castro
+e) Executam na porta UDP 646 e a sessão é mantida na porta TCP 646. INCORRETO
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 27
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 28 ---
+André Castro
+Aula 08 - André Castro
+Q C – MPLS - CESGRANRIO
+UESTÕES OMENTADAS
+1. (CESGRANRIO - PNS (ELETRONUCLEAR)/ELETRONUCLEAR/Engenheiro de
+Telecomunicações/2022)
+Em resposta às necessidades que surgiram com a popularização da Internet e a diversificação de
+seus serviços, o MPLS (MultiProtocol Label Switching) surgiu como uma tecnologia de
+encaminhamento de pacotes, baseada em rótulos. A RFC 2702 (Requirements for Traffic
+Engineering over MPLS) descreve a funcionalidade básica de TrafficEngineering (TE) em um
+sistema autônomo de roteamento, com enfoque em sua utilização em redes MPLS-TE. A
+aplicação de TE em MPLS concretizou-se pela definição, de início, do plano de controle do
+MPLS-TE, que consiste basicamente em um protocolo de roteamento IGP, suportando
+==9c109==
+constrainingrouting e sourcerouting, e de um protocolo de sinalização compatível com esse
+roteamento.
+O roteamento e a sinalização no MPLS-TE são funções, respectivamente, dos protocolos:
+a) OSPF-TE e RSVP-TE
+b) RSVP-TE e MPLS-OSPF
+c) MPLS-OSPF e OSPF-TE
+d) MPLS-VPN L2 e MPLS-VPN-L3
+e) MPLS-VPN L3 e MPLS-VPN-L2
+Comentário:
+Vamos aos itens:
+a) CORRETO. O OSPF-TE é uma extensão do protocolo OSPF que suporta engenharia de tráfego
+(TE) em redes MPLS. Já o RSVP-TE é uma extensão do protocolo RSVP que suporta a sinalização
+em redes MPLS-TE.
+b) INCORRETO. O RSVP-TE é usado para sinalização, mas MPLS-OSPF não é um protocolo
+reconhecido.
+c) INCORRETO. O MPLS-OSPF não é um protocolo reconhecido, e OSPF-TE é usado para
+roteamento, não para sinalização.
+d) INCORRETO. O MPLS-VPN L2 e MPLS-VPN L3 são usados para criar redes privadas virtuais
+(VPNs) em redes MPLS, não estão diretamente relacionados ao roteamento e sinalização no
+MPLS-TE.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 28
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 29 ---
+André Castro
+Aula 08 - André Castro
+e) INCORRETO. Semelhante à opção d), MPLS-VPN L3 e MPLS-VPN L2 são usados para criar
+VPNs.
+Gabarito: A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 29
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 30 ---
+André Castro
+Aula 08 - André Castro
+L Q – MPLS - CESPE
+ISTA DE UESTÕES
+1. CEBRASPE (CESPE) - AIS (EMPREL)/EMPREL/Softwares Básicos/2023
+Em engenharia de tráfego, existe tecnologia de rede de computadores que permite a um
+operador suplantar o roteamento IP normal e obrigar que uma parte do tráfego dirigido a um
+dado destino siga por um caminho, e que outra parte do tráfego dirigido ao mesmo destino siga
+por outro, por critérios de desempenho. Trata-se
+a) da MPLS.
+b) dos padrões IEEE 802.11.
+c) do WPA2.
+d) do WEP.
+e) do WPA.
+2. CESPE – TRE-GO/Técnico Judiciário – Programação de Sistemas/2015
+As redes MPLS (multiprotocol label switching) são normalmente comercializadas por operadoras
+de telecomunicação e oferecem a capacidade de priorizar tráfegos de voz e dados, de acordo
+com a demanda da organização que optar por esse serviço.
+3. (CESPE - AJ TRT17/Apoio Especializado/Tecnologia da Informação/2013) Os pacotes
+encaminhados em uma rede MPLS utilizam rótulos ao invés de um endereço de destino; dessa
+forma, em um roteador, o rótulo funciona como um índice para uma tabela interna, que ajuda a
+descobrir a interface de saída correta do roteador.
+4. (CESPE – ANAC/Analista Administrativo – Área 5/2012) A rede de longa distância MPLS
+(multiprotocol label switching), forma rápida e veloz de encaminhamento seguro de pacotes,
+acrescenta um rótulo à frente de cada pacote, de forma que o encaminhamento desse pacote é
+feito de acordo com o rótulo, e não com o endereço de destino.
+5. (CESPE – TJ(AC)/Analista de Suporte/2012) A MPLS encaminha os pacotes de acordo com
+endereço de destino contido no cabeçalho.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 30
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 31 ---
+André Castro
+Aula 08 - André Castro
+6. (CESPE - AJ (STF)/Apoio Especializado/Análise de Sistemas de Informação /2013) MPLS
+(multiprotocol label switching) é um exemplo de serviço orientado a conexão em que os pacotes
+IP são inseridos em um cabeçalho MPLS com um rótulo.
+7. (CESPE – Telebras/Engenheiro de Telecomunicações/2013) Ao se configurar o MPLS,
+deve-se definir o protocolo de transporte gerador das informações de etiqueta do MPLS, sendo
+o UDP o padrão indicado, dada sua velocidade de transmissão.
+8. (CESPE – TRE-GO/Técnico Judiciário – Programação de Sistemas/2015) As redes MPLS
+(multiprotocol label switching) são normalmente comercializadas por operadoras de
+telecomunicação e oferecem a capacidade de priorizar tráfegos de voz e dados, de acordo com
+==9c109==
+a demanda da organização que optar por esse serviço.
+9. (CESPE – Banco da Amazônia/Técnico Científico – Produção e Infraestrutura/2012) O
+cabeçalho MPLS deve ser inserido entre os cabeçalhos da camada de rede e da camada de
+transporte.
+10. (CESPE – TJ-RO/Analista Judiciário – Analista de Sistemas Suporte/2012) Entre as
+características do MPLS (multiprotocol label switching), inclui-se
+a) suporte nativo de balanceamento de carga com o algoritmo round-robin.
+b) falta de suporte ao tráfego de transferência de arquivo via FTP (file transfer protocol).
+c) suporte nativo SFTP (secure file transfer protocol).
+d) aumento da velocidade de repasse de pacotes entre roteadores IP
+(Internet protocol), devidamente habilitados para esse uso.
+e) tamanho máximo do quadro ethernet de 480 bytes.
+11. (CESPE – TJ-ES/Analista Judiciário – Análise de Suporte/201) A partir da inserção do
+cabeçalho MPLS no pacote IP, a comutação de rótulos presente nas redes MPLS visa permitir
+roteamento rápido concomitantemente com qualidade de serviço.
+12. (CESPE – Banco da Amazônia/Técnico Científico/2012) Um quadro melhorado com MPLS
+somente pode ser enviado entre roteadores habilitados para MPLS ou habilitados para IP.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 31
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 32 ---
+André Castro
+Aula 08 - André Castro
+13. (CESPE – Banco da Amazônia/Técnico Científico – Tecnologia da Informação/2010) O
+MPLS é uma tecnologia que não deve ser utilizada em conjunto com o ATM, pois o ATM suporta
+PVC e o MPLS, não.
+14. (CESPE – Banco da Amazônia/Técnico Científico – Tecnologia da Informação/2010) O
+MPLS permite o uso de roteamento hierárquico. Para tanto, é possível utilizar vários conjuntos
+de etiquetas, funcionando como uma pilha (stack) no MPLS.
+15. (CESPE – TCU/Analista de Controle Externo – TI/2009) O MPLS não dispõe de mecanismo
+de pilha da etiqueta que permita realizar uma operação hierárquica no domínio MPLS.
+16. (CESPE – Banco da Amazônia/Técnico Científico – TI/2010) O MPLS suporta engenharia de
+tráfego e permite a classificação dos pacotes em diferentes classes de serviço.
+17. (CESPE – TCU/Analista de Controle Externo/2009) Entre outros benefícios, o uso do MPLS
+viabiliza a engenharia de tráfego e facilita a formação de VPNs IP, além de suportar múltiplos
+protocolos, tecnologias e tipos de tráfego.
+18. (CESPE – TCU/Analista de Controle Externo – TI/2009) A etiqueta MPLS tem comprimento
+de 3 bytes, tendo, entre outros, um campo Label (20 bits) e um campo TTL (8 bits), este último
+com função diferente do campo homônimo do cabeçalho IP.
+19. (CESPE – TCU/Analista de Controle Externo – TI/2009) A etiqueta MPLS pode ser inserida
+tanto como informação de enlace como entre os cabeçalhos de camadas 2 e 3.
+20. (CESPE – TCU/AUFC/2015) MPLS (multiprotocol label switching) são redes de comutação
+de pacotes por circuitos virtuais que possuem rótulos de tamanhos fixos e utilizam o IP para
+endereçar e rotear os pacotes.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 32
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 33 ---
+André Castro
+Aula 08 - André Castro
+G
+ABARITO
+01 02 03 04 05 06
+A C C C E E
+07 08 09 10 11 12
+E C E D C E
+13 14 15 16 17 18
+E C E C C E
+19 20
+C E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 33
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 34 ---
+André Castro
+Aula 08 - André Castro
+L Q – MPLS - FCC
+ISTA DE UESTÕES
+1. (FCC – TJ-AP / Analista Judiciário – Tecnologia da Informação/2014) O MPLS
+(MultiProtocol Label Switching) é um protocolo de roteamento baseado em pacotes rotulados, e
+que possui algumas vantagens com relação ao processo de roteamento IP. Uma das
+características do MPLS é
+A) que a análise do cabeçalho da camada de rede do pacote é realizada em cada roteador para a
+escolha da melhor rota.
+B) o encaminhamento de pacotes de maior prioridade apenas pela rede de maior velocidade,
+como a ATM.
+C) a utilização sempre de rotas com menor tempo de transmissão, o que lhe confere maior
+desempenho.
+D) que o encaminhamento dos pacotes poder ser realizado apenas por comutadores no lugar de
+roteadores.
+E) a utilização de apenas rotas com roteadores de alto desempenho, para não prejudicar a
+qualidade de serviço fim a fim.
+2. (FCC-TRF 1ª Região/Técnico Judiciário – Operação de Computador/2011) Em relação ao
+MPLS é INCORRETO afirmar que
+A) é indiferente ao tipo de dados transportados.
+B) é possível realizar QoS (Quality of Service).
+C) prioriza o tráfego dos pacotes multimídia.
+D) prioriza o tráfego dos pacotes de voz.
+E) se beneficia das consultas às tabelas de Routing.
+3. (FCC – MPU – Analista de Informática – Suporte Técnico/2007) Sobre os componentes de
+uma rede MPLS, é correto afirmar:
+A) O FEC (Forwarding Equivalence Class) caracteriza um grupo de pacotes de nível 3 que são
+tratados da mesma maneira; todos os pacotes seguem o mesmo caminho e tem a mesma
+prioridade.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 34
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 35 ---
+André Castro
+Aula 08 - André Castro
+B) Os rótulos (Label) MPLS estão sempre localizados na mesma posição do pacote, independente
+da tecnologia utilizada para o transporte dos dados, ou seja, se a tecnologia contempla um
+campo para rótulo, o rótulo MPLS é encapsulado no cabeçalho nativo do protocolo.
+C) Um LSR (Label Switched Router) é um nó MPLS que tem a capacidade de encaminhar pacotes
+com o nível 2 nativo, sendo um dos tipos do LSR o nó LSR de encapsulamento, cuja função é
+encapsular uma rede MPLS em um nó que não implementa esta funcionalidade.
+D) O NHLFE (Next Hop Forwarding Entry) é utilizado pelo nó MPLS para encaminhar pacotes,
+desde que exista um único NHLFE para cada FEC que flui através do nó.
+E) O LSR vincula um rótulo a um FEC somente se for o nó de saída para o FEC na rede MPLS ou
+se ainda não recebeu uma vinculação para aquele FEC do próximo nó.
+4. (FCC – TRF – 1ª Região/Técnico Judiciário – Operação de Computador/2011) A rede
+MPLS se distingue de tecnologias WAN tradicionais por utilizar uma pilha de rótulos anexada aos
+pacotes. Nesse contexto é INCORRETO afirmar que
+A) o rótulo é um identificador curto, de tamanho fixo e significado local.
+B) no rótulo, o campo EXP define a classe de serviço a que um pacote pertence.
+C) os roteadores analisam os rótulos juntamente com os cabeçalhos para poderem encaminhar os
+pacotes.
+D) o campo TTL tem a função de contar por quantos roteadores o pacote passou.
+E) se o pacote passar por mais de 255 roteadores, ele é descartado para evitar possíveis loops.
+5. (FCC – TRF – 1ª Região/Analista Judiciário – Área de Apoio Especializado/2014) O
+MultiProtocol Label Switching - MPLS fornece potencialidades da Engenharia de Tráfego às
+redes baseadas em pacotes e tem como um de seus objetivos aumentar e melhorar a velocidade
+de encaminhamento de pacotes nas redes públicas. Utiliza uma etiqueta de tamanho fixo
+reduzido para fornecer uma representação de forma abreviada do cabeçalho do pacote IP. No
+encaminhamento de pacotes MPLS,
+A) a decisão de roteamento baseia-se exclusivamente no endereço, não permitindo outros
+parâmetros como QoS e VPN.
+B) os suportes unicast e multicast necessitam de muitos algoritmos complexos de
+encaminhamento.
+C) a análise do cabeçalho IP por completo ocorre somente na borda da rede quando a etiqueta é
+determinada.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 35
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 36 ---
+André Castro
+Aula 08 - André Castro
+D) o campo Label da etiqueta MPLS, de 32 bits, carrega o cabeçalho e os endereços IP de
+origem e destino.
+E) as etiquetas MPLS utilizam apenas os campos Label, Data e Control.
+6. (FCC – Câmara Municipal de São Paulo – SP/Consultor Técnico Legislativo –
+Informática/2014) MPLS (MultiProtocol Label Switching) acrescenta um rótulo na frente de cada
+pacote e o encaminhamento é baseado no rótulo, em vez do endereço de destino. Como os
+pacotes IP não foram projetados para circuitos virtuais, não existe um campo disponível para os
+números de circuito virtual dentro do cabeçalho IP. Em uma conexão, roteador a roteador,
+usando PPP como protocolo de enquadramento, o formato do quadro, incluindo os cabeçalhos
+PPP, MPLS, IP e TCP pode ser visto a seguir:
+==9c109==
+O cabeçalho MPLS genérico tem quatro campos. O mais importante é o campo
+A) QoS que indica a classe de serviço.
+B) index, que faz a descoberta da interface de saída.
+C) S, relacionado ao empilhamento de vários rótulos.
+D) TTL que indica quantas outras vezes mais o pacote pode ser encaminhado.
+E) rótulo, que mantém o índice.
+7. (FCC – TRT – 5ª Região (BA) /Analista Judiciário – TI/2013) A seleção de rotas se refere ao
+método utilizado para selecionar um Label Switched Path - LSP para uma Forwarding
+Equivalence Class - FEC em particular. A arquitetura do protocolo MPLS provê suporte para duas
+opções de seleção de rotas: hop by hop Routing e
+A) path analysis routing.
+B) data exchange routing.
+C) explicit routing.
+D) least effort routing.
+E) dynamic path routing.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 36
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 37 ---
+André Castro
+Aula 08 - André Castro
+8. (FCC – TRE-PE/Analista Judiciário – Análise de Sistemas/2011) Em MPLS, o rótulo é um
+identificador de significado global, o que requer de cada roteador a avaliação do cabeçalho que
+contém esse rótulo para poder encaminhar os pacotes.
+G
+ABARITO
+01 02 03 04 05 06 07 08
+D E A C C E C E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 37
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 38 ---
+André Castro
+Aula 08 - André Castro
+L Q – MPLS- FGV
+ISTA DE UESTÕES
+1. (FGV - Ana (DPE RS)/DPE RS/Apoio Especializado (TI)/Infraestrutura e Redes/2023)
+Walace está analisando um novo protocolo para uso na rede de sua empresa para o tráfego da
+Internet. Esse protocolo deixou o roteamento mais flexível. Além de bem rápido, também
+acrescenta rótulos na frente de cada pacote e efetua seu encaminhamento pelo protocolo. Outra
+característica importante evidenciada por Walace foi que o protocolo trabalha entre a camada
+de rede IP e o protocolo da camada de enlace.
+O protocolo identificado por Walace é o(a):
+a) MPLS;
+b) TCP;
+c) HTTPS;
+d) Ethernet;
+e) PPP.
+2. FGV - 2017 - MPE-BA - Analista Técnico – Tecnologia
+Em relação à tecnologia MPLS, analise as afirmativas a seguir.
+I. É uma tecnologia WAN que se encaixa na camada de transporte do modelo OSI.
+II. Para determinar o encaminhamento dos pacotes, rótulos de enlaces virtuais são
+adicionados a eles.
+III. Assim como no protocolo IP, o MPLS introduz um campo TTL para evitar que o pacote
+fique em loop eternamente na rede.
+Está correto somente o que se afirma em:
+A) I;
+B) II;
+C) III;
+D) I e II;
+E) II e III.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 38
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 39 ---
+André Castro
+Aula 08 - André Castro
+3. FGV - 2022 - TJ-DFT - Analista Judiciário - Suporte em Tecnologia da Informação
+Um órgão público possui algumas unidades distantes geograficamente umas das outras e está
+pesquisando soluções que sejam confiáveis e que suportem criptografia para conectar as
+unidades entre si.
+Sobre as tecnologias MPLS (Multi-Protocol Label Switching) e SDWAN (Software-Defined
+Wide Area Network), é correto afirmar que:
+A) as duas tecnologias podem coexistir numa mesma rede;
+B) o desempenho da aplicação é sempre previsível na tecnologia SD-WAN;
+C) a tecnologia MPLS opera na camada de transporte da arquitetura TCP/IP;
+==9c109==
+D) a tecnologia SD-WAN consegue usar criptografia ponta a ponta, mas o MPLS não suporta;
+E) em relação ao tráfego de dados, o MPLS distribui os dados por diversos caminhos, e a
+SD-WAN utiliza sempre o mesmo caminho.
+4. FGV - 2021 - TCE-AM - Auditor Técnico de Controle Externo - Tecnologia da
+Informação - 2ª dia
+Um dos padrões usados para redes de longa distância é o protocolo MPLS.
+Em relação a esse protocolo, é correto afirmar que:
+A) os dispositivos de borda do domínio MPLS são denominados LSR (Label Switch Router);
+B) os rótulos empregados nos pacotes possuem tamanho variável e são usados para
+determinar o roteamento dentro da rede MPLS;
+C) o caminho de um pacote (LSP) é determinado pela classe de equivalência (FEC) atribuída a
+ele quando entra na rede MPLS;
+D) para a criação de túneis em rede MPLS, é necessária a alteração do cabeçalho IP do pacote;
+E) o protocolo LDP, que permite que roteadores se comuniquem para a troca de informações
+sobre o mapeamento de rótulos, utiliza a porta TCP/464.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 39
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 40 ---
+André Castro
+Aula 08 - André Castro
+G
+ABARITO
+01 02 03 04
+A E A C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 40
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 41 ---
+André Castro
+Aula 08 - André Castro
+L Q – MPLS - CESGRANRIO
+ISTA DE UESTÕES
+1. (CESGRANRIO - PNS (ELETRONUCLEAR)/ELETRONUCLEAR/Engenheiro de
+Telecomunicações/2022)
+Em resposta às necessidades que surgiram com a popularização da Internet e a diversificação de
+seus serviços, o MPLS (MultiProtocol Label Switching) surgiu como uma tecnologia de
+encaminhamento de pacotes, baseada em rótulos. A RFC 2702 (Requirements for Traffic
+Engineering over MPLS) descreve a funcionalidade básica de TrafficEngineering (TE) em um
+sistema autônomo de roteamento, com enfoque em sua utilização em redes MPLS-TE. A
+aplicação de TE em MPLS concretizou-se pela definição, de início, do plano de controle do
+MPLS-TE, que consiste basicamente em um protocolo de roteamento IGP, suportando
+constrainingrouting e sourcerouting, e de um protocolo de sinalização compatível com esse
+roteamento.
+O roteamento e a sinalização no MPLS-TE são funções, respectivamente, dos protocolos:
+a) OSPF-TE e RSVP-TE
+b) RSVP-TE e MPLS-OSPF
+c) MPLS-OSPF e OSPF-TE
+d) MPLS-VPN L2 e MPLS-VPN-L3
+e) MPLS-VPN L3 e MPLS-VPN-L2
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 41
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 42 ---
+André Castro
+Aula 08 - André Castro
+G
+ABARITO
+1. A
+==9c109==
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 42
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 43 ---
+André Castro
+Aula 08 - André Castro
+P T C T
+ROTOCOLOS E ECNOLOGIAS DA AMADA DE RANSPORTE
+Subindo um pouco mais na nossa análise das camadas da arquitetura TCP/IP, verificaremos as
+principais tecnologias e protocolos que operam nesta camada.
+Vamos revisar alguns conceitos chaves para um melhor aprendizado a respeito da camada de
+transporte.
+● Serviço Orientado à conexão
+o Baseado no sistema de telefonia;
+o Lembremos que esse tipo de serviço depende de um estabelecimento de conexão
+antes do efetivo envio dos dados;
+o Estruturado em 3 etapas (Baseado na negociação de parâmetros):
+✔ Estabelecimento da conexão;
+✔ Transferência dos Dados;
+✔ Encerramento da Conexão;
+o Possui maior facilidade na implementação de recursos de QoS;
+● Serviço não Orientado à Conexão
+o Baseado no sistema postal;
+o Cada mensagem depende de um endereçamento completo para chegar ao destino;
+o Cada mensagem pode utilizar um caminho diferente
+▪ Por esse motivo, pode ocorrer desordenamento dos pacotes, afetando o seu
+sequenciamento;
+Outro ponto para abordarmos em contraponto ao que acabamos de ver é a confiabilidade do
+serviço.
+● Serviços Confiáveis
+o Não perdem os dados devido a capacidade de detectar perdas através da confirmação
+de recebimento das mensagens;
+o Métodos de controle de recebimento implicam em uma carga extra, gerando overload
+na rede;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 43
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 44 ---
+André Castro
+Aula 08 - André Castro
+● Serviços não confiáveis
+o Assume-se que é mais importante dar agilidade à entrega da informação em
+detrimento do controle de perdas;
+Além disso, a camada de transporte é responsável pelas seguintes características:
+✔ Prover uma comunicação fim a fim;
+✔ Implementar controle de fluxo;
+Os principais protocolos dessa camada são o TCP e UDP, os quais veremos detalhadamente em
+seguida.
+==9c109==
+Os serviços da camada de aplicação trocam informações com os demais dispositivos da rede por
+meio de PORTAS. Todos os protocolos da camada de transporte implementam esse recurso.
+Um cliente qualquer pode utilizar diversos serviços simultâneos, como o envio de e-mail, acesso à
+web, transferência de arquivos, entre outros. E como a camada de transporte e principalmente o
+destinatário saberá diferenciar esses tipos de serviços?
+Pela combinação de um ENDEREÇO IP + PORTA E PROTOCOLO DE TRANSPORTE.
+Toda comunicação aberta dependerá necessariamente das seguintes informações:
+● IP de DESTINO + PORTA e PROTOCOLO DE TRANSPORTE DO DESTINO; e
+● IP de ORIGEM + PORTA e PROTOCOLO DE TRANSPORTE DA ORIGEM;
+Com essas informações, origem e destino são capazes de identificar e diferenciar a informação
+em termos do serviço requisitado.
+Existem 3 categorias de portas com numeração de 16 bits:
+● Portas bem conhecidas (Well Known) – 0 a 1023 – Essas portas definem o tipo de serviço
+requisitado. São padronizadas pela IANA e possuem conhecimento global. Geralmente
+fazem parte do campo PORTA DE DESTINO.
+● Portas registradas – 1024 a 49151 – O cliente escolhe uma dessas portas para aceitar as
+respostas das requisições enviadas. São utilizadas como PORTA DE ORIGEM.
+● Portas Dinâmicas ou Privadas – 49152 a 65535
+A seguir apresento uma tabela com os principais protocolos e suas respectivas portas. Diversas
+questões cobram esse tipo de informação, então teremos que aprender ao máximo essa tabela.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 44
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 45 ---
+André Castro
+Aula 08 - André Castro
+Relembraremos cada porta em específico quando formos falar de cada serviço ou protocolo em
+específico.
+Serviço Porta Protocolo
+FTP – DADOS 20 TCP e UDP
+FTP – CONTROLE 21 TCP e UDP
+SSH 22 TCP e UDP
+TELNET 23 TCP e UDP
+SMTP 25 TCP e UDP
+DNS 53 TCP e UDP
+HTTP 80 TCP
+POP3 110 TCP
+IMAP 143 TCP
+SNMP 161 TCP e UDP
+SNMP (TRAP) 162 TCP e UDP
+HTTPS 443 TCP
+CIFS/SMB 445 TCP e UDP
+SMTPS 465 TCP e UDP
+SMTP com TLS 587 TCP e UDP
+IMAPS 993 TCP e UDP
+POP3S 995 TCP e UDP
+NFSv4 2049 TCP
+RDP 3389 TCP e UDP
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 45
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 46 ---
+André Castro
+Aula 08 - André Castro
+A lista completa das portas pode ser obtida neste link:
+http://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xht
+ml
+CESPE – Banco da Amazônia/Técnico Científico – Produção e Infraestrutura/2012
+O cabeçalho MPLS deve ser inserido entre os cabeçalhos da camada de rede e da camada de
+transporte.
+Comentário:
+Atenção pessoal para não perdermos a questão por vacilo. O cabeçalho é inserido entre a
+camada de enlace e de rede.
+Gabarito: E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 46
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 47 ---
+André Castro
+Aula 08 - André Castro
+Q C – PROTOCOLOS E
+UESTÕES OMENTADAS
+TECNOLOGIAS DA CAMADA DE TRANSPORTE -
+CESPE
+1. CESPE / CEBRASPE - 2023 - DATAPREV - Analista de Tecnologia da Informação - Perfil:
+Segurança da Informação e Proteção de Dados
+TCP e UDP são os principais protocolos da camada de transporte do modelo de referência
+TCP/IP, desenvolvido para descrever como é feita a comunicação e as funções de uma rede.
+Comentários:
+Questão simples e objetiva. De fato, são os protocolos mais importantes da camada de
+transporte.
+Gabarito: Certo
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 47
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 48 ---
+André Castro
+Aula 08 - André Castro
+Q C – PROTOCOLOS E
+UESTÕES OMENTADAS
+TECNOLOGIAS DA CAMADA DE TRANSPORTE -
+FCC
+1. (FCC – TRE-RN/Técnico Judiciário – Programação de Sistemas/2011) No modelo TCP/IP,
+os softwares da camada Aplicação estabelecem comunicação graças a um dos dois protocolos
+da camada inferior. São eles:
+A) TCP ou UDP.
+B) UDP ou ARP.
+C) TCP ou IP .
+D) ARP ou IP.
+E) ARP ou ICMP.
+Comentários:
+Tranquilo pessoal? Marcou e correu para o abraço, certo? Camada inferior à camada de aplicação
+do TCP/IP é a camada de transporte. Os principais protocolos dessa camada são o TCP e o UDP.
+Detalhe para que mais uma vez a FCC apresenta em seu enunciado a afirmativa de que o TCP/IP
+é um modelo, quando sabemos que não é bem assim.
+Gabarito: A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 48
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 49 ---
+André Castro
+Aula 08 - André Castro
+Q C – PROTOCOLOS E
+UESTÕES OMENTADAS
+TECNOLOGIAS DA CAMADA DE TRANSPORTE -
+FGV
+1. (FGV - Ana (DPE RS)/DPE RS/Apoio Especializado (TI)/Segurança da Informação/2023)
+O analista Carlos instalou um novo servidor de Network File System, versão 4 (NFSv4). Para
+permitir aos clientes NFSv4 se conectarem com sucesso ao novo servidor, Carlos precisou liberar
+no firewall os pacotes de Transmission Control Protocol (TCP) trafegados na porta padrão de
+operação do serviço NFSv4. Sendo assim, Carlos precisou liberar no firewall a porta TCP:
+a) 111;
+b) 1110;
+c) 2049;
+d) 3049;
+e) 4045.
+Comentários:
+A versão 4 do NFS (NFSv4) opera por padrão na porta TCP 2049. Está presente em nossa lista de
+protocolos e portas.
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 49
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 50 ---
+André Castro
+Aula 08 - André Castro
+L Q – P T C
+ISTA DE UESTÕES ROTOCOLO E ECNOLOGIAS DA AMADA
+T - CESPE
+DE RANSPORTE
+1. CESPE / CEBRASPE - 2023 - DATAPREV - Analista de Tecnologia da Informação - Perfil:
+Segurança da Informação e Proteção de Dados
+TCP e UDP são os principais protocolos da camada de transporte do modelo de referência
+TCP/IP, desenvolvido para descrever como é feita a comunicação e as funções de uma rede.
+G
+ABARITO
+01
+Certo
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 50
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 51 ---
+André Castro
+Aula 08 - André Castro
+L Q – P T C
+ISTA DE UESTÕES ROTOCOLO E ECNOLOGIAS DA AMADA
+T - FCC
+DE RANSPORTE
+1. (FCC – TRE-RN/Técnico Judiciário – Programação de Sistemas/2011) No modelo TCP/IP,
+os softwares da camada Aplicação estabelecem comunicação graças a um dos dois protocolos
+da camada inferior. São eles:
+A) TCP ou UDP.
+B) UDP ou ARP.
+C) TCP ou IP .
+D) ARP ou IP.
+E) ARP ou ICMP.
+G
+ABARITO
+01
+A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 51
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 52 ---
+André Castro
+Aula 08 - André Castro
+L Q – PROTOCOLOS E TECNOLOGIAS
+ISTA DE UESTÕES
+DA CAMADA DE TRANSPORTE - FGV
+1. (FGV - Ana (DPE RS)/DPE RS/Apoio Especializado (TI)/Segurança da Informação/2023)
+O analista Carlos instalou um novo servidor de Network File System, versão 4 (NFSv4). Para
+permitir aos clientes NFSv4 se conectarem com sucesso ao novo servidor, Carlos precisou liberar
+no firewall os pacotes de Transmission Control Protocol (TCP) trafegados na porta padrão de
+operação do serviço NFSv4. Sendo assim, Carlos precisou liberar no firewall a porta TCP:
+a) 111;
+b) 1110; ==9c109==
+c) 2049;
+d) 3049;
+e) 4045.
+G
+ABARITO
+1. C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 52
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 53 ---
+André Castro
+Aula 08 - André Castro
+TCP (T C P )
+RANSMISSION ONTROL ROTOCOL
+O protocolo TCP (Transmission Control Protocol) é o principal protocolo da camada de transporte
+e o mais complexo. Possui como característica o fato de estabelecer uma conexão antes de enviar
+a informação até o destinatário. Tal conexão é conhecida como 3-way-handshake. Veremos com
+mais detalhes a seguir.
+Além disso, o protocolo TCP implementa as seguintes técnicas:
+Verificação e correção de erros fim a fim
+Recuperação de perda de pacotes e descarte de pacotes
+duplicados
+Mensagens de confirmação de recebimento por meio de pacotes
+ACK (Acknowledgement
+PROTOCOLO TCP
+Controle de fluxo através de técnicas como a janela deslizante
+fim a fim
+Transferência de dados nas duas direções (FullDuplex)
+Possibilidade de envio de dados urgentes
+Veremos cada um desses recursos detalhadamente, até porque tem sido cobrado não só a
+existência dos referidos recursos, mas também o funcionamento de cada um deles.
+Mas antes, gostaria de apresentar a vocês a estrutura do cabeçalho TCP.
+Cabeçalho TCP
+O cabeçalho TCP possui muito mais campos quando comparado com o cabeçalho UDP.
+Verificamos de imediato que a implementação dos recursos que mencionamos gera um overhead
+considerável na rede, isto é, para transmitir a mesma informação no protocolo TCP e UDP,
+fatalmente o TCP consumirá mais recursos de processamento, memória dos dispositivos, além do
+consumo de banda com informações de controle.
+Vamos analisar os campos do cabeçalho TCP:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 53
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 54 ---
+André Castro
+Aula 08 - André Castro
+A estrutura básica do cabeçalho TCP possui 20 bytes com a possibilidade de utilização de um
+campo opcional, além do padding para completar múltiplos de 32 bits, sendo, portanto, variável.
+Vamos conhecer os seus campos:
+ Source Port e Destination Port – Campos de 16 bits cada que correspondem às portas de
+origem e destino, respectivamente;
+ Sequence Number – Determina o número de sequência de cada segmento para controle e
+confirmação no destino.
+ Ack Number – Corresponde ao número de sequência ESPERADO como próxima
+informação. Quer dizer que os demais segmentos anteriores já foram recebidos. Indica o
+próximo octeto aguardado. Pessoal, vou repetir porque muitos ainda deixam passar essa
+informação.
+Leia-se o ACK NUMBER não como o termo “eu recebi tal numeração”, mas sim “eu espero que
+essa seja a próxima informação!”.
+ Data Offset – Informa quantas palavras de 32 bits existem no cabeçalho TCP, uma vez que
+existe uma parcela opcional. Indica na prática a partir de que bloco de 32 bits iniciam os
+dados propriamente ditos;
+ Reserved – Campo reservado de 6 bits. Poderá ser utilizado em implementações futuras;
+ FLAG URG – A FLAG URG pode ser utilizada para gerar interrupções na sequência dos
+dados a partir da aplicação trazendo o pacote para o primeiro lugar da fila armazenada em
+buffer no receptor.
+ FLAG ACK – Utilizado para indicar a confirmação de recebimento de algum segmento. Caso
+o valor esteja em 0, o campo Ack Number será ignorado;
+ FLAG PSH – Indica o envio imediato do pacote à camada superior ou inferior (Receptor e
+Emissor, respectivamente), não necessitando preencher o buffer para enviar blocos de
+informação;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 54
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 55 ---
+André Castro
+Aula 08 - André Castro
+ FLAG RST – Utilizado para reiniciar determinada conexão. Importante mencionar que o RST
+acaba por encerrar a conexão, dependendo do envio de bits SYN para o estabelecimento
+de uma nova conexão.
+ FLAG SYN – Utilizado para requisitar início de estabelecimento de conexão;
+ FLAG FIN – Utilizado para requisitar encerramento de conexão;
+ WINDOW – Utilizado para indicar a quantidade de informação que poderá ser enviada sem
+necessidade de confirmação, sendo suficiente confirmar apenas o último segmento da
+janela;
+ Checksum – Campo utilizado para detectar erros em TODO O SEGMENTO. Contempla
+ainda o cálculo sobre o pseudo cabeçalho IP da camada 3, ferindo o princípio de isolamento
+das camadas do modelo OS.
+ Esse pseudo cabeçalho possui: Endereço IP de origem (4bytes) e Destino (4 bytes), número
+de protocolo TCP e o tamanho do segmento TCP;
+==9c109==
+ Urgent Pointer – Utilizado para indicar o término efetivo da mensagem a ser enviada de
+forma urgente, tendo como início a mensagem com a FLAG URG ativada;
+ Options – Campo opcional para possibilitar utilização de recursos extras;
+ Padding – Campo utilizado para completar blocos de 32 bits em cada segmento;
+Atenção para os campos que são considerados de controle do TCP: Sequence Number,
+Acknowledgement Number, Data Offset, ACK, Window.
+A confiabilidade do TCP é obtida através da utilização dos campos SEQUENCE NUMBER e ACK
+NUMBER, acrescido da FLAG ACK.
+Nesse ponto, cabe uma pergunta. Em um ambiente Ethernet em que temos o MTU de 1500 bytes,
+implica em dizer que esses 1500 bytes é a parcela do conteúdo ou dados da aplicação
+propriamente dita? A resposta é não.
+Temos que descontar os 20 bytes em regra do cabeçalho IP e os 20 bytes do cabeçalho TCP,
+quando ambos forem utilizados, restando então 1460 bytes para dados da aplicação. Lembremos
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 55
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 56 ---
+André Castro
+Aula 08 - André Castro
+que o cabeçalho do IP é variável. Lembremos que serão acoplados ainda os 18 bytes de cabeçalho
+do protocolo Ethernet.
+Conexão TCP
+Como vimos, o TCP é um protocolo orientado à conexão. Entretanto, para se estabelecer uma
+conexão, deve-se estabelecer uma rotina ou metodologia padrão para que os dispositivos possam
+se entender de forma adequada.
+Esse procedimento no TCP é conhecido como 3-way-handshake. Como o próprio nome diz, para
+o estabelecimento da conexão, utiliza-se uma sequência de três mensagens, a saber:
+ Sinalização de abertura de conexão da origem – FLAG SYN;
+ Confirmação de abertura e Sinalização de conexão do destino – FLAGS SYN e ACK;
+ Confirmação de abertura da conexão pela origem – FLAG ACK;
+Esse procedimento é muito bem representado pela figura a seguir:
+Para o devido estabelecimento da conexão, necessariamente deverá ocorrer a troca das três
+mensagens. Após o estabelecimento da conexão, passa-se então à troca de dados propriamente
+ditos. Vale observar que os pacotes deverão ser sequenciados para que os dispositivos
+reconheçam os pacotes e respondam de forma adequada. Veremos com mais detalhes o referido
+sequenciamento.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 56
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 57 ---
+André Castro
+Aula 08 - André Castro
+Avançando em nosso aprendizado, já sabemos que uma comunicação orientada à conexão passa
+por três fases, sendo a última delas o encerramento da conexão.
+O encerramento da conexão pelo TCP se dá em um procedimento de 4 mensagens, em analogia
+ao que vimos, em um 4-way-handshake. Vemos a sequência das mensagens na figura abaixo:
+Percebemos que a FLAG FIN é utilizada para requisitar o encerramento da conexão. Reparem
+ainda que não é enviado um pacote com dois tipos de flags como ocorria na abertura (SYN +
+ACK), utiliza-se as FLAGS ACK e FIN em mensagens separadas. Esse modo é conhecido como
+encerramento Simétrico.
+Essa sequência e diferença entre o estabelecimento e encerramento já foi cobrada algumas vezes
+em questões, portanto fiquemos atentos. Vale ressaltar que há a possibilidade de encerrar essa
+conexão através de três mensagens apenas, igual no estabelecimento, condensando o ACK e FIN
+do destinatário.
+Outro método utilizado é o envio de um único segmento com a FLAG RST, implicando em um
+encerramento imediato, sem a reinicialização da conexão, independendo, portanto, das
+mensagens FIN. É conhecido como modo Assimétrico.
+Para o devido estabelecimento das conexões, utiliza-se soquetes (sockets) nos dispositivos. Um
+soquete é definido a partir da combinação:
+ENDEREÇO IP + PORTA
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 57
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 58 ---
+André Castro
+Aula 08 - André Castro
+O estabelecimento da conexão então ocorre quando há a efetiva e explícita conexão entre os
+soquetes do nó transmissor e do nó receptor.
+Quanto um dispositivo qualquer está fornecendo algum serviço na rede, este dispositivo mantém
+a porta do respectivo serviço no estado LISTENING ou LISTEN, isto é, está aceitando conexões
+de clientes.
+Quando há o estabelecimento da conexão, a porta passa para o estado ESTABLISHED.
+Segmentação na Camada de Transporte
+Uma das características da camada de transporte é a capacidade de realizar segmentação dos
+dados recebidos das camadas superiores.
+O principal objetivo dessa segmentação é evitar futuras fragmentações pela camada de rede.
+Dessa forma, avalia-se o MTU suportado na rede e partir desse valor, define-se o tamanho de cada
+segmento. Essa unidade é conhecida como MSS (Max Segment Size), ou seja, tamanho máximo
+do segmento.
+Quando esses dois parâmetros estão alinhados, evita-se sucessivas fragmentações de todos os
+segmentos recebidos pela camada de rede. Como sabemos, na maioria das redes, temos o
+protocolo Ethernet, o que nos leva a um MTU padrão de 1500 bytes. Como esses 1500 bytes
+correspondem ao cabeçalho e área útil da camada de rede, na perspectiva da camada de
+transporte, deve-se descontar o tamanho do cabeçalho da camada de rede.
+Sequenciamento e Controle de Fluxo
+Como a arquitetura TCP/IP está baseada na comutação por pacotes através do protocolo IP,
+sabemos então que não há garantia de entrega na devida ordem dos diversos pacotes, pois cada
+um pode seguir rotas distintas, além da possibilidade de ocorrência de perdas.
+Para que tal situação seja devidamente controlada, utiliza-se o recurso de marcação dos pacotes
+com números de sequência, permitindo então que o destinatário tenha condições de remontar a
+informação original. Além disso, como vimos, utiliza-se o recurso de confirmação de recebimento
+através do envio de pacotes do tipo ACK, que corresponde à simples ativação do bit ACK com a
+referência do número de sequência.
+Analisando um pouco mais o funcionamento do sequenciamento, imaginemos que uma
+informação seja dividida em 4 partes. Cada parte então possuirá um número de sequência. Na
+perspectiva do destinatário, para cada parte que ele receber, este enviará um pacote ACK de
+resposta informando que está aguardando o número de sequência seguinte.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 58
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 59 ---
+André Castro
+Aula 08 - André Castro
+A ideia básica é a seguinte:
+ HOST A envia mensagem com número de SEQ=X;
+ O HOST B, para confirmar, manda uma mensagem com ACK=X+1, informando que está
+esperando uma nova mensagem na sequência;
+ O HOST B, no mesmo pacote de resposta anterior, gera um novo número de SEQ=Y
+ O HOST A, sabendo que o pacote foi recebido, manda o pacote seguinte com SEQ=X+1
+e confirma o recebimento da resposta com ACK=Y+1
+Observemos a figura abaixo que descreve o que comentamos:
+O host A, indica que está enviando uma mensagem de SEQ=42, e que está esperando, a partir
+do ACK=79, uma mensagem de resposta com SEQ=79.
+O host B recebendo essa mensagem, verifica o pedido da mensagem de SEQ=79 e envia. Além
+disso, confirma o recebimento e informa que está esperando uma nova mensagem a partir do
+ACK=43.
+Por fim, o host A, responde à mensagem esperada com um número de SEQ=43 e confirma o
+recebimento da mensagem anterior com o ACK=80.
+Vamos agora analisar algumas possibilidades de perdas de pacote e verificar como o TCP se
+comporta.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 59
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 60 ---
+André Castro
+Aula 08 - André Castro
+Para toda mensagem enviada, inicia-se um timer de controle interno. Caso esse tempo expire e
+não haja o recebimento da confirmação, envia-se novamente o pacote. A figura abaixo representa
+esse cenário e a ocorrência do TIMEOUT para novo envio.
+Outra possibilidade é a perda do ACK de resposta. Neste caso, ainda que o receptor tenha
+recebido a informação, a confirmação enviada foi perdida, logo, o emissor não sabe que a
+informação foi recebida, há o TIMEOUT e este envia novamente. Tem-se um caso de duplicação
+da informação no destino. Nesse cenário, a informação duplicada é descartada e envia-se
+novamente um ACK para avisar do recebimento.
+O protocolo TCP é capaz de implementar o recurso de controle de fluxo previsto na arquitetura
+TCP/IP a nível lógico. O recurso utilizado para tal é fornecido através do protocolo de JANELA
+DESLIZANTE. A ideia é otimizar de forma geral o envio de informação.
+Suponhamos que o meio seja estável e ocorram pouquíssimas perdas. Nesse cenário, enviar
+apenas um segmento por vez e aguardar a confirmação gera uma grande perda de tempo.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 60
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 61 ---
+André Castro
+Aula 08 - André Castro
+Portanto, na prática, envia-se diversos segmentos com quantidade prevista no campo WINDOW
+do protocolo TCP. Na figura a seguir, verificamos o funcionamento.
+Reparem que o WEB BROWSER informa uma janela de tamanho 3000. Ou seja, pode-se enviar
+segmentos em que a soma deles totalize 3000. Além disso, tem-se um ACK=1000, ou seja, espera-
+se o pacote de sequência igual a 1000.
+O WEB SERVER enviar então 3 segmentos de 1000 cada, totalizando os 3000 da janela. O WEB
+BROWSER, recebendo todos sem erro, informa que agora espera a SEQ=4000. Como houve um
+envio com sucesso, altera-se inclusive o tamanho da janela, com vistas a otimizar ainda mais a
+transmissão, sendo agora o tamanho de WINDOW=4000.
+Em seguida, o WEB SERVER envia então 4 segmentos que totalizam o tamanho de 4000. Reparem
+na dinamicidade do tamanho da janela em relação ao comportamento da rede.
+Entretanto, podem ocorrer erros no meio do caminho, desses segmentos em sequência, assim, o
+WEB BROWSER sempre responderá com um ACK o número de sequência esperado ainda que
+tenha recebido segmentos futuros. Ao receber 3 ACKS seguidos idênticos, entende-se que o
+pacote foi perdido e envia-se novamente o pacote requisitado.
+Ainda analisando esse cenário, os dois conceitos de armazenamento:
+ Go-Back-N: A nomenclatura N é utilizada de acordo com o tamanho da janela. Havendo
+uma perda de qualquer pacote na sequência, todos os demais pacotes posteriores recebidos
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 61
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 62 ---
+André Castro
+Aula 08 - André Castro
+serão descartados, obrigando o transmissor a retransmitir as informações a partir do pacote
+perdido. Podemos verificar o seu funcionamento na figura abaixo:
+Reparem que na segunda sequência da janela (3,4 e 5) há a perda do pacote número 3, porém
+com o recebimento correto dos pacotes 4 e 5. Esses dois últimos serão descartados e o transmissor
+deverá reenviar todos os pacotes.
+ Retransmissão Seletiva: Nesse modelo, caso haja perda, os pacotes recebidos
+posteriormente, serão armazenados em buffer aguardando a retransmissão apenas do pacote
+perdido. Entretanto, caso haja a perda de um pacote intermediário, o transmissor não enviará
+mensagens indefinidamente. Ele preencherá apenas o tamanho da janela, sendo que o início da
+janela estará “preso” ao recebimento do pacote perdido.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 62
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 63 ---
+André Castro
+Aula 08 - André Castro
+Percebam que, ainda que o destinatário tenha recebido os pacotes posteriores ao número dois, a
+janela de transmissão ficou travada, aguardando o respectivo ACK. Essa foi a melhor figura para
+representar o sequenciamento. Entretanto, há um erro na numeração do ACK, uma vez que, como
+vimos, o ACK corresponde ao número do pacote esperado e não do recebido.
+Esse modelo é bastante presente nas questões de ANÁLISE DE TRÁFEGO, e aparecem com o
+termo SACK (Selective ACK).
+Técnicas de Janela Deslizante
+No início da transmissão, o protocolo define o tamanho inicial de 1MSS [RFC 3390] para o tamanho
+da Janela. Por padrão, o protocolo TCP utiliza a técnica de partida lenta que consiste em
+incremento do tamanho da janela deslizante de 1 MSS para cada ACK recebido.
+De forma prática, o protocolo duplica a janela a cada conjunto de segmentos enviados e recebidos
+corretamente. Caso haja uma perda, o valor da janela é restaurado a 1 MSS e recomeça o
+procedimento de incremento.
+Entretanto, tem-se definido um valor que chamaremos de LIMIAR. Por padrão, o seu valor é de
+64kbytes. Para cada perda, o algoritmo redefine esse valor de limiar como sendo a metade do
+tamanho da janela deslizante corrente quando houve a perda.
+Isto é, se a janela estava em 40kbytes, o novo valor do LIMIAR será de 20kbytes. Quando na
+operação da técnica partida lenta o tamanho da janela atingir esse LIMIAR, o incremento passará
+a ser de apenas 1 MSS e não mais de forma dobrada. Esse procedimento é conhecido como a
+técnica de prevenção de congestionamento.
+Abaixo um pequeno exemplo do funcionamento da técnica de PARTIDA LENTA:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 63
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 64 ---
+André Castro
+Aula 08 - André Castro
+A seguir, uma representação do funcionamento da Técnicas de PREVENÇÂO DE
+CONGESTIONAMENTO:
+Reparem nos detalhes:
+ Após passar o LIMIAR, incrementa-se de um em um;
+ Quando houve erro (TIMEOUT), o valor corrente da janela era 40. Logo, o novo valor do
+LIMIAR deverá ser a metade, ou seja, igual a 20. Além de reiniciar o procedimento de
+PARTIDA LENTA;
+Pessoal, um diferencial apontado pelo KUROSE se dá referente ao processo de RECUPERAÇÃO
+RÁPIDA. Nesse processo, a política de reinício da partida lenta ou prevenção de
+congestionamento muda.
+Entretanto, antes de definirmos esse processo, precisamos alinhar duas questões. A primeira diz
+respeito ao conceito de TCP ANTIGO e TCP NOVO, onde o primeiro é conhecido como TCP
+Tahoe, enquanto o segundo de TCP Reno.
+No caso o processo de recuperação rápida que explicaremos se aplica apenas ao TCP Reno.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 64
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 65 ---
+André Castro
+Aula 08 - André Castro
+O outro fator de alinhamento é em relação ao conceito de perda, não pela perda literal do pacote
+e consequente timeout da transmissão, mas sim pelo recebimento de pacotes ACK duplicados.
+Então para efeitos práticos, tem-se uma perda, mas o tratamento é diferenciado.
+Nesse caso, portanto, entra-se no modo de RECUPERAÇÃO RÁPIDA, que possui como diferencial
+o reinício. Ao invés de se iniciar a partir de 1MSS e retomar via partida lenta, inicia-se diretamente
+do novo valor do LIMIAR definido, entretanto, no modo de Prevenção de Congestionamento.
+A figura abaixo nos apresenta esse cenário, extraída do próprio livro do Kurose:
+Então percebam que na rodada de transmissão 9, após a duplicação de ACK’s registrada no
+intervalo 8, inicia-se a transmissão a partir do LIMIAR definido. Destaca-se que, até a ocorrência
+registrada no intervalo 8, o procedimento entre o TCP TAHOE e o TCP RENO são os mesmos.
+(CESPE - TBN (CEF)/Tecnologia da Informação/2014) No protocolo TCP, a retransmissão de um
+segmento se inicia quando se excede o tempo de espera por um segmento de ACK, ou pelo
+recebimento de três segmentos de ACK com números de reconhecimento iguais.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 65
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 66 ---
+André Castro
+Aula 08 - André Castro
+Comentários:
+Vimos que caso haja estouro do temporizador no lado do emissor, envia-se a mensagem
+novamente considerando uma perda. Além disso, ao se utilizar janela de transmissão, pode-se
+receber sucessivos ACK’s indicando que há um pacote na sequência geral que está em falta, logo,
+deve-se enviar novamente o pacote perdido.
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 66
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 67 ---
+André Castro
+Aula 08 - André Castro
+Q C – TCP - CESPE
+UESTÕES OMENTADAS
+1. CESPE / CEBRASPE - 2025 - PC-DF - Gestor de Apoio as Atividades Policiais Civis -
+Especialidade: Analista de Informática: Rede de Computadores
+O TCP requisita que o destinatário informe, por meio do envio de um ACK (acknowledgement),
+qual foi o último pacote recebido com sucesso.
+Comentários:
+O TCP usa ACK para confirmar o recebimento de pacotes. O receptor informa qual foi o último
+pacote recebido corretamente, permitindo ao remetente retransmitir pacotes perdidos.
+Gabarito: C
+2. CESPE / CEBRASPE - 2024 - TSE - Analista Judiciário – Área: Apoio Especializado –
+Especialidade: Tecnologia da Informação
+Para iniciar uma conexão usando TCP, o computador cliente deve enviar para o computador
+servidor um pedido de abertura de conexão com a flag ACK.
+Comentários:
+A comunicação se inicia com a flag SYN e não a flag ACK. Esta última é utilizada nas segunda e
+terceira mensagens no 3-way-handshake.
+Gabarito: E
+3. CESPE / CEBRASPE - 2024 - TSE - Analista Judiciário – Área: Apoio Especializado –
+Especialidade: Tecnologia da Informação
+A camada de transporte do TCP suporta protocolos como UDP e ICMP.
+Comentários:
+ICMP é da camada de rede e não transporte.
+Gabarito: E
+4. CESPE / CEBRASPE - 2024 - TSE - Analista Judiciário – Área: Apoio Especializado –
+Especialidade: Tecnologia da Informação
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 67
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 68 ---
+André Castro
+Aula 08 - André Castro
+No controle de congestionamento de rede do TCP, é função da camada de transporte receber
+feedback da camada de rede acerca desse congestionamento e diminuir a velocidade do tráfego
+enviado para a rede.
+Comentários:
+Trecho retirado diretamente do livro do Tanenbaum:
+“Uma das principais funções do TCP é o controle de congestionamento. Quando a carga
+oferecida a qualquer rede é maior que sua capacidade, acontece um congestionamento. A
+Internet não é exceção a essa regra. A camada de rede detecta o congestionamento quando as
+filas se tornam grandes nos roteadores e tenta gerenciá-lo, mesmo que apenas descartando
+pacotes. Cabe à camada de transporte receber o feedback do congestionamento da camada de
+rede e diminuir a velocidade do tráfego que está enviando para a rede. Na Internet, o TCP
+desempenha o principal papel no controle do congestionamento, bem como no transporte
+==9c109==
+confiável. É por isso que esse protocolo é tão especial.”
+Gabarito: C
+5. CESPE / CEBRASPE - 2025 - TRF - 6ª REGIÃO - Analista Judiciário – Área: Apoio
+Especializado – Especialidade: Engenharia Eletrônica
+O modelo OSI é composto por sete camadas, e os protocolos TCP e IP fazem parte,
+respectivamente, das camadas de rede e de transporte.
+Comentários:
+TCP - Camada de Transporte
+IP - Camada de Rede
+Gabarito: E
+6. CEBRASPE (CESPE) - Ana TI (DATAPREV)/DATAPREV/Sustentação Tecnológica/2023
+O protocolo TCP tem como principal característica o envio de um datagrama em um pacote de
+dados tipo IPv4 (ou IPv6) para determinado destino, sem oferecer garantia de que o pacote não
+sofreu perdas no processo de transmissão.
+Comentários:
+O protocolo TCP oferece o serviço de garantia de entrega. Além disso, a redação da questão
+está bem ruim… Lembrando que a PDU do TCP é o SEGMENTO, e não o datagrama. E, ainda,
+as camadas inferiores encapsulam os cabeçalhos e informações das camadas superiores. No
+início da questão dá a entender o contrário.
+Gabarito: Errado
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 68
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 69 ---
+André Castro
+Aula 08 - André Castro
+7. (CESPE – TCE-PR/Analista de Controle – Área TI/2016) Excessivas retransmissões de
+pacotes de dados TFTP ocorrem quando um reconhecimento para o pacote de dados k é
+atrasado e a origem retransmite o pacote de dados, o qual também é reconhecido pelo
+destinatário. Ambos os reconhecimentos do pacote k chegam, e cada um deles enseja o disparo
+da transmissão do pacote k+1 pela origem. Assim, dois pacotes k+1 serão recebidos e
+reconhecidos pelo destinatário, e os dois reconhecimentos motivarão a origem a enviar o pacote
+k+2 duas vezes, e assim sucessivamente. Esse problema é denominado
+A) bug do homem do meio.
+B) buffer overflow.
+C) bug do aprendiz de feiticeiro.
+D) IP spoofing.
+E) UDP flood.
+Comentários:
+Pessoal, apesar de não ser um nome comum, conseguíamos eliminar as outras 4 alternativas
+facilmente para chegarmos à resposta. O bug do home meio deveria ser chamado de maneira
+correta como ataque MITM - Man in the middle. Nada mais é do que a capacidade de interceptar
+uma mensagem entre dois nós. Já o buffer overflow, busca estourar a capacidade de
+processamento de um sistema com vistas a gerar indisponibilidade ou ainda a vazar dados
+indevidos. Já o IP spoofing está relacionado ao mascaramento dos endereços IP e, finalmente o
+UDP Flood, nada mais é do que o envio de um grande volume de pacotes UDP com vistas a
+gerar indisponibilidade.
+Assim pessoal, nos restaria a opção C, que possui plena descrição de seu funcionamento no
+enunciado.
+Gabarito: C
+8. (CESPE - PCF/Área 2/2013) O TCP (transfer control protocol) permite o envio de
+mensagens de ponto a multiponto.
+Comentários:
+Pessoal, o principal objetivo do protocolo TCP é estabelecer uma comunicação confiável entre
+dois nós. Para isso, o protocolo TCP é orientado à conexão e essa conexão é estabelecidas entre
+dois nós e não de forma multiponto.
+Gabarito: E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 69
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 70 ---
+André Castro
+Aula 08 - André Castro
+9. (CESPE - TBN (CEF)/Tecnologia da Informação/2014) No protocolo TCP, a retransmissão
+de um segmento se inicia quando se excede o tempo de espera por um segmento de ACK, ou
+pelo recebimento de três segmentos de ACK com números de reconhecimento iguais.
+Comentários:
+Vimos que caso haja estouro do temporizador no lado do emissor, envia-se a mensagem
+novamente considerando uma perda. Além disso, ao se utilizar janela de transmissão, pode-se
+receber sucessivos ACK’s indicando que há um pacote na sequência geral que está em falta,
+logo, deve-se enviar novamente o pacote perdido.
+Gabarito: C
+10. (CESPE - ANTT/Tecnologia da Informação/Infraestrutura de TI/2013) Um servidor de rede
+que disponibilize um serviço em qualquer porta se utilizando do protocolo TCP e que aguarde
+por conexões está em estado LISTEN.
+Comentários:
+Conforme vimos pessoal, na disponibilização de determinados serviços, os servidores mantêm a
+porta aberta, ou em um termo mais técnico, no estado LISTEN ou LISTENING.
+Gabarito: C
+11. (CESPE - ANTT/Tecnologia da Informação/Infraestrutura de TI/2013) Ao receber
+uma flag PSH, o receptor deve entregar os dados à aplicação em vez de guardá-los em
+um buffer.
+Comentários:
+Conforme vimos, utiliza-se a FLAG PSH para informar à camada de transporte que esta não deve
+armazenar os pacotes em buffer mas sim repassá-los imediatamente à camada inferior no caso da
+origem e à camada superior no caso do destinatário. A questão aborda o aspecto do receptor.
+Gabarito: C
+12. (CESPE - ANTT/Tecnologia da Informação/Infraestrutura de TI/2013) Quando
+dois hosts tentam encerrar uma conexão TCP simultaneamente, eles entram no estado CLOSED.
+Comentários:
+Pessoal, vimos o procedimento do 4-way-handshake para término da conexão. Para que uma das
+partes passe o estado da porta para CLOSED dependerá da confirmação da outra parte.
+Portanto, não basta apenas enviar a requisição, ainda que seja se forma simultânea.
+Gabarito: E
+13. (CESPE - ERSPT (ANATEL)/Engenharia/2014) Na Internet, a camada de transporte utiliza
+exclusivamente o TCP (transmission control protocol).
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 70
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 71 ---
+André Castro
+Aula 08 - André Castro
+Comentários:
+Questão bem tranquila. Vimos que existem diversos outros protocolos, entre eles, o UDP, que são
+amplamente utilizados na Internet.
+Gabarito: E
+14. (CESPE – TCU/ Analista de Controle Interno – TI/2008) Analisando minuciosamente todos
+os segmentos TCP que trafegam entre dois hosts da rede em determinado período de tempo,
+um analista identificou um conjunto de flags empregados no cabeçalho das mensagens de
+controle. No conjunto de todos os segmentos analisados, os únicos flags que foram
+encontrados setados pelo analista foram: SYN, ACK, RST e FIN. Nessa situação, é correto o
+analista concluir que houve estabelecimento e encerramento de conexões entre esses
+dois hosts e que outros flags de controle passíveis de serem usados no TCP não foram
+empregados na comunicação entre os dois computadores, durante o período analisado.
+Comentários:
+Muito cuidado pessoal. A própria banca se complicou nessa questão, que acabou mudando o
+gabarito de C para errado.
+A simples verificação das FLAGs em questão não são suficientes para afirmar se houve o
+estabelecimento completo ou o encerramento.
+Vale lembrar que deve ter o 3-way-handshake para o estabelecimento e este envolve a troca de 3
+mensagens, sendo duas delas com a FLAG SYN, dependendo de uma terceira de confirmação
+ACK.
+O mesmo raciocínio vale para o encerramento da conexão. Portanto, ao se dizer que foram
+encontrados segmentos com as FLAGs em tese, não é informado a quantidade, nem a
+sequência, sendo inconclusivo a respeito do estabelecimento e encerramento.
+Gabarito: E
+15. (CESPE – TJDFT/Analista Judiciário – Análise de Sistemas/2015) A camada de transporte
+do TCP é encarregada de endereçar o destino do pacote.
+Comentários:
+Se alguém souber qual é a camada de transporte do TCP, me avisem, ok? O correto seria dizer "o
+TCP da camada de transporte"... Entretanto, mesmo que assim fosse escrito, estaria errado, pois,
+como sabemos, o protocolo responsável para endereçar o destino é o IP da camada de rede.
+Gabarito: E
+16. (CESPE – TJDFT/Analista Judiciário – Análise de Sistemas/2015) O TCP é capaz de
+controlar erros na conexão, o que permite solicitar a retransmissão das partes que apresentaram
+erros.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 71
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 72 ---
+André Castro
+Aula 08 - André Castro
+Comentários:
+Bem tranquilo, certo pessoal? Justamente por ser orientado à conexão, o protocolo TCP tem
+instrumentos para restabelecer a conexão, identificar pacotes perdidos e solicitar a retransmissão.
+Para tanto, utiliza-se recursos de números de SEQ, ACK's, SYN, entre outros.
+Gabarito: C
+17. (CESPE – TJDFT/Analista Judiciário – Análise de Sistemas/2015) Em uma conexão que
+utiliza TCP, um host envia a flag RST para informar que o segmento possui dados urgentes a
+serem encaminhados.
+Comentários:
+Para tal funcionalidade, utiliza-se a flag URG e não a RST.
+Gabarito: E
+18. (CESPE – TRE-PE/Área 1 – Operação de Computadores/2016 - ADAPTADA) O protocolo
+TCP é orientado a conexão e provê controle de fluxo, de erros e de congestionamento, gerando,
+portanto, mais overhead que o protocolo UDP.
+Comentários:
+Diferentemente do UDP, o TCP implementa os recursos mencionados anteriormente. Por esse
+motivo, para se fazer controle, deve-se criar campos no cabeçalho para tal implementação,
+gerando um maior overhead na rede. Além disso, a política do 3-way-handshake também gera
+tráfego a mais na rede que não seja os dados propriamente ditos
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 72
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 73 ---
+André Castro
+Aula 08 - André Castro
+Q C – TCP - FCC
+UESTÕES OMENTADAS
+1. (FCC - TJ TRT18/TRT 18/Apoio Especializado/Tecnologia da Informação/2023)
+Ao analisar o tráfego de rede por meio de um sniffer, um técnico fez as seguintes afirmações:
+I. Um frame Ethernet II marcado com 0x800 indica que o próximo cabeçalho é IPv6.
+II. O campo porta de origem do cabeçalho UDP possui 16 bits.
+III. Quando a flag SYN do TCP estiver habilitada o próximo cabeçalho será HTTP.
+IV. O cabeçalho do IPv6 possui o campo Next Header.
+Está correto o que se afirma APENAS em
+a) I e III.
+b) III e IV.
+c) II e IV.
+d) I, II e III.
+e) I, II e IV.
+Comentários:
+Vamos aos itens:
+Questão extremamente técnica e específica, que considera múltiplos conhecimentos de
+diferentes protocolos. Vamos lá:
+I. Incorreto. Um frame Ethernet II marcado com 0x800 indica que o próximo cabeçalho é IPv4,
+não IPv6. Para IPv6, o valor seria 0x86DD.
+II. Correto.
+III. Incorreto. A flag SYN do TCP é usada para iniciar uma conexão, e não guarda relação
+específica com nenhum protocolo da camada de aplicação. Essa determinação acontece por
+meio da porta.
+IV. Correto. Trata-se do campo para implementar o conceito de cabeçalhos de extensão.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 73
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 74 ---
+André Castro
+Aula 08 - André Castro
+Caso algum dos itens acima não esteja disponível em seu curso, apenas indica que não está
+presente no edital.
+Gabarito: C
+2. (FCC – TRT – 12ª Região (SC) /Analista Judiciário/2013) A arquitetura TCP/IP especifica um
+conjunto de protocolos distribuídos pelas camadas de aplicação, transporte, rede, enlace e física.
+Na camada de transporte são usados alguns protocolos. O ...I... é um protocolo de transporte
+sem conexão (connectionless) e não confiável; o ..II.. é orientado à conexão
+(connection-orienteD) e confiável.
+As lacunas I e II são preenchidas, correta e respectivamente, com
+A) UDP - TCP
+B) TCP - ICMP
+C) SCTP - UDP
+D) UDP - SMTP
+E) TCP - IGMP
+Comentários:
+Questão bem tranquila para aquecermos. Como sabemos, o UDP não é orientado à conexão,
+além de não ser confiável. Ao contrário do TCP, que implementa uma série de controles, sendo
+orientado à conexão e confiável.
+Gabarito: A
+3. (FCC - AJ TRE SP/Apoio Especializado/Análise de Sistemas/2012) NÃO é uma assertiva
+válida para o protocolo TCP:
+A) TCP pode acumular dados de várias gravações em um único segmento.
+B) O segmento pode começar com um cabeçalho de formato variável, mas não aceitar
+segmentos sem quaisquer dados.
+C) Quando envia um segmento, o transmissor também dispara um timer, que ao expirar antes da
+confirmação ser recebida provocará a retransmissão do segmento.
+D) Cada rede tem uma unidade máxima de transferência (MTU) e cada segmento deve caber na
+respectiva MTU.
+E) TCP pode dividir os dados de uma única gravação em vários segmentos.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 74
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 75 ---
+André Castro
+Aula 08 - André Castro
+Vamos analisar os itens!
+A) e E) O protocolo TCP pode dividir os dados de uma aplicação ou gravação em diversos
+segmentos TCP de acordo com seu limite do MSS. Pode ainda, caso não tenha o MSS completo,
+utilizar dados de diversas gravações para completar o MSS, conforme descrito no item A.
+D) conforme vimos anteriormente, o MSS é definido na camada de transporte levando em
+consideração o tamanho do MTU, com vistas a evitar futuras fragmentações.
+C) vimos que o TCP utiliza dois métodos para controlar a perda de pacotes: através de um
+temporizador (timer) local ou após o recebimento de três ACKs idênticos.
+Resta-nos então a alternativa B. Vimos que o cabeçalho TCP possui uma estrutura padrão de 20
+bytes, com uma parcela opcional conforme figura abaixo:
+==9c109==
+Porém, o erro do item B está em afirmar que não há possibilidade de envio de segmentos sem a
+parcela de dados. Os segmentos de confirmação apenas, ou ainda de estabelecimento de
+conexão (SYN) ou encerramento de conexão (FIN) não enviam dados em seus segmentos,
+contendo apenas o cabeçalho.
+Gabarito: B
+4. (FCC - Cons Leg (CamMun SP)/Informática/2014) O processo de handshake de três vias
+TCP ocorre entre um cliente e um servidor ..I.. uma conexão TCP. Um dos propósitos deste
+processo é ..II.. .
+As lacunas I e II são, correta e respectivamente, preenchidas por
+A) ao iniciar ou encerrar − sincronizar os números de sequência entre eles
+B) apenas ao iniciar − realizar a troca do endereço IP entre eles
+C) após iniciada − realizar a troca criptografada de dados entre eles
+D) após encerrada − garantir que todos os dados foram transmitidos e que a conexão foi fechada
+E) apenas ao encerrar − sincronizar os números de sequência entre eles
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 75
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 76 ---
+André Castro
+Aula 08 - André Castro
+Comentários:
+Primeira observação pessoal. Vimos que o procedimento de encerramento de conexão também
+pode ser efetuado através do 3-way-handshake e a questão aborda isto no primeiro aspecto.
+Logo, temos que o processo pode ser realizado ao iniciar ou encerrar a conexão. Além disso,
+neste primeiro momento, vimos que são definidos alguns parâmetros, entre eles, a sincronização
+dos números de sequência para confirmação de recebimento, controle efetuado pelo TCP
+apenas.
+Gabarito: A
+5. (FCC – MPE-PE/Analista Ministerial – Informática/2012) Considerando o conjunto de
+protocolos da Internet, o protocolo TCP
+A) é um protocolo simples e leve, que provê serviços sem conexão.
+B) provê um serviço de entrega confiável de mensagens orientado a conexão.
+C) provê um serviço de entrega não-confiável de mensagens.
+D) não limita a taxa de envio de pacotes de dados, maximizando a utilização da capacidade do
+enlace.
+E) é apropriado para aplicações de tempo real, pois entrega todos os pacotes dentro de um
+limite de tempo pré-estabelecido.
+Comentários:
+Temos aqui a definição clássica do protocolo TCP, sendo este orientado à conexão e confiável.
+Comentando a alternativa E, vemos que o UDP é indicado para essas aplicações por ser mais
+simples, leve e menos burocrático, visando sempre o maior fluxo de informação no menor tempo.
+Gabarito: B
+6. (FCC – TRE-CE/Técnico Judiciário – Programação de Sistemas/2012) Sobre os protocolos
+TCP e UDP é correto afirmar:
+A) O TCP reduz o tráfego na rede em relação ao UDP pela ausência de ACKs, apresentações,
+retransmissões etc.
+B) O TCP trata controle de erro, controle de congestionamento e retransmissão, permitindo que
+protocolos como HTTP e FTP enviem informações por uma rede de um modo tão simples e
+confiável como escrever para um arquivo em um computador local.
+C) O UDP oferece controle de fluxo e controle de congestionamento mantendo uma janela de
+UDP para o transmissor e o receptor.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 76
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 77 ---
+André Castro
+Aula 08 - André Castro
+D) O TCP tem pouca sobrecarga porque seus cabeçalhos são pequenos; eles não precisam
+carregar as informações que o UDP carrega para garantir a confiabilidade.
+E) UDP é um protocolo que deve ser utilizado por aplicações fim-a-fim que necessitam de
+garantia que os datagramas alcançarão o destino e chegarão na sua ordem original.
+Comentários:
+Questão bem genérica a respeito das características do TCP e UDP.
+A) A questão inverteu os conceitos, sendo o UDP àquele que reduz o tráfego por implementar
+menor controle. INCORRETO
+B) Um detalhe a ser observado é o termo “simples”. Reparem que o contexto aqui visa mostrar
+que para a camada de aplicação basta enviar os comandos referentes às aplicações em questão
+que o protocolo TCP é capaz de tratar de forma prática e simples, ainda que seja um protocolo
+com diversos controles. CORRETO
+C) Mais uma vez a inversão, pois é o protocolo TCP que implementa essas características.
+INCORRETO
+D) Justamente pelos controles mencionados, o TCP é aquele que insere mais sobrecarga na rede,
+com cabeçalho maior que o UDP. INCORRETO
+E) Conforme vimos, o UDP é utilizados por aplicações em tempo real na maioria das vezes que
+não necessitam de controles mais robustos. INCORRETO
+Gabarito: B
+7. (FCC – TCE-GO/Técnico de Controle Externo – TI/2009) O modelo ..I.. atua em camadas,
+desde as aplicações de rede até o meio físico que carrega os sinais elétricos ao seu destino. Na
+camada superior, funcionam os serviços que são diretamente fornecidos ao usuário da Internet.
+Nessa camada, funcionam protocolos tais como ..II.. .Sua principal funcionalidade é padronizar a
+forma com que os programas consigam conversar entre si, definindo regras que devem ser
+obedecidas por todos os softwares que implementem tal serviço.
+A camada seguinte é responsável por criar uma conexão virtual entre a origem e o destino,
+tendo como principais protocolos o ..III.. , com a função de garantir que os dados sejam
+entregues livres de erros, em sequência e sem perdas ou duplicação, e o ..IV.., que é um
+protocolo não-orientado à conexão e geralmente é utilizado por aplicações que necessitam de
+velocidade e dispensam a confirmação de recebimento das informações.
+A próxima camada é aquela em que atua o protocolo ..V.., responsável por garantir que as
+informações enviadas por um computador cheguem a outros computadores mesmo que eles
+estejam em redes fisicamente distintas. Esse protocolo é o responsável pela capacidade da rede
+de se reconfigurar, procurando um caminho (rotA) alternativo para a comunicação quando uma
+parte dela está fora do ar.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 77
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 78 ---
+André Castro
+Aula 08 - André Castro
+O acesso ao meio físico de comunicação é a principal responsabilidade dessa camada, que
+também trata as topologias de rede e os dispositivos como switch, placas de rede, interfaces,
+etc. Nessa camada, os pacotes de dados são denominados quadros e é nela que são
+adicionados cabeçalhos e trailers MAC para permitir que seja feita a análise do MAC Address em
+um dado aplicativo.
+Preenchem correta e respectivamente as lacunas III, IV e V:
+A) TCP - UDP - IP
+B) TCP - IP - ARP
+C) UDP - IP - ARP
+D) HDLC - ARP - ICMP
+E) ICMP - HDLC - ARP
+Comentários:
+Questão bem extensa, porém, nos ajuda a ver como a banca enxerga os protocolos. Antes de
+qualquer coisa, temos que a banca trata o item I como modelo TCP/IP, quando sabemos que o
+correto é arquitetura ou pilha de protocolo TCP/IP. Podemos citar vários protocolos da camada
+de aplicação para preencher o item II, como SNMP, HTTP ou FTP.
+Em seguida, temos que a banca menciona os protocolos da camada de transporte, onde
+sabemos que o TCP é orientado à conexão e possui implementações de controle, enquanto o
+UDP não é orientado à conexão e não é confiável. Definimos assim os itens III e IV.
+Por último, temos a referência à camada de rede com o principal protocolo responsável por
+enviar as informações a nível da rede entre as diversas rotas possíveis. Estamos falando do
+protocolo IP, preenchendo assim o item V.
+Gabarito: A
+8. (FCC – TJ-PA/Analista Judiciário – TI/2009) Dentre outros protocolos do modelo TCP/IP,
+pertencem à camada de aplicação os protocolos
+A) UDP, SMTP, ARP e SSH.
+B) HTTP, SMTP, SSH e DNS.
+C) HTTP, SMTP, UDP e ARP.
+D) UDP, HTTP, SSH e DNS.
+E) UDP, TCP, IP e ARP.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 78
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 79 ---
+André Castro
+Aula 08 - André Castro
+Comentários:
+Pessoal, ainda que não tenhamos estudado os demais protocolos, percebam que o único item
+que não contempla o UDP como alternativa é a B. Sabemos que o UDP é um protocolo da
+camada de transporte e não de aplicação. Portanto, por eliminação, resolvemos a questão!
+Gabarito: B
+9. (FCC – TRT -14ª Região (RO e AC) /Analista Judiciário – TI/2016) Em um computador que
+utiliza o Sistema Operacional Linux, um Analista digitou um comando e foram mostrados os
+dados abaixo.
+Active Internet connections (servers and established)
+Proto Recv-Q Send-Q Local Address Foreign Address State
+tcp 0 0 localhost:30037 *:* LISTEN
+tcp 0 0 localhost:ipp *:* LISTEN
+tcp 0 0 *:smtp *:* LISTEN
+tcp6 0 0 localhost:ipp [::]:* LISTEN
+O comando digitado foi
+A) viewport -a
+B) netview -tcp
+C) nslookup –r
+D) netstat -at
+E) netreport –nt
+Comentários:
+Pessoal, temos aí uma questão básica a respeito do monitoramento dos serviços de rede em
+utilização em um Sistema Operacional. Para tanto, devemos utilizar o comando NETSTAT.
+Percebam que a questão nos ajudou no quesito de não entrar no mérito dos parâmetros, ou seja,
+não necessitávamos saber o que os parâmetros -at realizam. Entretanto, para complementar
+nosso aprendizado, temos a descrição dos parâmetros extraídos da última versão do DEBIAN:
+-a -> Apresenta os sockets no estado listening e non-listening. Pode ser utilizado também o
+parâmetro -all.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 79
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 80 ---
+André Castro
+Aula 08 - André Castro
+-t -> Apresenta todas as conexões TCP.
+-u -> Apresenta todas as conexões UDP.
+-w -> Apresenta todas as conexões RAW.
+Importante lembrar que o comando NETSTAT também pode ser utilizado em Sistemas Windows.
+Gabarito: D
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 80
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 81 ---
+André Castro
+Aula 08 - André Castro
+Q C – TCP - FGV
+UESTÕES OMENTADAS
+1. FGV - 2024 - INPE - Tecnologista Júnior I - Especificações de Rede
+O Protocolo de Controle de Transmissão (TCP) é um dos principais protocolos de comunicação
+da Internet, responsável por garantir uma transmissão confiável e ordenada de dados entre
+dispositivos em redes de computadores.
+As portas 21, 23, 80, 110 e 443 são usualmente atribuídas aos serviços
+A) FTP, SSH, HTTP, POP-3 e HTTPS.
+B) FTP, SFTP, HTTP, TPTP e HTTPS.
+C) SSH, Telnet, DNS, SMTP e DHCP.
+D) SSH, SFTP, HTTP, Telnet e HTTPS.
+E) FTP, Telnet, HTTP, POP-3 e HTTPS.
+Comentário:
+Basta lembrar da nossa tabela de portas. Sem muito mais o que acrescentar aqui pessoal,
+pois são todas portas comuns em concursos.
+Gabarito: E
+2. FGV - 2024 - TJ-AP - Analista Judiciário - Apoio Especializado - Tecnologia da Informação
+- Telecomunicações
+O TCP (Transmission Control Protocol) e o UDP (User Datagram Protocol) são os protocolos da
+camada de transporte do modelo OSI mais utilizados. Eles possuem cabeçalhos diferentes,
+tornando-os apropriados a aplicações bem características.
+Com relação aos protocolos TCP e UDP, analise as afirmativas a seguir, considerando V para a(s)
+verdadeira(s) e F para a(s) falsa(s).
+( ) Os campos número de sequência e número de confirmação, ambos do cabeçalho TCP, com
+32 bits cada, são fundamentais à transferência confiável de dados ofertada por esse protocolo.
+( ) Os campos porta de origem e porta de destino, comuns aos dois protocolos, possuem 16
+bits cada, permitindo a numeração de portas de 0 até 65.535.
+( ) As Flags (Bits de Código) SYN e ACK permitem que o protocolo UDP realize o sincronismo
+entre a máquina de origem e a máquina de destino das transmissões.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 81
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 82 ---
+André Castro
+Aula 08 - André Castro
+A sequência correta é:
+A) V, V e V;
+B) V, V e F;
+C) V, F e F;
+D) F, V e V;
+E) F, F e F.
+Comentário:
+A primeira afirmativa é verdadeira, pois os campos de número de sequência e confirmação são
+fundamentais no TCP, pois garantem o sequenciamento e a confiabilidade da comunicação.
+==9c109==
+A segunda afirmativa é verdadeira, pois as portas de origem e destino possuem 16 bits em
+ambos os protocolos.
+A terceira afirmativa é falsa, pois as flags SYN e ACK são do TCP, não do UDP.
+Gabarito: B
+3. FGV - 2024 - DATAPREV - ATI - Segurança Cibernética e Proteção de Dados
+Os protocolos TCP e UDP são importantes para a comunicação na camada de transporte,
+oferecendo suporte a diversos protocolos da camada de aplicação.
+Dos protocolos da camada de aplicação do modelo OSI a seguir apresentados, o que não utiliza
+o protocolo TCP como transporte é o
+A) DHCP.
+B) IMAP.
+C) POP3.
+D) SMTP.
+E) SSH.
+Comentários:
+O DHCP utiliza o UDP como protocolo de transporte, enquanto os demais protocolos da camada
+de aplicação citados (IMAP, POP3, SMTP e SSH) utilizam o TCP.
+Gabarito: A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 82
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 83 ---
+André Castro
+Aula 08 - André Castro
+4. FGV - 2018 - COMPESA - Analista de Gestão - Analista de Tecnologia da Informação
+As redes de comunicação que usam o IP (Internet Protocol), provêm entregas de pacotes
+não-confiáveis. Os pacotes podem ser perdidos ou destruídos quando ocorre erro na
+transmissão, falha no hardware ou congestionamento da rede. Por esse motivo, a camada de
+transporte fornece um serviço de entrega de fluxo confiável, que garante entregar um fluxo de
+dados de uma máquina para outra sem duplicação ou perda de dados.
+Esse serviço é fornecido pelo
+A) UDP.
+B) TCP.
+C) FTP.
+D) HTTP.
+E) ICMP.
+Comentários:
+Sem dúvida, uma das principais características do TCP é prover os serviços de garantir de fluxo e
+entrega dos pacotes, para evitar duplicações e perda de pacotes. Veremos ao longo da nossa
+aula, como esses procedimentos são implementados e operacionalizados pelo TCP.
+Gabarito: B
+5. FGV - 2016 - IBGE - Analista - Análise de Sistemas - Suporte Operacional
+Uma das formas de ataques em rede é a geração de spoofing durante uma comunicação, com o
+objetivo de enganar o destinatário das mensagens. No protocolo TCP, o spoofing é mais difícil
+de ser produzido do que em UDP, em parte porque, em TCP:
+A) a transmissão acontece em full duplex;
+B) os pacotes podem sofrer fragmentação;
+C) existe um three-way handshake no final da comunicação;
+D) os pacotes são sequenciados com numeração não previsível;
+E) a entrega dos pacotes em ordem não é garantida.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 83
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 84 ---
+André Castro
+Aula 08 - André Castro
+Em que pese não tenhamos vistos aspectos de ataques e vulnerabilidades do TCP, pois são
+assuntos tratados em aulas específicas da disciplina de segurança, vamos validar conceitos
+relativos ao TCP.
+Vejamos os itens:
+a) Sim, de fato, a transmissão do UDP e TCP acontecem em Full Duplex. Entretanto, não ajuda no
+processo de combate a esse tipo de ataque. INCORRETO
+b) O mais adequado seria: “Os segmentos podem sofrer segmentação.” Conceito este que faz
+parte do contexto da camada de transporte. INCORRETO
+c) Vimos que existe sim o modelo simplificado de encerramento em três vias. Mas o termo
+three-way é mais indicado para o estabelecimento da conexão. INCORRETO
+d) De fato, o início da numeração é aleatório, o que dificulta bastante um atacante construir um
+cenário de envio. Entretanto, os pacotes sequenciais a este primeiro possuem a devida
+previsibilidade, seguindo a sequência com o acréscimo do tamanho de cada bloco de dados
+transmitidos. Além disso, o enunciado diz que essa característica exerce influência contra o
+spoofing, o que é verdade em partes. Ele é um fator dificultador, entretanto, pode ser burlado
+facilmente. A implementação simplista do TCP permite a um atacante inferir os números de
+sequência para sequestrar a sessão. CORRETO
+e) De fato, a entrega em ordem não é garantida pelo TCP, muito menos pelo IP. Entretanto, a
+partir dos números de sequência, é possível remontar a sequência original e recuperar a
+informação. Agora, isso em nada contribui para o requerido no enunciado. INCORRETO
+Gabarito: D
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 84
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 85 ---
+André Castro
+Aula 08 - André Castro
+Q C – TCP - CESGRANRIO
+UESTÕES OMENTADAS
+1. (CESGRANRIO - PNS (ELETRONUCLEAR)/ELETRONUCLEAR/Analista de
+Sistemas/Aplicações e Segurança de TIC/2022)
+O controle de fluxo e o controle de erro são essenciais para fazer a entrega confiável fim a fim
+entre o emissor e o receptor.
+O protocolo de comunicação da camada de transporte da arquitetura TCP/IP que utiliza esses
+controles é o
+a) Internet Control Message Protocol
+b) Transmission Control Protocol
+c) Transport Control Protocol
+d) User Datagram Protocol
+e) Unit Datagram Protocol
+Comentário:
+Questão bem boba, certo pessoal? Estavam preocupados em saber se o candidato sabe
+diferenciar as palavras associadas a sigla. Lembrando que TCP é recurso de transmissão, ainda
+que atue na camada de transporte. Assim o correto é Transmission Control Protocol.
+Gabarito: B
+2. (CESGRANRIO - Tec Cien (BASA)/BASA/Tecnologia da Informação/2022)
+O TCP (Transmission Control Protocol) utiliza um campo de 6 bits rotulado como BITS DE
+CÓDIGO no seu cabeçalho para determinar a finalidade e o conteúdo do segmento. Durante o
+estabelecimento de uma conexão, o primeiro segmento do handshake de três vias pode ser
+identificado porque o bit marcado no campo de BITS DE CÓDIGO é o
+a) URG
+b) SYN
+c) RST
+d) PSH
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 85
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 86 ---
+André Castro
+Aula 08 - André Castro
+e) ACK
+Comentário:
+Basta lembrar da nossa sequência tradicional, certo pessoal?
+SYN ; SYN + ACK ; ACK
+Gabarito: B
+3. (CESGRANRIO - Tec Cien (BASA)/BASA/Tecnologia da Informação/2021)
+O TCP (Transmission Control Protocol) usa o mecanismo de janela deslizante para promover
+==9c109==
+uma transmissão eficiente e fazer o controle de fluxo de fim-a-fim, no qual o receptor pode
+restringir a transmissão do emissor até que haja espaço no buffer de recepção para acomodar
+mais dados. Esse mecanismo do TCP opera em nível de
+a) octeto
+b) pacote
+c) quadro
+d) segmento
+e) mensagem
+Comentário:
+O protocolo TCP atua na formação de fluxos utilizando a codificação em octetos. Vejamos o que
+diz a própria rfc 793:
+“Transferência de dados básica:
+O TCP é capaz de transferir um fluxo contínuo de octetos em cada
+direção entre seus usuários, empacotando um certo número de octetos em
+segmentos para transmissão pelo sistema de internet.”
+Gabarito: A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 86
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 87 ---
+André Castro
+Aula 08 - André Castro
+L Q – TCP - CESPE
+ISTA DE UESTÕES
+1. CESPE / CEBRASPE - 2025 - PC-DF - Gestor de Apoio as Atividades Policiais Civis -
+Especialidade: Analista de Informática: Rede de Computadores
+O TCP requisita que o destinatário informe, por meio do envio de um ACK (acknowledgement),
+qual foi o último pacote recebido com sucesso.
+2. CESPE / CEBRASPE - 2024 - TSE - Analista Judiciário – Área: Apoio Especializado –
+Especialidade: Tecnologia da Informação
+Para iniciar uma conexão usando TCP, o computador cliente deve enviar para o computador
+servidor um pedido de abertura de conexão com a flag ACK.
+3. CESPE / CEBRASPE - 2024 - TSE - Analista Judiciário – Área: Apoio Especializado –
+Especialidade: Tecnologia da Informação
+A camada de transporte do TCP suporta protocolos como UDP e ICMP.
+4. CESPE / CEBRASPE - 2024 - TSE - Analista Judiciário – Área: Apoio Especializado –
+Especialidade: Tecnologia da Informação
+No controle de congestionamento de rede do TCP, é função da camada de transporte receber
+feedback da camada de rede acerca desse congestionamento e diminuir a velocidade do tráfego
+enviado para a rede.
+5. CESPE / CEBRASPE - 2025 - TRF - 6ª REGIÃO - Analista Judiciário – Área: Apoio
+Especializado – Especialidade: Engenharia Eletrônica
+O modelo OSI é composto por sete camadas, e os protocolos TCP e IP fazem parte,
+respectivamente, das camadas de rede e de transporte.
+6. CEBRASPE (CESPE) - Ana TI (DATAPREV)/DATAPREV/Sustentação Tecnológica/2023
+O protocolo TCP tem como principal característica o envio de um datagrama em um pacote de
+dados tipo IPv4 (ou IPv6) para determinado destino, sem oferecer garantia de que o pacote não
+sofreu perdas no processo de transmissão.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 87
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 88 ---
+André Castro
+Aula 08 - André Castro
+7. (CESPE – TCE-PR/Analista de Controle – Área TI/2016) Excessivas retransmissões de
+pacotes de dados TFTP ocorrem quando um reconhecimento para o pacote de dados k é
+atrasado e a origem retransmite o pacote de dados, o qual também é reconhecido pelo
+destinatário. Ambos os reconhecimentos do pacote k chegam, e cada um deles enseja o disparo
+da transmissão do pacote k+1 pela origem. Assim, dois pacotes k+1 serão recebidos e
+reconhecidos pelo destinatário, e os dois reconhecimentos motivarão a origem a enviar o pacote
+k+2 duas vezes, e assim sucessivamente. Esse problema é denominado
+A) bug do homem do meio.
+B) buffer overflow.
+C) bug do aprendiz de feiticeiro.
+D) IP spoofing.
+E) UDP flood.
+8. (CESPE - PCF/Área 2/2013) O TCP (transfer control protocol) permite o envio de
+mensagens de ponto a multiponto.
+9. (CESPE - TBN (CEF)/Tecnologia da Informação/2014) No protocolo TCP, a retransmissão
+de um segmento se inicia quando se excede o tempo de espera por um segmento de ACK, ou
+pelo recebimento de três segmentos de ACK com números de reconhecimento iguais.
+10. (CESPE - ANTT/Tecnologia da Informação/Infraestrutura de TI/2013) Um servidor de rede
+que disponibilize um serviço em qualquer porta se utilizando do protocolo TCP e que aguarde
+por conexões está em estado LISTEN.
+11. (CESPE - ANTT/Tecnologia da Informação/Infraestrutura de TI/2013) Ao receber
+uma flag PSH, o receptor deve entregar os dados à aplicação em vez de guardá-los em
+um buffer.
+12. (CESPE - ANTT/Tecnologia da Informação/Infraestrutura de TI/2013) Quando
+dois hosts tentam encerrar uma conexão TCP simultaneamente, eles entram no estado CLOSED.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 88
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 89 ---
+André Castro
+Aula 08 - André Castro
+13. (CESPE - ERSPT (ANATEL)/Engenharia/2014) Na Internet, a camada de transporte utiliza
+exclusivamente o TCP (transmission control protocol).
+14. (CESPE – TCU/ Analista de Controle Interno – TI/2008) Analisando minuciosamente todos
+os segmentos TCP que trafegam entre dois hosts da rede em determinado período de tempo,
+um analista identificou um conjunto de flags empregados no cabeçalho das mensagens de
+controle. No conjunto de todos os segmentos analisados, os únicos flags que foram
+encontrados setados pelo analista foram: SYN, ACK, RST e FIN. Nessa situação, é correto o
+analista concluir que houve estabelecimento e encerramento de conexões entre esses
+dois hosts e que outros flags de controle passíveis de serem usados no TCP não foram
+empregados na comunicação entre os dois computadores, durante o período analisado.
+==9c109==
+15. (CESPE – TJDFT/Analista Judiciário – Análise de Sistemas/2015) A camada de transporte
+do TCP é encarregada de endereçar o destino do pacote.
+16. (CESPE – TJDFT/Analista Judiciário – Análise de Sistemas/2015) O TCP é capaz de
+controlar erros na conexão, o que permite solicitar a retransmissão das partes que apresentaram
+erros.
+17. (CESPE – TJDFT/Analista Judiciário – Análise de Sistemas/2015) Em uma conexão que
+utiliza TCP, um host envia a flag RST para informar que o segmento possui dados urgentes a
+serem encaminhados.
+18. (CESPE – TRE-PE/Área 1 – Operação de Computadores/2016 - ADAPTADA) O protocolo
+TCP é orientado a conexão e provê controle de fluxo, de erros e de congestionamento, gerando,
+portanto, mais overhead que o protocolo UDP.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 89
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 90 ---
+André Castro
+Aula 08 - André Castro
+G
+ABARITO
+6. 7. 8. 9.
+1. 2. 3. 4. 5.
+C E E C E Errado C E C
+15. 16. 17. 18.
+10. 11. 12. 13. 14.
+C C E E E E C E C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 90
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 91 ---
+André Castro
+Aula 08 - André Castro
+L Q – TCP - FCC
+ISTA DE UESTÕES
+1. (FCC - TJ TRT18/TRT 18/Apoio Especializado/Tecnologia da Informação/2023)
+Ao analisar o tráfego de rede por meio de um sniffer, um técnico fez as seguintes afirmações:
+I. Um frame Ethernet II marcado com 0x800 indica que o próximo cabeçalho é IPv6.
+II. O campo porta de origem do cabeçalho UDP possui 16 bits.
+III. Quando a flag SYN do TCP estiver habilitada o próximo cabeçalho será HTTP.
+IV. O cabeçalho do IPv6 possui o campo Next Header.
+Está correto o que se afirma APENAS em
+a) I e III.
+b) III e IV.
+c) II e IV.
+d) I, II e III.
+e) I, II e IV.
+2. (FCC – TRT – 12ª Região (SC) /Analista Judiciário/2013) A arquitetura TCP/IP especifica um
+conjunto de protocolos distribuídos pelas camadas de aplicação, transporte, rede, enlace e física.
+Na camada de transporte são usados alguns protocolos. O ...I... é um protocolo de transporte
+sem conexão (connectionless) e não confiável; o ..II.. é orientado à conexão
+(connection-orienteD) e confiável.
+As lacunas I e II são preenchidas, correta e respectivamente, com
+A) UDP - TCP
+B) TCP - ICMP
+C) SCTP - UDP
+D) UDP - SMTP
+E) TCP - IGMP
+3. (FCC - AJ TRE SP/Apoio Especializado/Análise de Sistemas/2012) NÃO é uma assertiva
+válida para o protocolo TCP:
+A) TCP pode acumular dados de várias gravações em um único segmento.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 91
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 92 ---
+André Castro
+Aula 08 - André Castro
+B) O segmento pode começar com um cabeçalho de formato variável, mas não aceitar
+segmentos sem quaisquer dados.
+C) Quando envia um segmento, o transmissor também dispara um timer, que ao expirar antes da
+confirmação ser recebida provocará a retransmissão do segmento.
+D) Cada rede tem uma unidade máxima de transferência (MTU) e cada segmento deve caber na
+respectiva MTU.
+E) TCP pode dividir os dados de uma única gravação em vários segmentos.
+4. (FCC - Cons Leg (CamMun SP)/Informática/2014) O processo de handshake de três vias
+TCP ocorre entre um cliente e um servidor ..I.. uma conexão TCP. Um dos propósitos deste
+processo é ..II.. .
+As lacunas I e II são, correta e respectivamente, preenchidas por
+A) ao iniciar ou encerrar − sincronizar os números de sequência entre eles
+B) apenas ao iniciar − realizar a troca do endereço IP entre eles
+C) após iniciada − realizar a troca criptografada de dados entre eles
+D) após encerrada − garantir que todos os dados foram transmitidos e que a conexão foi fechada
+E) apenas ao encerrar − sincronizar os números de sequência entre eles
+5. (FCC – MPE-PE/Analista Ministerial – Informática/2012) Considerando o conjunto de
+protocolos da Internet, o protocolo TCP
+A) é um protocolo simples e leve, que provê serviços sem conexão.
+B) provê um serviço de entrega confiável de mensagens orientado a conexão.
+C) provê um serviço de entrega não-confiável de mensagens.
+D) não limita a taxa de envio de pacotes de dados, maximizando a utilização da capacidade do
+enlace.
+E) é apropriado para aplicações de tempo real, pois entrega todos os pacotes dentro de um
+limite de tempo pré-estabelecido.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 92
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 93 ---
+André Castro
+Aula 08 - André Castro
+6. (FCC – TRE-CE/Técnico Judiciário – Programação de Sistemas/2012) Sobre os protocolos
+TCP e UDP é correto afirmar:
+A) O TCP reduz o tráfego na rede em relação ao UDP pela ausência de ACKs, apresentações,
+retransmissões etc.
+B) O TCP trata controle de erro, controle de congestionamento e retransmissão, permitindo que
+protocolos como HTTP e FTP enviem informações por uma rede de um modo tão simples e
+confiável como escrever para um arquivo em um computador local.
+C) O UDP oferece controle de fluxo e controle de congestionamento mantendo uma janela de
+UDP para o transmissor e o receptor.
+D) O TCP tem pouca sobrecarga porque seus cabeçalhos são pequenos; eles não precisam
+carregar as informações que o UDP carrega para garantir a confiabilidade.
+==9c109==
+E) UDP é um protocolo que deve ser utilizado por aplicações fim-a-fim que necessitam de
+garantia que os datagramas alcançarão o destino e chegarão na sua ordem original.
+7. (FCC – TCE-GO/Técnico de Controle Externo – TI/2009) O modelo ..I.. atua em camadas,
+desde as aplicações de rede até o meio físico que carrega os sinais elétricos ao seu destino. Na
+camada superior, funcionam os serviços que são diretamente fornecidos ao usuário da Internet.
+Nessa camada, funcionam protocolos tais como ..II.. .Sua principal funcionalidade é padronizar a
+forma com que os programas consigam conversar entre si, definindo regras que devem ser
+obedecidas por todos os softwares que implementem tal serviço.
+A camada seguinte é responsável por criar uma conexão virtual entre a origem e o destino,
+tendo como principais protocolos o ..III.. , com a função de garantir que os dados sejam
+entregues livres de erros, em sequência e sem perdas ou duplicação, e o ..IV.., que é um
+protocolo não-orientado à conexão e geralmente é utilizado por aplicações que necessitam de
+velocidade e dispensam a confirmação de recebimento das informações.
+A próxima camada é aquela em que atua o protocolo ..V.., responsável por garantir que as
+informações enviadas por um computador cheguem a outros computadores mesmo que eles
+estejam em redes fisicamente distintas. Esse protocolo é o responsável pela capacidade da rede
+de se reconfigurar, procurando um caminho (rotA) alternativo para a comunicação quando uma
+parte dela está fora do ar.
+O acesso ao meio físico de comunicação é a principal responsabilidade dessa camada, que
+também trata as topologias de rede e os dispositivos como switch, placas de rede, interfaces,
+etc. Nessa camada, os pacotes de dados são denominados quadros e é nela que são
+adicionados cabeçalhos e trailers MAC para permitir que seja feita a análise do MAC Address em
+um dado aplicativo.
+Preenchem correta e respectivamente as lacunas III, IV e V:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 93
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 94 ---
+André Castro
+Aula 08 - André Castro
+A) TCP - UDP - IP
+B) TCP - IP - ARP
+C) UDP - IP - ARP
+D) HDLC - ARP - ICMP
+E) ICMP - HDLC - ARP
+8. (FCC – TJ-PA/Analista Judiciário – TI/2009) Dentre outros protocolos do modelo TCP/IP,
+pertencem à camada de aplicação os protocolos
+A) UDP, SMTP, ARP e SSH.
+B) HTTP, SMTP, SSH e DNS.
+C) HTTP, SMTP, UDP e ARP.
+D) UDP, HTTP, SSH e DNS.
+E) UDP, TCP, IP e ARP.
+9. (FCC – TRT -14ª Região (RO e AC) /Analista Judiciário – TI/2016) Em um computador que
+utiliza o Sistema Operacional Linux, um Analista digitou um comando e foram mostrados os
+dados abaixo.
+Active Internet connections (servers and established)
+Proto Recv-Q Send-Q Local Address Foreign Address State
+tcp 0 0 localhost:30037 *:* LISTEN
+tcp 0 0 localhost:ipp *:* LISTEN
+tcp 0 0 *:smtp *:* LISTEN
+tcp6 0 0 localhost:ipp [::]:* LISTEN
+O comando digitado foi
+A) viewport -a
+B) netview -tcp
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 94
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 95 ---
+André Castro
+Aula 08 - André Castro
+C) nslookup –r
+D) netstat -at
+E) netreport –nt
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 95
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 96 ---
+André Castro
+Aula 08 - André Castro
+G
+ABARITO
+01 02 03 04 05 06 07 08 09
+C A B A B B A B D
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 96
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 97 ---
+André Castro
+Aula 08 - André Castro
+L Q – TCP - FGV
+ISTA DE UESTÕES
+1. FGV - 2024 - INPE - Tecnologista Júnior I - Especificações de Rede
+O Protocolo de Controle de Transmissão (TCP) é um dos principais protocolos de comunicação
+da Internet, responsável por garantir uma transmissão confiável e ordenada de dados entre
+dispositivos em redes de computadores.
+As portas 21, 23, 80, 110 e 443 são usualmente atribuídas aos serviços
+A) FTP, SSH, HTTP, POP-3 e HTTPS.
+B) FTP, SFTP, HTTP, TPTP e HTTPS.
+C) SSH, Telnet, DNS, SMTP e DHCP.
+D) SSH, SFTP, HTTP, Telnet e HTTPS.
+E) FTP, Telnet, HTTP, POP-3 e HTTPS.
+2. FGV - 2024 - TJ-AP - Analista Judiciário - Apoio Especializado - Tecnologia da Informação
+- Telecomunicações
+O TCP (Transmission Control Protocol) e o UDP (User Datagram Protocol) são os protocolos da
+camada de transporte do modelo OSI mais utilizados. Eles possuem cabeçalhos diferentes,
+tornando-os apropriados a aplicações bem características.
+Com relação aos protocolos TCP e UDP, analise as afirmativas a seguir, considerando V para a(s)
+verdadeira(s) e F para a(s) falsa(s).
+( ) Os campos número de sequência e número de confirmação, ambos do cabeçalho TCP, com
+32 bits cada, são fundamentais à transferência confiável de dados ofertada por esse protocolo.
+( ) Os campos porta de origem e porta de destino, comuns aos dois protocolos, possuem 16
+bits cada, permitindo a numeração de portas de 0 até 65.535.
+( ) As Flags (Bits de Código) SYN e ACK permitem que o protocolo UDP realize o sincronismo
+entre a máquina de origem e a máquina de destino das transmissões.
+A sequência correta é:
+A) V, V e V;
+B) V, V e F;
+C) V, F e F;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 97
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 98 ---
+André Castro
+Aula 08 - André Castro
+D) F, V e V;
+E) F, F e F.
+3. FGV - 2024 - DATAPREV - ATI - Segurança Cibernética e Proteção de Dados
+Os protocolos TCP e UDP são importantes para a comunicação na camada de transporte,
+oferecendo suporte a diversos protocolos da camada de aplicação.
+Dos protocolos da camada de aplicação do modelo OSI a seguir apresentados, o que não utiliza
+o protocolo TCP como transporte é o
+A) DHCP.
+==9c109==
+B) IMAP.
+C) POP3.
+D) SMTP.
+E) SSH.
+4. FGV - 2018 - COMPESA - Analista de Gestão - Analista de Tecnologia da Informação
+As redes de comunicação que usam o IP (Internet Protocol), provêm entregas de pacotes
+não-confiáveis. Os pacotes podem ser perdidos ou destruídos quando ocorre erro na
+transmissão, falha no hardware ou congestionamento da rede. Por esse motivo, a camada de
+transporte fornece um serviço de entrega de fluxo confiável, que garante entregar um fluxo
+de dados de uma máquina para outra sem duplicação ou perda de dados.
+Esse serviço é fornecido pelo
+A) UDP.
+B) TCP.
+C) FTP.
+D) HTTP.
+E) ICMP.
+5. FGV - 2016 - IBGE - Analista - Análise de Sistemas - Suporte Operacional
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 98
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 99 ---
+André Castro
+Aula 08 - André Castro
+Uma das formas de ataques em rede é a geração de spoofing durante uma comunicação, com
+o objetivo de enganar o destinatário das mensagens. No protocolo TCP, o spoofing é mais
+difícil de ser produzido do que em UDP, em parte porque, em TCP:
+A) a transmissão acontece em full duplex;
+B) os pacotes podem sofrer fragmentação;
+C) existe um three-way handshake no final da comunicação;
+D) os pacotes são sequenciados com numeração não previsível;
+E) a entrega dos pacotes em ordem não é garantida.
+G
+ABARITO
+01 02 03 04 05
+E B A B D
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 99
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 100 ---
+André Castro
+Aula 08 - André Castro
+L Q – TCP - CESGRANRIO
+ISTA DE UESTÕES
+1. (CESGRANRIO - PNS (ELETRONUCLEAR)/ELETRONUCLEAR/Analista de
+Sistemas/Aplicações e Segurança de TIC/2022)
+O controle de fluxo e o controle de erro são essenciais para fazer a entrega confiável fim a fim
+entre o emissor e o receptor.
+O protocolo de comunicação da camada de transporte da arquitetura TCP/IP que utiliza esses
+controles é o
+a) Internet Control Message Protocol
+b) Transmission Control Protocol
+c) Transport Control Protocol
+d) User Datagram Protocol
+e) Unit Datagram Protocol
+2. (CESGRANRIO - Tec Cien (BASA)/BASA/Tecnologia da Informação/2022)
+O TCP (Transmission Control Protocol) utiliza um campo de 6 bits rotulado como BITS DE
+CÓDIGO no seu cabeçalho para determinar a finalidade e o conteúdo do segmento. Durante o
+estabelecimento de uma conexão, o primeiro segmento do handshake de três vias pode ser
+identificado porque o bit marcado no campo de BITS DE CÓDIGO é o
+a) URG
+b) SYN
+c) RST
+d) PSH
+e) ACK
+3. (CESGRANRIO - Tec Cien (BASA)/BASA/Tecnologia da Informação/2021)
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 100
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 101 ---
+André Castro
+Aula 08 - André Castro
+O TCP (Transmission Control Protocol) usa o mecanismo de janela deslizante para promover
+uma transmissão eficiente e fazer o controle de fluxo de fim-a-fim, no qual o receptor pode
+restringir a transmissão do emissor até que haja espaço no buffer de recepção para acomodar
+mais dados. Esse mecanismo do TCP opera em nível de
+a) octeto
+b) pacote
+c) quadro
+d) segmento
+e) mensagem
+==9c109==
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 101
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 102 ---
+André Castro
+Aula 08 - André Castro
+G
+ABARITO
+1. B
+2. B
+3. A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 102
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 103 ---
+André Castro
+Aula 08 - André Castro
+UDP (U D P )
+SER ATAGRAM ROTOCOL
+O protocolo UDP foi criado com o intuito de dar mais celeridade na troca de informação na rede
+sem muita burocracia. Frente a essa ideia, tal protocolo possui as seguintes características chaves:
+ Não confiável – Não há método de confirmação de entrega dos pacotes enviados;
+ Ágil e Rápido – Não depende de estabelecimento de conexão, ou seja, uma vez que se tem
+o destino definido, os pacotes serão enviados aumentando assim o desempenho;
+ Transferência de Responsabilidades – O fato de não haver implementação de correção de
+erros e controle de perdas bem como o controle de fluxo, assume-se que tais recursos serão
+fornecidos pela camada de aplicação.
+Dessa forma, o serviço UDP é definido como um protocolo da camada de transporte sem conexão
+fim a fim e não confiável. Por esse motivo, o protocolo não utiliza pacotes específicos do tipo ACK
+para confirmação e não trata aspectos de ordenamento e sequenciamento dos pacotes
+Como vimos anteriormente, as portas são utilizadas para definir os serviços e vão como informação
+nos segmentos transmitidos. Entretanto, a referida porta deve estar habilitada para receber
+requisições na estação de destino.
+Logo, tomando como exemplo um serviço de acesso WEB, veremos que a porta padrão é a 80.
+Um servidor que disponibilize um serviço WEB deverá estar com a porta 80 habilitada, ou em um
+conceito mais técnico, esta porta deverá estar ABERTA (OPEN).
+A combinação do endereço IP deste servidor, a porta utilizada e o protocolo UDP utilizado definirá
+então o tipo de APLICAÇÃO UDP disponibilizada.
+Cabeçalho UDP
+Seguindo a estrutura de encapsulamento proposto pelo modelo OSI, o protocolo UDP possui
+cabeçalho com a seguinte estrutura:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 103
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 104 ---
+André Castro
+Aula 08 - André Castro
+Como podemos observar, é um cabeçalho bem enxuto com apenas 4 campos de 16 bits cada:
+ PORTA DE ORIGEM (Opcional) – Diz respeito a porta que está sendo utilizada pelo
+transmissor.
+ PORTA DE DESTINO – Diz respeito a porta que está sendo utilizada pelo receptor.
+==9c109==
+ TAMANHO – Diz respeito ao tamanho de TODO o segmento UDP, ou seja, CABEÇALHO
+UDP + DADOS
+ CHECKSUM (Opcional) – Faz o cálculo para todo O SEGMENTO UDP para verificação de
+erros pelo destinatário. O UDP NÃO CORRIGE, APENAS DETECTA ERROS.
+Então quer dizer que para determinado serviço, os campos “porta de origem” e “porta de
+destino” são fixos?
+Não pessoal! Quem envia o pacote será a origem e quem recebe será o destino. Logo, quando
+um servidor responder a determinada requisição, as numerações desses campos são invertidas,
+pois agora a origem será o servidor e o destino será o cliente, assim como funciona no
+endereçamento IP. ATENÇÃO NESSE RACIOCÍNIO!
+Agora um detalhe: Uma vez que o a porta de origem é opcional, quer dizer que caso este campo
+seja omitido, as respostas poderão ser em qualquer outra porta ou mesmo não há necessidade de
+mensagens de resposta. Esse último caso pode ser exemplificado com mensagens de notificação
+de erro ou falha de dispositivos.
+(CESPE - TBN (CEF)/Tecnologia da Informação/2014) Em uma conexão UDP, as estações trocam
+dados sem que seja necessário se realizar handshake.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 104
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 105 ---
+André Castro
+Aula 08 - André Castro
+Questão bem errada a meu ver. Como o UDP não é orientado à conexão, não há o procedimento
+de handshake prévio ao envio dos dados para tal. Vimos que o TCP implementa o método 3-way-
+handshake.
+Gabarito: E (Gabarito do Professor: C)
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 105
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 106 ---
+André Castro
+Aula 08 - André Castro
+Q C – UDP - CESPE
+UESTÕES OMENTADAS
+1. CESPE / CEBRASPE - 2025 - PC-DF - Gestor de Apoio as Atividades Policiais Civis -
+Especialidade: Analista de Informática: Rede de Computadores
+O cabeçalho do UDP requer o uso de bits adicionais para o correto sequenciamento da
+informação, bem como o checksum obrigatório, para a integridade do cabeçalho e dos dados.
+Comentários:
+O UDP não oferece sequenciamento de pacotes como o TCP. Além disso, o checksum no UDP é
+opcional, não obrigatório. Isso reflete a natureza do protocolo, que prioriza velocidade sobre
+confiabilidade.
+Gabarito: E
+2. CESPE / CEBRASPE - 2025 - PC-DF - Gestor de Apoio as Atividades Policiais Civis -
+Especialidade: Analista de Informática: Rede de Computadores
+O cabeçalho do UDP requer o uso de bits adicionais para o correto sequenciamento da
+informação, bem como o checksum obrigatório, para a integridade do cabeçalho e dos dados.
+Comentários:
+Como já discutimos anteriormente, o UDP é um protocolo sem conexão que não possui nenhum
+mecanismo de sequenciamento dos dados. O cabeçalho do UDP possui apenas quatro campos:
+porta de origem, porta de destino, comprimento e checksum. Assim, não há bits adicionais para
+o sequenciamento da informação, embora o checksum seja obrigatório para a integridade do
+cabeçalho e dos dados.
+Vale ressaltar que o controle de sequenciamento, quando necessário, é realizado em camadas
+superiores.
+Gabarito: E
+3. CEBRASPE (CESPE) - APO (SEPLAN RR)/SEPLAN RR/Tecnologia da Informação/2023
+Na família TCP/IP, o UDP (user datagram protocol) é considerado o principal protocolo da
+camada de aplicação, sendo muito usado para consultas isoladas em ambiente cliente-servidor.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 106
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 107 ---
+André Castro
+Aula 08 - André Castro
+Na camada de transporte, temos como principal protocolo o TCP. Não ficou claro o que seriam
+essas consultas isoladas, porém, quando aplicado aos principais serviços da camada de aplicação
+como HTTP, FTP ou DNS, temos o TCP, e não o UDP, sendo utilizado nos modelos de requisições.
+Gabarito: Errado
+4. (CESPE – TCE-PR/Analista de Controle – Área TI/2016) O mecanismo do protocolo de
+transporte UDP incluído no cabeçalho do segmento que permite a detecção de
+erros denomina-se
+A) soma de verificação.
+B) porta de origem.
+C) porta de destino.
+D) número de sequência. ==9c109==
+E) número de reconhecimento.
+Comentários:
+Basta lembrarmos da estrutura básica do cabeçalho UDP, ok?
+Destes, temos o CheckSum, ou soma de verificação, que visa identificar esses possíveis erros de
+transmissão. Importante destacar o cuidado que a questão teve em mencionar que há somente o
+processo de Detecção e não correção.
+Gabarito: A
+5. (CESPE - TJ TRT10/Apoio Especializado/Tecnologia da Informação/2013) O UDP, um
+protocolo da camada de transporte, não requer que a porta de origem seja informada durante o
+envio de dados.
+Comentários:
+Vimos que a característica das mensagens UDP são de um único sentido e dessa forma, não
+necessariamente haverá uma resposta. Dessa forma, não há necessidade de se informar uma
+porta de origem no pacote UDP a ser enviado. Além disso, caso haja resposta, pode-se
+encaminhar a mensagem em qualquer porta do originador da mensagem.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 107
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 108 ---
+André Castro
+Aula 08 - André Castro
+Gabarito: C
+6. (CESPE - TBN (CEF)/Tecnologia da Informação/2014) Em uma conexão UDP, as estações
+trocam dados sem que seja necessário se realizar handshake.
+Comentários:
+Questão bem errada a meu ver. Como o UDP não é orientado à conexão, não há o procedimento
+de handshake prévio ao envio dos dados para tal. Vimos que o TCP implementa o método
+3-way-handshake.
+Gabarito: E (Gabarito do Professor: C)
+7. (CESPE – TRE-PE/Área 1 – Operação de Computadores/2016 - ADAPTADA) O protocolo
+UDP é considerado confiável, pois consegue entregar todos os dados da transmissão com
+sucesso.
+Comentários:
+O protocolo UDP não é orientado à conexão e também não é confiável pois não implementa
+recursos de controle e garantia de entrega dos pacotes.
+Gabarito: E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 108
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 109 ---
+André Castro
+Aula 08 - André Castro
+Q C – UDP - FCC
+UESTÕES OMENTADAS
+1. (FCC - TJ TRF4/Apoio Especializado/Tecnologia da Informação/2014) Dentre os diversos
+protocolos do conjunto TCP/IP, Leandra, técnica em informática, deve escolher um que tenha a
+seguinte especificação para implementar um novo serviço de informação no TRF da 4a Região:
+Um protocolo simples não orientado para conexão da camada de transporte. Utilizado para
+transmitir dados pouco sensíveis, como fluxos de áudio e vídeo.
+Considerando a especificação, Leandra deve escolher o protocolo
+A) UDP.
+==9c109==
+B) FTP.
+C) SMTP.
+D) TCP.
+E) ICMP.
+Comentários:
+Vimos que o protocolo UDP, por ser menos burocrático e implementar menos controle do que o
+protocolo TCP, é o mais indicado para os serviços de mídia.
+Gabarito: A
+2. (FCC – TRT – 2ªRegião (SP)/Analista Judiciário – TI/2008) Padrão de protocolo da camada
+de transporte, sem conexão, não confiável, destinado a aplicações que não querem controle de
+fluxo e nem manutenção da sequência das mensagens enviadas, usado pelo TCP para enviar
+mensagens curtas. Trata-se de
+A) UDP.
+B) IP.
+C) SMTP.
+D) POP.
+E) Telnet.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 109
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 110 ---
+André Castro
+Aula 08 - André Castro
+Tranquilo, certo pessoal? Temos a descrição das características do protocolo UDP. Uma pequena
+observação para o trecho no enunciado “usado pelo TCP para enviar mensagens curtas”, quando
+sabemos que é usado na arquitetura TCP/IP e não no TCP.
+Gabarito: A
+3. (FCC – MPE – PB/ Administrador de Redes/2015) Quando um processo A envia uma
+mensagem a um processo B utilizando o protocolo UDP, eles identificam indiretamente um ao
+outro usando um identificador abstrato normalmente chamado de porta. No cabeçalho UDP há
+uma Porta Origem e uma Porta Destino,
+A) ambas com 16 bits de extensão, que significa que há até 64 K portas possíveis.
+B) ambas com 8 bits de extensão, que significa que há 256 portas possíveis.
+C) respectivamente, com 24 e 32 bits de extensão.
+D) que garantem a entrega do datagrama UDP.
+E) ambas com 32 bits de extensão, que significa que há 232 portas possíveis.
+Comentários:
+Lembrando-se da estrutura padrão do cabeçalho UDP, temos:
+Desse modo, temos que cada porta pode utilizar até 16 bits para definição de seu valor. Se
+lembrássemos de que cada porta pode chegar até o número 65535, talvez ajudasse pela
+segunda parte da questão, que por sinal, poderia gerar motivo pra recurso, pois, como vimos, o
+valor possível é acima de 65K.
+Gabarito: A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 110
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 111 ---
+André Castro
+Aula 08 - André Castro
+L Q – UDP - CESPE
+ISTA DE UESTÕES
+1. CESPE / CEBRASPE - 2025 - PC-DF - Gestor de Apoio as Atividades Policiais Civis -
+Especialidade: Analista de Informática: Rede de Computadores
+O cabeçalho do UDP requer o uso de bits adicionais para o correto sequenciamento da
+informação, bem como o checksum obrigatório, para a integridade do cabeçalho e dos dados.
+2. CESPE / CEBRASPE - 2025 - PC-DF - Gestor de Apoio as Atividades Policiais Civis -
+Especialidade: Analista de Informática: Rede de Computadores
+O cabeçalho do UDP requer o uso de bits adicionais para o correto sequenciamento da
+==9c109==
+informação, bem como o checksum obrigatório, para a integridade do cabeçalho e dos dados.
+3. CEBRASPE (CESPE) - APO (SEPLAN RR)/SEPLAN RR/Tecnologia da Informação/2023
+Na família TCP/IP, o UDP (user datagram protocol) é considerado o principal protocolo da
+camada de aplicação, sendo muito usado para consultas isoladas em ambiente cliente-servidor.
+4. (CESPE – TCE-PR/Analista de Controle – Área TI/2016) O mecanismo do protocolo de
+transporte UDP incluído no cabeçalho do segmento que permite a detecção de
+erros denomina-se
+A) soma de verificação.
+B) porta de origem.
+C) porta de destino.
+D) número de sequência.
+E) número de reconhecimento.
+5. (CESPE - TJ TRT10/Apoio Especializado/Tecnologia da Informação/2013) O UDP, um
+protocolo da camada de transporte, não requer que a porta de origem seja informada durante o
+envio de dados.
+6. (CESPE - TBN (CEF)/Tecnologia da Informação/2014) Em uma conexão UDP, as estações
+trocam dados sem que seja necessário se realizar handshake.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 111
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 112 ---
+André Castro
+Aula 08 - André Castro
+7. (CESPE – TRE-PE/Área 1 – Operação de Computadores/2016 - ADAPTADA) O protocolo
+UDP é considerado confiável, pois consegue entregar todos os dados da transmissão com
+sucesso.
+G
+ABARITO
+6. 7.
+1. 2. 3. 4. 5.
+E E Errado A C E* E
+● Alternativa 6, gabarito do professor C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 112
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 113 ---
+André Castro
+Aula 08 - André Castro
+L Q – UDP - FCC
+ISTA DE UESTÕES
+1. (FCC - TJ TRF4/Apoio Especializado/Tecnologia da Informação/2014) Dentre os diversos
+protocolos do conjunto TCP/IP, Leandra, técnica em informática, deve escolher um que tenha a
+seguinte especificação para implementar um novo serviço de informação no TRF da 4a Região:
+Um protocolo simples não orientado para conexão da camada de transporte. Utilizado para
+transmitir dados pouco sensíveis, como fluxos de áudio e vídeo.
+Considerando a especificação, Leandra deve escolher o protocolo
+A) UDP.
+==9c109==
+B) FTP.
+C) SMTP.
+D) TCP.
+E) ICMP.
+2. (FCC – TRT – 2ªRegião (SP)/Analista Judiciário – TI/2008) Padrão de protocolo da camada
+de transporte, sem conexão, não confiável, destinado a aplicações que não querem controle de
+fluxo e nem manutenção da sequência das mensagens enviadas, usado pelo TCP para enviar
+mensagens curtas. Trata-se de
+A) UDP.
+B) IP.
+C) SMTP.
+D) POP.
+E) Telnet.
+3. (FCC – MPE – PB/ Administrador de Redes/2015) Quando um processo A envia uma
+mensagem a um processo B utilizando o protocolo UDP, eles identificam indiretamente um ao
+outro usando um identificador abstrato normalmente chamado de porta. No cabeçalho UDP há
+uma Porta Origem e uma Porta Destino,
+A) ambas com 16 bits de extensão, que significa que há até 64 K portas possíveis.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 113
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 114 ---
+André Castro
+Aula 08 - André Castro
+B) ambas com 8 bits de extensão, que significa que há 256 portas possíveis.
+C) respectivamente, com 24 e 32 bits de extensão.
+D) que garantem a entrega do datagrama UDP.
+E) ambas com 32 bits de extensão, que significa que há 232 portas possíveis.
+G
+ABARITO
+01 02 03
+A A A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 114
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 115 ---
+André Castro
+Aula 08 - André Castro
+SCTP (S C T P )
+TREAM ONTROL RANSMISSION ROTOCOL
+Pessoal, algumas bancas já têm trazido esse protocolo nas questões. Portanto, vamos abordá-lo
+de forma objetiva para não sermos pegos de surpresa na prova.
+O SCTP (Stream Control Transmission Protocol) surgiu como alternativa intermediária aos
+protocolos UDP e TCP. Não é tão burocrático como o TCP, porém implementa alguns métodos
+de controle, coisa que o UDP não faz.
+É um protocolo confiável, uma vez que utiliza recurso de reconhecimento das mensagens
+transmitidas. Além disso, é um protocolo orientado a conexões com alto nível de eficiência na
+transferência dos dados.
+No estabelecimento da conexão, o SCTP utiliza o 4-way-handshake... Então utiliza-se de 4 vias no
+processo. Mas há uma diferença do processo de finalização do TCP que vimos... As duas
+requisições parte da própria origem, enquanto no TCP tem-se a requisição distribuída nos dois
+pontos.
+Vejamos a figura abaixo que compara com o método SYN de 3-way-handshake:
+Implementa ainda alguns novos recursos:
+ MultiHoming – Múltiplos endereços IP podem ser acessados para um mesmo destino;
+ MultiStreaming – Em uma mesma conexão, pode-se ter diversos fluxos independentes de
+dados;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 115
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 116 ---
+André Castro
+Aula 08 - André Castro
+Muitas falhas de segurança do TCP foram corrigidas em sua implementação. Possui suporte à
+mobilidade em termos de transporte.
+Importante mencionar ainda algumas limitações, como por exemplo:
+1. Limite de 8 endereços de origem e 8 endereços de destino em uma mesma comunicação
+SCTP;
+2. Suporta apenas NAT estático.
+==9c109==
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 116
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 117 ---
+André Castro
+Aula 08 - André Castro
+Q C – SCTP - FGV
+UESTÕES OMENTADAS
+1. FGV - 2021 - FUNSAÚDE - CE - Tecnólogo de Suporte Operacional em Hardware e
+Software
+Com relação ao protocolo SCTP, analise as afirmativas a seguir e assinale (V) para a
+verdadeira e (F) para a falsa.
+( ) É um protocolo confiável orientado a mensagens que combina as melhores
+características do UDP e do TCP.
+( ) Uma associação no SCTP pode envolver==9c109==vários fluxos de dados.
+( ) No SCTP, as informações de controle e os dados são transportados em conjuntos de
+blocos separados.
+As afirmativas são, na ordem apresentada, respectivamente,
+A V – V – V.
+B V – F – V.
+C V – F – F.
+D F – V – F.
+E F – F – F.
+Comentários:
+Vamos aos itens:
+I – Exatamente conforme vimos.
+II –
+III -
+Gabarito: A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 117
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 118 ---
+André Castro
+Aula 08 - André Castro
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 118
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 119 ---
+André Castro
+Aula 08 - André Castro
+L Q – SCTP - FGV
+ISTA DE UESTÕES
+1. FGV - 2021 - FUNSAÚDE - CE - Tecnólogo de Suporte Operacional em Hardware e
+Software
+Com relação ao protocolo SCTP, analise as afirmativas a seguir e assinale (V) para a verdadeira
+e (F) para a falsa.
+( ) É um protocolo confiável orientado a mensagens que combina as melhores características
+do UDP e do TCP.
+( ) Uma associação no SCTP pode envolver vários fluxos de dados.
+( ) No SCTP, as informações de controle e os dados são transportados em conjuntos de blocos
+separados.
+As afirmativas são, na ordem apresentada, respectivamente,
+A) V – V – V.
+B) V – F – V.
+C) V – F – F.
+D) F – V – F.
+E) F – F – F.
+G
+ABARITO
+01
+A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 119
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA

@@ -1,0 +1,2881 @@
+
+--- PÁGINA 1 ---
+Aula 03 - André Castro
+DataPrev (Perfil 6: Gestão de Serviços
+de TIC) Redes de Computadores - 2026
+(Pós-Edital)
+Autor:
+André Castro
+08 de Julho de 2026
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 2 ---
+André Castro
+Aula 03 - André Castro
+Índice
+.1..). .E..t.h..e..r.n..e..t. .-. .T...e..o..r.i.a................................................................................................................................................................3
+.2..). .E..t.h..e..r.n..e..t. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .C...e..b..r.a..s..p..e.................................................................................................................3..8
+.3..). .E..t.h..e..r.n..e..t. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .F...C..C..........................................................................................................................4..9
+.4..). .E..t.h..e..r.n..e..t. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .F...G..V..........................................................................................................................5..8
+.5..). .E..t.h..e..r.n..e..t. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s. .-.. .C..e..b..r.a..s..p..e.........................................................................................................................6..9
+.6..). .E..t.h..e..r.n..e..t. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s. .-.. .F..C..C..................................................................................................................................7..5
+.7..). .E..t.h..e..r.n..e..t. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s. .-.. .F..G...V.................................................................................................................................8..1
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 2
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 3 ---
+André Castro
+Aula 03 - André Castro
+P T C A R
+ROTOCOLOS E ECNOLOGIAS DA AMADA DE CESSO À EDE
+Como vimos, a camada de Acesso à Rede será responsável por prover meios de acesso ao meio
+físico, controlar o fluxo, estabelecer critérios de identificação e correção de erros, entre outros
+fatores.
+Dessa forma, vamos verificar o funcionamento das principais tecnologias utilizadas e é claro, as
+que são cobradas em provas.
+T
+ÉCNICAS DE
+D
+ETECÇÃO E
+C
+ORREÇÃO DE
+E
+RROS
+Os dados que chegam à camada de enlace são geralmente encapsulados em quadros conforme
+vimos na aula anterior. Esses quadros são formados a partir do ordenamento e sequenciamento
+de bits. Esses quadros (conjuntos de bits) estão sujeitos a erros inerentes do meio físico no qual
+serão enviados os quadros.
+A camada de acesso à rede do protocolo TCP/IP, na maioria das implementações de seus
+protocolos, possui a capacidade de detectar e corrigir esses.
+Existem algumas técnicas de detecção de erros. Veremos as três principais técnicas que
+geralmente são mais cobradas em provas:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 3
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 4 ---
+André Castro
+Aula 03 - André Castro
+a. Verificação de Paridade
+Nessa técnica, na maioria de suas implementações, utiliza-se um bit para controle de paridade da
+sequência de bits. Assim, caso a sequência de bits original possua uma quantidade ímpar de bits
+iguais a “1”, deve-se acrescentar mais um bit igual a “1” para um modelo de paridade par. Com
+esse arranjo, tem-se, contando com o bit de paridade, uma quantidade par de bits igual a “1” na
+sequência. Vemos a seguir:
+Sequência Original: 110100
+Sequência de Transmissão: 1101001 -> em vermelho, o bit de paridade.
+Caso haja uma alteração de algum desses bits ao longo da transmissão (erro no enlace), o
+receptor é capaz de detectar esse erro, pois ele esperaria uma quantidade par de bits iguais a
+“1”, porém, chegou uma quantidade ímpar.
+Sequência de Transmissão: 1101001
+Sequência com 1 erro: 0101001 -> devia ter 4 bits com número 1, porém tem-se apenas 3
+bits, indicando um erro por ser paridade par.
+Para ambientes que estão sujeitos a uma quantidade de erros maior, ou seja, mais de um bit
+errado por sequência, utilizam-se técnicas de paridade bidimensional que permitem não apenas
+a detecção, mas a correção desses erros.
+Um ponto para se observar, é que caso haja erro em dois bits na mesma sequência, o receptor
+não detectará o erro, como no exemplo abaixo:
+Sequência de Transmissão: 1101001
+Sequência com 2 erros: 0111001 -> verifica-se dois bits errados, porém, continua-se com 4
+bits iguais a 1 indicando paridade par correta. O receptor não reconhece esse erro.
+b. Método de Soma e Verificação
+Esse método é bastante utilizado na camada de transporte pelos protocolos TCP e UDP. Ele
+oferece uma proteção relativamente baixa contra erros em comparação com o próximo método.
+Entretanto, exige pouco processamento em termos de cálculos sobre os pacotes.
+Como a camada de transporte processa suas informações a nível de software, um baixo consumo
+de processamento no cálculo desses erros é fundamental. As questões que abordam esse
+assunto focam apenas na característica de utilização conforme visto acima.
+Já na camada de enlace, utiliza-se o método a seguir, que exige mais processamento. Como a
+camada de enlace atua a nível de hardware, o impacto no processamento é reduzido.
+c. Verificação de Redundância Cíclica – CRC
+Também conhecidos como códigos polinomiais. Exige um grande processamento para os
+cálculos aritméticos baseados em polinômios com coeficientes 1 e 0, correspondentes aos
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 4
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 5 ---
+André Castro
+Aula 03 - André Castro
+possíveis bits “1” e “0”. Como informado, é amplamente utilizado nas tecnologias da camada de
+enlace.
+Utiliza-se de recursos de códigos geradores pré-definidos entre remetente e destinatário. O
+tamanho desses códigos gerados é o que define o padrão do CRC utilizado. Ele pode ser de 8,
+12, 16 ou 32 bits, correspondendo aos padrões CRC-8, CRC-12, CRC-16 e CRC-32,
+respectivamente. O padrão CRC-32 é o mais utilizado pelos padrões do IEEE
+d. Distância de Hamming
+Outro conceito interessante relacionado a questões de correção de erros é o parâmetro
+“distância de Hamming”. Este parâmetro definirá a quantidade de bits que precisam ser
+corrigidos para se obter a sequência transmitida.
+Chamamos de “Distância de Hamming” a quantidade de bits diferentes entre duas palavras
+código. Portanto, vamos ao exemplo. Suponha que a palavra código original seja a de cima e a
+palavra código recebida seja a de baixo, logo, faz-se a diferença entre elas para verificar a
+quantidade de bits diferentes:
+0110 1011
+1111 0000
+1001 1011
+Verificamos, portanto, que no exemplo, a “Distância de Hamming” é igual a 5, isso implica que 5
+bits necessitarão ser corrigidos.
+E A R
+NDEREÇAMENTO DA CAMADA DE CESSO À EDE
+Todo dispositivo que se conecta a uma rede através de um enlace físico precisa ser identificado
+para que possa receber e enviar dados na rede em um âmbito local. Esses endereços são
+atribuídos às interfaces de conexão de cada dispositivo. Os endereços da camada de Acesso à
+rede são chamados de endereços MAC (Media Access Control). São também conhecidos como
+endereços físicos.
+Na grande maioria das tecnologias da camada de Enlace, os endereços físicos possuem 6 bytes,
+ou o equivalente a 48 bits. São tipicamente definidos no formato hexadecimal e possuem a
+forma: 47:3E:2A:B2:11:24, por exemplo. Este endereço é, na teoria, único, sendo controlado
+pelos fabricantes das interfaces de rede.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 5
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 6 ---
+André Castro
+Aula 03 - André Castro
+A primeira metade do endereço, como já vimos na aula anterior, corresponde a um identificador
+do fabricante. Já a segunda metade é o endereço da placa daquele respectivo fabricante. Dessa
+forma, quando os dispositivos estão dentro de uma mesma rede local, a informação é
+encaminhada até o destino baseado no endereço MAC e não mais no endereço IP.
+Mas então fica a pergunta. E quando um pacote vem de uma rede diferente, com outro IP?
+Mesmo assim utiliza-se o endereço MAC? Como funciona essa conversão? Bem, veremos isso nos
+próximos capítulos. Mas já adiantando, essa é uma função do protocolo ARP, que atua na camada
+de rede e faz a conversão dos endereços IP para os endereços MAC.
+Outro ponto importante para mencionar ainda sobre o endereço MAC é o endereço utilizado
+para envio de quadro para broadcast, isto é, propositalmente o quadro deve ser enviado para
+todos os equipamentos daquela rede. Para tanto, utiliza-se o endereço físico de broadcast
+padrão que é o FF:FF:FF:FF:FF:FF. Essa é uma das formas de se implementar Broadcast.
+Além desse endereço de Broadcast, temos outros grupos importantes que podem aparecer na
+sua prova, quais sejam:
+Aqui o destaque fica por conta dos primeiros hexadecimais. Se for par, temos que se tratar de
+tráfego UNICAST, dividido em grupos de administração Universal e Local. Se for ímpar, estamos
+falando do Multicast (mensagem para um grupo ou muitos, mas não todos), com exceção do FF,
+que está incluído no Broadcast.
+Importante reforçar ainda que quando falamos de par e ímpar, vamos além do 9, onde A = 10, B
+= 11, C = 12 , D = 13 , E = 14 e F = 15.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 6
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 7 ---
+André Castro
+Aula 03 - André Castro
+FCC - 2019 - TRF - 4ª REGIÃO - Analista Judiciário – TI
+Considerando o endereço Ethernet - 6 bytes (48 bits) escrito na notação hexadecimal, com
+um sinal de dois-pontos entre os bytes, ao analisar uma rede local com fio, um Analista
+precisou definir se o tipo dos seguintes endereços de destino eram unicast, multicast ou
+broadcast:
+I. FF:FF:FF:FF:FF:FF
+II. 4A:30:10:21:10:1A
+III. 47:20:1B:2E:08:EE
+Ele definiu corretamente que os endereços eram, respectivamente,
+A broadcast, multicast e unicast.
+B broadcast, unicast e multicast.
+C multicast, multicast e unicast.
+D multicast, unicast e unicast.
+E unicast, broadcast e unicast.
+Comentários:
+Desse modo, a partir da tabela acima, conseguimos responder a questão, entendendo que
+o segundo endereço tem final em A, logo, igual a 10 e, portanto, sendo par. Assim, temos
+um contexto de endereço Unicast. O mesmo raciocínio vale para o III, que termina em 7,
+sendo ímpar e, portanto, contexto Multicast.
+Gabarito: B
+FGV – Analista Técnico – Tecnologia da Informação (TCE-TO)/2022
+César foi contratado para desenvolver um sistema em uma empresa e deve usar seu
+próprio notebook. Por questões de segurança, apenas os notebooks cadastrados podem
+usar a rede local da empresa. Para isso, a equipe de suporte de redes solicitou a César o
+endereço exclusivo da placa de rede do seu notebook que contém 48 bits, normalmente
+escrito em notação hexadecimal, por exemplo: 00-C0-75-E2-B7-91.
+Para isso, César deve fornecer o endereço:
+a) IP;
+b) IPv6;
+c) MAC;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 7
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 8 ---
+André Castro
+Aula 03 - André Castro
+d) IMAP;
+e) Netmask.
+Comentários:
+Ainda que não tenhamos visto os outros conceitos que aparecem em todos os itens,
+precisamos destacar as características elencadas do Endereço Físico, MAC, que é composto
+justamente pela estrutura de 48 bits, com a organização em hexadecimal, conforme
+apresentado na questão. Um último destaque fica por conta do termo “exclusivo”, que
+aparece no enunciado, fazendo referência justamente à placa de rede.
+Gabarito: C
+P E
+ROTOCOLO THERNET
+É o principal protocolo utilizado em redes LAN. Como essas redes representam a grande maioria
+dos tipos de redes na Internet, podemos dizer que o protocolo Ethernet está presente em boa
+parte das redes operacionais atualmente.
+Possui estrutura semelhante ao padrão IEEE 802.3, que foi uma adaptação do padrão Ethernet
+proposto pelos laboratórios da XEROX - DIX. Justamente por essa condição, diversas bancas e
+provas acabam tratando os dois como idênticos, porém saibamos desse detalhe.
+Outro padrão muito conhecido é o IEEE 802.11 (LAN sem fio), tópico que será abordado
+posteriormente em nossas aulas. Um ponto a se ressaltar é que a diferença entre esses
+protocolos reside na camada física do modelo OSI e na subcamada MAC da camada de enlace.
+Muita atenção aqui!
+Ambos possuem as mesmas características quando nos referenciamos à subcamada LLC.
+Portanto, sob a ótica da camada de rede, esta não terá informações se o meio que está sendo
+utilizado é do padrão 802.3 ou 802.11, pois a subcamada LLC é a mesma, sendo esta subcamada
+a responsável pelo interfaceamento com a camada de rede.
+Fiquem atentos nesses pontos que acabamos de verificar. Caso não tenha entendido, releiam.
+a. Padrão Ethernet
+A rede Ethernet padrão, foi definida para interligação de dispositivos em uma LAN a taxas de 10
+Mbps, no formato Half Duplex.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 8
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 9 ---
+André Castro
+Aula 03 - André Castro
+Utilizava-se o hub como equipamento de interconexão de rede, uma vez que não era exigido um
+processamento alto como o de um switch. Nesse caso, tínhamos, portanto, uma estrutura de
+rede lógica em barramento, que gerava tráfego em difusão ou broadcast para todos os
+dispositivos da rede.
+Nesse contexto, todo o controle de acesso reside descentralizado entre os dispositivos, que se
+valem do CSMA/CD para se ajustarem e controlarem o acesso ao meio.
+Tal padrão pode ser referenciado pelos termos 10BaseT, 10Base2, 10Base5, entre outros,
+variando apenas o meio de transmissão utilizado, a saber, respectivamente, par trançado, cabo
+coaxial Thinnet e cabo coaxial Thicknet.
+FGV - 2016 - SEE-PE - Professor de Rede de Computadores
+Durante uma aula de rede, o professor pediu o exemplo de uma tecnologia de rede de
+dados baseada no funcionamento lógico de uma rede com topologia de barramento, com
+controle descentralizado.
+A resposta correta seria a tecnologia
+A CDMA.
+B Ethernet.
+C ATM.
+D FDDI.
+EToken Ring.
+Comentários:
+Vejam que a questão destacou o funcionamento lógico, ou seja, ainda que fisicamente
+tenhamos uma rede com hub em topologia estrela, logicamente, teremos um barramento,
+com controle feito entre os dispositivos por meio do CSMA/CD.
+Gabarito: B
+b. Padrão FastEthernet
+Atualmente, o padrão FastEthernet, que está muito bem consolidado nas redes LAN, opera com
+taxas a 100 Mbps em seu formato padrão Half Duplex, além de suportar também o modo Full
+Duplex.
+Entretanto, algumas bancas trazem o fato de uma vez suportando o modo Full Duplex, o
+FastEthernet é capaz de suportar até 200 Mbps. Tal analogia também vale para o padrão
+Ethernet, totalizando 20 Mbps.
+Ainda, algumas bancas trazem também o entendimento de que, uma vez operando em Full
+Duplex, não há mais a necessidade de utilização do CSMA/CD. Isso se deve ao fato de
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 9
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 10 ---
+André Castro
+Aula 03 - André Castro
+assumirem que, para operar em Full Duplex, necessariamente haverá segregação física e lógica
+dos tráfegos por meio de switches.
+Mantém o formato do frame, MTU (Max Transfer Unit – Unidade Máxima de Transmissão) e
+mecanismos MAC. Quando utilizado cabos de pares trançados, os dados são transmitidos
+usando apenas dois dos quatro possíveis pares.
+Pode ser referenciado pelos padrões 100BaseTX, 100BaseFX, entre outros. O padrão 100BaseTX
+mantém a compatibilidade e estrutura do padrão 10BaseT, utilizado em redes Ethernet.
+Outra questão pessoal que pode ser cobrada em prova é a respeito das classes dos repetidores,
+caso sejam usados em redes FAST ETHERNET. A ideia é seguir a regra 5-4-3 que vimos
+anteriormente. Dessa forma, as novas boas práticas preconizavam o seguinte:
+● Repetidor Classe I – É capaz de interligar dois segmentos apenas. Suporte a
+distâncias de até 100 metros por segmento com suporte a variantes do Ethernet.
+Nesse caso, a distância máxima entre dois computadores seria de 200 metros.
+● Repetidor Classe II – Suporte a distâncias de até 5 metros, devendo ser a
+mesma tecnologia utilizada entre eles. É capaz de interligar repetidores entre si.
+FCC - 2019 - TRF - 3ª REGIÃO - Técnico Judiciário – Informática
+Dentre os objetivos da fast ethernet em relação à ethernet-padrão, estão
+A aumentar a taxa de dados para 100 Gbps e mudar o endereçamento de 48 para 96 bits.
+B manter o mesmo formato de frame, todavia aumentar seus comprimentos mínimo e
+máximo.
+C aumentar a taxa de dados para 100 Mbps, torná-lo compatível com a ethernet-padrão e
+manter os mesmos comprimentos máximo e mínimo de um frame.
+D mudar o formato do frame para poder adaptar o aumento de seus comprimentos mínimo
+e máximo.
+E aumentar a taxa de dados para 1 Gbps, aumentar seus comprimentos mínimo e máximo e
+mudar o endereçamento de 48 para 96 bits.
+Comentários:
+Vamos aos itens:
+a) A taxa foi aumentada para 100 Mbps e não 100 Gbps. Além disso, não houve mudança
+no tamanho do endereço. Incorreto
+b) Também não houve alteração nos tamanhos máximos e mínimos. Incorreto
+c) Perfeito pessoal. Na linha do que comentamos. CORRETO
+d) Não teve mudanças no formato. Incorreto
+e) Novamente, todas as alterações elencadas não existiram. Incorreto
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 10
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 11 ---
+André Castro
+Aula 03 - André Castro
+FGV - 2017 - SEPOG - RO - Analista em Tecnologia da Informação e Comunicação
+Assinale a opção que indica o número da camada do endereço utilizado por um switch
+ethernet para a decisão de encaminhamento dos datagramas.
+A 1
+B 2
+C 3
+D 4
+E 5
+Comentários:
+Em que pese tenhamos vimos esses conceitos nas aulas anteriores, é sempre importante
+reforçar que o endereço MAC, que serve como base para identificação dos dispositivos em
+uma rede local, está associado à camada 2 do modelo OSI, ou seja, a camada de enlace.
+Gabarito: B
+FGV - 2022 - SEFAZ-AM - Analista de Tecnologia da Informação
+Assinale a opção que apresenta modos de operação admitidos nas redes do tipo fast
+ethernet e gigabit ethernet.
+A Half-duplex e full-duplex.
+B Fast-duplex e full-mutex.
+C Mutex e broadcast.
+D Ad hoc e simplex.
+E Ad hoc e mutex.
+Comentários:
+Pessoal, questão bem tranquila, certo? Temos aí o suporte ao Half-Duplex e Full-Duplex.
+Lembrando que o Simplex nem entra na discussão, ok?
+Gabarito: A
+FGV - 2016 - SEE-PE - Professor de Rede de Computadores (Adaptada)
+Indique certo ou errado:
+Quando Ethernet opera em modo full-duplex, não há necessidade do uso de CSMA/CD
+para controle de acesso ao meio.
+Comentários:
+Na linha do que comentamos, onde assume-se que o full-duplex já possui implementação
+em switch e, portanto, não há concorrência do enlace, podendo dispensar o CSMA/CD.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 11
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 12 ---
+André Castro
+Aula 03 - André Castro
+Gabarito: C
+FGV - 2016 - SEE-PE - Professor de Rede de ComputadoresUma rede Fast Ethernet pode
+ser implementada por fibra ótica ou por cabo de par trançado.
+Nesse último caso, uma das possibilidades de implementação é o uso do padrão
+A 100-baseFX.
+B 100-baseSX.
+C 100-baseBX.
+D 100-baseCX.
+E 100-baseTX.
+Comentários:
+Da lista acima, a única que traz a especificação por meio de cabo de par trançado é o
+100Base-TX. Lembrando que o T sempre significará par trançado, advindo do termo em
+inglês Twisted Pair.
+Gabarito: E
+c. Padrão GigabitEthernet
+O padrão GigabitEthernet está se tornando cada vez mais presente nas redes e muito em breve
+assumirá o posto que hoje é das redes FastEthernet. A sua concepção básica buscou o princípio
+de conectar duas ou mais estações. Entretanto, nos casos de três ou mais estações, deve-se
+utilizar, no mínimo, um switch L2 através da topologia em estrela, não suportando mais a
+topologia em barramento, tanto a nível físico quanto lógico. Esse ponto é uma diferença restritiva
+em relação aos padrões anteriores.
+As redes GigabitEthernet operam com taxas na casa de 1000 Mbps, ou 1 Gpbs, no modo
+FullDuplex. O modo Half Duplex também é suportado, ainda que seja pouco utilizado.
+Se implementado utilizando cabos de pares trançados, dependem minimamente de cabos CAT
+5. Neste caso, deve-se utilizar os 4 pares de fios do cabo par trançado. Recomenda-se o uso de
+cabos CAT 5e ou CAT 6. Nesses casos ainda continua-se utilizando os 2 pares.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 12
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 13 ---
+André Castro
+Aula 03 - André Castro
+Foram mantidos os padrões de quadros do 802.3 garantindo assim plena compatibilidade com
+os padrões mais antigos. Além disso, manteve-se a utilização do CSMA/CD para o modo Half
+Duplex, porém utiliza-se o método Flow Control para o modo Full Duplex. Diz-se ainda, no
+mesmo sentido do FastEthernet, que na utilização do Full Duplex, atinge-se taxas de 2 Gbps.
+Uma pequena diferença é na permissão de apenas um repetidor por domínio de colisão,
+diferentemente dos padrões antigos.
+Tais velocidades também são alcançadas com cabos de fibra óptica, conforme vimos na aula
+anterior.
+Pode ser referenciado pelos padrões 1000BaseT, 1000BaseTX, 1000BaseCX, 1000BaseLX,
+1000BaseSX, entre outros.
+Um destaque importante é que o 1000BaseT é quem especifica a utilização dos 4 pares para
+alcançar a taxa de 1000Mbps, enquanto o 1000BaseTX específica apenas 2 pares. Em relação ao
+1000BaseTX, vale mencionar que este define que deve ser utilizado cabeamento CAT6 ou
+superior.
+Merece considerarmos ainda a evolução do padrão de codificação. A partir do GigabitEthernet,
+passamos a ter uma codificação 8B/10B, que veio de outras tecnologias de rede, como a Fibre
+Channel, usada em redes de armazenamento. Esse esquema codifica 8 bits de dados em 10 bits
+de código de 10 bits, que são enviados as pelo fio ou fibra. A título de referência, o FastEthernet
+atua com a codificação 4B/5B.
+Outro ponto importante a ser mencionado é o suporte a “jumbo frames” pelo padrão
+GigabitEthernet.
+Os jumbos frames são aqueles quadros que possuem payload maiores que 1500 bytes podendo
+chegar a 9000 bytes. O valor de 1500 bytes foi definido no padrão Ethernet por motivos de
+processamento dos equipamentos, tempo de ocupação do meio e tempo de retransmissão em
+caso de perdas.
+Porém, o padrão Gigabit Ethernet possui 100 vezes a velocidade de transmissão dos padrões
+Ethernet, e nessa situação, pontos como tempo de ocupação e retransmissão são bem menos
+preocupantes.
+Em termos de processamento, quanto maior a quantidade de quadros chegando a um
+dispositivo, maior será a exigência de processamento. Dessa forma, havendo o suporte dos
+jumbos frames, tende-se a diminuir o processamento das máquinas, pois o fluxo será menor para
+um mesmo volume de dados. Porém, a quantidade de dados transmitidos por quadro aumenta.
+Um detalhe importante, é que alguns fabricantes possuem switches e placas de rede
+FastEthernet que também suportam jumbo frames, porém é algo fora do padrão.
+Na mesma linha de se aumentar a produtividade, implementou-se ainda o recuso de burst ou
+rajada de quadros. Esse recurso busca aumentar a quantidade de quadros emitidos dentro de um
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 13
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 14 ---
+André Castro
+Aula 03 - André Castro
+mesmo bloco de sinalização. A ideia é sempre a mesma, frente à maior confiabilidade da rede e
+vazão dos dispositivos.
+Outro ponto a ser mencionado é a necessidade de todos os equipamentos da rede envolvidos na
+comunicação suportarem os jumbos frames, dessa forma não há problemas de retransmissão ou
+fragmentação ao longo da rede devido a equipamentos com suporte menores.
+CESPE - 2019 - CGE - CE - Auditor de Controle Interno
+Com relação à tecnologia de rede Gigabit Ethernet, assinale a opção correta.
+A Gigabit Ethernet é um protocolo sem compatibilidade com os padrões anteriores da
+família Ethernet e foi projetado para funcionar com fibra óptica e com par trançado.
+B No caso do padrão 1000Base-X, se emprega a codificação 8b/10b, em que, para cada 8
+==9c109==
+bits de dados, são usados10 bits para a transmissão.
+C No Gigabit Ethernet com transmissão em fibra óptica monomodo, a distância de enlace é
+limitada em 30 km.
+D O padrão Gigabit Media-Independent Interface permite a qualquer transceptor se
+conectar ao controlador, desde que isso ocorra no padrão 1000Base-X.
+E No padrão 1000Base-T, são utilizados apenas 2-níveis PAM (pulse amplitude modulation).
+Comentários:
+Questão um pouco complexa, pois, traz assuntos bastante técnicos. Mas vamos lá.
+a) O erro está em afirmar que não há compatibilidade entre eles. INCORRETO.
+b) Está correto pessoal. Na linha do que comentamos. CORRETO.
+c) Pessoal, a referência que a banca trouxe foi ao padrão 1000Base-LX, que aponta um
+alcance de 3km. INCORRETO
+d) Apenas para entendermos o padrão MII (Media Independent Interface, temos que se
+trata de uma interface padrão usada para interconectar um controlador de rede MAC Fast
+Ethernet a um dispositivo da camada física (PHY). A MII pode conectar-se a
+um transceptor externo através de um conector (foto) ou simplesmente conectar dois chips
+no mesmo circuito impresso. Ser "independente de mídia" significa que qualquer um dos
+diferentes tipos de PHY podem ser usados sem redesenhar ou substituir o hardware MAC.
+Com a GMII é possível conectar vários padrões diferentes como par trançado blindado e
+não blindado, fibra monomodo e multimodo, utilizando o mesmo MAC (Controladora de
+Acesso ao Meio), tornando a rede mais flexível e os equipamentos mais facilmente
+configuráveis. INCORRETO
+e) O GigabitEthernet utiliza cinco níveis de PAM. INCORRETO
+Gabarito: B
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 14
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 15 ---
+André Castro
+Aula 03 - André Castro
+CESPE / CEBRASPE - 2021 - SEFAZ-CE - Auditor Fiscal de Tecnologia da Informação da
+Receita Estadual
+Incluída no padrão Gigabit Ethernet, a rajada de quadros propõe o aumento da eficiência
+das transmissões à medida que permite a um transmissor enviar uma sequência
+concatenada de vários quadros em uma única transmissão.
+Comentários:
+Um outro recurso que foi implantado nas redes GigabitEthernet e buscou aumentar a vazão
+dos elementos de rede, e consequentemente, a qualidade da rede em termos de
+velocidade. Vejam que a perspectiva de uma única transmissão é exatamente dentro da
+mesma sequência de sinalização.
+Esse mesmo recurso vai ser explorado na camada de transporte, ao se considerar as janelas
+deslizantes naquele contexto. Fica a informação de referência.
+Gabarito: C
+FGV - 2016 - SEE-PE - Professor de Rede de Computadores
+Em relação à especificação do Gigabit ethernet, analise as afirmativas a seguir.
+I. A transmissão dos quadros pode ser feita tanto em modo full-duplex quanto em
+half-duplex.
+II. Uma das vantagens do Gigabit Ethernet é o suporte nativo à qualidade de serviço (QoS).
+III. No modo full duplex, o CSMA/CD foi modificado para suportar rajada de quadros
+(frame burst).
+Está correto o que se afirma em:
+A I, apenas.
+B II, apenas.
+C III, apenas.
+D I e II, apenas.
+E I e III, apenas.
+Comentários:
+Vamos aos itens:
+I – Isso mesmo. A obrigatoriedade do Full-Duplex passou a ser somente no padrão
+10gigabitethernet. CORRETO
+II – Em nenhum momento trouxemos ganhos e evoluções relativos à QoS, ainda mais de
+forma nativa. Na prática, esses recursos são providos por meio de outros protocolos em
+outras camadas ou até mesmo na camada de enlace como é o caso do 802.1p, assunto que
+será tratado na aula seguinte. INCORRETO
+III – O frame burst foi um recurso criado no âmbito do próprio half-duplex para tentar
+aumentar o tráfego no enlace a partir de uma rajada ou sequência de quadros. INCORRETO
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 15
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 16 ---
+André Castro
+Aula 03 - André Castro
+Gabarito: A
+Os padrões continuam evoluindo conforme os serviços vão exigindo taxas cada vez maiores.
+Velocidades da ordem de 10 Gbps e 100 Gbps já estão sendo usadas e testadas em ambientes
+específicos, como redes de backbone, redes de armazenamento, entre outros.
+As redes de 10 Gbps são mais restritivas. Para tanto, não é mais possível o uso de hubs ou
+bridges. Suporta apenas o modo full duplex e não utiliza a técnica de acesso ao meio CSMA/CD.
+Para cabos de pares trançados, utiliza-se no mínimo cabos CAT 6, sendo recomendados os cabos
+CAT 6a.
+CESPE / CEBRASPE - 2020 - Ministério da Economia - Tecnologia da Informação – TI
+No protocolo Ethernet 10GBASE-T, os dados podem trafegar a 10 gigabits por meio de
+comutadores full-duplex e, ainda que um comutador e um nó possam enviar quadros um ao
+outro ao mesmo tempo, é exigido implementar protocolos para o controle e o acesso ao
+meio de transmissão, como o MAC (media access control).
+Comentários:
+Pessoal, a partir das redes Gigabit Ethernet, temos uma dinâmica diferente de controle de
+acesso o meio, não sendo mais utilizado o CSMA/CD, mas sim o Flow Control.
+Gabarito: E
+O padrão 802.az, também conhecido como Green Ethernet, surgiu tendo como objetivo a
+economia de energia na utilização de serviços de rede e switches. O Green Ethernet pode
+trabalhar em dois caminhos.
+Primeiro detecta qual a porta do switch que exige menos potência e que pode permanecer em
+stand by ou no modo “sleep” quando um sistema de end-station é desligado, tal como quando o
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 16
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 17 ---
+André Castro
+Aula 03 - André Castro
+PC não está ativo. Em segundo lugar, detecta a extensão do cabo e ajusta, em conformidade, a
+utilização da potência.
+Um outro padrão da família Ethernet amplamente utilizado nas interligações de dispositivos é o
+802.af, também conhecido como Power over Ethernet - PoE.
+Esse padrão permite que seja transmitido energia elétrica através dos cabos de par trançado em
+uma rede de tal forma que os equipamentos que recebem esses cabos não necessitam de
+alimentação direto na tomada. É um recurso muito utilizado em access points (redes sem fio),
+câmeras de vigilância, telefones IP e switches remotos.
+Assim, pode-se ligar as câmeras, por exemplo, com a interconexão apenas de um cabo ethernet
+com o recurso PoE, onde serão trafegados dados e energia.
+Outros termos utilizados para descrever tal recurso são Power over Lan – PoL ou Inline Power.
+Apenas para não deixar nenhuma lacuna sobre o padrão Ethernet, informo que a técnica de
+codificação dos bits utilizada é a MANCHESTER.
+CESPE / CEBRASPE - 2021 - PG-DF - Técnico Jurídico - Tecnologia e Informação
+A energia necessária para alimentar um telefone IP, em conexão com a Internet por uma
+rede cabeada, pode ser fornecida por meio de um cabo Ethernet.
+Comentários:
+Exatamente pessoal. Temos aí uma das formas de se utilizar a tecnologia PoE. Tenham isso
+em mente. Utiliza-se a mesma estrutura de cabeamento de rede para alimentação na
+energia.
+Gabarito: E
+Outro conceito importante é a AUTO-NEGOCIAÇÃO. Ela retrata a capacidade das placas de
+redes e dos equipamentos em geral em negociarem entre si a velocidade e a forma (half duplex
+ou full duplex) a serem utilizadas na comunicação. Tal procedimento ocorre na inicialização dos
+links.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 17
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 18 ---
+André Castro
+Aula 03 - André Castro
+d. Histórico dos Padrões Ethernet
+Conforme já vimos, o padrão Ethernet foi evoluindo ao longo dos anos, sempre se adaptando às
+novas realidades e necessidades do mercado, para efeito de tráfego de dados. Desse modo,
+para termos uma visão do todo, trago a tabela abaixo para acompanharmos os principais
+padrões e suas características. Ressalto que alguns serão trabalhados na próxima aula, como é o
+caso das adaptações para o protocolo 802.1p e 802.1q.
+Padrão Ano Características
+802.3a 1985 10Base-2 Thin Ethernet
+802.3i 1990 10Base-T – Par Trançado
+802.3u 1995 100Base-T Fast Ethernet e Auto Negociação
+802.3x 1997 Padrão Full-Duplex
+802.3z 1998 1000Base-SX, LX e CX (Gigabit Ethernet)
+802.3ab 1998 1000BASE-T, 1Gbps sobre par trançado.
+Tamanho máximo do frame estendido para 1522
+802.3ac 1999
+permitindo o uso das TAGs do 802.1Q e 802.1p
+802.3ad 2000 Link Aggregation – Agregação de Link
+802.3 2002 Revisão do Padrão com as novas atualizações
+10Gbps Ethernet over Fiber (10BASE-SR, -LR, ER, SW,
+802.3ae 2003
+LW, EW)
+802.3af 2004 Power over Ethernet
+802.3 2005 Revisão do Padrão com as atualizações
+802.3an 2006 10GBASE-T (10Gbps sobre par trançado)
+FGV - 2016 - SEE-PE - Professor de Rede de Computadores
+Em relação à especificação do Fast Ethernet, analise as afirmativas a seguir.
+I. O Fast Ethernet mantém as principais características do padrão Ethernet original,
+incluindo o mecanismo de controle de acesso ao meio CSMA/CD, sem modificação.
+II. O padrão Fast Ethernet é também conhecido como padrão IEEE 802.3z.
+III. O padrão TIA 100BASE-SX, embora não seja parte do padrão 802.3 Ethernet, pode
+interoperar com esse último, por meio da utilização de cabos UTP.
+Está correto o que se afirma em
+A I, apenas.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 18
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 19 ---
+André Castro
+Aula 03 - André Castro
+B II, apenas.
+C III, apenas.
+D I e II, apenas.
+E I e III, apenas.
+Comentários:
+Vamos aos itens:
+I – Sem dúvida pessoal. O FASTEthernet manteve todas essas características, trazendo
+apenas ganhos relativos às taxas de transmissão, e uma dinâmica diferenciada de uso dos
+fios nos cabos UTP. CORRETO
+II – O padrão FastEthernet não se confunde com o padrão 802.3z, sendo que este
+corresponde a uma comunicação em fibra óptica multimodo, em com taxas de 1000Mbps.
+INCORRETO
+III - O padrão 100BASE-SX opera em fibra óptica multimodo, e não em cabo UTP como
+afirma a questão. INCORRETO
+Gabarito: A
+e. Cabeçalho do Protocolo Ethernet
+Este tópico é constantemente cobrado em concursos. Portanto, vamos analisá-lo com calma.
+O cabeçalho padrão do 802.3 é mostrado a seguir:
+Como podemos ver, por padrão, o cabeçalho possui um tamanho de 18 bytes, sendo 4 deles
+utilizados como trailer, ou seja, ao final do quadro para detecção e correção de erros. Vamos aos
+campos do cabeçalho:
+- Endereço de Destino: Campo de 6 bytes ou 48 bits que registra o endereço físico de
+destino do dispositivo.
+- Endereço de Origem: Campo de 6 bytes ou 48 bits que registra o endereço físico de
+origem do dispositivo. Atenção para a ordem! Primeiro vem o endereço de Destino e
+depois o endereço de origem.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 19
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 20 ---
+André Castro
+Aula 03 - André Castro
+- Tamanho PDU: Como o tamanho total do frame é variado devido ao campo de dados,
+utiliza-se esse campo para definir o tamanho da área de dados útil. Esse campo já foi
+utilizado na primeira geração do protocolo 802.3 para indicar o tipo de protocolo da
+camada superior.
+- CRC ou FCS: Conforme vimos, é o campo utilizado para o cálculo do CRC-32, ou seja, 32
+bits ou 4 bytes para detecção de erros no quadro. Atenção para o posicionamento desse
+campo no cabeçalho!
+Ainda no âmbito do protocolo Ethernet, temos que há implementação do recurso de controle de
+fluxo, que é um mecanismo para interromper temporariamente a transmissão de dados nas redes
+de computadores da família Ethernet . O objetivo desse mecanismo é evitar a perda de pacotes
+na presença de congestionamento da rede.
+Lembrando que tal aspecto afeta diretamente os recursos de buffer dos dispositivos, que são
+utilizados para armazenar os quadros que ainda não foram processados e aguardam na fila do
+equipamento de destino.
+O primeiro mecanismo de controle de fluxo, o quadro de pausa , foi definido pelo padrão IEEE
+802.3x
+O Ethernet PAUSE é um recurso de alívio de congestionamento que funciona fornecendo
+controle de fluxo no nível do link para todo o tráfego em um enlace Ethernet totalmente duplex.
+O Ethernet PAUSE funciona em ambas as direções do enlace.
+FGV - 2022 - TJ-DFT - Analista Judiciário - Suporte em Tecnologia da Informação
+As interfaces dos equipamentos de uma rede local podem atuar com diferentes
+velocidades de transmissão. Contudo, se o emissor transmitir em velocidade muito superior
+à do receptor poderá sobrecarregar o buffer do receptor.
+Para controle de fluxo, no padrão Ethernet é implementado o mecanismo de quadros:
+A STOP;
+B REDUCING;
+C PAUSE;
+D JUMBO;
+E RUNT.
+Comentários:
+Direto ao ponto à frente do recurso de controle de congestionamento que mencionamos.
+Gabarito: C
+FGV – Analista Judiciário – Área Administrativa – Tecnologia da Informação (TRT-MA)/2022
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 20
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 21 ---
+André Castro
+Aula 03 - André Castro
+O tamanho em bits dos campos de endereços de origem ou de destino de um frame ethernet é
+a) 32.
+b) 48.
+c) 64.
+d) 128.
+e) 1500.
+Comentários:
+Estamos falando do campo de 6 bytes, conforme imagem anterior. Lembrando que cada byte tem 8
+bits, temos então o total de 48 bits. Esse é o campo de endereço MAC da placa de rede.
+Gabarito: B
+FGV - 2022 - Câmara de Taubaté - SP - Técnico Legislativo de Informática - Edital nº 01
+Segundo o padrão Ethernet, o comprimento máximo por segmento de um cabo UTP
+categoria 5, para os padrões 10Base-T ou 100BaseTx, em uma topologia estrela é
+A 3000m.
+B 400m.
+C 185m.
+D 100m.
+E 75m.
+Comentários:
+Todo o cabeamento UTP respeita o limite de 100 metros.
+Gabarito: D
+Além desses campos, é importante mencionar a existência de dois outros campos utilizados para
+marcarem o início de um novo quadro no enlace, ou seja, para que as interfaces dos dispositivos
+saibam da chegada de um novo quadro.
+Dessa forma, utiliza-se um preâmbulo de 7 bytes, com bits alternados entre “1” e “0”, acrescido
+de um oitavo byte chamado SFD (Start Frame Delimiter).
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 21
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 22 ---
+André Castro
+Aula 03 - André Castro
+Portanto, utiliza-se 8 bytes para indicar a chegada de um novo quadro Ethernet. Apenas para
+esclarecer, imagine um fluxo de bits contínuo (0’s e 1’s) com vários quadros dentro desse fluxo.
+Como saber quantos e quais quadros estão sendo trafegados? Usa-se esses campos que
+mencionamos para resolver esse problema.
+Chamo atenção agora de vocês para o próximo parágrafo...
+O tamanho mínimo de um quadro Ethernet, considerando o cabeçalho é de 64 bytes e máximo
+de 1518 bytes. Por esse motivo diz-se que o MTU padrão da Internet é de 1500 bytes, pois é o
+máximo de dados recebidos pelo quadro Ethernet quando descontados os 18 bytes de
+cabeçalho.
+Caso se obtenha uma quantidade de dados menor que os 46 bytes de área útil, utiliza-se a
+técnica “padding” ou preenchimento com bits “0” até completar o tamanho mínimo.
+A figura abaixo nos apresenta a estrutura completa, dos 18 bytes do cabeçalho Ethernet e seus 8
+bytes de marcação:
+Reparem nos 8 bytes de marcação do quadro no início do cabeçalho. Percebam também a
+existência do campo TYPE ao invés de LENGTH. Na prática, ao se definir o tipo do protocolo da
+camada superior, sabe-se o tamanho da informação de conteúdo (payload), ou seja, atingem o
+mesmo objetivo.
+FGV - 2016 - SEE-PE - Professor de Rede de Computadores
+Relacione as funcionalidades listadas a seguir aos respectivos campos de um quadro
+Ethernet (formato DIX).
+1. Preâmbulo
+2. Endereço Origem
+3. Preenchimento
+( ) Carrega informação sobre o fabricante do dispositivo.
+( ) Só existe em quadro com tamanho de 64 bytes.
+( ) Sete bytes da forma 10101010.
+Assinale a opção que indica a relação correta, de cima para baixo.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 22
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 23 ---
+André Castro
+Aula 03 - André Castro
+A 3 – 1 – 2
+B 3 – 2 – 1
+C 1 – 3 – 2
+D 2 – 3 – 1
+E 2 – 1 – 3
+Comentários:
+Vamos reforçar alguns conceitos.
+1. O preâmbulo, de fato, possui bits 0’s e 1’s alternados, correspondendo, portanto, à
+terceira opção.
+2. O endereço de origem, que corresponde ao endereço MAC, é responsável por carregar
+os primeiros 24 bits, e estes possuem referência ao fabricante.
+3. Pessoal, o recurso de preenchimento ficou muito mal colocado na questão. Por
+eliminação, teríamos condições de acertar. Mas vejam que o preenchimento se dá
+apenas para garantir o tamanho mínimo do quadro, conforme vimos em nossa teoria.
+Gabarito: D
+f. Modos de Operação
+Existem basicamente 4 modos de operação ou métodos de encaminhamento de quadros, quais
+sejam:
+Store-and-Forward: Como o próprio nome diz, armazena e encaminha, utilizando buffers. É o
+método mais lento que gera maior latência. Verifica se o pacote é muito grande ou muito
+pequeno para o padrão utilizado. Caso possuam tais características, serão descartados. Utiliza
+ainda o cálculo do CRC para validar o quadro que está sendo trafegado.
+Para realizar esses procedimentos, necessita-se analisar todos os quadros até o campo destinado
+para controle de erros, ou seja, o quadro completo.
+Por esses motivos, esse método assegura uma filtragem de erros nos quadros, aumentando a
+confiabilidade da rede.
+A seguir temos uma representação do fluxo desses pacotes ao longo da rede:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 23
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 24 ---
+André Castro
+Aula 03 - André Castro
+Percebam que “A” envia o quadro. Entretanto, “B” necessita receber toda a informação para só
+então começar a enviar... Assim segue o fluxo.
+Cut-Through ou Fast Forward: Com o objetivo de diminuir a latência causada pelo método
+anterior, foi criado o modo Cut-through ou Fast Forward.
+Faz-se a leitura apenas dos 6 primeiros bytes do quadro com o objetivo de identificar o endereço
+MAC de destino, sendo este suficiente para a realização do encaminhamento do quadro. Não se
+preocupa em identificar erros ou quadros corrompidos.
+Fragment Free: Faz-se a leitura dos primeiros 64 bytes do quadro, assegurando que pelo menos
+o requisito de tamanho mínimo do pacote está sendo atendido. É um meio termo entre os
+métodos anteriores. Gera uma latência baixa na rede e filtra uma grande quantidade de erros.
+Estatisticamente, diz-se que, se não houve erro nos 64 primeiros bytes, dificilmente haverá erros
+nos bytes seguintes desse quadro, portanto não vale o esforço de checagem.
+Adaptative Cut-Through: É um método que permite a utilização dos métodos anteriores de
+forma adaptativa, podendo ser manual (configuração pelo gerente de rede) ou automática
+(recurso de análise do próprio switch). Dessa forma, caso seja uma rede pequena, com poucas
+colisões e interferências, pode-se utilizar o Cut-through. Entretanto, durante o uso, caso comece
+a ocorrer erros ou colisões, pode-se migrar para outros métodos.
+A seguir, apresento uma imagem com o formato do quadro invertido em que podemos visualizar
+as parcelas analisadas pelos 3 principais métodos:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 24
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 25 ---
+André Castro
+Aula 03 - André Castro
+FGV - 2018 - Prefeitura de Niterói - RJ - Analista de Políticas Públicas e Gestão
+Governamental - Gestão de TI
+Sobre as técnicas de comutação, analise as afirmativas a seguir.
+I. Diferentes pacotes podem seguir caminhos distintos na comutação de pacotes
+implementada por datagramas.
+II. A comutação de circuitos utiliza a transmissão store-and-forward, desde o transmissor até
+o receptor.
+III. Em um circuito virtual os dados são entregues fora de ordem.
+Está correto o que se afirma em
+A I, apenas.
+B II, apenas.
+C III, apenas.
+D I e II, apenas.
+E I, II e III.
+Comentários:
+Questão que mescla alguns conceitos que já vimos em alguma medida. Vamos lá:
+I – Tranquilo, certo? Não há uma regra de caminho específico para os pacotes.
+II – Os conceitos que acabamos de ver de bufferização e tratamento das estruturas dos
+quadros se aplicam à comutação por pacotes.
+III – Essa é uma característica da comutação por pacotes, e não circuitos, como apresentada.
+Gabarito: A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 25
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 26 ---
+André Castro
+Aula 03 - André Castro
+Pessoal, gostaria de deixar claro o comportamento do protocolo Ethernet ou outro protocolo de
+camada de enlace com comutação por pacotes à medida que os frames são trafegados nos
+enlaces na rede.
+Quando um quadro precisa sair de uma origem A, até um destino D, passando por dois nós
+intermediários B e C (roteadores), devemos entender como funciona a troca de endereços a nível
+da camada de enlace.
+Na camada de rede, sabe-se que o endereço IP de origem e de destino serão mantidos ao longo
+de toda a comunicação, correspondendo, respectivamente, aos endereços lógicos ou IP de A e
+D.
+Assim, quando o quadro vai da origem A para o próximo nó B, o quadro terá como endereço de
+origem e destino, respectivamente, os endereços físicos do nó A e B, respectivamente.
+Endereço de Origem: MAC de A.
+Endereço de Destino: MAC de B.
+À medida que o quadro avança na rede, no próximo enlace, será a interconexão entre os nós B e
+C. Dessa forma, o nó B modificará o quadro, de tal forma que os endereços físicos de origem e
+destino agora correspondam aos endereços dos nós B e C, respectivamente.
+Endereço de Origem: MAC de B.
+Endereço de Destino: MAC de C.
+E por último, na interconexão entre o nó C e o destino D, o nó C realizará o mesmo processo de
+alteração do quadro, incluindo agora como endereços físicos de origem e destino, os endereços
+físicos do nó C e D, respectivamente.
+Endereço de Origem: MAC de C.
+Endereço de Destino: MAC de D.
+Percebam que o endereço físico, ou MAC, possui significado apenas local, isto é, na respectiva
+LAN. Por esse motivo, à medida que esse quadro trafega em diferentes segmentos de rede da
+mesma LAN, os endereços MAC precisam ser modificados.
+Ao contrário do endereço físico, o endereço IP possui significado global, não sendo alterado
+entre origem e destino.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 26
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 27 ---
+André Castro
+Aula 03 - André Castro
+Mas, e o NAT professor? Ele não muda o endereço?
+Muito bem meus amigos... Veremos em um módulo específico que o NAT é uma exceção à essa
+regra que permite uma modificação do endereço IP de origem e destino pelos equipamentos
+intermediários, principalmente pelos equipamentos de borda.
+Entretanto, guardem isso!!! Os endereços IP públicos possuem um significado e visibilidade
+global na Internet.
+g. Modelo Hierárquico de Switches
+Pessoal, quero aproveitar ainda essa seção para falarmos do modelo hierárquico de switches em
+uma LAN por ser um tipo de conexão e equipamento que atua na camada de enlace do modelo
+OSI.
+O principal objetivo desse modelo é dividir os switches em camadas, considerando as aplicações,
+funcionalidades e funções específicas de cada uma dessas camadas em uma rede local. Com
+esse arranjo, a rede será mais bem gerenciada com os devidos critérios de escalabilidade e
+desempenho.
+Esse modelo pode ser dividido em até 3 camadas:
+● Acesso
+● Distribuição
+● Núcleo
+Atenção para o "ATÉ" 3 camadas, pois dependendo do porte e da organização de uma
+instituição, pode-se utilizar apenas uma ou duas camadas.
+Dessa forma, vamos avaliar as características de cada uma dessas camadas:
+1. Acesso:
+É a camada mais próxima dos dispositivos finais ou terminais de usuários. Esses
+dispositivos terminais terão acesso à rede por intermédio dos switches de ACESSO. Os
+devidos controles de acesso à rede são implementados nessa camada, definindo quais
+dispositivos possuem as devidas permissões para se comunicar na rede.
+Ao ser utilizado VLANs, as TAGs (rótulos) dos dispositivos serão marcadas pelos
+equipamentos dessa camada. Além disso, pode-se implementar critérios de autenticação
+através do protocolo 802.1X.
+2. Distribuição:
+A separação efetiva das VLANs e a comunicação entre elas é realizada nessa camada.
+Todo o tráfego gerado pela camada de acesso será agregado e encaminhado entre os
+dispositivos da camada de distribuição.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 27
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 28 ---
+André Castro
+Aula 03 - André Castro
+Além disso, efetuará o controle e a implementação de políticas de controle de tráfego da
+rede. Em termos de desempenho, capacidade e confiabilidades, esses equipamentos
+devem ser mais robustos, uma vez que são responsáveis pela interligação dos dispositivos
+da camada de acesso.
+3. Núcleo
+São os principais dispositivos de uma rede. Concentrará todo e qualquer tráfego da rede
+proveniente das camadas de distribuição. Para tanto, necessitará de recursos de
+capacidade, disponibilidade e confiabilidade. É um backbone de alta velocidade de
+transmissão e comutação.
+O protocolo HDLC (High Level Data Link Control) também é um protocolo da camada de enlace
+de dados do modelo OSI. É derivado do protocolo SDLC (Synchronous Data Link Control)
+utilizado antigamente em Mainframes IBM.
+Utiliza o conceito de quadros, bem como o Ethernet, orientado a bit. Possui um campo de
+controle que é utilizado para troca de mensagens a respeito de confirmação e outros recursos.
+Assim como o quadro Ethernet, também possui um campo de CHECKSUM, com a capacidade de
+detectar e corrigir erros.
+Utiliza o conceito de três tipos de quadros: Quadro de Informação, quadro supervisor e quadro
+não numerado.
+Utiliza ainda o conceito de janela deslizante, permitindo, de forma variável, o envio de até 7
+quadros sem confirmação individual, bastando a confirmação do último.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 28
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 29 ---
+André Castro
+Aula 03 - André Castro
+E C
+THER HANNEL
+Quando redes locais passaram a exigir mais largura de banda, redundância e simplicidade
+operacional, convergiu-se para a ideia de agregar várias ligações físicas Ethernet em uma porta
+lógica única. Esse conceito chama-se Link Aggregation ou Port-Channel ou EtherChannel.
+Basicamente, temos aqui o conceito de agregação utilizado pelo nome EtherChannel, e a forma,
+ou o como isso é feito, é definido pelos protocolos, como o LACP.
+EtherChannel é o nome (popularizado pela Cisco) para a técnica de agregação de links Ethernet:
+você combina dois ou mais links físicos entre dispositivos (switch–switch, switch–server,
+switch–router) e faz esses links se comportarem como uma única interface lógica chamada
+normalmente de Port-Channel (ou LAG – Link Aggregation Group).
+Objetivos principais:
+● Aumentar largura de banda (soma de links)
+● Redundância (se um cabo/porta falha, o tráfego continua pelos demais)
+● Simplificar o STP (o Spanning Tree enxerga um único link lógico, reduzindo bloqueios e
+instabilidade)
+Nessa ótica, é importante entendermos ainda alguns conceitos chaves… Vejamos:
+A Interface lógica, também chamada de Port-Channel:
+● Os links físicos são “membros” do Port-Channel.
+● Configurações importantes são aplicadas no Port-Channel e herdadas pelos membros
+(dependendo do sistema).
+Um outro ponto importante é a implementação ou observação dessas capacidades nas diferentes
+camadas. Temos o L2 vs L3 EtherChannel:
+● Layer 2 (L2): o Port-Channel é um trunk/access (VLANs, trunking, etc.).
+● Layer 3 (L3): o Port-Channel é roteado (tem IP, participa de OSPF/EIGRP/BGP etc.).
+EtherChannel não distribui “pacote a pacote” de forma aleatória (na maioria dos ambientes)
+porque isso causaria reordenação e degradação em TCP. Em vez disso, ele usa hashing por fluxo,
+baseado em campos do frame/pacote:
+Exemplos comuns de chaves de hash são:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 29
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 30 ---
+André Castro
+Aula 03 - André Castro
+● MAC origem/destino (L2)
+● IP origem/destino (L3)
+● Portas TCP/UDP (L4)
+Consequência importante, é que um único fluxo (ex.: uma cópia TCP grande entre dois hosts)
+tende a usar apenas 1 link físico do bundle. A soma de banda aparece quando você tem vários
+fluxos distribuídos.
+Exemplo numérico:
+● 4 links de 10 Gb/s → Port-Channel de “até” 40 Gb/s agregados.
+● Mas um fluxo TCP único pode ficar limitado a 10 Gb/s (um membro).
+Há dois jeitos de formar EtherChannel:
+1) Estático (“on”)
+● Os dois lados são configurados para agregar sem negociação. Aqui, temos um risco que é
+se o lado oposto não estiver correto, você pode criar loops e comportamento imprevisível.
+2) Dinâmico (recomendado)
+● Usa protocolos que negociam e validam a formação do canal.
+Por fim, ainda sobre a parte conceitual do EtherChannel, temos que algumas publicações trazem
+boas práticas ou recomendações para que os links estejam no mesmo Etherchannel. Isso busca
+evitar inconsistência, os membros do canal precisam ser compatíveis.
+Em geral:
+Em EtherChannel L2:
+● Mesma velocidade e duplex
+● Mesmo modo access ou trunk
+● Se trunk: mesma encapsulation (quando aplicável), mesma lista de VLANs permitidas,
+mesmo native VLAN
+● Mesmo MTU (em muitos ambientes)
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 30
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 31 ---
+André Castro
+Aula 03 - André Castro
+● Mesmas features críticas (ex.: storm-control, port-security, etc., conforme plataforma)
+Em EtherChannel L3:
+● Mesma velocidade/duplex/MTU
+● Modo “routed” em todos os membros
+● Configuração IP no Port-Channel (não em cada físico)
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 31
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 32 ---
+André Castro
+Aula 03 - André Castro
+LACP (L A C P ) - 802.3 /
+INK GGREGATION ONTROL ROTOCOL AD
+802.1AX-2020
+O protocolo padronizado que negocia e mantém agregações dinâmicas é o LACP (Link
+Aggregation Control Protocol), introduzido pela IEEE inicialmente como 802.3ad (2000) e hoje
+mantido na IEEE 802.1AX-2020.
+Considerando a estrutura de nomenclatura do próprio padrão, é importante validarmos alguns
+termos chave:
+Termo Significado
+Link Aggregation Group Conjunto de links paralelos tratados como uma única
+(LAG) interface lógica.
+Aggregator A entidade lógica que representa o LAG para a pilha
+MAC.
+Actor / Partner Cada lado do LAG (switch, servidor, etc.).
+LACPDU Pacote encapsulado usado por LACP para negociar e
+manter o estado. Possui 110 bytes e pode ser enviado a
+cada 30s (padrão LONG) ou 1s (padrão fast ou LACP
+RATE FAST)
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 32
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 33 ---
+André Castro
+Aula 03 - André Castro
+Collecting / Distributing Estados em que a porta já transmite (collects) e envia
+(distributes) tráfego pelo LAG.
+Na prática, temos um somatório das capacidades dos links, onde, por exemplo, podemos ter a
+soma de dois links 10 GbE → 20 Gb/s agregados.
+Ainda, temos o benefício da continuidade de negócio ou disponibilidade, onde se um cabo falhar, o
+tráfego migra automaticamente para os demais.
+Ainda na ótica de desempenho, é importante citar o balanceamento de carga, onde
+eventualmente, havendo sobrecarga ou congestionamento de um enlace, pode-se concentrar o
+tráfego nos demais de forma dinâmica.
+E por ser um protocolo da camada de enlace, ele possui a capacidade de detectar falhas por meio
+da supervisão em cada porta. Caso um nó pare de enviar os LACPDU’s, a porta sai do LAG, evitando
+assim pontos de falha ou buracos no tráfego que eventualmente estariam vinculados a esta
+interface ou dispositivo estaticamente.
+Como todo protocolo da pilha de protocolos da arquitetura TCP/IP, temos alguns campos relevantes
+para seu funcionamento:
+● System ID: MAC + priority - Identifica unicamente cada ator; influencia quem “manda” na
+agregação.
+● Port ID: porta + priority - Prioriza quais links entram ou permanecem no LAG.
+● State Flags - Bits Active/Passive, Collecting, Distributing, Synchronization, Timeout,
+Aggregation, etc.
+- MODOS DE OPERAÇÃO
+Durante a configuração do protocolo, é possível definir modos de operação que impactam a
+dinâmica do seu funcionamento. Cada modo, tem uma aplicabilidade distinta para cenários
+distintos. Vejamos:
+Modo Descrição Uso típico
+Active ou Ativo Envia LACPDUs ativamente e tenta Ambientes
+formar LAG. core/distribution.
+Passive ou Responde, mas não inicia negociação. Bordas, servidores.
+Passivo
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 33
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 34 ---
+André Castro
+Aula 03 - André Castro
+On (estático) Sem LACP; todos os links devem “casar” Quando dispositivos não
+manualmente. suportam LACP.
+LACP Fallback / Alguns sistemas permitem tráfego
+Warm-Standby temporário antes da negociação; amplia
+resiliência em inicialização.
+Para fins de configuração de portas, sempre deve-se configurar pelo menos um lado em active; o
+outro pode ser passive. Ainda, deve-se evitar misturar on (estático) com LACP — isso gera flapping
+(alteração de status), mensagens de log e perda de pacotes.
+Ainda na ótica dos concursos, é importante trazermos uma comparação entre o protocolo LACP
+com concorrentes proprietários, como o PAgP da CISCO, ou ainda, a sua configuração
+estática/manual.
+Critério LACP PAgP (proprietário Agregação
+(802.1AX) Cisco) Estática
+Padrão aberto? Sim Não Não é um
+protocolo
+Auto-detecção de falha Sim Sim (Somente em Não
+dispositivos CISCO)
+Configuração fácil entre Alta Baixa Média
+fornecedores
+Reagrega automaticamente Sim Sim Não
+após inicialização
+Portanto, o LACP é hoje a espinha dorsal para agregação de links Ethernet, viabilizando
+escalabilidade e resiliência sem depender de protocolos de spanning-tree para bloqueio de laços.
+Entender seus parâmetros e boas práticas é essencial para arquitetar redes modernas com
+convergência rápida e alta disponibilidade.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 34
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 35 ---
+André Castro
+Aula 03 - André Castro
+FCC – 2025 – Analista Judiciário (TRT 15ª Região) / Apoio Especializado – Tecnologia da
+Informação
+Ao verificar a configuração da agregação de link entre dois switches (SW-1 e SW-2)
+utilizando o protocolo Link Aggregation Control Protocol (LACP) – 802.3ad, um Analista
+constatou que o LACP estava configurado no modo on no SW-1 e active no SW-2, o que
+levou a concluir que o link agregado
+A ( ) será formado com sucesso, pois o modo on no SW-1 e active no SW-2 são compatíveis
+e permitem a negociação automática.
+B ( ) não será formado, pois o modo on no SW-1 não participa da negociação com o
+protocolo LACP, enquanto o modo active no SW-2 espera por uma resposta.
+C ( ) será formado com sucesso, mas algumas portas podem permanecer fora do grupo
+devido à configuração incorreta dos modos LACP.
+D ( ) não será formado, pois o modo on no SW-1 ativa o LACP dinamicamente, forçando as
+interfaces do SW-2 a entrarem no modo on automaticamente.
+E ( ) será formado com sucesso, sendo o SW-1 manualmente configurado devido ao modo
+on, enquanto o SW-2 será configurado dinamicamente.
+Comentários:
+Conforme nós vimos, LACP active envia periodicamente LACPDUs e exige receber
+LACPDUs de volta para que a porta entre nos estados collecting e distributing. Ou seja, a
+outra interface deve estar no mínimo no modo Passivo.
+Já no Modo on (agregação estática) não gera nem responde LACPDUs; ele simplesmente
+força a interface a juntar-se ao port-channel local.
+Sobre os outros itens:
+A Afirma compatibilidade, mas ON não é compatível com LACP dinâmico.
+C Pressupõe formação parcial; sem LACPDUs nenhuma porta do SW-2 ingressa.
+D Supõe que on “ativa LACP”, o que é falso. On ignora LACP.
+E Diz que o SW-1 “manual” e o SW-2 “dinâmico” se entendem, o que contraria o
+funcionamento do protocolo.
+Gabarito: B
+FCC – 2022 – Analista Judiciário (TRT 4ª Região) / Apoio Especializado – Tecnologia da
+Informação
+Uma Analista deseja configurar o LACP (IEEE 802.3ad) para interfaces gigabit. A título de
+exemplo, considere o trecho de configuração a seguir, que mostra como configurar portas
+gigabit Ethernet 2/0 na port-channel 1 com parâmetros LACP:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 35
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 36 ---
+André Castro
+Aula 03 - André Castro
+Router> enable
+Router# configure terminal
+Router(config)# lacp ....I.... 65535
+Router(config)# interface port-channel 1
+Router(config-if)# lacp max-bundle 2
+Router(config-if)# ....II.... 10.1.1.1 255.255.255.0
+Router(config)# interface g2/0/0
+Router(config-if)# no ip address
+Router(config-if)# lacp port-priority 100
+Router(config-if)# ....III.... 1 mode passive
+Router(config-if)# end
+Preenchem, correta e respectivamente, as lacunas I, II e III:
+A. system-address-priority – port address – group
+B. port-link-priority – lacp ip address – group-port
+C. priority-system – frame ip address – group-channel
+D. priority-port – port-channel address – channel-port
+E. system-priority – ip address – channel-group
+Comentários:
+I – system-priority
+O comando global lacp system-priority <valor> define a prioridade do sistema LACP
+(0–65535).
+II – ip address
+Dentro da interface lógica port-channel 1, configura-se o endereço IP normalmente: ip
+address 10.1.1.1 255.255.255.0.
+III – channel-group
+Na interface física (g2/0/0), associa-se a porta ao port-channel e define o modo LACP:
+channel-group 1 mode passive.
+Gabarito: E
+Referências:
+1. Kurose - Redes de Computadores e a Internet - Uma abordagem Top Down - 6ª Edição -
+Oficial
+2. Tanenbaum - Redes de Computadores - 5ª Edição
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 36
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 37 ---
+André Castro
+Aula 03 - André Castro
+3. Forouzan - Comunicação de Dados e Redes de Computadores 4ª Edição
+4. teleco.com.br
+5. netbergtw.com
+6. https://ieee802.org/tag/link-aggregation
+7. https://www.teldat.com/blog/switching-port-link-aggregation-lacp
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 37
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 38 ---
+André Castro
+Aula 03 - André Castro
+Q C – E - CESPE
+UESTÕES OMENTADAS THERNET
+1. CESPE / CEBRASPE - 2025 - PC-DF - Gestor de Apoio as Atividades Policiais Civis -
+Especialidade: Analista de Informática: Rede de Computadores
+O padrão 802.3 define redes de comunicação com velocidades de transmissão de até 100 Mbps.
+Comentários:
+O 802.3 define a Ethernet, mas não se limita a 100 Mbps. Ele inclui variações como Fast Ethernet
+(100 Mbps), Gigabit Ethernet (1 Gbps) e 10/40/100 Gbps Ethernet, expandindo suas velocidades
+ao longo do tempo.
+Gabarito: E
+2. CESPE / CEBRASPE - 2024 - TSE - Analista Judiciário – Área: Apoio Especializado –
+Especialidade: Tecnologia da Informação
+A camada de transporte do TCP suporta protocolos como UDP e ICMP.
+Comentários:
+ICMP é da camada de rede e não transporte.
+Gabarito: E
+3. CESPE / CEBRASPE - 2024 - STJ - Analista Judiciário - Área: Apoio Especializado -
+Especialidade: Suporte em Tecnologia da Informação
+Jumbo frames é um recurso que permite aumentar o tamanho dos pacotes de dados, padrão
+MTU, de 1.500 bytes para até 9.000 bytes, diminuindo a sobrecarga de processamento nos
+dispositivos de rede.
+Comentários:
+Lembrando que tal capacidade só foi possível devido ao aumento da confiabilidade das redes,
+reduzindo os erros, e a geração de maior capacidade de transmissão e processamento dos
+dispositivos.
+Gabarito: C
+4. CESPE / CEBRASPE - 2024 - TC-DF - Auditor de Controle Externo
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 38
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 39 ---
+André Castro
+Aula 03 - André Castro
+Tal qual nos padrões Ethernet e Fast Ethernet, o padrão 10-Gigabit Ethernet admite operação
+half-duplex e emprega o protocolo CSMA/CD para a detecção de colisões no tráfego.
+Comentários:
+O padrão 10-Gigabit Ethernet opera exclusivamente em modo full-duplex, não suportando a
+operação half-duplex. Dessa forma, o protocolo CSMA/CD, utilizado para detecção de colisões
+em ambientes half-duplex (como nas primeiras versões da Ethernet), não é empregado no
+10-Gigabit Ethernet.
+Gabarito: C
+5. CEBRASPE (CESPE) - APO (SEPLAN RR)/SEPLAN RR/Tecnologia da Informação/2023
+A infraestrutura de switching tem como principal função criar ligações prioritárias entre os nós da
+rede (servidores, hubs etc.), com o objetivo de evitar o congestionamento do backbone IP. Sua
+única desvantagem em relação ao routing é o fato de que ela não permite o redirecionamento
+de rotas.
+Comentários:
+Tanto a comutação (switching), quanto o roteamento, são capazes de implementar práticas de
+redirecionamento.
+Gabarito: Errado
+6. (CESPE – BACEN/Analista de Suporte em TI/2013) Na camada de enlace, é conhecido o
+Mac Address da interface de rede do host, o qual é considerado o endereço físico do host.
+Comentários:
+Pessoal, vimos que o protocolo Ethernet atua na camada de enlace e é a partir dela que se
+define o endereço físico de cada host, com um endereço de 48 bits escritos na forma
+hexadecimal.
+Gabarito: C
+7. CESPE - 2019 - CGE - CE - Auditor de Controle Interno
+Com relação à tecnologia de rede Gigabit Ethernet, assinale a opção correta.
+A) Gigabit Ethernet é um protocolo sem compatibilidade com os padrões anteriores da
+família Ethernet e foi projetado para funcionar com fibra óptica e com par trançado.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 39
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 40 ---
+André Castro
+Aula 03 - André Castro
+B) No caso do padrão 1000Base-X, se emprega a codificação 8b/10b, em que, para cada 8
+bits de dados, são usados10 bits para a transmissão.
+C) No Gigabit Ethernet com transmissão em fibra óptica monomodo, a distância de enlace é
+limitada em 30 km.
+D) O padrão Gigabit Media-Independent Interface permite a qualquer transceptor se
+conectar ao controlador, desde que isso ocorra no padrão 1000Base-X.
+E) No padrão 1000Base-T, são utilizados apenas 2-níveis PAM (pulse amplitude modulation).
+Comentários:
+Questão um pouco complexa, pois, traz assuntos bastante técnicos. Mas vamos lá.
+a) O erro está em afirmar que não há compatibilidade entre eles. INCORRETO.
+b) Está correto pessoal. Na linha do que comentamos. CORRETO.
+c) Pessoal, a referência que a banca trouxe foi ao padrão 1000Base-LX, que aponta um
+alcance de 3km. INCORRETO
+d) Apenas para entendermos o padrão MII (Media Independent Interface, temos que se
+trata de uma interface padrão usada para interconectar um controlador de rede MAC Fast
+Ethernet a um dispositivo da camada física (PHY). A MII pode conectar-se a
+um transceptor externo através de um conector (foto) ou simplesmente conectar dois chips
+no mesmo circuito impresso. Ser "independente de mídia" significa que qualquer um dos
+diferentes tipos de PHY podem ser usados sem redesenhar ou substituir o hardware MAC.
+Com a GMII é possível conectar vários padrões diferentes como par trançado blindado e
+não blindado, fibra monomodo e multimodo, utilizando o mesmo MAC (Controladora de
+Acesso ao Meio), tornando a rede mais flexível e os equipamentos mais facilmente
+configuráveis. INCORRETO
+e) O GigabitEthernet utiliza cinco níveis de PAM. INCORRETO
+Gabarito: B
+8. CESPE / CEBRASPE - 2021 - SEFAZ-CE - Auditor Fiscal de Tecnologia da Informação da
+Receita Estadual
+Incluída no padrão Gigabit Ethernet, a rajada de quadros propõe o aumento da eficiência
+das transmissões à medida que permite a um transmissor enviar uma sequência
+concatenada de vários quadros em uma única transmissão.
+Comentários:
+Um outro recurso que foi implantado nas redes GigabitEthernet e buscou aumentar a vazão
+dos elementos de rede, e consequentemente, a qualidade da rede em termos de
+velocidade. Vejam que a perspectiva de uma única transmissão é exatamente dentro da
+mesma sequência de sinalização.
+Esse mesmo recurso vai ser explorado na camada de transporte, ao se considerar as janelas
+deslizantes naquele contexto. Fica a informação de referência.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 40
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 41 ---
+André Castro
+Aula 03 - André Castro
+Gabarito: C
+9. CESPE / CEBRASPE - 2020 - Ministério da Economia - Tecnologia da Informação – TI
+No protocolo Ethernet 10GBASE-T, os dados podem trafegar a 10 gigabits por meio de
+comutadores full-duplex e, ainda que um comutador e um nó possam enviar quadros um ao
+outro ao mesmo tempo, é exigido implementar protocolos para o controle e o acesso ao
+meio de transmissão, como o MAC (media access control).
+Comentários:
+Pessoal, a partir das redes Gigabit Ethernet, temos uma dinâmica diferente de controle de
+acesso ao meio, não sendo mais utilizado o CSMA/CD, mas sim o Flow Control.
+Gabarito: E
+10. CESPE / CEBRASPE - 2021 - PG-DF - Técnico Jurídico - Tecnologia e Informação
+A energia necessária para alimentar um telefone IP, em conexão com a Internet por uma
+rede cabeada, pode ser fornecida por meio de um cabo Ethernet.
+Comentários:
+Exatamente pessoal. Temos aí uma das formas de se utilizar a tecnologia PoE. Tenham isso
+em mente. Utiliza-se a mesma estrutura de cabeamento de rede para alimentação na
+energia.
+Gabarito: E
+11. (CESPE – BACEN/Analista de Suporte em TI/2013) A tecnologia Fast Ethernet permite
+operar redes à velocidade de 1000 Megabits, por meio da realização simultânea da transmissão
+e da recepção de dados e do uso de cabos do tipo UTP (unshielded twisted pair) da categoria 5.
+Comentários:
+Pessoal, FastEthernet é a primeira evolução do Ethernet, ou seja, passou de 10 Mbps para 100
+Mbps. Além disso, veremos que o CESPE já considerou que nesses casos, quando utilizado o
+modo FULL DUPLEX, pode-se obter taxas dobradas, logo, para o FastEthernet, teríamos 200
+Mbps.
+Gabarito: E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 41
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 42 ---
+André Castro
+Aula 03 - André Castro
+12. (CESPE – INMETRO/Analista Executivo/2009) O endereçamento MAC é hierarquizado e
+formado por 48 bits, em que o bit menos significativo do byte mais significativo mostra se
+o frame associado é unicast ou multicast.
+Comentários:
+Não há essa identificação. Vimos que de fato o endereço é composto por 48 bits, sendo os três
+primeiros bytes reservado para identificação do fabricante do adaptador de rede e os últimos 3
+bytes são para diferenciação das placas com vistas a se obter um identificador único.
+Gabarito: E
+13. (CESPE - TRT 17ª Região/Técnico Judiciário – TI/2013) Por padrão, o Gigabit Ethernet não
+==9c109==
+usa nenhum recurso de criptografia para proteger o conteúdo do frame.
+Comentários:
+Qualquer tipo de criptografia utilizado no payload dos padrões Gigabit Ethernet é provido pelas
+camadas superiores da pilha TCP/IP. Assim, o frame será trafegado com as informações em
+aberto, entretanto, a informação pode já estar criptografada, sendo transparente para o frame
+Ethernet, pois será tratado como um conteúdo qualquer.
+Contudo, existem algumas técnicas que permitem a criptografia dos quadros Ethernet e são
+desenvolvidas por diversos fabricantes. Para aprofundar o conhecimento, pode-se verificar
+algumas técnicas através deste link:
+http://http://www.uebermeister.com/files/inside-it/2011_Market_Overview_Ethernet_Encryptors_I
+ntroduction_L2_vs_L3.pdf
+Gabarito: C
+14. (CESPE - TRT 17ª Região/Técnico Judiciário – TI/2013) O quadro (frame) padrão Gigabit
+Ethernet suporta o uso de jumbo frames, desde que os equipamentos envolvidos na
+comunicação também o suportem.
+Comentários:
+Exatamente como vimos na parte teórica. Vale observar o cuidado do avaliador ao mencionar
+que todos os equipamentos da rede devem suportar o recurso, trazendo um complemento na
+assertiva que a torna correta.
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 42
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 43 ---
+André Castro
+Aula 03 - André Castro
+15. (CESPE – TC-DF/Analista Administrativo – TI/2013) Gigabit Ethernet compartilha com Fast
+Ethernet o mesmo formato de frame e de endereçamento.
+Comentários:
+Ambos seguem o mesmo padrão 802.3.
+Gabarito: C
+16. (CESPE – MEC/Adminitrador de Redes/2011) O fast Ethernet é compatível com todas as
+versões anteriores da Ethernet, mas é capaz de transmitir dados a uma velocidade de 1.000
+Mbps.
+Comentários:
+Novamente, fast Ethernet suporta 100 Mbps e não 1.000 Mbps.
+Gabarito: E
+17. (CESPE – FUB/Técnico de TI/2008) A tecnologia gigabit ethernet permite o acesso de alta
+velocidade a uma rede local.
+Comentários:
+Exatamente, permitindo taxas de até 1000 Mbps.
+Gabarito: C
+18. (CESPE – TRT-10ª região (DF e TO)/Técnico Judiciário – TI/2013) No padrão
+Gigabit Ethernet, a abrangência física de uma rede local limita-se ao raio máximo de 100 metros
+Comentários:
+O alcance máximo por segmento é de 100m e não da rede local, isso se usados cabos de pares
+trançados. Cabos de fibra ópticas são capazes de atingir distâncias superiores por segmento.
+Gabarito: E
+19. (CESPE – Banco da Amazônia/Técnico Científico – Produção e Infraestrutura/2012) No fast
+ethernet, a autonegociação permite que dois dispositivos negociem o modo ou a taxa de dados
+da operação.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 43
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 44 ---
+André Castro
+Aula 03 - André Castro
+Comentários:
+Exatamente como vimos. Quando uma interface está subindo sua configuração, ela executa a
+autonegociação para definição desses parâmetros.
+Gabarito: C
+20. (CESPE – Banco da Amazônia/ Técnico Científico – TI/2010) A autonegociação, recurso
+presente nas redes Fast Ethernet e Gibabit Ethernet, permite que se efetue a comunicação entre
+dispositivos com capacidades de transmissão distintas, desde que se use o cabeamento
+adequado.
+Comentários:
+Exatamente como a assertiva descreve. Como os cabos suportam modos e taxas diferentes, estes
+devem estar de acordo com aqueles definidos na autonegociação.
+Gabarito: C
+21. (CESPE – ANS/ Analista de Redes/2005) Caso um comutador ethernet (ethernet switch)
+opere com comutação acelerada (cut-through switching) e tenha pelo menos uma de suas
+interfaces conectada a um hub ethernet, haverá a possibilidade de esse comutador repassar para
+as outras interfaces fragmentos de quadros ethernet.
+Comentários:
+Questão antiga, mas interessante. Caso se possua um hub conectado e este envie fragmento
+corrompido de um quadro Ethernet, este será repassado para as demais portas pois o switch no
+modo Cut-throught não checará a validade do quadro, apenas a informação de MAC de destino.
+Gabarito: C
+22. (CESPE – Banco da Amazônia/Técnico Científico – TI/2010) Em redes Gigabit Ethernet e
+10 Gigabit Ethernet operando no modo full-duplex não há a ocorrência de colisões, o que
+significa que o CSMA/CD não é utilizado.
+Comentários:
+Quando operadas em Full Duplex, usa-se pares diferentes dos cabos, além da utilização de
+switches que segmentam os domínios de colisão. Dessa forma, não havendo concorrência na
+ocupação do meio, não se faz necessário o uso do CSMA/CD. Já o modo Half Duplex do padrão
+Gigabit necessita do CSMA/CD.
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 44
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 45 ---
+André Castro
+Aula 03 - André Castro
+23. (CESPE – TRE-RJ/Analista Judiciário – Análise de Sistemas/2012) O protocolo fast
+ethernet tem o mesmo funcionamento do ethernet (CSMA/CD), mas com velocidade de
+transmissão maior, podendo chegar até 1 Gbps.
+Comentários:
+Questão simples não é pessoal? O FastEthernet suporta 100 Mbps.
+Gabarito: E
+24. (CESPE – MPU/Técnico – TI/2013) No que diz respeito ao formato do quadro, a
+tecnologia Gigabit Ethernet é compatível com Ethernet e Fast Ethernet, mas não é compatível
+com relação ao MTU.
+Comentários:
+Como vimos, todos obedecem a especificação 802.3. Isso inclui a definição do MTU. Entretanto,
+sabemos que nas redes GigabitEthernet, jumbo frames são suportados e considerados em sua
+utilização.
+Gabarito: E
+25. (CESPE – SERPRO/ Técnico – Operação de redes / 2013)
+Na figura acima, os equipamentos A, B e C estão interconectados em rede local por um hub,
+assim como os equipamentos D, E e F. Esses hubs estão interligados entre si por um
+equipamento X e, também, a dois servidores de rede G e H.
+Considerando a figura e as informações acima apresentadas, julgue os itens, referentes a
+tecnologia de rede local (LAN), dispositivos de rede, padrão Ethernet e suas variantes.
+Se X for um roteador, então o repasse de dados de G para H pode ser mais rápido pela
+habilitação do mecanismo de comutação acelerada (cut-through switching) em X.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 45
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 46 ---
+André Castro
+Aula 03 - André Castro
+Não há o que se dizer de métodos de comutação em um roteador, mas sim nos switches. Caso a
+assertiva referenciasse a um switch, estaria correto.
+Gabarito: E
+26. (CESPE – PEFOCE/Perito Criminal – Análise de Sistemas / 2012) Os switches, que
+funcionam com base em barramentos internos de alta velocidade, usados nas transmissões de
+quadros entre suas portas, incluem os cut-through, que repassam os pacotes, armazenando
+apenas seu endereço, e os store-and-forward, que, operando com latência maior que os outros,
+armazenam todo o quadro antes de transmiti-lo.
+Comentários:
+Conforme vimos na parte teórica, o cut-through inspecionará o cabeçalho para obter apenas a
+informação do endereço MAC de destino, sendo extremamente rápido na comutação, enquanto
+o store-and-forward armazena todo o pacote antes de reenviar.
+Gabarito: C
+27. (CESPE – TCU/Analista de Controle Interno – TI/2008) Ao avaliar a camada física de um
+dos segmentos da rede da organização, o analista identificou as seguintes características: o
+método de acesso ao meio é CSMA/CD, o meio de transmissão é cabo de par trançado com fios
+de cobre e a transmissão de quadros apresenta um preâmbulo, indicador de início de quadro,
+endereços, tamanho e sequência de validação. Nessa situação, é possível que a rede da
+organização seja do tipo Ethernet IEEE 802.3.
+Comentários:
+Questão bem tranquila que aborda a característica do padrão IEEE 802.3. Vamos relembrar a
+estrutura do quadro:
+Gabarito: C
+28. (CESPE – TCU/Analista de Controle Externo/2007) O IEEE padronizou vários protocolos
+de redes locais, entre eles o ethernet, definido no padrão IEEE 802.3. O ethernet utiliza o
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 46
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 47 ---
+André Castro
+Aula 03 - André Castro
+método de acesso CSMA/CD (carrier sense multiple access/collision detection) como método de
+acesso múltiplo.
+Comentários:
+Conforme vimos na teoria.
+Gabarito: C
+29. (CESPE – TRE-GO/Técnico Judiciário – Programação de Sistemas/2015) Em cabeamento
+de par trançado, os enlaces do tipo half-duplex são utilizados para transmitir e receber dados
+simultaneamente.
+Comentários:
+O termo correto para a questão seria full-duplex, certo pessoal?
+Gabarito: E
+30. (CESPE – STJ/Analista Judiciário – Suporte em Ti/2015) As trocas de mensagens no
+padrão Gigabit Ethernet ocorrem ponto a ponto, e não multiponto como no padrão Ethernet
+original. Em qualquer configuração desse padrão, cada cabo conecta exatamente dois
+dispositivos.
+Comentários:
+Essa de fato é uma diferença entre o GigabiEthernet e o Ethernet padrão. Este último foi criado
+para os primeiros ambientes de rede com interconexão de dispositivos através de um único
+barramento, ou seja, não havia equipamentos intermediários.
+Apesar dos esforços do padrão GigabitEthernet de manter a compatibilidade com os padrões
+anteriores, esse ponto em específico teve de ser modificado, não havendo mais o suporte para a
+topologia em barramento, ou seja, multiponto. Desse modo, obriga-se a utilização de no mínimo
+um hub para separação dos segmentos físicos, constituindo uma topologia física em estrela. Vale
+lembrar que a partir do 10GigabitEthernet, hubs ou bridges não são mais suportados.
+Gabarito: C
+31. (CESPE – TRE/RS / Técnico Judiciário – Área 7/2015 /ADAPTADA) Para determinar as
+LANs que receberão a mensagem de broadcast, utiliza-se o método de manutenção de tabelas,
+que consiste em se acrescentar um cabeçalho extra ao frame MAC para definir a LAN destino.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 47
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 48 ---
+André Castro
+Aula 03 - André Castro
+Utiliza-se endereços específicos para tal como o FF:FF:FF:FF:FF:FF e não acréscimo de
+cabeçalhos
+Gabarito: E
+32. (CESPE – TRE/RS / Técnico Judiciário – Área 7/2015/ ADAPTADA) Switches cut-through
+são switches de camada 2 que não possuem buffer para reter os frames para processamento e,
+por isso, encaminham o frame assim que verificam os endereços MAC no cabeçalho do frame.
+Comentários:
+Primeiro que, para analisar o cabeçalho, por menor que seja, o equipamento deve ter um mínimo
+de buffer para processar a informação, ainda que seja de forma um tanto rápida e simples. Além
+disso, um outro ponto de falha está em afirmar que o switch verificará os endereços MAC, ou
+seja, tanto destino quanto origem, quando, de fato, será verificado apenas o endereço MAC de
+destino que consta nos 6 primeiros bytes do cabeçalho MAC.
+Gabarito: E
+33. (CESPE – TRE/RS / Técnico Judiciário/2015 /ADAPTADA) Não se podem instalar
+simultaneamente placas Ethernet e Wi-Fi em um mesmo computador.
+Comentários:
+Não há problemas, certo pessoal? Basta imaginar o notebook que temos em casa. Ele possui as
+duas placas!
+Gabarito: E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 48
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 49 ---
+André Castro
+Aula 03 - André Castro
+Q C – E - FCC
+UESTÕES OMENTADAS THERNET
+1. (FCC – CNMP/Analista de Suporte/2015) Uma das características da tecnologia Gigabit
+Ethernet é que
+a) a distância máxima dos cabos é de 10 m.
+b) a migração das tecnologias Ethernet e Fast Ethernet para ela não é possível.
+c) não foi padronizada pelo IEEE.
+d) quando o padrão 1000BASE-TX for escolhido, deve-se utilizar cabos CAT6 ou superiores.
+e) não suporta transmissões no modo full-duplex
+Comentários:
+Cabos UTP que suportam Gigabit Ethernet alcançam até 100 metros. Vimos que é mantido o
+padrão dos quadros, gerando plena interoperabilidade com os padrões Fast Ethernet e Ethernet,
+sendo padronizada ainda pelo IEEE. Suporta tanto transmissões Full Duplex com acesso ao meio
+do tipo FLow Control, quanto Half Duplex com tecnologia de acesso CSMA/CD.
+O padrão 1000BASE-T permite a utilização de cabos CAT5. Já o padrão 1000BASE-TX depende
+de cabos CAT6.
+Gabarito: D
+2. FCC - 2019 - TRF - 4ª REGIÃO - Analista Judiciário – TI
+Considerando o endereço Ethernet - 6 bytes (48 bits) escrito na notação hexadecimal, com um
+sinal de dois-pontos entre os bytes, ao analisar uma rede local com fio, um Analista precisou
+definir se o tipo dos seguintes endereços de destino eram unicast, multicast ou broadcast:
+I. FF:FF:FF:FF:FF:FF
+II. 4A:30:10:21:10:1A
+III. 47:20:1B:2E:08:EE
+Ele definiu corretamente que os endereços eram, respectivamente,
+A broadcast, multicast e unicast.
+B broadcast, unicast e multicast.
+C multicast, multicast e unicast.
+D multicast, unicast e unicast.
+E unicast, broadcast e unicast.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 49
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 50 ---
+André Castro
+Aula 03 - André Castro
+Comentários:
+Desse modo, a partir da tabela acima, conseguimos responder a questão, entendendo que
+o segundo endereço tem final em A, logo, igual a 10 e, portanto, sendo par. Assim, temos
+um contexto de endereço Unicast. O mesmo raciocínio vale para o III, que termina em 7,
+sendo ímpar e, portanto, contexto Multicast.
+Gabarito: B
+3. (FCC – DPE RS/Técnico em Informática/2013) Sobre os padrões para redes locais Fast
+Ethernet e Gigabit Ethernet é correto afirmar:
+a) O Fast Ethernet pode oferecer transmissão de dados a 200 Mbps quando configurado com
+placas operando no modo full-duplex, ou seja, pode oferecer a capacidade de aumentar
+bastante o desempenho da rede. ==9c109==
+b) O padrão Fast Ethernet é mais rápido que o padrão Ethernet, porém, só pode ser utilizado em
+redes configuradas com modo de transmissão full-duplex.
+c) O padrão Gigabit Ethernet segue o padrão Ethernet com detecção de colisão, regras de
+repetidores e aceita apenas o modo de transmissão full-duplex.
+d) A utilização da transmissão full-duplex no Gigabit Ethernet aumenta a banda de transmissão
+de 1 Gbps para 4 Gbps.
+e) A principal vantagem do padrão Gigabit Ethernet é que ele possui QoS (qualidade de serviço)
+e, por isso, monta um esquema de prioridades, formando uma fila de dados a serem enviados e
+recebidos, deixando na frente da fila os dados definidos como prioritários.
+Comentários:
+Conforme vimos, as velocidades podem ser consideradas dobradas quando se utiliza o modo Full
+Duplex nos padrões Ethernet, Fast Ethernet e Gigabit Ethernet. Logo, temos que o item A está
+correto.
+No item B há o suporte de Half Duplex.
+No item C também há o suporte do Half Duplex, além de ser possível a utilização de apenas um
+repetidor por domínio de colisão.
+No item D seria 2 Gbps.
+No item E não há implementação de QoS em nenhum dos padrões. Depende da utilização do
+protocolo 802.1p que veremos mais à frente.
+Gabarito: A
+4. FCC - 2019 - TRF - 3ª REGIÃO - Técnico Judiciário – Informática
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 50
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 51 ---
+André Castro
+Aula 03 - André Castro
+Dentre os objetivos da fast ethernet em relação à ethernet-padrão, estão
+A aumentar a taxa de dados para 100 Gbps e mudar o endereçamento de 48 para 96 bits.
+B manter o mesmo formato de frame, todavia aumentar seus comprimentos mínimo e
+máximo.
+C aumentar a taxa de dados para 100 Mbps, torná-lo compatível com a ethernet-padrão e
+manter os mesmos comprimentos máximo e mínimo de um frame.
+D mudar o formato do frame para poder adaptar o aumento de seus comprimentos mínimo
+e máximo.
+E aumentar a taxa de dados para 1 Gbps, aumentar seus comprimentos mínimo e máximo e
+mudar o endereçamento de 48 para 96 bits.
+Comentários:
+Vamos aos itens:
+a) A taxa foi aumentada para 100 Mbps e não 100 Gbps. Além disso, não houve mudança
+no tamanho do endereço. Incorreto
+b) Também não houve alteração nos tamanhos máximos e mínimos. Incorreto
+c) Perfeito pessoal. Na linha do que comentamos. CORRETO
+d) Não teve mudanças no formato. Incorreto
+e) Novamente, todas as alterações elencadas não existiram. Incorreto
+Gabarito: C
+5. (FCC - ACE (TCE-GO)/Tecnologia da Informação/2014) A camada de enlace do modelo
+OSI, também conhecida como camada de link de dados, recebe os pacotes de dados da camada
+de rede, transforma-os em quadros na camada de enlace e finalmente em tensões elétricas na
+camada física para serem transmitidos no meio físico. No caso da transição entre as camadas de
+rede e enlace, o quadro na camada de enlace será acrescido do endereço MAC da placa de rede
+de origem, do endereço MAC da placa de rede de destino, do CRC (Cyclic Redundancy Check) e
+a) do LLC (Logical Link Control).
+b) do cabeçalho HTTP.
+c) do hash do checksum.
+d) de dados de controle.
+e) será criptografado.
+Comentários:
+Questão que aborda a estrutura do cabeçalho da camada de enlace. Lembremos:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 51
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 52 ---
+André Castro
+Aula 03 - André Castro
+Verificamos, portanto, que falta o campo de “Tamanho (PDU)”, que é utilizado para controle.
+Gabarito: D
+6. (FCC - AJ TRE SP/Apoio Especializado/Análise de Sistemas/2012) Em relação
+aos switches é INCORRETO afirmar:
+a) O switch store-and-forward armazena cada quadro de entrada em sua totalidade, antes de
+examiná-lo e encaminhá-lo.
+b) Tão logo identifique o endereço de destino, um switch cut-through começa a encaminhar o
+quadro de entrada antes que ele chegue em sua totalidade.
+c) Depois que o quadro inteiro chega, o switch storeand-forward examina sua integridade; se o
+quadro estiver danificado, ele será imediatamente descartado.
+d) O switch cut-through procede o total de verificação na medida em que recebe e transmite
+cada quadro.
+e) No que se refere ao tratamento de quadros danificados, o switch store-and-forward leva
+vantagem sobre o switch cut-through.
+Comentários:
+Pessoal, cuidado para não ler CORRETO no enunciado e já marcar a primeira de cara.
+O erro se encontra em afirmar que o modo CUT-through procede à total verificação. Ele avalia
+apenas os primeiros 6 bytes em busca do endereço MAC de Destino para o devido
+encaminhamento.
+Os demais itens estão corretos sem nenhuma observação a acrescentar.
+Gabarito: D
+7. (FCC - TJ TRF4/Apoio Especializado/Tecnologia da Informação/2014) Todos os
+dispositivos e interfaces de rede padrão Ethernet devem possuir um identificador único,
+denominado endereço Ethernet, ou popularmente denominado endereço MAC, geralmente
+representado utilizando caracteres hexadecimais. Esse identificador possui, por padrão, o
+comprimento, em bits, igual a
+a) 32.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 52
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 53 ---
+André Castro
+Aula 03 - André Castro
+b) 48.
+c) 16.
+d) 8.
+e) 64.
+Comentários:
+Conforme vimos, a característica específica do padrão de endereçamento Ethernet. Vale
+relembrar que esses 48 bits são escritos no formato HEXADECIMAL. Como exemplo:
+A3:B5:C5:85:22:AE
+Gabarito: B
+8. (FCC - ACE TCE AP/Controle Externo/Tecnologia da Informação/2012) Quanto às regras
+para segmentação das redes Fast Ethernet (100Mbps) e considerando que o segmento entre
+dois micros não pode exceder 205 metros, se os segmentos entre os dois computadores forem
+acima de 100 metros, a ligação, em metros, entre dois repetidores/hubs da Classe II pode ter até
+a) 1 m.
+b) 2 m.
+c) 3 m.
+d) 4 m.
+e) 5 m.
+Comentários:
+Pessoal, vimos que os da Classe I suportam até 100m e os de Classe II até 5m.
+Gabarito: E
+9. (FCC - AJ TRF4/Apoio Especializado/Informática/2014) A tecnologia Ethernet é
+amplamente utilizada para a instalação física da rede de computadores na atualidade. Em sua
+versão para cabos padrão 100Base-TX, o padrão 802.3 estabelece o formato do frame de
+transmissão conforme abaixo.
+Preâmbulo SFD MAC Destino MAC Origem Tipo Dados FCS
+7 bytes 1 byte 6 bytes 6 bytes 2 bytes 4 bytes
+No frame, o comprimento do campo Dados deve ser
+a) de 32.768 bytes, no máximo.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 53
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 54 ---
+André Castro
+Aula 03 - André Castro
+b) entre 46 e 1.500 bytes.
+c) de 16.300 bytes, no máximo.
+d) entre 0 e 10.240 bytes.
+e) de 8.190 bytes, no máximo.
+Comentários:
+Questão que aborda a nossa imagem bem exemplificativa do quadro Ethernet:
+Percebam que a questão considerou o preâmbulo como parte do Frame, mas para nós, na
+análise em tese, não faz diferença.
+Como o quadro deve possuir tamanho mínimo de 64 bytes e tamanho máximo de 1518 bytes,
+descontando o seu cabeçalho padrão de 18 bytes, teremos o tamanho mínimo do PDU de 46
+bytes e máximo de 1500 bytes.
+Gabarito: B
+10. (FCC – TRT-12ª Região (SC)/Analista Judiciário/2013) No padrão Ethernet o comprimento
+mínimo de um frame é 1024 bits ou 128 bytes .
+Comentários:
+Reforçando a figura anterior, temos que o tamanho mínimo é de 64 bytes.
+Gabarito: E
+11. (FCC – TRT-12ª Região (SC)/Analista Judiciário/2013) Cada estação em uma
+rede Ethernet tem seu próprio NIC ( Network Interface Card ) instalado dentro das estações e
+pré configurado, de fábrica, com um endereço físico de 6 bytes .
+Comentários:
+Vimos que as placas de rede são identificadas com 48 bits escritos no formato hexadecimal,
+como por exemplo: AA:AA:AA:BB:BB:BB
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 54
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 55 ---
+André Castro
+Aula 03 - André Castro
+Portanto, convertendo os 48 bits, teremos 6 bytes. Teoricamente esse endereço deve ser único e
+vem configurado de fábrica. Lembremos ainda que os 3 primeiros bytes são reservados para cada
+fabricante.
+Gabarito: C
+12. (FCC – MPE-AP/Analista Ministerial/2012) As taxas nominais de transmissão, definidas
+em bits por segundo, para os padrões IEEE de Ethernet, Gigabit Ethernet e Fast Ethernet são,
+respectivamente,
+a) 10G, 1000G, 100G.
+b) 20M, 1G e 2000M.
+c) 100K, 1000K e 2000K.
+d) 10M, 1000M, e 100M
+e) 100K, 10M e 200M
+Comentários:
+Questão bem tranquila apenas a respeito das velocidades da família Ethernet. Lembremos que
+suas evoluções foram sempre múltiplos de 10 a começar da primeira taxa de 10 Mbps. Cuidado
+com a inversão de ordem no enunciado.
+Gabarito: D
+13. (FCC – MPE-PE/Técnico Ministerial/2012) Em uma rede de computadores utilizando o
+padrão Fast Ethernet, a taxa nominal de transmissão é de
+a) 10 megabytes por segundo.
+b) 100 megabytes for segundo.
+c) 10 megabits por segundo.
+d) 100 megabits por segundo.
+e) 100 gigabits por segundo.
+Comentários:
+Para reforçarmos o que acabamos de ver.
+Gabarito: D
+14. (FCC – TRT-24ª Região (MS)/Técnico Judiciário/2011) Em relação a Gigabit Ethernet, é
+correto afirmar que este utiliza CSMA/CD como método para o controle de acesso à rede
+full-duplex.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 55
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 56 ---
+André Castro
+Aula 03 - André Castro
+Comentários:
+No Gigabit Ethernet, o CSMA/CD só é utilizado no modo HalfDuplex. No Full Duplex utiliza-se o
+FlowControl.
+Gabarito: E
+15. (FCC – TCE-CE/Técnico de Controle Externo/2015) A Ethernet foi o primeiro sistema de
+rede local disponível no mercado e permanece como o sistema LAN mais utilizado atualmente.
+Devido a seu sucesso, o IEEE criou um conjunto de especificações individuais para redes
+Ethernet, todas na categoria 802.3. Dentre estas especificações, a que define a capacidade de
+usar tanto cabo de categoria 5e quanto de categoria 6 e que incorpora sinalização multinível
+avançada para transmitir dados por quatro pares de cabos de par trançado CAT 5e/CAT 6, com
+velocidade máxima de transmissão nominal de até 1Gbps e comprimento máximo de segmento
+de até 100 metros, é a especificação
+a) 1000BaseCX.
+b) 1000Base-CX4.
+c) 1000BaseSX.
+d) 1000BaseT
+e) 10GBase-T.
+Comentários:
+Vimos que o 1000BaseT possui a característica de utilização de 4 pares para se alcançar as taxas
+especificadas, enquanto o 1000BaseTX ainda utiliza 2 pares, porém, com a mesma taxa.
+Gabarito: D
+16. (FCC – TCE-CE/Analista de Controle Externo/2015) Um Analista de Controle Externo do
+Tribunal de Contas do Estado do Ceará precisa fornecer uma solução que permita instalar uma
+câmera de vigilância que transfira seu sinal primeiro pela LAN padrão Ethernet e depois pela
+Internet. É necessário prover a alimentação elétrica da câmera pela conexão Ethernet. A solução
+indicada pelo Analista para solucionar corretamente o problema é o padrão IEEE 802.3af
+denominado
+a) 10BaseLX.
+b) Power over 10GBase–fiber.
+c) 1GBase-fiber.
+d) Power over Ethernet.
+e) 1000BaseLX.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 56
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 57 ---
+André Castro
+Aula 03 - André Castro
+Pessoal, comentamos a respeito da transmissão de energia elétrica em cabos de par trançado no
+padrão Ethernet. Este acontece pelo padrão 802.3af, também conhecido como Power over
+Ethernet – PoE.
+Gabarito: D
+17. (FCC – TRT – 23ª Região (MT)/Técnico Judiciário – TI/2016) Deseja-se transmitir dados
+entre dois computadores por meio do cabo trançado padrão Fast Ethernet (100Base-TX) e
+utilizando o protocolo da camada de enlace. A máxima quantidade de dados, em bytes, que um
+frame ethernet pode transmitir é
+a) 1.500.
+b) 64.000.
+c) 32.000.
+d) 6.400.
+e) 16.000.
+Comentários:
+Vimos que o tamanho padrão da MTU do Ethernet é 1500 bytes. Lembrando que o protocolo
+Ethernet possui ainda um cabeçalho a ser inserido de tamanho padrão de 18 bytes.
+Gabarito: A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 57
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 58 ---
+André Castro
+Aula 03 - André Castro
+Q C – E - FGV
+UESTÕES OMENTADAS THERNET
+1. FGV - 2024 - TJ-AP - Analista Judiciário - Apoio Especializado - Tecnologia da Informação
+- Telecomunicações
+A partir do monitoramento do tráfego de uma rede local, foi possível capturar o cabeçalho de um
+quadro Ethernet, que, em hexadecimal, é dado por: FF FF FF FF FF FF 3F F8 95 53 20 15 15 00.
+De acordo com o padrão 802.3, o cabeçalho do quadro Ethernet possui 14 bytes classificados de
+acordo com a tabela a seguir.
+Com relação ao quadro Ethernet capturado, é correto afirmar que:
+A) o quadro é do tipo broadcast;
+B) o quadro é do tipo multicast;
+C) os dados possuem 500 bytes;
+D) a máquina de destino possui endereço MAC igual a FF:FF:FF:FF:FF:FF;
+E) a máquina que transmitiu o pacote possui endereço MAC igual a 95:53:20:15:15:00.
+Comentário:
+Lembrando que a ordem da cabeçalho começa com o endereço de destino, e que o endereço
+MAC F:FF:FF:FF:FF:FF indica que o quadro é do tipo broadcast, destinado a todos os
+dispositivos na rede.
+Sobre os demais itens:
+B: Incorreto. O endereço MAC de destino não corresponde a um endereço multicast.
+C: Incorreto. O campo de tamanho dos dados é 15 00 em hexadecimal, que equivale a 21
+bytes, não 500.
+D: Incorreto. Trata-se de broadcast e não unicast.
+E: Incorreto. O endereço MAC de origem é 3F:F8:95:53:20:15, não 95:53:20:15:15:00
+Gabarito: A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 58
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 59 ---
+André Castro
+Aula 03 - André Castro
+2. FGV - 2024 - INPE - Tecnologista Pleno I - Processamento de Alto Desempenho – PAD
+(HPC)
+Acerca do padrão IEEE 802.3 de rede Ethernet, analise as afirmativas a seguir e assinale (V) para
+a verdadeira e (F) para a falsa.
+( ) O padrão Ethernet é aplicado a redes locais cabeadas.
+( ) As conexões na rede Ethernet permitem enlaces half-duplex e full-duplex.
+( ) A topologia lógica da Ethernet é o anel.
+As afirmativas são, respectivamente,
+A) V – V – F.
+B) V – F – F.
+C) V – F – V.
+D) F – V – F.
+E) F – F – V.
+Comentários:
+I - Correto. Sem muito o que acrescentar. Lembrando que para redes sem fio temos o 802.11.
+II - Correto. Ethernet permite enlaces half-duplex e full-duplex, conforme já observado em portas
+de switch e placas de rede.
+III - Errado. A topologia lógica da Ethernet não é em anel; historicamente, a Ethernet clássica
+funcionava como um barramento lógico, e hoje fisicamente costuma-se adotar topologia estrela,
+mas jamais anel.
+Gabarito: A
+3. FGV - 2024 - AL-PR - Analista Legislativo - Analista de Redes
+Um administrador de rede vai instalar um switch para controle de segurança e autenticação
+baseado no IEEE 802.1x, de modo que se possa restringir o acesso não autorizado de um cliente
+a uma LAN.
+Neste caso, antes que algum serviço de rede possa ser disponibilizado para esse cliente, esse
+administrador deve verificar se
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 59
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 60 ---
+André Castro
+Aula 03 - André Castro
+A) a porta de conexão está mapeada para um VLAN especifica, atuando sobre protocolo PPP.
+B) o protocolo de autenticação se baseia em um protocolo de exame dos endereços IPS
+rastreáveis.
+C) o endereço MAC do cliente está cadastrado na tabela de autenticação do equipamento de
+disponibilização de rede.
+D) o cliente conectado à porta do switch está autenticado pelo servidor de autenticação
+executando o protocolo RADIUS.
+E) existe algum dispositivo de rede para fornecer esses serviços e quais portas de um switch
+estão conectadas a esses serviços.
+Comentário:
+Em 802.1x, o switch (authenticator) exige que o cliente (supplicant) seja autenticado por
+um servidor (geralmente usando RADIUS) antes de fornecer acesso à rede.
+Comentando os demais itens:
+A: O mapeamento de VLAN e o uso de PPP não descrevem o processo de autenticação
+802.1x, que se baseia em EAP.
+B: O protocolo 802.1x não faz exame de endereços IP, mas utiliza EAP para autenticação.
+C: Não se trata de autenticação baseada em endereço MAC. 802.1x utiliza credenciais
+(usuário/senha, certificados, etc.).
+E: Não descreve o processo de autenticação obrigatória antes de liberar acesso ao cliente,
+apenas a existência de dispositivos e portas.
+Gabarito: D
+4. FGV - 2024 - AL-PR - Técnico Legislativo - Suporte e Manutenção
+Sobre o padrão para a Gigabit Ethernet, formalmente conhecido como IEEE 802.3z, assinale a
+afirmação correta.
+A) Usa enlaces ponto a ponto por meio de hubs.
+B) Usa canais de difusão compartilhados por meio de comutadores.
+C) É compatível com as tecnologias 10BASE-T e 100BASE-T.
+D) Permite operação full-duplex a 1.000Mbits/s somente em uma das direções para canais ponto
+a ponto.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 60
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 61 ---
+André Castro
+Aula 03 - André Castro
+E) Utiliza CSMA/CD para canais de difusão não-compartilhados.
+Comentário:
+O padrão Gigabit Ethernet (IEEE 802.3z), no contexto geral, permanece compatível com
+as tecnologias anteriores de 10 e 100 Mbps — do ponto de vista do protocolo Ethernet, trata-se
+da mesma arquitetura e camada de enlace, podendo coexistir em switches e roteadores que
+ofereçam portas compatíveis e façam auto-negociação.
+Comentando os demais itens:
+A: Hubs não fornecem enlaces ponto a ponto.
+B: Switches não criam canais de difusão compartilhados; cada porta costuma operar em
+modo dedicado (full-duplex).
+D: “Full-duplex” por definição significa simultâneo nas duas direções. Dizer “somente em
+uma das direções” é contraditório.
+E: CSMA/CD não faz sentido em meios não compartilhados. Em modo full-duplex, não há
+colisões a detectar.
+Gabarito: C
+5. (FGV - TecGes Admin (ALEMA)/ALEMA/Analista de Suporte de Rede/2023)
+As taxas de transmissão das redes Ethernet, Fast Ethernet e Gigabit Ethernet são,
+respectivamente,
+a) 100 Mbps; 1 Gbps; 10 Gbps.
+b) 100 Gbps; 1 Gbps; 100 Gbps.
+c) 10 Mbps; 100 Mbps; 1 Gbps.
+d) 1 Gbps; 10 Gbps; 100 Gbps.
+e) 10 Mbps; 10 Gbps; 10 Gbps.
+Comentários:
+Questão bem introdutória sobre o assunto. Vimos bem tranquilamente a sequência descrita no
+item C.
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 61
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 62 ---
+André Castro
+Aula 03 - André Castro
+6. (FGV - Tec (DPE RS)/DPE RS/Apoio Especializado/Suporte de TI/2023)
+A rede proprietária que é criada a partir da conexão de uma intranet à internet, disponibilizando
+recursos da organização a clientes, fornecedores e parceiros em geral, é um(a):
+a) homepage;
+b) site (website);
+c) extranet;
+d) proxy;
+e) NetBEUI.
+Comentários:
+Estamos diante do modelo de acesso externo por usuários de diversos perfis, aos recursos da
+rede interna. Essa é a característica da EXTRANET.
+Gabarito: C
+7. FGV – Analista Técnico – Tecnologia da Informação (TCE-TO)/2022
+César foi contratado para desenvolver um sistema em uma empresa e deve usar seu
+próprio notebook. Por questões de segurança, apenas os notebooks cadastrados podem
+usar a rede local da empresa. Para isso, a equipe de suporte de redes solicitou a César o
+endereço exclusivo da placa de rede do seu notebook que contém 48 bits, normalmente
+escrito em notação hexadecimal, por exemplo: 00-C0-75-E2-B7-91.
+Para isso, César deve fornecer o endereço:
+a) IP;
+b) IPv6;
+c) MAC;
+d) IMAP;
+e) Netmask.
+Comentários:
+Ainda que não tenhamos visto os outros conceitos que aparecem em todos os itens,
+precisamos destacar as características elencadas do Endereço Físico, MAC, que é composto
+justamente pela estrutura de 48 bits, com a organização em hexadecimal, conforme
+apresentado na questão. Um último destaque fica por conta do termo “exclusivo”, que
+aparece no enunciado, fazendo referência justamente à placa de rede.
+Gabarito: C
+8. FGV - 2016 - SEE-PE - Professor de Rede de Computadores
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 62
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 63 ---
+André Castro
+Aula 03 - André Castro
+Durante uma aula de rede, o professor pediu o exemplo de uma tecnologia de rede de
+dados baseada no funcionamento lógico de uma rede com topologia de barramento, com
+controle descentralizado.
+A resposta correta seria a tecnologia
+A CDMA.
+B Ethernet.
+C ATM.
+D FDDI.
+E Token Ring.
+Comentários:
+Vejam que a questão destacou o funcionamento lógico, ou seja, ainda que fisicamente
+tenhamos uma rede com hub em topologia estrela, logicamente, teremos um barramento,
+com controle feito entre os dispositivos por meio do CSMA/CD.
+Gabarito: B
+9. FGV - 2017 - SEPOG - RO - Analista em Tecnologia da Informação e Comunicação
+Assinale a opção que indica o número da camada do endereço utilizado por um switch
+ethernet para a decisão de encaminhamento dos datagramas.
+A 1
+B 2
+C 3
+D 4
+E 5
+Comentários:
+Em que pese tenhamos visto esses conceitos nas aulas anteriores, é sempre importante
+reforçar que o endereço MAC, que serve como base para identificação dos dispositivos em
+uma rede local, está associado à camada 2 do modelo OSI, ou seja, a camada de enlace.
+Gabarito: B
+10. FGV - 2022 - SEFAZ-AM - Analista de Tecnologia da Informação
+Assinale a opção que apresenta modos de operação admitidos nas redes do tipo fast
+ethernet e gigabit ethernet.
+A Half-duplex e full-duplex.
+B Fast-duplex e full-mutex.
+C Mutex e broadcast.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 63
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 64 ---
+André Castro
+Aula 03 - André Castro
+D Ad hoc e simplex.
+E Ad hoc e mutex.
+Comentários:
+Pessoal, questão bem tranquila, certo? Temos aí o suporte ao Half-Duplex e Full-Duplex.
+Lembrando que o Simplex nem entra na discussão, ok?
+Gabarito: A
+11. FGV - 2016 - SEE-PE - Professor de Rede de Computadores (Adaptada)
+Indique certo ou errado:
+Quando o Ethernet opera em modo full-duplex, não há necessidade do uso de CSMA/CD
+para controle de acesso ao meio.
+Comentários:
+Na linha do que comentamos, onde assume-se que o full-duplex já possui implementação
+em switch e, portanto, não há concorrência do enlace, podendo dispensar o CSMA/CD.
+Gabarito: C
+12. FGV - 2016 - SEE-PE - Professor de Rede de Computadores
+Uma rede Fast Ethernet pode ser implementada por fibra ótica ou por cabo de par
+trançado.
+Nesse último caso, uma das possibilidades de implementação é o uso do padrão
+A 100-baseFX.
+B 100-baseSX.
+C 100-baseBX.
+D 100-baseCX.
+E 100-baseTX.
+Comentários:
+Da lista acima, a única que traz a especificação por meio de cabo de par trançado é o
+100Base-TX. Lembrando que o T sempre significará par trançado, advindo do termo em
+inglês Twisted Pair.
+Gabarito: E
+13. FGV - 2016 - SEE-PE - Professor de Rede de Computadores
+Em relação à especificação do Gigabit ethernet, analise as afirmativas a seguir.
+I. A transmissão dos quadros pode ser feita tanto em modo full-duplex quanto em
+half-duplex.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 64
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 65 ---
+André Castro
+Aula 03 - André Castro
+II. Uma das vantagens do Gigabit Ethernet é o suporte nativo à qualidade de serviço (QoS).
+III. No modo full duplex, o CSMA/CD foi modificado para suportar rajada de quadros
+(frame burst).
+Está correto o que se afirma em:
+A I, apenas.
+B II, apenas.
+C III, apenas.
+D I e II, apenas.
+E I e III, apenas.
+Comentários:
+==9c109==
+Vamos aos itens:
+I – Isso mesmo. A obrigatoriedade do Full-Duplex passou a ser somente no padrão
+10gigabitethernet. CORRETO
+II – Em nenhum momento trouxemos ganhos e evoluções relativos à QoS, ainda mais de
+forma nativa. Na prática, esses recursos são providos por meio de outros protocolos em
+outras camadas ou até mesmo na camada de enlace como é o caso do 802.1p, assunto que
+será tratado na aula seguinte. INCORRETO
+III – O frame burst foi um recurso criado no âmbito do próprio half-duplex para tentar
+aumentar o tráfego no enlace a partir de uma rajada ou sequência de quadros. INCORRETO
+Gabarito: A
+14. FGV - 2016 - SEE-PE - Professor de Rede de Computadores
+Em relação à especificação do Fast Ethernet, analise as afirmativas a seguir.
+I. O Fast Ethernet mantêm as principais características do padrão Ethernet original,
+incluindo o mecanismo de controle de acesso ao meio CSMA/CD, sem modificação.
+II. O padrão Fast Ethernet é também conhecido como padrão IEEE 802.3z.
+III. O padrão TIA 100BASE-SX, embora não seja parte do padrão 802.3 Ethernet, pode
+interoperar com esse último, por meio da utilização de cabos UTP.
+Está correto o que se afirma em
+A I, apenas.
+B II, apenas.
+C III, apenas.
+D I e II, apenas.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 65
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 66 ---
+André Castro
+Aula 03 - André Castro
+E I e III, apenas.
+Comentários:
+Vamos aos itens:
+I – Sem dúvida pessoal. O FASTEthernet manteve todas essas características, trazendo
+apenas ganhos relativos às taxas de transmissão, e uma dinâmica diferenciada de uso dos
+fios nos cabos UTP. CORRETO
+II – O padrão FastEthernet não se confunde com o padrão 802.3z, sendo que este
+corresponde a uma comunicação em fibra óptica multimodo, em com taxas de 1000Mbps.
+INCORRETO
+III - O padrão 100BASE-SX opera em fibra óptica multimodo, e não em cabo UTP como
+afirma a questão. INCORRETO
+Gabarito: A
+15. FGV - 2022 - TJ-DFT - Analista Judiciário - Suporte em Tecnologia da Informação
+As interfaces dos equipamentos de uma rede local podem atuar com diferentes velocidades de
+transmissão. Contudo, se o emissor transmitir em velocidade muito superior à do receptor
+poderá sobrecarregar o buffer do receptor.
+Para controle de fluxo, no padrão Ethernet é implementado o mecanismo de quadros:
+A STOP;
+B REDUCING;
+C PAUSE;
+D JUMBO;
+E RUNT.
+Comentários:
+Direto ao ponto frente do recurso de controle de congestionamento que mencionamos.
+Gabarito: C
+16. FGV – Analista Judiciário – Área Administrativa – Tecnologia da Informação
+(TRT-MA)/2022
+O tamanho em bits dos campos de endereços de origem ou de destino de um frame ethernet é
+a) 32.
+b) 48.
+c) 64.
+d) 128.
+e) 1500.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 66
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 67 ---
+André Castro
+Aula 03 - André Castro
+Estamos falando do campo de 6 bytes, conforme imagem anterior. Lembrando que cada byte
+tem 8 bits, temos então o total de 48 bits. Esse é o campo de endereço MAC da placa de rede.
+Gabarito: B
+17. FGV - 2022 - Câmara de Taubaté - SP - Técnico Legislativo de Informática - Edital nº 01
+Segundo o padrão Ethernet, o comprimento máximo por segmento de um cabo UTP categoria
+5, para os padrões 10Base-T ou 100BaseTx, em uma topologia estrela é
+A 3000m.
+B 400m.
+C 185m.
+D 100m.
+E 75m.
+Comentários:
+Todo o cabeamento UTP respeita o limite de 100 metros.
+Gabarito: D
+18. FGV - 2016 - SEE-PE - Professor de Rede de Computadores
+Relacione as funcionalidades listadas a seguir aos respectivos campos de um quadro
+Ethernet (formato DIX).
+1. Preâmbulo
+2. Endereço Origem
+3. Preenchimento
+( ) Carrega informação sobre o fabricante do dispositivo.
+( ) Só existe em quadro com tamanho de 64 bytes.
+( ) Sete bytes da forma 10101010.
+Assinale a opção que indica a relação correta, de cima para baixo.
+A 3 – 1 – 2
+B 3 – 2 – 1
+C 1 – 3 – 2
+D 2 – 3 – 1
+E 2 – 1 – 3
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 67
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 68 ---
+André Castro
+Aula 03 - André Castro
+Comentários:
+Vamos reforçar alguns conceitos.
+1. O preâmbulo, de fato, possui bits 0’s e 1’s alternados, correspondendo, portanto, à
+terceira opção.
+2. O endereço de origem, que corresponde ao endereço MAC, é responsável por carregar
+os primeiros 24 bits, e estes possuem referência ao fabricante.
+3. Pessoal, o recurso de preenchimento ficou muito mal colocado na questão. Por
+eliminação, teríamos condições de acertar. Mas vejam que o preenchimento se dá
+apenas para garantir o tamanho mínimo do quadro, conforme vimos em nossa teoria.
+Gabarito: D
+19. FGV - 2018 - Prefeitura de Niterói - RJ - Analista de Políticas Públicas e Gestão
+Governamental - Gestão de TI
+Sobre as técnicas de comutação, analise as afirmativas a seguir.
+I. Diferentes pacotes podem seguir caminhos distintos na comutação de pacotes
+implementada por datagramas.
+II. A comutação de circuitos utiliza a transmissão store-and-forward, desde o transmissor até
+o receptor.
+III. Em um circuito virtual os dados são entregues fora de ordem.
+Está correto o que se afirma em
+A I, apenas.
+B II, apenas.
+C III, apenas.
+D I e II, apenas.
+E I, II e III.
+Comentários:
+Questão que mescla alguns conceitos que já vimos em alguma medida. Vamos lá:
+I – Tranquilo, certo? Não há uma regra de caminho específico para os pacotes.
+II – Os conceitos que acabamos de ver de bufferização e tratamento das estruturas dos
+quadros se aplicam à comutação por pacotes.
+III – Essa é uma característica da comutação por pacotes, e não circuitos, como apresentada.
+Gabarito: A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 68
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 69 ---
+André Castro
+Aula 03 - André Castro
+L Q – E - CESPE
+ISTA DE UESTÕES THERNET
+1. CESPE / CEBRASPE - 2025 - PC-DF - Gestor de Apoio as Atividades Policiais Civis -
+Especialidade: Analista de Informática: Rede de Computadores
+O padrão 802.3 define redes de comunicação com velocidades de transmissão de até 100 Mbps.
+2. CESPE / CEBRASPE - 2024 - TSE - Analista Judiciário – Área: Apoio Especializado –
+Especialidade: Tecnologia da Informação
+A camada de transporte do TCP suporta protocolos como UDP e ICMP.
+3. CESPE / CEBRASPE - 2024 - STJ - Analista Judiciário - Área: Apoio Especializado -
+Especialidade: Suporte em Tecnologia da Informação
+Jumbo frames é um recurso que permite aumentar o tamanho dos pacotes de dados, padrão
+MTU, de 1.500 bytes para até 9.000 bytes, diminuindo a sobrecarga de processamento nos
+dispositivos de rede.
+4. CESPE / CEBRASPE - 2024 - TC-DF - Auditor de Controle Externo
+Tal qual nos padrões Ethernet e Fast Ethernet, o padrão 10-Gigabit Ethernet admite operação
+half-duplex e emprega o protocolo CSMA/CD para a detecção de colisões no tráfego.
+5. CEBRASPE (CESPE) - APO (SEPLAN RR)/SEPLAN RR/Tecnologia da Informação/2023
+A infraestrutura de switching tem como principal função criar ligações prioritárias entre os nós da
+rede (servidores, hubs etc.), com o objetivo de evitar o congestionamento do backbone IP. Sua
+única desvantagem em relação ao routing é o fato de que ela não permite o redirecionamento
+de rotas.
+6. (CESPE – BACEN/Analista de Suporte em TI/2013) Na camada de enlace, é conhecido o
+Mac Address da interface de rede do host, o qual é considerado o endereço físico do host.
+7. CESPE - 2019 - CGE - CE - Auditor de Controle Interno. Com relação à tecnologia de rede
+Gigabit Ethernet, assinale a opção correta.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 69
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 70 ---
+André Castro
+Aula 03 - André Castro
+A) Gigabit Ethernet é um protocolo sem compatibilidade com os padrões anteriores da família
+Ethernet e foi projetado para funcionar com fibra óptica e com par trançado.
+B) No caso do padrão 1000Base-X, se emprega a codificação 8b/10b, em que, para cada 8
+bits de dados, são usados10 bits para a transmissão.
+C) No Gigabit Ethernet com transmissão em fibra óptica monomodo, a distância de enlace é
+limitada em 30 km.
+D) O padrão Gigabit Media-Independent Interface permite a qualquer transceptor se conectar
+ao controlador, desde que isso ocorra no padrão 1000Base-X.
+E) No padrão 1000Base-T, são utilizados apenas 2-níveis PAM (pulse amplitude modulation).
+8. CESPE / CEBRASPE - 2021 - SEFAZ-CE - Auditor Fiscal de Tecnologia da Informação da
+Receita Estadual. Incluída no padrão Gigabit Ethernet, a rajada de quadros propõe o aumento
+da eficiência das transmissões à medida que permite a um transmissor enviar uma sequência
+concatenada de vários quadros em uma única transmissão.
+9. CESPE / CEBRASPE - 2020 - Ministério da Economia - Tecnologia da Informação – TI
+No protocolo Ethernet 10GBASE-T, os dados podem trafegar a 10 gigabits por meio de
+comutadores full-duplex e, ainda que um comutador e um nó possam enviar quadros um ao
+outro ao mesmo tempo, é exigido implementar protocolos para o controle e o acesso ao meio
+de transmissão, como o MAC (media access control).
+10. CESPE / CEBRASPE - 2021 - PG-DF - Técnico Jurídico - Tecnologia e Informação
+A energia necessária para alimentar um telefone IP, em conexão com a Internet por uma rede
+cabeada, pode ser fornecida por meio de um cabo Ethernet.
+11. (CESPE – BACEN/Analista de Suporte em TI/2013) A tecnologia Fast Ethernet permite
+operar redes à velocidade de 1000 Megabits, por meio da realização simultânea da transmissão
+e da recepção de dados e do uso de cabos do tipo UTP (unshielded twisted pair) da categoria 5.
+12. (CESPE – INMETRO/Analista Executivo/2009) O endereçamento MAC é hierarquizado e
+formado por 48 bits, em que o bit menos significativo do byte mais significativo mostra se
+o frame associado é unicast ou multicast.
+13. (CESPE - TRT 17ª Região/Técnico Judiciário – TI/2013) Por padrão, o Gigabit Ethernet não
+usa nenhum recurso de criptografia para proteger o conteúdo do frame.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 70
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 71 ---
+André Castro
+Aula 03 - André Castro
+14. (CESPE - TRT 17ª Região/Técnico Judiciário – TI/2013) O quadro (frame) padrão Gigabit
+Ethernet suporta o uso de jumbo frames, desde que os equipamentos envolvidos na
+comunicação também o suportem.
+15. (CESPE – TC-DF/Analista Administrativo – TI/2013) Gigabit Ethernet compartilha com Fast
+Ethernet o mesmo formato de frame e de endereçamento.
+16. (CESPE – MEC/Adminitrador de Redes/2011) O fast Ethernet é compatível com todas as
+versões anteriores da Ethernet, mas é capaz de transmitir dados a uma velocidade de 1.000
+Mbps.
+17. (CESPE – FUB/Técnico de TI/2008) A tecnologia gigabit ethernet permite o acesso de alta
+velocidade a uma rede local.
+18. (CESPE – TRT-10ª região (DF e TO)/Técnico Judiciário – TI/2013) No padrão
+Gigabit Ethernet, a abrangência física de uma rede local limita-se ao raio máximo de 100 metros
+19. (CESPE – Banco da Amazônia/Técnico Científico – Produção e Infraestrutura/2012) No fast
+ethernet, a autonegociação permite que dois dispositivos negociem o modo ou a taxa de dados
+da operação.
+20. (CESPE – Banco da Amazônia/ Técnico Científico – TI/2010) A autonegociação, recurso
+presente nas redes Fast Ethernet e Gibabit Ethernet, permite que se efetue a comunicação entre
+dispositivos com capacidades de transmissão distintas, desde que se use o cabeamento
+adequado.
+21. (CESPE – ANS/ Analista de Redes/2005) Caso um comutador ethernet (ethernet switch)
+opere com comutação acelerada (cut-through switching) e tenha pelo menos uma de suas
+interfaces conectada a um hub ethernet, haverá a possibilidade de esse comutador repassar para
+as outras interfaces fragmentos de quadros ethernet.
+22. (CESPE – Banco da Amazônia/Técnico Científico – TI/2010) Em redes Gigabit Ethernet e
+10 Gigabit Ethernet operando no modo full-duplex não há a ocorrência de colisões, o que
+significa que o CSMA/CD não é utilizado.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 71
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 72 ---
+André Castro
+Aula 03 - André Castro
+23. (CESPE – TRE-RJ/Analista Judiciário – Análise de Sistemas/2012) O protocolo fast
+ethernet tem o mesmo funcionamento do ethernet (CSMA/CD), mas com velocidade de
+transmissão maior, podendo chegar até 1 Gbps.
+24. (CESPE – MPU/Técnico – TI/2013) No que diz respeito ao formato do quadro, a
+tecnologia Gigabit Ethernet é compatível com Ethernet e Fast Ethernet, mas não é compatível
+com relação ao MTU.
+25. (CESPE – SERPRO/ Técnico – Operação de redes / 2013)
+==9c109==
+Na figura acima, os equipamentos A, B e C estão interconectados em rede local por um hub,
+assim como os equipamentos D, E e F. Esses hubs estão interligados entre si por um
+equipamento X e, também, a dois servidores de rede G e H.
+Considerando a figura e as informações acima apresentadas, julgue os itens, referentes a
+tecnologia de rede local (LAN), dispositivos de rede, padrão Ethernet e suas variantes.
+Se X for um roteador, então o repasse de dados de G para H pode ser mais rápido pela
+habilitação do mecanismo de comutação acelerada (cut-through switching) em X.
+26. (CESPE – PEFOCE/Perito Criminal – Análise de Sistemas / 2012) Os switches, que
+funcionam com base em barramentos internos de alta velocidade, usados nas transmissões de
+quadros entre suas portas, incluem os cut-through, que repassam os pacotes, armazenando
+apenas seu endereço, e os store-and-forward, que, operando com latência maior que os outros,
+armazenam todo o quadro antes de transmiti-lo.
+27. (CESPE – TCU/Analista de Controle Interno – TI/2008) Ao avaliar a camada física de um
+dos segmentos da rede da organização, o analista identificou as seguintes características: o
+método de acesso ao meio é CSMA/CD, o meio de transmissão é cabo de par trançado com fios
+de cobre e a transmissão de quadros apresenta um preâmbulo, indicador de início de quadro,
+endereços, tamanho e sequência de validação. Nessa situação, é possível que a rede da
+organização seja do tipo Ethernet IEEE 802.3.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 72
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 73 ---
+André Castro
+Aula 03 - André Castro
+28. (CESPE – TCU/Analista de Controle Externo/2007) O IEEE padronizou vários protocolos
+de redes locais, entre eles o ethernet, definido no padrão IEEE 802.3. O ethernet utiliza o
+método de acesso CSMA/CD (carrier sense multiple access/collision detection) como método de
+acesso múltiplo.
+29. (CESPE – TRE-GO/Técnico Judiciário – Programação de Sistemas/2015) Em cabeamento
+de par trançado, os enlaces do tipo half-duplex são utilizados para transmitir e receber dados
+simultaneamente.
+30. (CESPE – STJ/Analista Judiciário – Suporte em Ti/2015) As trocas de mensagens no
+padrão Gigabit Ethernet ocorrem ponto a ponto, e não multiponto como no padrão Ethernet
+original. Em qualquer configuração desse padrão, cada cabo conecta exatamente dois
+dispositivos.
+31. (CESPE – TRE/RS / Técnico Judiciário – Área 7/2015 /ADAPTADA) Para determinar as
+LANs que receberão a mensagem de broadcast, utiliza-se o método de manutenção de tabelas,
+que consiste em se acrescentar um cabeçalho extra ao frame MAC para definir a LAN destino.
+32. (CESPE – TRE/RS / Técnico Judiciário – Área 7/2015/ ADAPTADA) Switches cut-through
+são switches de camada 2 que não possuem buffer para reter os frames para processamento e,
+por isso, encaminham o frame assim que verificam os endereços MAC no cabeçalho do frame.
+33. (CESPE – TRE/RS / Técnico Judiciário/2015 /ADAPTADA) Não se podem instalar
+simultaneamente placas Ethernet e Wi-Fi em um mesmo computador.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 73
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 74 ---
+André Castro
+Aula 03 - André Castro
+G
+ABARITO
+4. 5. 6.
+1. 2. 3.
+E E C C E C
+10. 11. 12.
+7. 8. 9.
+B C E E E E
+16. 17. 18.
+13. 14. 15.
+C C C E C E
+22. 23. 24.
+19. 20. 21.
+C C C C E E
+28. 29. 30.
+25. 26. 27.
+E C C C E C
+33.
+31. 32.
+E E E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 74
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 75 ---
+André Castro
+Aula 03 - André Castro
+L Q – E - FCC
+ISTA DE UESTÕES THERNET
+1. (FCC – CNMP/Analista de Suporte/2015) Uma das características da tecnologia Gigabit
+Ethernet é que
+a) a distância máxima dos cabos é de 10 m.
+b) a migração das tecnologias Ethernet e Fast Ethernet para ela não é possível.
+c) não foi padronizada pelo IEEE.
+d) quando o padrão 1000BASE-TX for escolhido, deve-se utilizar cabos CAT6 ou superiores.
+e) não suporta transmissões no modo full-duplex
+2. FCC - 2019 - TRF - 4ª REGIÃO - Analista Judiciário – TI
+Considerando o endereço Ethernet - 6 bytes (48 bits) escrito na notação hexadecimal, com um
+sinal de dois-pontos entre os bytes, ao analisar uma rede local com fio, um Analista precisou
+definir se o tipo dos seguintes endereços de destino eram unicast, multicast ou broadcast:
+I. FF:FF:FF:FF:FF:FF
+II. 4A:30:10:21:10:1A
+III. 47:20:1B:2E:08:EE
+Ele definiu corretamente que os endereços eram, respectivamente,
+a) broadcast, multicast e unicast.
+b) broadcast, unicast e multicast.
+c) multicast, multicast e unicast.
+d) multicast, unicast e unicast.
+e) unicast, broadcast e unicast.
+3. (FCC – DPE RS/Técnico em Informática/2013) Sobre os padrões para redes locais Fast
+Ethernet e Gigabit Ethernet é correto afirmar:
+a) O Fast Ethernet pode oferecer transmissão de dados a 200 Mbps quando configurado com
+placas operando no modo full-duplex, ou seja, pode oferecer a capacidade de aumentar
+bastante o desempenho da rede.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 75
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 76 ---
+André Castro
+Aula 03 - André Castro
+b) O padrão Fast Ethernet é mais rápido que o padrão Ethernet, porém, só pode ser utilizado em
+redes configuradas com modo de transmissão full-duplex.
+c) O padrão Gigabit Ethernet segue o padrão Ethernet com detecção de colisão, regras de
+repetidores e aceita apenas o modo de transmissão full-duplex.
+d) A utilização da transmissão full-duplex no Gigabit Ethernet aumenta a banda de transmissão
+de 1 Gbps para 4 Gbps.
+e) A principal vantagem do padrão Gigabit Ethernet é que ele possui QoS (qualidade de serviço)
+e, por isso, monta um esquema de prioridades, formando uma fila de dados a serem enviados e
+recebidos, deixando na frente da fila os dados definidos como prioritários.
+4. FCC - 2019 - TRF - 3ª REGIÃO - Técnico Judiciário – Informática
+Dentre os objetivos da fast ethernet em relação à ethernet-padrão, estão
+a) aumentar a taxa de dados para 100 Gbps e mudar o endereçamento de 48 para 96 bits.
+b) manter o mesmo formato de frame, todavia aumentar seus comprimentos mínimo e
+máximo.
+c) aumentar a taxa de dados para 100 Mbps, torná-lo compatível com a ethernet-padrão e
+manter os mesmos comprimentos máximo e mínimo de um frame.
+d) mudar o formato do frame para poder adaptar o aumento de seus comprimentos mínimo e
+máximo.
+e) aumentar a taxa de dados para 1 Gbps, aumentar seus comprimentos mínimo e máximo e
+mudar o endereçamento de 48 para 96 bits.
+5. (FCC - ACE (TCE-GO)/Tecnologia da Informação/2014) A camada de enlace do modelo
+OSI, também conhecida como camada de link de dados, recebe os pacotes de dados da camada
+de rede, transforma-os em quadros na camada de enlace e finalmente em tensões elétricas na
+camada física para serem transmitidos no meio físico. No caso da transição entre as camadas de
+rede e enlace, o quadro na camada de enlace será acrescido do endereço MAC da placa de rede
+de origem, do endereço MAC da placa de rede de destino, do CRC (Cyclic Redundancy Check) e
+a) do LLC (Logical Link Control).
+b) do cabeçalho HTTP.
+c) do hash do checksum.
+d) de dados de controle.
+e) será criptografado.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 76
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 77 ---
+André Castro
+Aula 03 - André Castro
+6. (FCC - AJ TRE SP/Apoio Especializado/Análise de Sistemas/2012) Em relação
+aos switches é INCORRETO afirmar:
+a) O switch store-and-forward armazena cada quadro de entrada em sua totalidade, antes de
+examiná-lo e encaminhá-lo.
+b) Tão logo identifique o endereço de destino, um switch cut-through começa a encaminhar o
+quadro de entrada antes que ele chegue em sua totalidade.
+c) Depois que o quadro inteiro chega, o switch storeand-forward examina sua integridade; se o
+quadro estiver danificado, ele será imediatamente descartado.
+d) O switch cut-through procede o total de verificação na medida em que recebe e transmite
+cada quadro.
+e) No que se refere ao tratamento de quadros danificados, o switch store-and-forward leva
+vantagem sobre o switch cut-through.
+7. (FCC - TJ TRF4/Apoio Especializado/Tecnologia da Informação/2014) Todos os
+dispositivos e interfaces de rede padrão Ethernet devem possuir um identificador único,
+denominado endereço Ethernet, ou popularmente denominado endereço MAC, geralmente
+representado utilizando caracteres hexadecimais. Esse identificador possui, por padrão, o
+comprimento, em bits, igual a
+a) 32.
+b) 48.
+c) 16.
+d) 8.
+e) 64.
+8. (FCC - ACE TCE AP/Controle Externo/Tecnologia da Informação/2012) Quanto às regras
+para segmentação das redes Fast Ethernet (100Mbps) e considerando que o segmento entre
+dois micros não pode exceder 205 metros, se os segmentos entre os dois computadores forem
+acima de 100 metros, a ligação, em metros, entre dois repetidores/hubs da Classe II pode ter até
+a) 1 m.
+b) 2 m.
+c) 3 m.
+d) 4 m.
+e) 5 m.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 77
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 78 ---
+André Castro
+Aula 03 - André Castro
+9. (FCC - AJ TRF4/Apoio Especializado/Informática/2014) A tecnologia Ethernet é
+amplamente utilizada para a instalação física da rede de computadores na atualidade. Em sua
+versão para cabos padrão 100Base-TX, o padrão 802.3 estabelece o formato do frame de
+transmissão conforme abaixo.
+Preâmbulo SFD MAC Destino MAC Origem Tipo Dados FCS
+7 bytes 1 byte 6 bytes 6 bytes 2 bytes 4 bytes
+No frame, o comprimento do campo Dados deve ser
+a) de 32.768 bytes, no máximo.
+b) entre 46 e 1.500 bytes.
+c) de 16.300 bytes, no máximo.
+d) entre 0 e 10.240 bytes.
+e) de 8.190 bytes, no máximo.
+10. (FCC – TRT-12ª Região (SC)/Analista Judiciário/2013) No padrão Ethernet o comprimento
+mínimo de um frame é 1024 bits ou 128 bytes .
+11. (FCC – TRT-12ª Região (SC)/Analista Judiciário/2013) Cada estação em uma
+rede Ethernet tem seu próprio NIC ( Network Interface Card ) instalado dentro das estações e
+pré configurado, de fábrica, com um endereço físico de 6 bytes .
+12. (FCC – MPE-AP/Analista Ministerial/2012) As taxas nominais de transmissão, definidas
+em bits por segundo, para os padrões IEEE de Ethernet, Gigabit Ethernet e Fast Ethernet são,
+respectivamente,
+a) 10G, 1000G, 100G.
+b) 20M, 1G e 2000M.
+c) 100K, 1000K e 2000K.
+d) 10M, 1000M, e 100M
+e) 100K, 10M e 200M
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 78
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 79 ---
+André Castro
+Aula 03 - André Castro
+13. (FCC – MPE-PE/Técnico Ministerial/2012) Em uma rede de computadores utilizando o
+padrão Fast Ethernet, a taxa nominal de transmissão é de
+a) 10 megabytes por segundo.
+b) 100 megabytes for segundo.
+c) 10 megabits por segundo.
+d) 100 megabits por segundo.
+e) 100 gigabits por segundo.
+14. (FCC – TRT-24ª Região (MS)/Técnico Judiciário/2011) Em relação a Gigabit Ethernet, é
+correto afirmar que este utiliza CSMA/CD c==9c109==omo método para o controle de acesso à rede
+full-duplex.
+15. (FCC – TCE-CE/Técnico de Controle Externo/2015) A Ethernet foi o primeiro sistema de
+rede local disponível no mercado e permanece como o sistema LAN mais utilizado atualmente.
+Devido a seu sucesso, o IEEE criou um conjunto de especificações individuais para redes
+Ethernet, todas na categoria 802.3. Dentre estas especificações, a que define a capacidade de
+usar tanto cabo de categoria 5e quanto de categoria 6 e que incorpora sinalização multinível
+avançada para transmitir dados por quatro pares de cabos de par trançado CAT 5e/CAT 6, com
+velocidade máxima de transmissão nominal de até 1Gbps e comprimento máximo de segmento
+de até 100 metros, é a especificação
+a) 1000BaseCX.
+b) 1000Base-CX4.
+c) 1000BaseSX.
+d) 1000BaseT
+e) 10GBase-T.
+16. (FCC – TCE-CE/Analista de Controle Externo/2015) Um Analista de Controle Externo do
+Tribunal de Contas do Estado do Ceará precisa fornecer uma solução que permita instalar uma
+câmera de vigilância que transfira seu sinal primeiro pela LAN padrão Ethernet e depois pela
+Internet. É necessário prover a alimentação elétrica da câmera pela conexão Ethernet. A solução
+indicada pelo Analista para solucionar corretamente o problema é o padrão IEEE 802.3af
+denominado
+a) 10BaseLX.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 79
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 80 ---
+André Castro
+Aula 03 - André Castro
+b) Power over 10GBase–fiber.
+c) 1GBase-fiber.
+d) Power over Ethernet.
+e) 1000BaseLX.
+17. (FCC – TRT – 23ª Região (MT)/Técnico Judiciário – TI/2016) Deseja-se transmitir dados
+entre dois computadores por meio do cabo trançado padrão Fast Ethernet (100Base-TX) e
+utilizando o protocolo da camada de enlace. A máxima quantidade de dados, em bytes, que um
+frame ethernet pode transmitir é
+a) 1.500.
+b) 64.000.
+c) 32.000.
+d) 6.400.
+e) 16.000.
+G
+ABARITO
+01 02 03 04 05 06
+D B A C D D
+07 08 09 10 11 12
+B E B E C D
+13 14 15 16 17
+D E D D A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 80
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 81 ---
+André Castro
+Aula 03 - André Castro
+L Q – E - FGV
+ISTA DE UESTÕES THERNET
+1. FGV - 2024 - TJ-AP - Analista Judiciário - Apoio Especializado - Tecnologia da Informação
+- Telecomunicações
+A partir do monitoramento do tráfego de uma rede local, foi possível capturar o cabeçalho de um
+quadro Ethernet, que, em hexadecimal, é dado por: FF FF FF FF FF FF 3F F8 95 53 20 15 15 00.
+De acordo com o padrão 802.3, o cabeçalho do quadro Ethernet possui 14 bytes classificados de
+acordo com a tabela a seguir.
+Com relação ao quadro Ethernet capturado, é correto afirmar que:
+A) o quadro é do tipo broadcast;
+B) o quadro é do tipo multicast;
+C) os dados possuem 500 bytes;
+D) a máquina de destino possui endereço MAC igual a FF:FF:FF:FF:FF:FF;
+E) a máquina que transmitiu o pacote possui endereço MAC igual a 95:53:20:15:15:00.
+2. FGV - 2024 - INPE - Tecnologista Pleno I - Processamento de Alto Desempenho – PAD
+(HPC)
+Acerca do padrão IEEE 802.3 de rede Ethernet, analise as afirmativas a seguir e assinale (V) para
+a verdadeira e (F) para a falsa.
+( ) O padrão Ethernet é aplicado a redes locais cabeadas.
+( ) As conexões na rede Ethernet permitem enlaces half-duplex e full-duplex.
+( ) A topologia lógica da Ethernet é o anel.
+As afirmativas são, respectivamente,
+A) V – V – F.
+B) V – F – F.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 81
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 82 ---
+André Castro
+Aula 03 - André Castro
+C) V – F – V.
+D) F – V – F.
+E) F – F – V.
+3. FGV - 2024 - AL-PR - Analista Legislativo - Analista de Redes
+Um administrador de rede vai instalar um switch para controle de segurança e autenticação
+baseado no IEEE 802.1x, de modo que se possa restringir o acesso não autorizado de um cliente
+a uma LAN.
+Neste caso, antes que algum serviço de rede possa ser disponibilizado para esse cliente, esse
+administrador deve verificar se
+A) a porta de conexão está mapeada para um VLAN especifica, atuando sobre protocolo PPP.
+B) o protocolo de autenticação se baseia em um protocolo de exame dos endereços IPS
+rastreáveis.
+C) o endereço MAC do cliente está cadastrado na tabela de autenticação do equipamento de
+disponibilização de rede.
+D) o cliente conectado à porta do switch está autenticado pelo servidor de autenticação
+executando o protocolo RADIUS.
+E) existe algum dispositivo de rede para fornecer esses serviços e quais portas de um switch
+estão conectadas a esses serviços.
+4. FGV - 2024 - AL-PR - Técnico Legislativo - Suporte e Manutenção
+Sobre o padrão para a Gigabit Ethernet, formalmente conhecido como IEEE 802.3z, assinale a
+afirmação correta.
+A) Usa enlaces ponto a ponto por meio de hubs.
+B) Usa canais de difusão compartilhados por meio de comutadores.
+C) É compatível com as tecnologias 10BASE-T e 100BASE-T.
+D) Permite operação full-duplex a 1.000Mbits/s somente em uma das direções para canais ponto
+a ponto.
+E) Utiliza CSMA/CD para canais de difusão não-compartilhados.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 82
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 83 ---
+André Castro
+Aula 03 - André Castro
+5. (FGV - TecGes Admin (ALEMA)/ALEMA/Analista de Suporte de Rede/2023)
+As taxas de transmissão das redes Ethernet, Fast Ethernet e Gigabit Ethernet são,
+respectivamente,
+a) 100 Mbps; 1 Gbps; 10 Gbps.
+b) 100 Gbps; 1 Gbps; 100 Gbps.
+c) 10 Mbps; 100 Mbps; 1 Gbps.
+d) 1 Gbps; 10 Gbps; 100 Gbps.
+e) 10 Mbps; 10 Gbps; 10 Gbps.
+6. (FGV - Tec (DPE RS)/DPE RS/Apoio Especializado/Suporte de TI/2023)
+A rede proprietária que é criada a partir da conexão de uma intranet à internet, disponibilizando
+recursos da organização a clientes, fornecedores e parceiros em geral, é um(a):
+a) homepage;
+b) site (website);
+c) extranet;
+d) proxy;
+e) NetBEUI.
+7. FGV – Analista Técnico – Tecnologia da Informação (TCE-TO)/2022
+César foi contratado para desenvolver um sistema em uma empresa e deve usar seu próprio
+notebook. Por questões de segurança, apenas os notebooks cadastrados podem usar a rede
+local da empresa. Para isso, a equipe de suporte de redes solicitou a César o endereço
+exclusivo da placa de rede do seu notebook que contém 48 bits, normalmente escrito em
+notação hexadecimal, por exemplo: 00-C0-75-E2-B7-91.
+Para isso, César deve fornecer o endereço:
+a) IP;
+b) IPv6;
+c) MAC;
+d) IMAP;
+e) Netmask.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 83
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 84 ---
+André Castro
+Aula 03 - André Castro
+8. FGV - 2016 - SEE-PE - Professor de Rede de Computadores
+Durante uma aula de rede, o professor pediu o exemplo de uma tecnologia de rede de dados
+baseada no funcionamento lógico de uma rede com topologia de barramento, com controle
+descentralizado.
+A resposta correta seria a tecnologia
+a) CDMA.
+b) Ethernet.
+c) ATM.
+d) FDDI.
+e) Token Ring.
+9. FGV - 2017 - SEPOG - RO - Analista em==9c109== Tecnologia da Informação e Comunicação
+Assinale a opção que indica o número da camada do endereço utilizado por um switch
+ethernet para a decisão de encaminhamento dos datagramas.
+a) 1
+b) 2
+c) 3
+d) 4
+e) 5
+10. FGV - 2022 - SEFAZ-AM - Analista de Tecnologia da Informação
+Assinale a opção que apresenta modos de operação admitidos nas redes do tipo fast ethernet
+e gigabit ethernet.
+a) Half-duplex e full-duplex.
+b) Fast-duplex e full-mutex.
+c) Mutex e broadcast.
+d) Ad hoc e simplex.
+e) Ad hoc e mutex.
+11. FGV - 2016 - SEE-PE - Professor de Rede de Computadores (Adaptada)
+Indique certo ou errado:
+Quando o Ethernet opera em modo full-duplex, não há necessidade do uso de CSMA/CD
+para controle de acesso ao meio.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 84
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 85 ---
+André Castro
+Aula 03 - André Castro
+12. FGV - 2016 - SEE-PE - Professor de Rede de Computadores
+Uma rede Fast Ethernet pode ser implementada por fibra ótica ou por cabo de par trançado.
+Nesse último caso, uma das possibilidades de implementação é o uso do padrão
+a) 100-baseFX.
+b) 100-baseSX.
+c) 100-baseBX.
+d) 100-baseCX.
+e) 100-baseTX.
+13. FGV - 2016 - SEE-PE - Professor de Rede de Computadores
+Em relação à especificação do Gigabit ethernet, analise as afirmativas a seguir.
+I. A transmissão dos quadros pode ser feita tanto em modo full-duplex quanto em half-duplex.
+II. Uma das vantagens do Gigabit Ethernet é o suporte nativo à qualidade de serviço (QoS).
+III. No modo full duplex, o CSMA/CD foi modificado para suportar rajada de quadros (frame
+burst).
+Está correto o que se afirma em:
+a) I, apenas.
+b) II, apenas.
+c) III, apenas.
+d) I e II, apenas.
+e) I e III, apenas.
+14. FGV - 2016 - SEE-PE - Professor de Rede de Computadores
+Em relação à especificação do Fast Ethernet, analise as afirmativas a seguir.
+I. O Fast Ethernet mantêm as principais características do padrão Ethernet original, incluindo o
+mecanismo de controle de acesso ao meio CSMA/CD, sem modificação.
+II. O padrão Fast Ethernet é também conhecido como padrão IEEE 802.3z.
+III. O padrão TIA 100BASE-SX, embora não seja parte do padrão 802.3 Ethernet, pode
+interoperar com esse último, por meio da utilização de cabos UTP.
+Está correto o que se afirma em
+a) I, apenas.
+b) II, apenas.
+c) III, apenas.
+d) I e II, apenas.
+e) I e III, apenas.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 85
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 86 ---
+André Castro
+Aula 03 - André Castro
+15. FGV - 2022 - TJ-DFT - Analista Judiciário - Suporte em Tecnologia da Informação
+As interfaces dos equipamentos de uma rede local podem atuar com diferentes velocidades de
+transmissão. Contudo, se o emissor transmitir em velocidade muito superior à do receptor
+poderá sobrecarregar o buffer do receptor.
+Para controle de fluxo, no padrão Ethernet é implementado o mecanismo de quadros:
+a) STOP;
+b) REDUCING;
+c) PAUSE;
+d) JUMBO;
+e) RUNT.
+16. FGV – Analista Judiciário – Área Administrativa – Tecnologia da Informação
+(TRT-MA)/2022
+O tamanho em bits dos campos de endereços de origem ou de destino de um frame ethernet é
+a) 32.
+b) 48.
+c) 64.
+d) 128.
+e) 1500.
+17. FGV - 2022 - Câmara de Taubaté - SP - Técnico Legislativo de Informática - Edital nº 01
+Segundo o padrão Ethernet, o comprimento máximo por segmento de um cabo UTP categoria
+5, para os padrões 10Base-T ou 100BaseTx, em uma topologia estrela é
+a) 3000m.
+b) 400m.
+c) 185m.
+d) 100m.
+e) 75m.
+18. FGV - 2016 - SEE-PE - Professor de Rede de Computadores
+Relacione as funcionalidades listadas a seguir aos respectivos campos de um quadro Ethernet
+(formato DIX).
+1. Preâmbulo
+2. Endereço Origem
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 86
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 87 ---
+André Castro
+Aula 03 - André Castro
+3. Preenchimento
+( ) Carrega informação sobre o fabricante do dispositivo.
+( ) Só existe em quadro com tamanho de 64 bytes.
+( ) Sete bytes da forma 10101010.
+Assinale a opção que indica a relação correta, de cima para baixo.
+a) 3 – 1 – 2
+b) 3 – 2 – 1
+c) 1 – 3 – 2
+d) 2 – 3 – 1
+e) 2 – 1 – 3
+19. FGV - 2018 - Prefeitura de Niterói - RJ - Analista de Políticas Públicas e Gestão
+Governamental - Gestão de TI
+Sobre as técnicas de comutação, analise as afirmativas a seguir.
+I. Diferentes pacotes podem seguir caminhos distintos na comutação de pacotes
+implementada por datagramas.
+II. A comutação de circuitos utiliza a transmissão store-and-forward, desde o transmissor até o
+receptor.
+III. Em um circuito virtual os dados são entregues fora de ordem.
+Está correto o que se afirma em
+a) I, apenas.
+b) II, apenas.
+c) III, apenas.
+d) I e II, apenas.
+e) I, II e III.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 87
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 88 ---
+André Castro
+Aula 03 - André Castro
+G
+ABARITO
+01 02 03 04 05 06 07 08
+A A D C C C C B
+09 10 11 12 13 14 15 16
+B A C E A A C B
+17 18 19
+D D A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 88
+www.estrategiaconcursos.com.br 89
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA

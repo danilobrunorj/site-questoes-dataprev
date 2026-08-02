@@ -1,0 +1,3703 @@
+
+--- PÁGINA 1 ---
+Aula 05 - André Castro
+DataPrev (Perfil 6: Gestão de Serviços
+de TIC) Redes de Computadores - 2026
+(Pós-Edital)
+Autor:
+André Castro
+08 de Julho de 2026
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 2 ---
+André Castro
+Aula 05 - André Castro
+Índice
+.1..). .P..r.o..t.o..c..o..l.o.. .I.P..v..4.. .-. .T..e..o..r..ia.......................................................................................................................................................3
+.2..). .P..r.o..t.o..c..o..l.o.. .I.P..v..4.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .C...e..s..g..r.a..n..r.i.o.....................................................................................................3..2
+.3..). .P..r.o..t.o..c..o..l.o.. .I.P..v..4.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .C...e..b..r.a..s..p..e.......................................................................................................3..7
+.4..). .P..r.o..t.o..c..o..l.o.. .I.P..v..4.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .F..C...C................................................................................................................5..0
+.5..). .P..r.o..t.o..c..o..l.o.. .I.P..v..4.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .F..G...V................................................................................................................6..7
+.6..). .P..r.o..t.o..c..o..l.o.. .I.P..v..4.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s.t.õ..e..s.. .-. .C...e..s..g..r.a..n..r.i.o.............................................................................................................8..3
+.7..). .P..r.o..t.o..c..o..l.o.. .I.P..v..4.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s.t.õ..e..s.. .-. .C...e..b..r.a..s..p..e...............................................................................................................8..6
+.8..). .P..r.o..t.o..c..o..l.o.. .I.P..v..4.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s.t.õ..e..s.. .-. .F...C..C........................................................................................................................9..3
+.9..). .P..r.o..t.o..c..o..l.o.. .I.P..v..4.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s.t.õ..e..s.. .-. .F...G..V......................................................................................................................1..0..3
+.1..0..). .F..r.a..g..m...e..n..t.a..ç..ã..o.. .-. .T..e..o..r.i.a.................................................................................................................................................1..1..3
+.1..1..). .F..r.a..g..m...e..n..t.a..ç..ã..o.. .-. .Q...u..e..s..t.õ..e..s. .C...o..m...e..n..t.a..d..a..s.. .-. .C...e..b..r.a..s..p..e...................................................................................................1..1..5
+.1..2..). .F..r.a..g..m...e..n..t.a..ç..ã..o.. .-. .Q...u..e..s..t.õ..e..s. .C...o..m...e..n..t.a..d..a..s.. .-. .F..C...C............................................................................................................1..1..7
+.1..3..). .F..r.a..g..m...e..n..t.a..ç..ã..o.. .-. .L..i.s..t.a.. .d..e.. .Q..u..e..s..t.õ..e..s.. .-. .C...e..b..r.a..s..p..e...........................................................................................................1..1..8
+.1..4..). .F..r.a..g..m...e..n..t.a..ç..ã..o.. .-. .L..i.s..t.a.. .d..e.. .Q..u..e..s..t.õ..e..s.. .-. .F..C...C....................................................................................................................1..1..9
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 2
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 3 ---
+André Castro
+Aula 05 - André Castro
+P E T D C D R /
+ROTOCOLOS ECNOLOGIAS A AMADA E EDE
+I
+NTERNET
+A camada de rede está diretamente relacionada à transferência de pacotes, PDU desta camada,
+entre origem e destino, através de saltos entre os dispositivos intermediários na rede, geralmente
+roteadores.
+Diferente da camada de enlace que trata a comunicação entre dispositivos adjacentes ou que
+compartilham o meio, a camada de rede possibilita uma visão fim a fim, isto é, da origem ao
+destino.
+Entretanto, é importante diferenciar que a sua operação ocorre nó a nó até que o
+pacote/datagrama chegue ao seu destino.
+Como vimos na primeira aula, sabemos que a camada de rede tem como propósito oferecer
+serviços para a camada superior, que no caso é a camada de transporte.
+Dois conceitos são aplicados no contexto da camada de rede:
+Estes conceitos seguem o mesmo modelo visto na aula anterior, isto é, o orientado à conexão
+depende de um estabelecimento de circuito virtual prévio. Já o não orientado à conexão,
+simplesmente encaminha os seus pacotes pela rede.
+P I 4
+ROTOCOLO PV
+O protocolo IP é um dos dois protocolos chaves da arquitetura TCP/IP, sendo este da camada de
+Rede ou Inter-Redes. É amplamente utilizado na Internet como protocolo padrão na definição
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 3
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 4 ---
+André Castro
+Aula 05 - André Castro
+dos pacotes que serão roteados. Atualmente, sendo objeto dessa sessão, é mais utilizado em sua
+versão 4, ou IPv4. Veremos mais adiante a “nova” versão 6, ou IPv6.
+Utiliza a nomenclatura de PDU como datagramas IP. É um protocolo extremamente simples, não
+confiável e não executa operações de detecção e recuperação de erros, ficando a cargo das
+camadas superiores. Possui uma garantia apenas da integridade do cabeçalho do pacote. Utiliza
+como critério de entrega o método de melhor esforço (best effort).
+Possui uma estrutura de cabeçalho de 20 bytes de tamanho mínimo, podendo chegar até 60
+bytes com os seus campos opcionais de tamanho variável.
+CESGRANRIO - 2019 - UNIRIO - Técnico em Tecnologia da Informação
+Na arquitetura da internet, também conhecida como Arquitetura do IETF, há uma camada
+conhecida como “Camada Inter-redes”, na qual se utiliza o protocolo
+A IP, que fornece um serviço de datagrama
+B IP, que fornece um serviço de circuito virtual
+C HTTP, que fornece um serviço de datagrama
+D TCP, que fornece um serviço de circuito virtual
+E UDP, que fornece um serviço de datagrama
+Comentários:
+Pessoal, na linha do que vimos. Lembrando que mais do que ser orientado a datagrama, o IP
+atua no modelo de comutação por pacotes, aplicando o melhor esforço ou Best-Effort, sem
+garantia de entrega ou confirmação de recebimento.
+Gabarito: A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 4
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 5 ---
+André Castro
+Aula 05 - André Castro
+C IP 4
+ABEÇALHO V
+A seguir, apresento a estrutura do cabeçalho IPv4:
+Vamos analisar todos os campos do cabeçalho, pois por diversas vezes, são cobrados em provas
+nas mais diversas bancas:
+● Ver - Version (4 bits):
+Responsável por informar a versão do protocolo IP utilizado: IPv4 (0100 em binário) ou IPv6 (0110
+em binário). Esse campo é o primeiro a ser lido pois define a estrutura do cabeçalho.
+● IHL - Information Header Length (4 bits):
+Devido ao tamanho variável do cabeçalho do datagrama IP de 20 bytes a 60 bytes, precisa ser
+informado o tamanho do cabeçalho para tratamento do protocolo. Informa-se a quantidade de
+palavras de 32 bits (4 bytes) presentes no cabeçalho. Valor mínimo é 5 (5 * 32 bits = 160 bits = 20
+bytes) e valor máximo é 15 (15 * 32 bits = 480 bits = 60 bytes).
+● Service Type ou TOS (Type of Service) (8 bits):
+Esse campo define um parâmetro de tipo de serviço ou classe de serviço. Permite tratar critérios
+de qualidade de serviço através do protocolo IP dando prioridades no processamento dos
+pacotes ou utilizando rotas específicas. É capaz de tratar aspectos relacionados à confiabilidade e
+velocidade a nível da camada de rede.
+O campo TOS atualmente está sendo utilizado pelos recursos DSCP (differentiated services
+codepoint) - RFC 2474 - e se utiliza dos 6 primeiros bits dos 8 disponíveis para o TOS. Continua
+sendo aplicado para técnicas de qualidade de serviço.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 5
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 6 ---
+André Castro
+Aula 05 - André Castro
+Já os 2 últimos, estão sendo utilizados pelo ECN (Explicit Congestion Notification) - RCF 3168 -
+que trata questões de controle de congestionamento ao longo do percurso.
+● Total Length (16 bits):
+Este campo define o tamanho total do datagrama IP (cabeçalho + dados). Pode variar de 20
+bytes a 65535 bytes. Para definir o tamanho apenas do conteúdo, deve-se descontar o tamanho
+do campo IHL. Em regra, retira-se 20 bytes, gerando um total de conteúdo igual a 65515 bytes.
+● Identifier (16 bits):
+Campo de identificação do pacote IP. Quando há fragmentação de pacote, é através desse
+identificador que o destino consegue definir quais fragmentos pertencem a determinado pacote
+original. Todos os fragmentos de um mesmo pacote original possuem o mesmo identificador. O
+sequenciamento depende do campo OFFSET.
+● Flags (3 bits):
+O primeiro bit é reservado até o presente momento (sem uso).
+O segundo bit é conhecido pela sigla DF (Don’t Fragment). Caso este bit esteja habilitado, indica
+que o pacote não deve ser fragmentado ao longo do percurso. Caso não seja possível transmitir
+sem desfragmentar, o roteador deverá descartar o pacote e enviar uma notificação à origem.
+O terceiro bit é conhecido pela sigla MF (More Fragment). Quando este está habilitado, indica
+que possui outros fragmentos para completar o pacote original. Em caso de estar desabilitado,
+indica que é o último ou único pacote.
+● Fragment Offset (13 bits):
+Este campo é usado para posicionar o fragmento em relação ao primeiro nos casos de
+fragmentação, isto é, em que posição ele deve ser encaixado na sequência dos fragmentos para
+reconstrução do datagrama original. Vale ressaltar que ele representa um número múltiplo de 8
+de bytes. Ou seja, se o valor for 185, temos indicado que a posição de início será 8 x 185 = 1480
+bytes.
+● Time to Live - TTL (8 bits):
+Este campo determina o tempo de vida do pacote na rede em função da quantidade de saltos
+que este pode dar. Geralmente começa com 32, 64 ou 128 e a cada nó (roteador) que o pacote
+passa na rede, esse valor é decrementado em uma unidade até chegar a 0, caso em que o
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 6
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 7 ---
+André Castro
+Aula 05 - André Castro
+pacote será descartado. Seu tempo de vida útil máximo com 8 bits é de 255 saltos. Vale
+mencionar que o roteador que realizar o decremento de 1 para 0 será o responsável por
+descartar o pacote.
+Os valores são definidos de acordo com o sistema operacional. Em regra, sistemas WINDOWS
+iniciam com 128. Já os sistemas LINUX utilizam o valor 64 como base.
+● Protocol (8 bits):
+Este campo permite a visibilidade de qual protocolo está sendo usado na camada superior
+(transporte) ou até mesmo na própria camada (rede) como o ICMP. Dessa forma, o protocolo IP
+consegue determinar para qual serviço deve ser entregue o datagrama IP recebido.
+● Header Checksum (16 bits):
+Campo que utiliza um algoritmo sobre todo o cabeçalho IP permitindo a verificação da
+integridade do cabeçalho IP. Importante observação é que o algoritmo não garante integridade
+do payload ou dos dados. Como o campo TTL do cabeçalho é alterado obrigatoriamente em
+cada roteador, então o valor desse campo deve ser recalculado em cada salto.
+● Source and Destination Address (32 bits):
+Campo destinado a armazenar a informação do endereço IP em sua versão 4 de origem e
+destino, respectivamente dosendpointsda comunicação.
+● Options and Padding (Tamanho Variável):
+Este campo é opcional. Agrega informações adicionais no protocolo IP em relação à
+fragmentação, medição e monitoramento, controle, segurança entre outros.
+VUNESP - 2018 - Câmara de Indaiatuba -SP - Técnico em Informática
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 7
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 8 ---
+André Castro
+Aula 05 - André Castro
+Na rede mundial de computadores, Internet, a comunicação pode ser realizada por
+diferentes caminhos dentro do emaranhado de roteadores pelos quais trafegam os pacotes
+de dados. Para evitar que os pacotes fiquem trafegando indefinidamente e congestionem a
+rede, os roteadores da Internet verificam uma informação contida no pacote e pertencente
+ao protocolo
+A ARP.
+B ICMP.
+C IP.
+D SNMP.
+ETCP
+Comentários:
+Vimos que o TTL é o principal campo que monitora a vida do pacote. Caso ele chegue em
+zero, o pacote será descartado, evitando com que ele fique em loop indefinidamente.
+Gabarito: C
+INSTITUTO AOCP - 2021 - ITEP - RN - Perito Criminal – Computação
+O campo ‘Flags’ do pacote IPv4 é utilizado para sinalizar a fragmentação de pacotes. Esse
+campo possui um total de 3 bits. Assinale a alternativa que apresenta a sinalização de que a
+fragmentação ocorreu.
+A 0 0 0
+B 1 0 0
+C 0 1 0
+D 0 0 1
+E 1 1 0
+Comentários:
+Questão bem específica, mas que trabalha os conceitos que vimos. Então, lembrando os três
+bits:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 8
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 9 ---
+André Castro
+Aula 05 - André Castro
+1. Reservado. Então deve estar em 0.
+2. DF – Dont Fragment. Esse deve estar desmarcado, igual a 0, para permitir a fragmentação.
+Caso contrário, em 1, indica que o pacote não deve ser fragmentado.
+3. MF – Indica que há mais framentos quando setado em 1.
+Logo, temos o nosso gabarito: 001
+Gabarito: D
+CESPE – TCE-PR/Analista de Controle – Área TI/2016
+Em comunicações típicas de redes TCP/IP, ao detectar que o campo tempo de vida (TTL) de um
+datagrama contém o valor zero, o roteador
+a) interrompe o fluxo de mensagens a que pertence o datagrama até que receba da origem uma
+atualização com o novo valor do TTL.
+b) descarta o datagrama e envia para a sua origem uma mensagem ICMP indicando tempo
+excedido.
+c) ignora o valor do TTL e encaminha o datagrama ao destinatário original, que fará o tratamento
+da condição detectada.
+d) encaminha o datagrama a um roteador da rede paralela que executa os protocolos de
+tratamento de erros.
+e) reinicia o valor do TTL com 255 e encaminha o datagrama ao próximo nó de roteamento.
+Comentários:
+Sabemos que o TTL é um mecanismo para evitar que pacotes fiquem em loop na rede. Deste
+modo, a cada salto, o valor do campo TTL é decrementado em 1. Quando este chega em zero, o
+roteador em questão "dropa" ou descarta o pacote. Para efeitos de controle da rede, utiliza-se o
+protocolo icmp para enviar uma mensagem ao nó de origem sobre o procedimento efetuado, no
+caso, "tempo excedido". Importante destacar o aspecto "temporal" em relação à quantidade de
+saltos... Já vimos isso em nossa teoria, certo?
+Gabarito: B
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 9
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 10 ---
+André Castro
+Aula 05 - André Castro
+E M IP 4
+NDEREÇAMENTO E ASCARAMENTO V
+Cada dispositivo na rede ou Internet, seja ele elemento de rede, servidor ou equipamento de
+usuário, deve ser identificado de forma a poder enviar e receber pacote.
+Essa identificação deve constar elementos que definam a rede a qual o elemento pertence e um
+número de host que o diferencia dentro de uma rede.
+Podemos fazer uma analogia ao CEP (Brasil) ou ZIP CODE (EUA), de forma que cada endereço
+possui uma parcela destinada a uma área ou região, e uma parcela mais específica.
+A partir de agora, chamaremos esse identificador de endereço IP, endereço lógico ou endereço
+de rede. Esse endereço, teoricamente, é único e possui uma visibilidade global na Internet.
+Veremos que existem algumas exceções.
+O endereço IP é composto por 32 bits.
+CESPE - CNJ/Apoio Especializado/Análise de Sistemas/2013
+Um segmento de rede que possua o endereçamento 200.181.5.176/28 tem capacidade para
+atuar, simultaneamente, com até 62 computadores.
+Comentários:
+Se 28 bits estão sendo utilizados para rede, nos resta 4 bits para endereçamento. Logo,
+descontando os endereços de rede e de broadcast teremos:
+24 – 2 = 14 endereços possíveis
+Gabarito: E
+C B
+ONTAGEM INÁRIA
+Muitos alunos chegam para aprender endereçamento IP sem ao menos saber como contar em
+binário. Dessa forma, quando aparecem questões que abordam conversão binária para decimal,
+muitos acabam tendo dificuldades. Dessa forma, vamos revisar alguns conceitos da contagem
+binária e a conversão para decimal.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 10
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 11 ---
+André Castro
+Aula 05 - André Castro
+Dizemos que a contagem é binária, pois cada algarismo pode assumir simplesmente dois valores,
+quais sejam: 0 ou 1.
+Dessa forma, todos os números são escritos utilizando sequências de zeros e uns. Como cada
+algarismo pode assumir dois valores possíveis, dizemos que o número é escrito em base 2.
+Assim, vamos supor um número com 3 algarismos binários: 101
+Cada casa, da direita para a esquerda, possui um valor máximo múltiplo de 2, como vimos. Logo,
+teremos algo semelhante abaixo, para 3 algarismos:
+22 2120
+Em decimal, convertendo as bases anteriores, cada campo pode assumir os respectivos valores:
+4 2 1
+Quando dizemos então que um número binário é escrito da forma anterior, 101, para os campos
+de valor 1, devemos considerar a base em questão na soma total multiplicando 1 pela base. Para
+os campos de valor 0, não devemos considerar a base e sim zerá-la.
+Logo, teremos no exemplo:
+1 x 2*0 = 1
+0 x 2*1 = 0
+1 x 2*2 = 4
+Então, somamos todos os valores: 1 + 0 + 4 = 5. Concluímos então que ao escrevermos em
+binário o número 101, teremos em decimal o número 5.
+No endereçamento IPv4, utiliza-se blocos de 8 bits. Portanto, teremos os possíveis valores por
+campo em termos de base binária:
+2726252423222120
+Levando-nos aos possíveis valores em decimal por algarismo:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 11
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 12 ---
+André Castro
+Aula 05 - André Castro
+20= 1
+21= 2
+22= 4
+23= 8
+24= 16
+25= 32
+26= 64
+27= 128
+Dessa forma, verificamos que um conjunto de 8 bits, pode assumir valores entre 0 (formato
+binário: 00000000) e 255 (formato binário: 11111111). Nesse último caso, tem-se o valor 255 a
+partir da soma de todos os valores na base 2 mostrados anteriormente.
+F E IP M
+ORMATO DO NDEREÇO E ÁSCARA
+Como vimos, o endereço IP é dividido em 4 blocos de 8 bits cada um. Durante muito tempo,
+esses endereços eram divididos em cinco categorias, ou em 5 classes (A até E). Eles variam do
+endereço mais baixo (0.0.0.0) ao mais alto (255.255.255.255).
+As 5 classes foram definidas baseando-se na fixação dos primeiros bits do primeiro octeto, como
+podemos ver abaixo:
+Podemos verificar como os primeiros bits são alocados para determinar as classes, bem como os
+possíveis endereços de cada classe. A imagem abaixo, traz uma complementação para
+analisarmos:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 12
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 13 ---
+André Castro
+Aula 05 - André Castro
+As classes A, B e C possuem uma parcela que define a rede e uma parcela que define o host. A
+Classe A é a mais genérica e abrangente em termos de quantidade de hosts, pois aloca 3 octetos
+para hosts, utilizando apenas o primeiro octeto para rede.
+Dessa forma, com o primeiro bit fixado em 0, pode-se ter a numeração de 0 a 127 do primeiro
+octeto e todas as outras possibilidades conforme a primeira figura.
+FGV - 2022 - Câmara de Taubaté - SP - Técnico Legislativo de Informática - Edital nº 01
+Os endereços IPv4, no início da Internet, eram subdivididos em classes A, B, C, D e E.
+A máscara padrão de uma sub-rede da classe C é
+A 0.0.0.0.
+B 255.0.0.0.
+C 255.255.0.0.
+D 255.255.255.0
+E 255.255.255.255.
+Comentários:
+Temos aqui a primeira classificação tradicional estabelecida para as redes IP. Então conforme
+imagem acima, que acabamos de ver, temos a máscara 255.255.255.0.
+Gabarito: D
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 13
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 14 ---
+André Castro
+Aula 05 - André Castro
+Devemos observar que alguns endereços e faixas são reservados, como a rede 0.0.0.0, que é
+utilizado na inicialização das máquinas. O range 127.0.0.0, mais especificamente, o endereço
+127.0.0.1, conhecido como endereços de loopback, que permitem a verificação do
+funcionamento da placa de rede. Quando pacotes são endereçados a este endereço, estes não
+são enviados à rede e sim processados localmente, indicando a própria máquina.
+Os hosts que pertencem à mesma rede, necessariamente devem possuir a mesma parcela do
+endereço IP referente à rede. Mas como sabemos identificar a parcela referente à rede? Qual é o
+delimitador?
+Nesse ponto, que definimos o conceito de máscara.
+A máscara de rede é um conjunto de 32 bits, divididos da mesma forma que o endereço ip, ou
+seja, 4 octetos. Ela é que define e segmenta a parcela de rede e a parcela do host no endereço
+IP. Em sua notação binária, quando o bit está com o valor 1, indica que o bit correspondente no
+endereço IP corresponde à parcela da rede. Quando o seu bit estiver em 0, corresponde à
+parcela de host.
+Dessa forma, vamos ao exemplo abaixo, em notação binária:
+Endereço IP – 11000000.10100000.00000000.00000001
+Máscara – 11111111.11111111.11111111.00000000
+Resultado - 11000000.10100000.00000000.00000000
+Verificamos que em vermelho, temos os bits de máscara de rede iguais a 1, logo, definem a rede.
+E azul, os que definem o host. Quando convertemos para decimal, temos o seguinte:
+Endereço IP – 192.160.0.1
+Máscara - 255.255.255.0
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 14
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 15 ---
+André Castro
+Aula 05 - André Castro
+Resultado – 192.160.0.0
+Verificamos então, que este host específico, possui o endereço “1”, dentro da rede 192.160.0.X,
+em que X representa os possíveis números dentro da parcela de host definido pela máscara.
+Reparem que este não é um endereço da faixa reservada para endereços privados que veremos a
+seguir. Logo, o conceito de sub redes se estende a qualquer tipo de endereço, seja ele público
+ou privado.
+Toda rede possui dois endereços reservados: o primeiro e o último, que identificam o endereço
+da rede e o endereço de broadcast, respectivamente.
+Votando no nosso exemplo, teremos então que o primeiro endereço é aquele em que todos os
+bits da parcela de host são iguais a 0. Logo teremos como endereço de rede o endereço
+192.160.0.0.
+Já o endereço de Broadcast, é aquele em que todos os bits da parcela de host são iguais a “1”.
+Logo, teríamos o endereço 192.160.0.255. Qualquer pacote enviado com esse endereço,
+implicará no encaminhamento para todos os demais dispositivos pertencentes à rede, ou seja, os
+que estão dentro do mesmo domínio de BROADCAST.
+Outro ponto muito importante, é a definição da quantidade de hosts efetivos em uma rede. Mais
+uma vez, em nosso exemplo, verificamos que 8 bits estão disponíveis para hosts. Para sabermos
+então quantos endereços são possíveis, como 8 bits, fazemos 28, o que nos leva a um total de
+256. Mas, dois endereços são reservados, restando então 254 endereços efetivos para uso por
+parte dos hosts.
+É sempre importante lembrar que esses 256 endereços correspondem aos números de 0 a 255!
+Além disso, aproveito para esclarecer que cada interface de dispositivo possuirá um endereço de
+rede. Dessa forma, um dispositivo que possua 2 interfaces, possuirá um endereço distinto para
+cada rede, sem ainda entrar no mérito de endereços privados.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 15
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 16 ---
+André Castro
+Aula 05 - André Castro
+S
+UBREDES
+Como vimos anteriormente, em cada classe, é possível criar diversas redes com capacidades
+variadas e relativamente extensas. Dessa forma, imaginemos um cenário em que um laboratório
+tenha 10 equipamentos.
+Portanto, precisaríamos de 10 endereços de rede disponíveis, mais os dois endereços reservados,
+mais uma reserva para crescimento futuro. Chegaríamos, por exemplo, a no máximo 30
+endereços. Dessa forma, poderíamos usar um endereço da classe C, que nos permite ter até 256
+endereços no total.
+De imediato notamos o grande desperdício de endereços. Por esse motivo, foi criado o conceito
+de subrede. O princípio por trás das subredes reside no fato de se utilizar parte dos bits
+utilizados para hosts na criação de subredes com capacidades menores que sua rede padrão.
+No nosso exemplo anterior, poderíamos então pegar 3 bits “emprestados” da parcela de host
+para se criar subredes. Como teremos 3 bits para esse propósito, podemos criar até 23, ou seja, 8
+subredes. É importante lembrar que esses bits emprestados estarão sempre no sentido da
+esquerda para a direita, com o propósito de se criar subredes.
+Dos 8 bits originais da parcela de host, 3 foram usados para criação de subredes, restando agora
+apenas 5 bits para os hosts de cada sub rede. Com 5 bits, será possível criar até 25, ou seja, 32
+endereços possíveis, sendo 30 endereços efetivamente disponíveis para uso.
+Apenas para ilustrar o exemplo anterior, teríamos:
+Endereço de Rede Padrão – 11000000.10100000.00000000.00000000
+Endereço para subredes - 11000000.10100000.00000000.XXX00000
+Ao realizarmos as possíveis combinações com os 3 bits de subredes, teríamos os endereços de
+subredes conforme mostrados adiante. Vale lembrar que os valores de bit do octeto,
+correspondem a
+X X X X X X X X
+128 64 32 16 8 4 2 1
+Subrede 1:
+Endereço Rede:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 16
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 17 ---
+André Castro
+Aula 05 - André Castro
+11000000.10100000.00000000.00000000 -> 192.160.0.0
+BROADCAST:
+11000000.10100000.00000000.00011111 -> 192.160.0.31
+Subrede 2:
+Endereço Rede:
+11000000.10100000.00000000.00100000 -> 192.160.0.32
+BROADCAST:
+11000000.10100000.00000000.00111111 -> 192.160.0.63
+Subrede 3:
+Endereço Rede:
+11000000.10100000.00000000.01000000 -> 192.160.0.64
+BROADCAST:
+11000000.10100000.00000000.01011111 -> 192.160.0.95
+Subrede 4:
+Endereço Rede:
+11000000.10100000.00000000.01100000 -> 192.160.0.96
+BROADCAST:
+11000000.10100000.00000000.01111111 -> 192.160.0.127
+Subrede 5:
+Endereço Rede:
+11000000.10100000.00000000.10000000 -> 192.160.0.128
+BROADCAST:
+11000000.10100000.00000000.10011111 -> 192.160.0.159
+Subrede 6:
+Endereço Rede:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 17
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 18 ---
+André Castro
+Aula 05 - André Castro
+11000000.10100000.00000000.10100000 -> 192.160.0.160
+BROADCAST:
+11000000.10100000.00000000.10111111 -> 192.160.0.191
+Subrede 7:
+Endereço Rede:
+11000000.10100000.00000000.11000000 -> 192.160.0.192
+BROADCAST:
+11000000.10100000.00000000.11011111 -> 192.160.0.223
+Subrede 8:
+Endereço Rede:
+11000000.10100000.00000000.11100000 -> 192.160.0.224
+BROADCAST:
+11000000.10100000.00000000.11111111 -> 192.160.0.255
+É muito importante observar, que as subredes são sequenciais e vão variando de acordo com o
+incremento de uma unidade na parcela reservada para a subrede.
+Pessoal, outro fator importante para se ter em mente é o valor acumulado desses 8 bits, sempre
+contando da esquerda para a direita, ou seja:
+10000000 -> 128
+11000000 -> 128+64 = 192
+11100000 -> 128 + 64 + 32 = 224
+11110000 -> 128 + 64 + 32 + 16 = 240
+11111000 -> 128 + 64 + 32 + 16 + 8 = 248
+11111100 -> 128 +64 + 32 + 16 + 8 + 4 = 252
+11111110 -> 128 + 64 + 32 + 16 + 8 + 4 + 2 = 254
+11111111 -> 128 +64 + 32 + 16 + 8 + 4 + 2 +1 = 255
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 18
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 19 ---
+André Castro
+Aula 05 - André Castro
+Saber esta sequência acumulada poderá te ajudar na resolução dos exercícios de forma precisa e
+rápida!
+FGV - 2022 - MPE-GO - Assistente Programador
+Uma equipe de manutenção de redes está configurando os dispositivos de uma rede local
+dividida em várias sub-redes lógicas. O computador Z está conectado à sub-rede 223.1.0.96/30
+e utilizará o último endereço de host desta sub-rede.
+Assim sendo, a equipe deve configurar o computador Z com o seguinte endereço IP de host e
+máscara de sub-rede
+A 223.1.0.100 e 255.255.255.253.
+B 223.1.0.99 e 255.255.255.253.
+C 223.1.0.99 e 255.255.255.252.
+D 223.1.0.98 e 255.255.255.253.
+E 223.1.0.98 e 255.255.255.252.
+Comentários:
+Questão bem tranquila da FGV, certo pessoal?
+Vamos pelo método dos bits faltantes. Logo, se temos um /30, quer dizer que temos 32 – 30 = 2.
+Logo, cada subrede terá 2^2 = 4 endereços brutos. Assim, a referida subrede mencionada
+223.1.0.96/30, terá ainda os endereços 97 e 98 disponíveis para uso, e, por fim, o 99 como
+endereço de broadcast, totalizando assim, os 4 endereços dessa subrede.
+Temos, somente as alternativas D e E como opções com endereço de final 98.
+Agora na ótica da máscara, temos que calcular um /30. Isso quer dizer que somente os 2 últimos
+bits não são contabilizados na máscara. Esses dois últimos bits, somam um valor de 3. Logo, o
+total da soma dos bits de um octeto é igual a 255, diminuindo 3, sobra o valor de máscara igual a
+252.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 19
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 20 ---
+André Castro
+Aula 05 - André Castro
+IssonoslevaaogabaritoletraE.
+Gabarito: E
+FGV - 2022 - MPE-GO - Assistente Programador
+Uma equipe de assistentes está planejando o endereçamento lógico de dois departamentos de
+uma empresa. Uma única rede classe C, utilizando a primeira faixa de endereços desta classe,
+atenderá ambos os departamentos. Porém, a rede será dividida em duas sub-redes de mesmo
+tamanho, uma para cada departamento.
+Portanto, na notação CIDR (Classless Inter-Domain Routing), a equipe utilizará os blocos de
+endereços
+A 192.167.0.0/25 e 192.167.0.128/25.
+B 192.0.0.0/25 e 192.0.0.128/25.
+C 191.0.0.0/28 e 191.0.0.128/28.
+D 191.0.1.0/28 e 191.0.1.128/28.
+E 191.0.128.0/25 e 192.0.128.0/25.
+Comentários:
+Meus amigos, essa questão, nós resolvemos com a lembrança das classes padrões de endereços.
+Primeiro ponto de atenção é que em nenhum momento a questão fala de endereços privados, ou
+seja, ela está utilizando como referência as classes gerais dos endereços IP.
+Assim, temos a tabela:
+Desse modo, a questão nos ajudou bastante ao informar que deveria ser utilizado a primeira faixa
+da classe C, ou seja, deve começar em 192, seguidos de 0’s. Logo, temos somente a alternativa B
+com essa condição.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 20
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 21 ---
+André Castro
+Aula 05 - André Castro
+Apenas para entendermos o restante, teríamos, portanto, um endereço 192.0.0.0/24 como
+referência. Ao criarmos duas subredes para os dois departamentos, precisaremos pegar 1 bit
+emprestado, passando para o CIDR /25, e dividindo o último octeto em 2, sendo a primeira rede
+começando em 0, e a segunda subrede começando em 128.
+Gabarito: B
+FGV/TJDFT/Segurança de TI/2022
+O Tribunal de Justiça está mudando a sua sede para um novo endereço. Nesse processo, a
+equipe de redes está distribuindo os endereços IPs de forma que fiquem com a mesma
+quantidade por departamento. Foi fornecido o endereço 10.210.114.0/20 para a nova sede. Para
+cumprir seu objetivo e atender aos 16 departamentos, a equipe de redes necessita da máscara:
+A 255.255.254.0;
+B 255.255.255.128;
+C 255.255.252.0;
+D 255.255.255.192;
+E 255.255.255.0.
+Comentários:
+Vamos partir da notação base CIDR /20. Bom, se precisaremos quebrar em 16 subredes com
+quantidade de hosts iguais, quer dizer que precisaremos de 4 bits emprestados para tal
+necessidade. Lembrando que 2^4 = 16, daí temos nosso total de 4 bits emprestados. Assim,
+passaremos a ter uma máscara /24, que é bem conhecida da nossa parte, pois é representada em
+decimal como 255.255.255.0.
+Gabarito: E
+VLSM CIDR
+E
+Para as máquinas e dispositivos que processarão as informações de endereços e máscaras, é
+muito fácil fazer os cálculos acima, já para nós, meros mortais, não é tão simples.
+Por esse motivo, passou-se a utilizar ainda uma notação diferente de máscara. Se antes tínhamos
+uma máscara 255.255.255.0, passamos a referenciá-la como /24. Esse número corresponde à
+quantidade de bits utilizados para definir o endereço de rede.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 21
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 22 ---
+André Castro
+Aula 05 - André Castro
+Para os casos das sub redes anteriores, como utilizamos mais 3 bits, cada sub-rede passaria a ter
+a notação /27. Esse número corresponde aos 24 bits no endereço original acrescidos dos 3 bits
+das subredes.
+Frente a todas essas questões e, conforme vimos na seção anterior sobre o
+superdimensionamento das classes, as redes passaram a ser definidas perante suas necessidades
+de quantidade de hosts. Isto é, se você precisa de uma rede para 60 usuários, não há mais o que
+se falar em rede classe C, mas sim uma subrede /26. Mas como assim tão simples?
+O cálculo deve ser feito de forma invertida para os usuários. Se precisarmos de 60 hosts, ou seja,
+endereços efetivos, precisaremos de 62 endereços no total para contemplar o endereço de rede
+e de Broadcast.
+Perguntamos então, qual o valor na base 2 imediatamente superior ao 62? É o número 64, que
+corresponde a 26. Logo, utilizaremos 6 bits para hosts e os demais (32 -6 = 26) para definir a rede,
+sendo então um /26. Portanto, pode-se ter máscaras variadas dentro de um bloco de rede
+padrão. Tal procedimento é chamado de VLSM (Variable Length Subnet Mask).
+Com o VLSM, é possível criar subredes de tamanho diferentes para que coincidam ou se
+aproxime do número de hosts em cada subrede, reduzindo significativamente o número de
+endereços IP não usados.
+Entretanto, o método utilizado para roteamento com subredes de deslocamento de bits e
+inserção de cada subrede na tabela de roteamento, em algum momento, poderia gerar um
+volume muito grande nas tabelas, gerando uma sobrecarga e sendo possível até o estouro da
+tabela, isto é, chegar à capacidade máxima de entradas.
+Por esse motivo, foi criado a notação CIDR (Classless Inter Domain Routing) ou Supernetting, em
+que basicamente, necessita-se informar 3 informações para o roteador: Endereço IP + Máscara
+de Rede Superior + Interface de Saída.
+Agora, para o roteador encaminhar os pacotes para qualquer uma das 8 subredes analisadas
+acima, bastará ele acrescentar em sua tabela de roteamento um único endereço de rede
+agrupado (Supernet), a saber: 192.160.0.0/24. Este endereço de rede já contempla as 8 subredes
+em questão, não sendo necessário a inclusão de cada subrede específica caso estejam todas
+conectadas à mesma interface.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 22
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 23 ---
+André Castro
+Aula 05 - André Castro
+O exemplo que vimos acima é didático e aparentemente simples. Entretanto, a maioria das
+questões relacionadas a esse assunto aborda a criação de subredes sendo utilizados dois octetos
+e não apenas um.
+Dessa forma, vamos analisar como o assunto é abordado pelas bancas de uma forma mais
+complicada.
+Suponhamos que determinada instituição possua um endereço de rede padrão 192.160.0.0/22.
+O administrador de rede deverá planejar a sua rede corporativa para ter 8 subredes. Portanto,
+para 8 subredes, será necessário utilizar 3 bits (23). Então teremos 8 subredes de máscara /25.
+A partir do primeiro endereço então, faremos os cálculos:
+Subrede 1:
+Endereço Rede:
+11000000.10100000.00000000.00000000 -> 192.160.0.0
+BROADCAST:
+11000000.10100000.00000000.01111111 -> 192.160.0.127
+Subrede 2:
+Endereço Rede:
+11000000.10100000.00000000.10000000 -> 192.160.0.128
+BROADCAST:
+11000000.10100000.00000000.11111111 -> 192.160.0.255
+Subrede 3:
+Endereço Rede:
+11000000.10100000.00000001.00000000 -> 192.160.1.0
+BROADCAST:
+11000000.10100000.00000001.01111111 -> 192.160.1.127
+Subrede 4:
+Endereço Rede:
+11000000.10100000.00000001.10000000 -> 192.160.1.128
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 23
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 24 ---
+André Castro
+Aula 05 - André Castro
+BROADCAST:
+11000000.10100000.00000001.11111111 -> 192.160.1.255
+Subrede 5:
+Endereço Rede:
+11000000.10100000.00000010.00000000 -> 192.160.2.0
+BROADCAST:
+11000000.10100000.00000010.01111111 -> 192.160.2.127
+Subrede 6:
+Endereço Rede:
+11000000.10100000.00000010.10000000 -> 192.160.2.128
+BROADCAST:
+11000000.10100000.00000010.11111111 -> 192.160.2.255
+Subrede 7:
+Endereço Rede:
+11000000.10100000.00000011.00000000 -> 192.160.3.0
+BROADCAST:
+11000000.10100000.00000011.01111111 -> 192.160.3.127
+Subrede 8:
+Endereço Rede:
+11000000.10100000.00000011.10000000 -> 192.160.3.128
+BROADCAST:
+11000000.10100000.00000011.11111111 -> 192.160.3.255
+Dessa forma, como 25 bits são usados para endereço de rede, logo 7 bits restam para definição
+de endereço de host. Temos que cada subrede comportará até 27 (128 endereços possíveis).
+Descontando os endereços de rede e Broadcast, restam 126 endereços efetivos de hosts.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 24
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 25 ---
+André Castro
+Aula 05 - André Castro
+FGV – Analista Técnico – Tecnologia da Informação (TCE-TO)/2022
+A equipe de analistas de infraestrutura de TI do TCE/TO está planejando o endereçamento
+lógico de dois novos departamentos. Uma única rede classe C empregando os últimos
+endereços IP (Internet Protocol) possíveis para redes desta classe atenderá ambos os
+departamentos. A rede será dividida em duas sub-redes de mesmo tamanho, uma para
+cada departamento.
+Portanto, na notação CIDR (Classes Inter-Domain Routing), a equipe utilizará os blocos de
+endereços:
+a) 223.167.0.0/25 e 223.167.0.128/25
+b) 224.255.255.0/28 e 224.255.255.128/28
+c) 223.255.255.0/25 e 223.255.255.128/25
+d) 224.0.1.0/28 e 224.0.1.128/28
+e) 224.0.128.0/25 e 224.0.128.255/25
+Comentários:.
+Vamos lá pessoal. A questão exige, basicamente, dois conhecimentos. O primeiro,
+precisamos lembrar das faixas tradicionais de endereços. Para isso, lembremos da imagem a
+seguir:
+Nesse caso, devemos atentar que o enunciado cita “empregando os últimos endereços IP”,
+a partir de rede classe C. Logo, estamos falando de uma rede que considera o primeiro
+Octeto 223, e os segundos e terceiros octetos em 255. Com isso, falaremos da última faixa
+classe C possível: 223.255.255.0.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 25
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 26 ---
+André Castro
+Aula 05 - André Castro
+Com isso, já teríamos condições de resolver a questão. Entretanto, detalhando mais, temos
+que há a necessidade de se dividir em duas redes. Logo, temos que pegar os 256
+endereços disponíveis na classe C, dividir por 2, que dará 128. Assim, cada rede, deve ter
+128 endereços, o que nos leva ao primeiro começando em 0 e segundo em 128.
+Por isso temos o gabarito como letra C.
+Gabarito: C
+FGV - 2021 - FUNSAÚDE - CE - Tecnólogo de Suporte Operacional em Hardware e Software
+Com relação ao CIDR, analise as afirmativas a seguir.
+I. O endereço IP de 32 bits é dividido em duas partes e tem a forma decimal com pontos de
+separação a.b.c.d/x.
+II. Os x bits mais significativos de um endereço na forma a.b.c.d/x constituem a parcela da rede
+do endereço IP e são denominados de prefixo.
+III. Os restantes (32 – x) bits de um endereço podem ser considerados os bits que distinguem os
+equipamentos e dispositivos dentro da organização e todos têm o mesmo prefixo de rede.
+Está correto o que se afirma em
+A I, somente.
+B II, somente.
+C III, somente.
+D I e II, somente.
+E I, II e III.
+Comentários:
+Vamos aos itens, pessoal:
+I. Exatamente pessoal. Importante destacar que o item trouxe a notação CIDR além da mera
+separação dos pontos no endereço. CORRETO
+II. Novamente, muito bem definido a classificação do endereço. A parcela mais significativa é da
+esquerda para a direita. A separação e definição da parcela de rede será feita pela máscara de
+rede. CORRETO
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 26
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 27 ---
+André Castro
+Aula 05 - André Castro
+III. Essa é a ideia. Depois que se separa os bits de máscara, o restante será bit para host. E assim,
+cada dispositivo terá seu endereço próprio e exclusivo, dentro do mesmo segmento de rede.
+CORRETO
+Gabarito: E
+FGV/TJDFT/Segurança de TI/2022
+A divisão de conectividade está implementando um novo segmento de rede local para um
+novo departamento que está sendo criado no Tribunal de Justiça. Durante esse processo
+foi alocado o endereço 10.9.80.0/20 para a rede do novo departamento. Para que a divisão
+de conectividade termine sua tarefa, os endereços do último host válido e seu endereço de
+broadcast são, respectivamente:
+A 10.9.93.254 - 10.9.93.255;
+B 10.9.94.254 - 10.9.94.255;
+C 10.9.95.254 - 10.9.95.255;
+D 10.9.96.254 - 10.9.96.255;
+E 10.9.97.254 - 10.9.97.255;
+Comentários:.
+A questão traz a referência de cálculo de hosts a partir do terceiro octeto, por ser um /20.
+Assim, é importante ter em mente esse cálculo para se chegar ao início e fim de cada
+subrede.
+Desse modo, trabalhando no terceiro octeto, temos que estão sendo utilizados 4 bits para
+rede, pois temos 8 bits do primeiro octeto, mais 8 bits do segundo octeto e 4 bits do
+terceiro octeto, que totalizam 20 bits, como notação /20. Logo, sobram 4 bits do terceiro
+octeto.
+Assim, na ótica do terceiro octeto, temos que 2^4 = 16. Cada parcela de cada subrede do
+terceiro octeto deverá respeitar o tamanho de 16 saltos.
+Portanto, temos: 0, 16, 32, 48, 64, 80, 96... Vejam que, de fato, o 80 no terceiro octeto é o
+início de uma subrede. A próxima, começa em 96, o que quer dizer, que a anterior, termina
+em 95. Então, 95, é o valor final do terceiro octeto para a subrede 80.
+Já no quarto octeto, para complementar o nosso cálculo, devemos completar com bits 1’s
+para chegarmos ao endereço de broadcast. Como o quarto octeto é completo para host,
+teremos o valor de 255.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 27
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 28 ---
+André Castro
+Aula 05 - André Castro
+Assim, o endereço de broadcast será 10.9.95.255. Se este é o broadcast, um endereço a
+menos corresponde ao último endereço de host disponível, que será 10.9.95.254.
+Gabarito: C
+FGV - 2022 - Prefeitura de Manaus - AM - Analista de Suporte de Tecnologia da Informação
+Um equipamento de um laboratório foi configurado para usar endereço IPv4 10.11.3.12,
+com uma máscara de rede /18.
+O endereço de broadcast dessa rede é
+A 10.11.255.255
+B 10.10.255.255
+C 10.11.63.255
+D 10.11.0.0
+E 10.11.127.255
+Comentários:.
+Observem a tendência da banca FGV em concursos diferentes, explorando o cálculo no
+terceiro octeto.
+Desse modo, vamos novamente. Agora, temos um /18, o que quer dizer que estão sendo
+utilizados somente 2 bits do terceiro octeto para rede. Assim, sobra 6 bits para endereços, o
+que leva a um total de 2^6=64.
+Assim, teremos: 0, 64, 128 e 192, como endereços de rede no terceiro octeto. Se o
+endereço do dispositivo do enunciado é 10.11.3.12, temos que o número 3 no terceiro
+octeto indica que ele faz parte da rede 10.11.0.0/18.
+Assim, a segunda subrede tem o terceiro octeto começando em 64, o que nos leva,
+portanto, que o número final da subrede anterior é 63.
+Com isso, resolvemos a questão, pois a única opção que possui 63 no terceiro octeto é a
+letra C. Lembrando que para se chegar no endereço de broadcast, deve-se completar os
+bits de host com 1’s. Isso leva ao preenchimento completo do quarto octeto, portanto, o
+quarto octeto teria o valor equivalente a 255.
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 28
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 29 ---
+André Castro
+Aula 05 - André Castro
+FGV - 2021 - Banestes - Analista em Tecnologia da Informação - Suporte e Infraestrutura
+Sérgio trabalha como administrador de redes em uma entidade financeira e precisa
+segmentar os endereços de rede de sua nova filial com o mínimo de desperdício de
+endereços IP (Internet Protocol). A filial possui 3 departamentos (Recursos Humanos,
+Integração e Financeiro), que necessitarão, respectivamente, de 1.024, 256 e 8 endereços.
+Sabe-se que existem 2.048 endereços disponíveis e que o endereçamento IP se inicia em
+10.9.0.0.
+Para segmentar a rede, Sérgio deve dividir os endereços pelos departamentos em:
+A Recursos Humanos 10.9.0.0 – 10.9.3.255 com máscara de subnet 255.255.252.0, na
+Integração 10.9.4.0 – 10.9.5.255 com máscara de subnet 255.255.254.0 e no Financeiro
+10.9.6.0 – 10.9.6.7 com máscara de subnet 255.255.255.248;
+B Recursos Humanos 10.9.0.0 – 10.9.3.255 com máscara de subnet 255.255.252.0, na
+Integração 10.9.4.0 – 10.9.4.255 com máscara de subnet 10.9.4.0/24 e no Financeiro
+10.9.5.0 – 10.9.5.255 com máscara de subnet 255.255.255.0;
+C Recursos Humanos 10.9.0.0 – 10.9.4.255 com máscara de subnet 255.255.252.0, na
+Integração 10.9.5.0 – 10.9.5.255 com máscara de subnet 255.255.255.0 e no Financeiro
+10.9.6.0 – 10.9.6.7 com máscara de subnet 255.255.255.248;
+D Recursos Humanos 10.9.0.0 – 10.9.4.255 com máscara de subnet 10.9.0.0/24, na
+Integração 10.9.5.0 – 10.9.5.255 com máscara de subnet 10.9.4.0/24 e no Financeiro
+10.9.6.0 – 10.9.6.7 com máscara de subnet 255.255.255.248;
+E Recursos Humanos 10.9.0.0 – 10.9.3.255 com máscara de subnet 255.255.252.0, na
+Integração 10.9.4.0 – 10.9.4.255 com máscara de subnet 10.9.4.0/24 e no Financeiro
+10.9.5.0 – 10.9.5.7 com máscara de subnet 255.255.255.248.
+Comentários:
+Vejam que a FGV realmente não alivia nesse quesito, agora, com uma questão de VLSM,
+onde há necessidade de se criar subredes com capacidades diferentes. Primeiro ponto de
+atenção é que quando o enunciado fala que serão necessários 1024, 256 e 8 endereços,
+vejam que esse é o total de cada subrede, já incluídos os endereços de rede e subrede.
+Então começamos sempre pela maior necessidade, que é 1024. Temos que 2^10 = 1024.
+Isso quer dizer que teremos 10 bits para hosts, e 22 bits para rede. Logo, teremos 2 bits do
+terceiro octeto sendo utilizado para host. Por isso um /22. Assim, na perspectiva do terceiro
+octeto, tendo a primeira rede começando em 0, temos que esta termina em 3, pois a
+próxima subrede já iniciará no número 4.
+Portanto, para nossa primeira subrede de Recursos Humanos, com 1024 hosts, teremos de
+10.9.0.0 – 10.9.3.255/22, que leva a uma máscara 255.255.252.0.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 29
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 30 ---
+André Castro
+Aula 05 - André Castro
+Bom, a próxima subrede iniciará em 10.9.4.0. Agora, temos uma necessidade de 256
+endereços. Essa quantidade é 2^8 = 256. Ou seja pessoal, todo o último octeto será
+necessário para suportar essa rede. Assim, ela se inicia em 10.9.4.0 e vai até 10.9.4.255/24,
+que define uma máscara 255.255.255.0.
+Na última necessidade, temos que a próxima subrede começa em 10.9.5.0. Se a
+necessidade agora é somente 8 endereços, nos restringimos à subrede dentro do quarto
+octeto. Temos que 2^3=8. Então cada subrede terá 8 endereços. Se a primeira começa em
+0, a segunda começa em 8. Quer dizer que a primeira deve terminar, portanto, em 7.
+Assiim, a terceira subrede será 10.9.5.0 – 10.9.5.7/29, o que leva a uma máscara
+255.255.255.248.
+Gabarito: E
+==9c109==
+E P E P
+NDEREÇO RIVADO X NDEREÇO ÚBLICO
+Conforme vimos anteriormente nas definições das possíveis classes A, B e C, determinadas faixas
+dentro de cada classe foram reservadas para serem utilizadas em redes locais apenas, ou seja,
+não são endereços roteáveis na Internet. Esses endereços foram chamados de privados.
+Diferentemente dos endereços públicos, que são visíveis, roteáveis e acessáveis por toda a
+Internet. Dessa forma, vários dispositivos em redes locais diferentes, poderiam utilizar de forma
+interna o mesmo endereço IP privado, não havendo comunicação direta com a rede pública,
+desde que pertencentes a redes privadas diferentes.
+As faixas reservadas foram:
+Classe A: 10.0.0.0/8 – 10.0.0.0 a 10.255.255.255 (16.177.216 hosts)
+Classe B: 172.16.0.0/12 – 172.16.0.0 a 172.31.255.255 (1.048.576 hosts)
+Classe C: 192.168.0.0/16 – 192.168.0.0 a 192.168.255.255 (65.536 hosts)
+FGV/TJDFT/Segurança de TI/2022
+A empresa World Coorp está com problemas de alocação de endereços IPs em sua rede local. A
+intenção é reduzir o número de IPs sendo utilizado e a técnica selecionada foi o NAT (Network
+Address Translation). Isso permite que uma máquina da rede local tenha um endereço privado,
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 30
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 31 ---
+André Castro
+Aula 05 - André Castro
+também conhecido como não roteável que, ao sair para a Internet, deve ser convertido para um
+endereço roteável. Para que a empresa possa utilizar o NAT, a faixa de endereços da rede
+interna deve ser:
+A 127.0.0.1/16;
+B 169.254.0.0/16;
+C 186.45.123.69/24;
+D 192.168.0.0/16;
+E 198.133.219.25/24.
+Comentários:
+Questão bem tranquila, certo pessoal? Todas as outras faixas são totalmente aleatórias e nem
+sequer geram confusão com as faixas existentes. Então, para lembrarmos:
+ClasseA:10.0.0.0/8–10.0.0.0a10.255.255.255(16.177.216hosts)
+ClasseB:172.16.0.0/12–172.16.0.0a172.31.255.255(1.048.576hosts)
+ClasseC:192.168.0.0/16–192.168.0.0a192.168.255.255(65.536hosts)
+Gabarito: D
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 31
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 32 ---
+André Castro
+Aula 05 - André Castro
+Q C – PROTOCOLO IPV4 -
+UESTÕES OMENTADAS
+CESGRANRIO
+1. (CESGRANRIO - Ana Desenv (AgeRIO)/AgeRIO/Tecnologia da Informação/2023)
+A estação de uma rede IPv4 possui o seguinte endereço: 200.128.164.226. A máscara dessa rede
+é 255.255.255.192.
+Assim sendo, o prefixo da rede IPv4 na qual o host está ligado é
+a) 200.128.164.0
+b) 200.128.164.64
+c) 200.128.164.128
+d) 200.128.164.192
+e) 200.128.164.224
+Comentários:
+Se temos o valor 192 no último octeto, ele representa 11000000 (128 + 64). Assim, temos 2 bits
+emprestados para subredes, restando 6 para hosts. Assim, cada subrede deve ter o tamanho de
+2^6= 64.
+As subredes são:
+200.128.164.0
+200.128.164.64
+200.128.164.128
+200.128.164.192
+O endereço que buscamos, que é o 226, está acima de 192, logo, seria a 4ª subrede a nossa
+resposta.
+Gabarito: D
+2. (CESGRANRIO - Tec Cien (BASA)/BASA/Tecnologia da Informação/2022)
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 32
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 33 ---
+André Castro
+Aula 05 - André Castro
+O endereço IPv4 de uma estação de trabalho é formado por uma parte que identifica a rede e
+por outra parte que identifica o host da rede.
+Adotando-se a notação CIDR (Classless Inter-Domain Routing), o prefixo da rede do endereço
+IPv4 10.131.87.243/27 é o
+a) 10.131.87.0
+b) 10.131.87.128
+c) 10.131.87.192
+d) 10.131.87.224
+e) 10.131.87.240
+Comentários:
+Como todo padrão de endereçamento de rede, começamos descobrindo a quantidade de bits
+para HOST. Se temos 27 para subredes, restará 5 bits para os endereços e hosts. Assim, cada
+subrede terá 2^5 = 32 endereços possíveis.
+Assim, cada sub-rede saltará de 32 em 32, começando do 0. Vamos lá:
+Subrede 1 - 10.131.87.0
+Subrede 2 - 10.131.87.32
+Subrede 3 - 10.131.87.64
+Subrede 4 - 10.131.87.96
+Subrede 5 - 10.131.87.128
+Subrede 6 - 10.131.87.160
+Subrede 7 - 10.131.87.192
+Subrede 8 - 10.131.87.224
+Como buscamos o endereço 10.131.87.243, temos que ele estará depois do número 224, logo, a
+subrede 8.
+Gabarito: D
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 33
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 34 ---
+André Castro
+Aula 05 - André Castro
+3. (CESGRANRIO - PNS (ELETRONUCLEAR)/ELETRONUCLEAR/Engenheiro de
+Telecomunicações/2022)
+O protocolo IP pode estar envolvido em tipos de comunicação unicast, anycast, multicast e
+broadcast.
+No contextomulticast,
+a) cada roteador no domínio tem uma tabela que define uma árvore de rota mais longa para um
+destino exclusivo.
+b) cada roteador envolvido precisa construir uma árvore de rota mais curta para cada grupo.
+c) o roteador encaminha o pacote recebido por meio exclusivamente de uma única interface.
+d) o roteador encaminha os pacotes recebidos por meio de uma interface única de diversas
+origens.
+e) os roteadores usam um tipo de comunicação, em que existem exclusivamente uma origem e
+um destino, numa relação um-para-um.
+Comentários:
+A nossa palavra chave está no termo “Grupo”, presente no item. Apenas para nos ajudar nas
+referências:
+a) O termo adequado, seria o caminho mais curto.
+c) Roteamento Unicast
+d) Roteamento Anycast
+e) Roteamento Unicast
+Gabarito: B
+4. (CESGRANRIO - Tec Cien (BASA)/BASA/Tecnologia da Informação/2021))
+O endereçamento IPv4 tem uma faixa de endereços reservada para multicasting IP.
+Nessa faixa de endereços, a quantidade de bits reservada para identificar o grupo multicast é
+a) 30
+b) 29
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 34
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 35 ---
+André Castro
+Aula 05 - André Castro
+c) 28
+d) 27
+e) 26
+Comentários:
+Questão interessante da CESGRANRIO que traz uma perspectiva diferente dos endereços
+MULTICAST. Vimos na nossa tabela a seguir que o 4 primeiros bits são fixados para a classe D,
+justamente garantindo assim uma faixa de endereços aplicável:
+==9c109==
+Desse modo, se temos 4 bits fixos para a classe geral, sobram 28 bits dos 32 totais para
+identificação dos grupos multicasts.
+Gabarito: C
+5. CESGRANRIO - 2019 - UNIRIO - Técnico em Tecnologia da Informação
+Na arquitetura da internet, também conhecida como Arquitetura do IETF, há uma camada
+conhecida como “Camada Inter-redes”, na qual se utiliza o protocolo
+A IP, que fornece um serviço de datagrama
+B IP, que fornece um serviço de circuito virtual
+C HTTP, que fornece um serviço de datagrama
+D TCP, que fornece um serviço de circuito virtual
+E UDP, que fornece um serviço de datagrama
+Comentários:
+Pessoal, na linha do que vimos. Lembrando que mais do que ser orientado a datagrama, o IP
+atua no modelo de comutação por pacotes, aplicando o melhor esforço ou Best-Effort, sem
+garantia de entrega ou confirmação de recebimento.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 35
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 36 ---
+André Castro
+Aula 05 - André Castro
+Gabarito: A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 36
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 37 ---
+André Castro
+Aula 05 - André Castro
+Q C – PROTOCOLO IPV4 - CESPE
+UESTÕES OMENTADAS
+1. CESPE / CEBRASPE - 2024 - TSE - Técnico Judiciário – Área: Apoio Especializado –
+Especialidade: Programação de Sistemas
+Na arquitetura TCP/IP, a camada de rede da Internet é responsável pela movimentação de
+datagramas (pacotes da camada de rede) de um hospedeiro para outro.
+Comentários:
+Exatamente a capacidade básica do protocolo IP, seja ele na versão 4 ou 6.
+Gabarito: C
+2. CEBRASPE (CESPE) - AIS (EMPREL)/EMPREL/Redes/2023 TI - Redes de Computadores
+Para dividir uma rede típica classe C em outras duas sub-redes, é correto utilizar uma máscara de
+redes que, em quantidade de bits, seja equivalente a
+a) \23.
+b) \24.
+c) \25.
+d) \26.
+e) \27.
+Comentários:
+Lembrando que as operações de redes são em base binária. Logo, a cada bit emprestado,
+devemos elevar na potência de 2.
+Com um bit emprestado, temos 2¹ = 2 subredes possíveis (/25) - Nosso gabarito.
+Com dois bits emprestados, temos 2² = 4 subredes possíveis (/26)
+E assim em diante.
+Gabarito: C
+3. CESPE / CEBRASPE - 2023 - MPE-RO - Analista de Suporte Computacional
+Se, para permitir a criação de outras sub-redes no futuro, uma rede de comunicação deve
+suportar pelo menos 60.000 endereços, a sua máscara de rede, nesse caso, deverá ter
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 37
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 38 ---
+André Castro
+Aula 05 - André Castro
+A) 24 bits.
+B) 22 bits.
+C) 20 bits.
+D) 18 bits.
+E) 16 bits.
+Comentários:
+Questão bem maldosa do CESPE. Aqui, bastava saber multiplicar usando a potência de 2, certo
+pessoal? Vamos partir do conhecimento mais básico, onde vimos que uma rede /24 suporta 256
+endereços, certo? Logo, a cada novo bit que navegamos para a esquerda, duplicamos a
+capacidade de cada subrede, e diminuímos a quantidade de sub redes possíveis. Assim teremos:
+/23 -> 512 endereços
+/22 -> 1024 endereços
+/21 -> 2048 endereços
+/20 -> 4096 endereços
+/19 -> 8192 endereços
+/18 -> 16.384 endereços
+/17 -> 32.768 endereços
+/16 -> 65.536 endereços
+Gabarito: E
+4. CESPE – TCE-PR/Analista de Controle – Área TI/2016
+Em comunicações típicas de redes TCP/IP, ao detectar que o campo tempo de vida (TTL) de um
+datagrama contém o valor zero, o roteador
+a) interrompe o fluxo de mensagens a que pertence o datagrama até que receba da origem uma
+atualização com o novo valor do TTL.
+b) descarta o datagrama e envia para a sua origem uma mensagem ICMP indicando tempo
+excedido.
+c) ignora o valor do TTL e encaminha o datagrama ao destinatário original, que fará o tratamento
+da condição detectada.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 38
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 39 ---
+André Castro
+Aula 05 - André Castro
+d) encaminha o datagrama a um roteador da rede paralela que executa os protocolos de
+tratamento de erros.
+e) reinicia o valor do TTL com 255 e encaminha o datagrama ao próximo nó de roteamento.
+Comentários:
+Sabemos que o TTL é um mecanismo para evitar que pacotes fiquem em loop na rede. Deste
+modo, a cada salto, o valor do campo TTL é decrementado em 1. Quando este chega em zero, o
+roteador em questão "dropa" ou descarta o pacote. Para efeitos de controle da rede, utiliza-se o
+protocolo icmp para enviar uma mensagem ao nó de origem sobre o procedimento efetuado, no
+caso, "tempo excedido". Importante destacar o aspecto "temporal" em relação à quantidade de
+saltos... Já vimos isso em nossa teoria, certo?
+Gabarito: B
+5. (CESPE – TCE-PR/Analista de Controle – Área TI/2016) Em comunicações típicas de redes
+TCP/IP, ao detectar que o campo tempo de vida (TTL) de um datagrama contém o valor zero, o
+roteador
+a) interrompe o fluxo de mensagens a que pertence o datagrama até que receba da origem uma
+atualização com o novo valor do TTL.
+b) descarta o datagrama e envia para a sua origem uma mensagem ICMP indicando tempo
+excedido.
+c) ignora o valor do TTL e encaminha o datagrama ao destinatário original, que fará o tratamento
+da condição detectada.
+d) encaminha o datagrama a um roteador da rede paralela que executa os protocolos de
+tratamento de erros.
+e) reinicia o valor do TTL com 255 e encaminha o datagrama ao próximo nó de roteamento.
+Comentários:
+Sabemos que o TTL é um mecanismo para evitar que pacotes fiquem em loop na rede. Deste
+modo, a cada salto, o valor do campo TTL é decrementado em 1. Quando este chega em zero, o
+roteador em questão "dropa" ou descarta o pacote. Para efeitos de controle da rede, utiliza-se o
+protocolo icmp para enviar uma mensagem ao nó de origem sobre o procedimento efetuado, no
+caso, "tempo excedido". Importante destacar o aspecto "temporal" em relação à quantidade de
+saltos... Já vimos isso em nossa teoria, certo?
+Gabarito: B
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 39
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 40 ---
+André Castro
+Aula 05 - André Castro
+6. (CESPE - MPU/Técnico Administrativo/Tecnologia da Informação e Comunicação/2013) O
+protocolo IP utiliza a estratégia de melhor esforço, não apresentando desempenho
+determinístico.
+Comentários:
+Como vimos e para consolidar o método de encaminhamento do protocolo IP como sendo de
+melhor esforço. Como não há nenhuma forma de implementação mais precisa no
+encaminhamento dos pacotes, com nenhuma garantia, temos que não há forma de medir um
+desempenho determinístico pois depende de diversos fatores na rede para o devido
+encaminhamento dos pacotes.
+Cabe verificarmos o erro no enunciado da questão ao dizer “protocolo TCP/IP” conforme
+alertado em aulas anteriores.
+Gabarito: C
+7. (CESPE - TJ TRT17/Apoio Especializado/Tecnologia da Informação/2013) No cabeçalho do
+IPv4, o campo TOS (Type Of Service) é utilizado para prover serviços diferenciados por meio de
+marcação de pacotes e para mecanismos de qualidade de serviço.
+Comentários:
+Exatamente isso não é pessoal? Basta olharmos a descrição dos campos de cabeçalho.
+Gabarito: C
+8. (CESPE - TJ CNJ/Apoio Especializado/Programação de Sistemas/2013) Os servidores de
+aplicações web que são expostos para a Internet deverão receber os endereços IP abaixo.
+Classe A: 10.0.0.0 até 10.255.255.255
+Classe B: 172.16.0.0 até 172.31.255.255
+Classe C: 192.168.0.0 até 192.168.255.255
+Comentários:
+Se os equipamentos precisam de acesso WEB, devem necessariamente utilizar endereços
+públicos. A questão apresenta os ranges de endereços privados que não possuem visibilidade na
+Internet.
+Gabarito: E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 40
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 41 ---
+André Castro
+Aula 05 - André Castro
+9. (CESPE - CNJ/Apoio Especializado/Análise de Sistemas/2013) Um segmento de rede que
+possua o endereçamento 200.181.5.176/28 tem capacidade para atuar, simultaneamente, com
+até 62 computadores.
+Comentários:
+Se 28 bits estão sendo utilizados para rede, nos resta 4 bits para endereçamento. Logo,
+descontando os endereços de rede e de broadcast teremos:
+24 – 2 = 14 endereços possíveis
+Gabarito: E
+10. (CESPE - ERSPT (ANATEL)/Engenharia/2014) Em um sistema IPv4, considerando uma
+subrede definida pelo prefixo 224.67.3.192/26, é possível definir dois hosts distintos, nessa
+subrede, com os endereços 224.67.3.23 e 224.67.3.198.
+Comentários:
+Se temos 26 bits para endereço de rede, nos resta 6 bits para endereçamento de usuários. Dessa
+forma, teremos 26 = 64 endereços, o que nos leva aos seguintes endereços de rede, saltando de
+64 em 64 endereços:
+224.67.3.0/26
+224.67.3.64/26
+224.67.3.128/26
+224.67.3.192/26
+Percebemos então que o endereço 224.67.3.23 estará no range da primeira subrede, enquanto o
+endereço 224.67.3.198 estará na quarta subrede.
+Gabarito: E
+11. (CESPE – TJ-SE/Analista Judiciário – Redes/2014) A direção de uma empresa cuja sede
+passará de um edifício de dois andares para outro de oito andares solicitou à equipe de
+informática a implementação de uma nova faixa de endereços IP para atender a demanda de
+conexão, haja vista que o número de computadores aumentará de 60 para 240 e deverá haver
+30 máquinas por andar. O atual endereço de rede de classe C da empresa é 200.100.67.0/24; na
+nova configuração, em cada andar haverá uma sub-rede.
+Considerando a situação hipotética acima, julgue os próximos itens, relativos aos conceitos de
+redes de computadores, sub-redes e endereçamento IP.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 41
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 42 ---
+André Castro
+Aula 05 - André Castro
+A seguir, apresenta-se a máscara de rede que deverá ser utilizada para o atendimento da nova
+configuração.
+11111111.11111111.11111111.11110000
+Comentários:
+Pessoal, questão bem interessante do CESPE. Aparentemente parece trabalhoso, porém vou
+mostrar-lhes que é bem simples. O balizador do tamanho da nossa subrede é que cada uma deve
+suportar 30 equipamentos. A potência de 2 igual ou imediatamente superior a 30+2, pois
+devemos considerar os endereços de rede e de broadcast é 32 (25).
+Logo, a máscara mínima a ser utilizada deve reservar 5 bits para hosts. Ao olharmos a assertiva,
+vemos apenas 4 bits iguais a 0’, ou seja, apenas 4 bits para endereçamento. Descontando
+endereço de rede e de broadcast resta apenas 14 endereços para hosts, o que é insuficiente. Na
+prática, nem precisaríamos fazer a primeira par==9c109==te da análise acima.
+Gabarito: E
+12. (CESPE – TJ-SE/Analista Judiciário – Redes/2014) Considere o enunciado da questão
+anterior.
+O endereço IP 200.100.67.255 deverá ser o endereço do gateway padrão a ser utilizado por
+todas as máquinas.
+Comentários:
+Esse endereço seria o endereço de BROADCAST caso não houvesse divisão em subredes, ou
+seja, mantendo-se o /24. Para se definir o Gateway padrão, deve ser fornecido o IP do host que
+terá acesso externo à subrede em questão.
+Gabarito: E
+13. (CESPE – TJ-SE/Analista Judiciário – Redes/2014) Considere o enunciado da questão
+anterior.
+O endereço IP de broadcast da segunda sub-rede deverá ser 200.100.67.63.
+Comentários:
+Como vimos anteriormente, serão utilizados 5 bits para hosts, restando 3 bits para rede uma vez
+que é um endereço total /24. Se teremos 5 bits para hosts, as subredes farão saltos de 32 em 32
+a começar do 0.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 42
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 43 ---
+André Castro
+Aula 05 - André Castro
+Logo, a primeira subrede será de 0 a 31, a segunda subrede de 32 a 63, e assim sucessivamente.
+Como podemos ver, o último endereço da segunda subrede equivale ao endereço de broadcast:
+200.100.67.63.
+Gabarito: C
+14. (CESPE-TRE-RJ/Técnico Judiciário/2012) O protocolo IP garante a transferência confiável
+da informação, executando funções de detecção e recuperação de erros.
+Comentários:
+O IP é um protocolo que tem o encaminhamento dos pacotes como principal objetivo. Dessa
+forma, não há implementação de técnicas que garantam a confiabilidade da transferência. Além
+disso, vimos também que o IP não implementou critérios para garantir a integridade dos pacotes,
+mas busca detectar que o cabeçalho não esteja corrompido através do campo HEADER
+CHECKSUM.
+Gabarito: E
+15. (CESPE – Correios/Analista de Correios/2011) O protocolo IP (Internet protocol) é
+responsável pelo endereçamento das estações nas redes de comunicação. Com a crescente
+demanda por novos acessos e serviços de comunicações, o número de endereços IP disponíveis
+vem-se esgotando, o que levou a IETF (Internet Engineering Task Force) a aumentar os
+endereços IP de 64 bits, na versão 4, para 128 bits, na versão 6.
+Comentários:
+Não né pessoal? Endereço IPv4 possui 32 bits e o endereço IPv6 possui 128 bits.
+Gabarito: E
+16. (CESPE – Correios/Analista de Correios/2011) O protocolo IP tem a capacidade de
+controlar a conexão, verificando erros e reenviando pacotes, se necessário.
+Comentários:
+Para reforçarmos. O IP não é orientado à conexão, não implementa controle de recebimento e
+reenvio, nem detecta ou corrige erros no pacote IP.
+Gabarito: E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 43
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 44 ---
+André Castro
+Aula 05 - André Castro
+17. (CESPE – TJ-ES/Analista Judiciário – Análise de Sistemas/2011) No datagrama Ipv4, o
+campo TTL indica o tempo máximo de vida do datagrama; o campo protocolo especifica, por
+meio de código numérico, o protocolo que pediu o envio do datagrama; e o checksum é um
+campo usado para verificar se o datagrama está ou não corrompido, tendo como base os valores
+presentes no cabeçalho e no campo de dados.
+Comentários:
+Mais uma questão explorando que o IP não garante a integridade dos dados. Possui a
+capacidade de verificação apenas do cabeçalho. Os demais campos estão corretamente
+descritos.
+Gabarito: E
+18. (CESPE – ABIN/Agente Técnico de Inteligência/2010) A partir da máscara de sub-rede, é
+possível determinar a quantidade máxima de endereços IP.
+Comentários:
+Pessoal, com a máscara de subrede, podemos definir as parcelas que corresponderão à rede e
+aos hosts. Dessa forma, descontando-se os endereços de rede e de Broadcast, podemos
+determinar facilmente a quantidade máxima de endereços IP de hosts utilizáveis.
+Gabarito: C
+19. (CESPE – TRT-21ª Região/Técnico Judiciário – TI/2010) O protocolo IP é um exemplo de
+protocolo não orientado à conexão que se encaixa na camada de rede do modelo de referência
+OSI.
+Comentários:
+Questão bem simples e objetiva. Protocolo IP é da camada de rede e utiliza o método do melhor
+esforço, não sendo orientado à conexão.
+Gabarito: C
+20. (CESPE – SECONT-ES/Auditor do Estado – TI/2009) Os endereços IP 10.1.120.1 e
+10.1.130.1 pertencerão à mesma rede se utilizarem a máscara 225.255.192.0.
+Comentários:
+Como a máscara termina no terceiro octeto, vamos analisar os valores do terceiro octeto. O
+número 192 indica que os dois primeiros bits são usados para definir a máscara conforme abaixo:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 44
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 45 ---
+André Castro
+Aula 05 - André Castro
+11111111.11111111.11000000.00000000
+Quando verificamos o primeiro endereço (10.1.120.1), olhando para o terceiro octeto, temos:
+01111000. Para o segundo endereço (10.1.130.1), temos: 10000010
+Olhando para os dois primeiros bits desse terceiro octeto, que definem a rede, verificamos que
+são diferentes. Primeiro endereço (01) e segundo endereço (10).
+Gabarito: E
+21. (CESPE – DETRAN-DF/Analista de Sistemas/2009) O internet protocol (IP) admite a
+interconexão de várias tecnologias de rede em uma única inter-rede lógica.
+Comentários:
+Essa é uma das características do protocolo IP da camada de inter-rede. Pode-se por exemplo ter
+uma rede ATM em uma interface de um roteador e uma rede Ethernet na outra interface.
+Gabarito: C
+22. (CESPE – TCU/Analista de Controle Interno – TI/2008) Um administrador de rede, ao
+orientar um usuário com dificuldades na configuração de endereçamento IP de sua estação de
+trabalho, informou-o que os números binários que correspondem à máscara de sub-rede e ao
+endereço IP da estação de trabalho são ambos números de 32 bits e que a identificação da
+estação de trabalho do usuário na rede é obtida por meio de uma operação booleana AND
+entre cada bit da máscara e cada bit correspondente ao endereço IP da estação de trabalho.
+Comentários:
+Item extenso que pode nos distrair facilmente. Por esse motivo, é sempre importante avaliarmos
+parte por parte da questão. Há um erro ao afirmar que a máscara é utilizada para identificar
+estação de trabalho, quando deveria ser a identificação da rede.
+Gabarito: E
+23. (CESPE – STJ/Técnico Judiciário – TI/2015) TTL (time to live) é um campo do protocolo IP
+(internet protocol) que determina o tempo que o pacote de dados pode permanecer na rede
+antes que o equipamento de rede o destrua.
+Esse procedimento evita o congestionamento da rede pelos pacotes de dados perdidos.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 45
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 46 ---
+André Castro
+Aula 05 - André Castro
+Questão bem maldosa do CESPE. Apesar do TTL ter seu significado como Time to Live, a sua
+representação não condiz com o tempo que o pacote pode permanecer na rede, mas sim, a
+quantidade de saltos que este pode realizar ao longo dos roteadores.
+Gabarito: E
+24. (CESPE – TRE/RS / Analista Judiciário/2015) Com relação a endereçamento IP e
+protocolos da família TCP/IP v4, assinale a opção correta.
+a) O endereço 11000001.10000011.00011011.11111111 pertence à classe B e corresponde ao
+endereço IP do gateway padrão de todos os nodos da rede em questão.
+b) O uso de sub-redes adiciona um nível de hierarquia intermediário no endereçamento IP.
+c) O número de endereços IP, no bloco em que um dos endereços IP é 140.120.84.24/20, é
+2.048.
+d) Uma comunicação broadcast em nível global é uma técnica utilizada quando há a necessidade
+de sincronização de servidores DNS primários.
+e) A binária e a decimal são as únicas notações existentes para a representação de um endereço
+IP.
+Comentários:
+A estrutura básica do endereço IP original era dividida em duas parcelas (prefixo de rede e host).
+Com o surgimento das subredes, criou-se uma terceira parcela, mantendo a hierarquia do
+endereço IP (prefixo de rede, prefixo de subrede e host).
+Comentando os demais itens, temos:
+a) Em termos de classes de endereços IP, devemos olhar para os primeiros bits do primeiro
+octeto, de tal modo que:
+Se começar com 0 -> Classe A
+Se começar com 10 -> Classe B
+Se começar com 110 -> Classe C
+Se começar com 1110 -> Classe D
+Se começar com 1111 -> Classe E
+Logo, temos um endereço Classe C. Além disso, por se uma classe C, a parcela de host será
+apenas no último octeto. Como todos os bits estão setados para 1 da parcela de host, temos que
+esse endereço representa um endereço de broadcast da rede e não do gateway. INCORRETO
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 46
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 47 ---
+André Castro
+Aula 05 - André Castro
+c) Se temos uma máscara /20, podemos concluir que "sobra" 12 bits para endereçamento.
+Lembrando que o total são 32 bits, logo, 32 - 20 (rede) = 12 (endereços possíveis). Ao fazermos a
+potência 2^12, teremos um total de 4096 endereços. INCORRETO
+d) Por existir um grupo específico de Servidores primários, conhecidos como Root Hints, utiliza-se
+endereçamento unicast ou multicast para sincronização. INCORRETO
+e) Afirmar que são as únicas formas de representação é um erro. Utiliza-se essas duas formas por
+dois motivos: a binária por ser a linguagem de máquina e a decimal por ser mais compreensivo
+para humanos. Entretanto, considerando a representação apenas, pode-se utilizar outros. Alguns
+de vocês devem já questionar: e o IPv6? Exato. Utiliza representação hexadecimal. Entretanto,
+vale observar que o enunciado menciona a versão 4 no enunciado. INCORRETO
+Gabarito: B
+25. (CESPE – TRE/RS / Técnico Judiciário/2015) No endereçamento IPv4, os endereços são
+agrupados em classes (de A a E), os bites iniciais dos endereços possuem uma ordem de
+apresentação, e cada grupo de bites é formado a partir do número de hosts e de redes.
+Considerando essas informações, é correto afirmar que
+a) a classe C possui 21 bytes para a rede e para 16 hosts.
+b) os endereços da classe A iniciam-se com 10.
+c) os endereços da classe C iniciam-se com 110.
+d) a classe B possui 21 bites para a rede e para 8 hosts.
+e) a classe A tem 14 bites para a rede e para 16 hosts.
+Comentários:
+Vamos aos itens:
+a) A Classe C possui 24 bits para rede e 8 para hosts. INCORRETO
+b) Endereços da classe A iniciam com 0. INCORRETO
+Se começar com 0 -> Classe A
+Se começar com 10 -> Classe B
+Se começar com 110 -> Classe C
+Se começar com 1110 -> Classe D
+Se começar com 1111 -> Classe E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 47
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 48 ---
+André Castro
+Aula 05 - André Castro
+c) Exatamente como vimos no item anterior. CORRETO
+d) A classe B possui 16 bits para rede e outros 16 para hosts. INCORRETO
+e) A classe A possui 8 bits para rede e outro 24 para hosts. INCORRETO
+Gabarito: C
+26. (CESPE – TJDFT/Analista Judiciário – Análise de Sistemas/2015) Se dois roteadores
+devem ser endereçados para se comunicar a partir da interface de rede de cada um deles, uma
+máscara de rede com tamanho de 30 bits poderá ser utilizada.
+Comentários:
+Se temos uma máscara de 30 bits, implica em dizer que resta apenas dois bits para endereços
+dos hosts. Logo, ao fazermos 2² = 4, teremos um total de 4 endereços possíveis. Entretanto,
+devemos sempre descontar os endereços de rede e de broadcast, restando, de fato, 2 endereços
+para as duas interfaces dos roteadores.
+Gabarito: C
+27. (CESPE – TJDFT/Analista Judiciário – Análise de Sistemas/2015) Considere que, em uma
+rede classe C, se disponha de 24 bits para endereçar os ativos computacionais. Considere, ainda,
+que seja necessário segmentar os endereços em sub-redes que atendam até vinte e nove ativos
+computacionais. Nessa situação, a máscara de cada sub-rede será de, no máximo, 28 bits.
+Comentários:
+Para os endereços de classe C, tem-se 24 bits para a rede e apenas 8 bits para hosts. Além disso,
+para endereçar 29 hosts, necessita-se de 5 bits para host, uma vez que 25 -2 = 30, logo, suporta
+os 29 hosts. Isso leva a uma máscara /27 e não /28 conforme afirma o item.
+Gabarito: E
+28. (CESPE – FUNPRESP/ Área 8/2016) O IPv4 pode ser dividido em endereços de classe A,
+B ou C, os quais, ao serem combinados com uma máscara de rede, aumentam ou diminuem a
+quantidade de hosts por uma sub-rede.
+Comentários:
+Pessoal, eu na hora da prova, marcaria CERTO nessa questão sem medo. Tiveram alguns alunos
+afirmando: "Mas ele não citou as classes D e E?"
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 48
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 49 ---
+André Castro
+Aula 05 - André Castro
+Não vejo caráter restritivo na sentença. Além disso, o que se utiliza para endereçamento de hosts
+e criação de subredes são as classes A, B e C.
+É importante lembrar que a subrede vai buscar bits da parcela de hosts para criação das
+subredes, ou seja, diminui-se a quantidade de hosts em uma subrede. Assim, sem dúvida,
+pode-se combinar algumas máscaras diferenciadas com vistas a aumentar ou diminuir essa
+quantidade conforme a necessidade.
+Gabarito: C
+29. (CESPE – FUNPRESP/ Área 8/2016) O IPv4 é orientado a conexão e trabalha com o
+conceito de circuitos virtuais dedicados.
+Comentários:
+IPv4 não é orientado à conexão, certo pessoal? Ele não depende de estabelecer uma conexão,
+como é o caso do TCP, para posteriormente trafegar seus dados nos circuitos virtuais, como no
+caso do ATM.
+Gabarito: E
+30. (CESPE – TRE-PE/Área 1 – Operação de Computadores/2016 - ADAPTADA) O endereço
+IP 164.41.66.22 define, exclusivamente, um host em uma rede local, mas não em nível global,
+como é o caso da Internet.
+Comentários:
+O endereço apresentado está fora dos ranges de IP para endereços privados não roteáveis, que
+é 10.0.0.0/8, 172.16.0.0/12 e 192.168.0.0/16. Logo, o endereço 164.41.66.22 é um endereço
+público e visível para a Internet.
+Gabarito: E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 49
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 50 ---
+André Castro
+Aula 05 - André Castro
+Q C – PROTOCOLO IPV4 - FCC
+UESTÕES OMENTADAS
+1. FCC - AJ TRT18/TRT 18/Apoio Especializado/Tecnologia da Informação/2023
+O primeiro endereço IPv4 válido e o broadcast da segunda sub-rede criada a partir do endereço
+IP 172.18.18.0 /28 são, respectivamente,
+a) 172.18.18.17 e 172.18.18.31
+b) 172.18.18.9 e 172.18.18.15
+c) 172.18.18.33 e 172.18.18.63
+d) 172.18.18.65 e 172.18.18.127
+e) 172.18.18.5 e 172.18.18.7
+Comentários:
+Começamos mapeando o tamanho de cada subrede. Temos um /28, o que nos leva a assumir 4
+bits para subredes no último octeto, e outros 4 para host. Se temos 4 para hosts, teremos 2^4 =
+16 endereços. Ou seja, casa subrede deve ter 16 endereços, sendo 14 válidos. Lembrando que o
+primeiro é a rede e o último é o endereço de broadcast. Assim temos as subredes:
+Subrede 1 - 172.18.18.0 a 172.18.18.15
+Subrede 2 - 172.18.18.16 a 172.18.18.31
+Subrede 3 - 172.18.18.32 a 172.18.18.47
+… (outras subredes até o total de 16) ...
+Assim, na segunda subrede, teremos o primeiro endereço válido como 172.18.18.17, e o
+broadcast 172.18.18.31 .
+Gabarito: A
+2. FCC – TRT-MG/Técnico Judiciário – TI/2015
+A rede de computadores mais conhecida atualmente é a internet, na qual são utilizados os
+protocolos do conjunto TCP/IP. Nesse conjunto, o IPv4, utilizado para a identificação de
+computadores e no processo de roteamento, possui o comprimento, em bits, de
+a) 24.
+b) 54.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 50
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 51 ---
+André Castro
+Aula 05 - André Castro
+c) 32.
+d) 64.
+e) 48.
+Comentários:
+Para começarmos, temos uma questão bem tranquila, apontando a estrutura de endereçamento
+do IPv4, utilizando 32 bits, ou 4 bytes com uma escrita decimal. Lembrando que o IPv6 aumentou
+esse número para 128 bits e utiliza escrita hexadecimal.
+Gabarito: C
+3. (FCC - AJ TRF4/Apoio Especializado/Informática/2014) O protocolo IP (Internet Protocol),
+em sua versão 4, possui 32 bits para identificar um endereço IP. Para facilitar o processo de
+roteamento, os endereços IPs foram divididos em Classes, sendo que a identificação da Classe IP
+de um datagrama IP é feita a partir dos primeiros bits, à esquerda, do endereço IP. Assim, uma
+correta identificação de Classe, e dos respectivos primeiros bits do endereço IP, é a apresentada
+em
+a) Classe B − 11.
+b) Classe C − 01.
+c) Classe B − 10.
+d) Classe A – 11.
+e) Classe C − 10.
+Comentários:
+Questão de 2014 ainda abordando o conceito das classes de endereços. De forma objetiva,
+devemos saber as classes abaixo:
+Logo, a classe B pode ser representada por “10”, com o gabarito sendo a letra C.
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 51
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 52 ---
+André Castro
+Aula 05 - André Castro
+4. (FCC – TRT 1ª Região/Técnico Judiciário/2014) O técnico em rede de computadores deve
+configurar os IPs fixos e reais dos computadores da rede local de computadores (LAN) da
+empresa em que atua. Considerando que a máscara de sub-rede utilizada na LAN é Classe C e
+que um dos IPs válidos possui o valor: 144.156.108.201, outro IP que pode ser utilizado nessa
+LAN é
+a) 144.156.108.1
+b) 104.156.108.201
+c) 144.156.208.1
+d) 244.256.208.101
+e) 144.256.108.101
+Comentários:
+As máscaras para subrede são definidas a seguir:
+Classe A - 255.0.0.0
+Classe B - 255.255.0.0
+Classe C - 255.255.255.0
+Dessa forma, verificamos que para o enunciado da questão, utilizaremos a máscara
+255.255.255.0
+Isso indica que os três primeiros prefixos identificam a rede, ou seja, devem ser iguais a todos os
+dispositivos que pertencerem à mesma rede, logo:
+144.156.108.XXX -> deverá ser comum
+Das alternativas apresentadas, a única alternativa que traz uma opção conforme apresentado é o
+item A, sendo este o nosso gabarito.
+Gabarito: A
+5. (FCC – TJ TRF1/Operação de Computadores/2011) Em uma rede TCP/IP, ele é um
+endereço IP que executa o loopback no espaço de endereços Ipv4:
+a) 127.0.0.1
+b) 10.0.0.1
+c) 10.0.1.1
+d) 192.168.0.1
+e) 192.168.1.1
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 52
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 53 ---
+André Castro
+Aula 05 - André Castro
+Comentários:
+Com exceção da alternativa A, os demais endereços fazem parte dos ranges de endereços
+privados. Lembremos que o 127.0.0.1 é utilizado para trafegar informação com destino à própria
+interface de rede do dispositivo, ou seja, é a interface de loopback. Desse modo, pode-se
+verificar o funcionamento da placa, bem como utilizar a placa de rede para serviços no mesmo
+dispositivo.
+Gabarito: A
+6. (FCC - TJ TRE SP/Apoio Especializado/Operação de Computadores/2012) Uma faixa de
+endereços IP que pode ser usada com segurança ao se configurar uma rede privada com NAT é:
+a) 11.0.0.0/8
+b) 11.0.0.0/16
+c) 161.148.0.0/16
+d) 192.168.0.0/16
+e) 198.162.0.0/16
+Comentários:
+Questão bem simples que aborda o conhecimento das faixas de endereçamento privado. Para
+lembrarmos:
+● 10.0.0.0/8 – 10.0.0.0 a 10.255.255.255 (16.177.216 hosts)
+● 172.16.0.0/12 – 172.16.0.0 a 172.31.255.255 (1.048.576 hosts)
+● 192.168.0.0/16 – 192.168.0.0 a 192.168.255.255 (65.536 hosts)
+Verificamos, portanto, que o nosso gabarito é a alternativa D.
+Gabarito: D
+7. (FCC – TRT16/Tecnologia da Informação/2014) Atenção: Para responder à questão,
+considere o texto abaixo.
+Um Analista de Redes de Computadores deve planejar a instalação física e a configuração lógica
+de uma rede local de computadores do ambiente de escritório do Tribunal Regional do Trabalho
+da 16ª Região. Dentre as especificações recebidas, estão: a área total do escritório é de 200 m2,
+a rede deve interligar 30 computadores, o uso dos computadores é para aplicativos típicos de
+escritório e TRT da 16ª Região contratou o serviço de acesso (provedor) para 100 Mbps.
+Após a finalização das escolhas do cabeamento e dos equipamentos, o Analista decidiu
+configurar logicamente a rede utilizando o conceito de sub-rede na rede local e otimizar o seu
+desempenho. Para que a sub-rede criada acomode todos os 30 computadores, a máscara de
+sub-rede utilizada deve ser:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 53
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 54 ---
+André Castro
+Aula 05 - André Castro
+a) 255.255.255.252
+b) 255.255.255.240
+c) 255.255.255.224
+d) 255.255.255.192
+e) 255.255.255.255
+Comentários:
+Quando tratamos de dimensionamento e mapeamento de redes, devemos fazer algumas
+perguntas:
+Pergunta 1: Quantos usuários (computadores) serão utilizados na subrede?
+Resposta 1: 30
+Pergunta 2: Na base 2, qual a potência é igual ou imediatamente superior ao número anterior
+acrescido de 2 (endereço de Broadcast e de rede)?
+Resposta 2: Nosso valor de referência é 30 + 2 = 32. Analista as potências de 2 (2, 4, 8, 16, 32).
+Logo, 25 = 32.
+Agora, sabemos que precisamos utilizar 5 bits para endereçamento de hosts. Logo, sabendo que
+temos 4 blocos de 8 bits cada para máscara de rede e precisamos de 5 para hosts, teremos uma
+máscara em decimal igual a 32 -5 =27. Então teremos uma máscara de rede /27.
+Analisando o último octeto, em termos de seus valores binários, teremos:
+128 64 32 16 8 4 2 1
+Bits de máscara de subrede (128 + 64 + 32 = 224)
+Logo, temos uma máscara 255.255.255.224.
+Gabarito: C
+8. (FCC – TJ-AP/Analista Judiciário – TI/2014) Em relação ao endereçamento IP no modelo
+TCP/IP é correto afirmar:
+a) Os endereços IP incluem duas informações: o endereço da rede e o endereço do host dentro
+dela. Em uma rede doméstica, por exemplo, seria possível utilizar os endereços "192.168.1.1",
+"192.168.1.2" e "192.168.1.3", em que o "192.168.1." é o endereço da rede e o último número
+(1, 2 e 3) identifica os 3 computadores que fazem parte dela.
+b) No IPV4, os endereços IP são compostos por 5 blocos de 8 bits (40 bits no total), que são
+representados através de números de 0 a 255 (cobrindo as 256 possibilidades permitidas por 8
+bits).
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 54
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 55 ---
+André Castro
+Aula 05 - André Castro
+c) As faixas de endereços começadas com "10", "192.168" ou de "172.16" até "172.31" são
+reservadas para uso na internet e por isso não são usadas em redes locais. Os roteadores que
+compõem a internet são configurados para aceitar somente pacotes provenientes destas faixas
+de endereços.
+d) Em uma empresa, é possível ter apenas 3 segmentos diferentes: um para a rede cabeada,
+outro para a rede wireless e outro para a internet. O roteador, nesse caso, teria 2 interfaces de
+rede (uma para cada um dos 2 segmentos), já que para a internet não é necessário.
+e) Dentro de redes locais não é possível usar máscaras iguais para utilizar os endereços IP
+disponíveis, então é importante que todos os computadores da rede sejam configurados com
+máscaras diferentes, pois, caso contrário, haverá problemas de conectividade.
+Comentários:
+Vamos aos itens:
+a) Temos um detalhamento bem bacana apresentado pela FCC. Percebemos os pontos chaves
+de endereçamento IP quando há a menção da divisão do endereço em duas partes: rede e host.
+A primeira é definida através da máscara, fato que a questão não entrou no mérito de forma
+explícita, porém, ao dizer que a parte 192.168.1 é a parcela da rede, temos que máscara
+corresponde a um /24. Sendo este a parcela de host, o último octeto representa o endereço de
+host, conforme apresentado pela questão. CORRETO
+b) No endereço IP, temos 4 blocos de 8 bits, totalizando 32 bits. INCORRETO
+c) Essas faixas são reservadas para endereçamento privado em redes locais, ou seja, não é para
+ser utilizado na Internet de forma pública. INCORRETO
+d) Pessoal, para que um dispositivo se comunique com determinado enlace, este deverá ter uma
+interface em cada segmento. Logo, no roteador em questão, deveria ter 3 interfaces.
+INCORRETO
+e) Máscaras podem ser idênticas sem problemas nenhum, até porque eles definem a parcela de
+rede. O que não pode ser igual é o endereçamento IP em uma mesma rede, pois aí sim haveria
+conflito de endereçamento. INCORRETO
+Gabarito: A
+9. (FCC – MPE-MA/Analista Ministerial – Rede e Infraestrutura/2013) No protocolo ICMP, a
+não ser que sejam descritos por formatos individuais, os campos do cabeçalho internet (internet
+header) são:
+I. Versão.
+II. IHL (Internet Header Length).
+III. Tipo de Serviço.
+IV. Tamanho Total.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 55
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 56 ---
+André Castro
+Aula 05 - André Castro
+V. Tempo de Vida (Time To Live).
+VI. Protocolo.
+VII. Checksum.
+Pode-se afirmar que fazem parte do internet header os campos descritos em
+a) IV, V, VI e VII, apenas
+b) I, V e VII, apenas.
+c) I, II, V e VI, apenas.
+d) I, II, III, IV, V, VI e VII
+e) II, III, V, VI e VII, apenas.
+Comentários:
+Questão que trata os campos do protocolo IP. Começou um tanto confusa abordando o ICMP.
+Vamos relembrar os campos:
+Gabarito: D
+10. (FCC – CAIXA DESENVOLVIMENTO/Analista de Sistemas/2011) No endereçamento IP
+(IPv4), a faixa compreendida entre 127.0.0.0 a 127.255.255.255, inclusive os extremos, tem seu
+uso classificado como
+a) documentação e exemplos
+b) realimentação, indicam a própria máquina.
+c) conversão IPv4 em IPv6.
+d) conversão IPv6 em IPv4.
+e) dispositivo para teste da rede.
+Comentários
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 56
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 57 ---
+André Castro
+Aula 05 - André Castro
+Pessoal, vimos que essa faixa, mais especificamente o endereço 127.0.0.1, é utilizado para
+processar a informação localmente, ou seja, envia-se o pacote para a própria interface de rede.
+Conhecemos esse endereço como LOOPBACK.
+Gabarito: B
+11. (FCC – TRT – 7ª Região (CE)/Analista Judiciário – TI/2009) Para se determinar qual a parte
+correspondente à identificação da rede e qual a parte do endereço IP que corresponde à
+identificação de Host o TCP/IP utiliza o método
+a) DNS.
+b) IPv6.
+c) classe de IP.
+d) máscara de subrede.
+e) default gateway.
+Comentários
+Pessoal, vimos que a máscara de rede é responsável por identificar a parcela do endereço
+correspondente à parcela de rede. A outra parcela do endereço corresponde à parcela de
+endereço de host.
+Gabarito: D
+12. (FCC – TRT – 18ª Região (GO)/Analista Judiciário – TI/2013) Um datagrama é um formato
+de pacote definido pelo:
+a) TCP. O parâmetro utilizado para a verificação do descarte, ou não, de um datagrama é o
+TRACEROUTE.
+b) IP. O parâmetro utilizado para a verificação do descarte, ou não, de um datagrama é o TOS.
+c) IP. O parâmetro utilizado para a verificação do descarte, ou não, de um datagrama é o TTL.
+d) HTTP. O parâmetro utilizado para a verificação do descarte, ou não, de um datagrama é o TTL.
+e) TCP. O parâmetro utilizado para a verificação do descarte, ou não, de um datagrama é TOS.
+Comentários
+Vimos que a PDU da camada de rede é DATAGRAMA ou PACOTE. O campo TTL, ao ser zerado,
+implica em descarte do pacote. É um sintoma que pode indicar loop na rede.
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 57
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 58 ---
+André Castro
+Aula 05 - André Castro
+13. (FCC – TRT – 15ª Região/Analista Judiciário – TI/2015) O administrador de uma rede local
+de computadores (LAN) deve utilizar endereços IPv4, Classe C, para identificar os computadores
+da LAN. Um endereço IP que pode ser utilizado nessa LAN é:
+a) 20.20.100.201
+b) 210.10.20.120
+c) 143.20.10.200
+d) 190.10.10.100
+e) 100.20.107.101
+Comentários
+Questão que exige o conhecimento das faixas que definem as classes dos endereços IP. Vamos
+relembrá-las:
+Logo, verificamos que o primeiro octeto da classe C permite endereços que comecem com 192 e
+vão até o 223, contemplando, portanto, o número 210 da alternativa B.
+Gabarito: B
+14. (FCC - TRT-RS/Analista Judiciário/2015) cabeçalho do protocolo IPv4 possui o campo
+denominado TTL (Time to Live) utilizado para configurar
+a) o máximo número de saltos entre roteadores para evitar que um pacote fique indefinidamente
+na rede.
+b) a data/hora que o pacote foi processado e transmitido pelo roteador origem da rede.
+c) o máximo tempo (em milissegundos) que o pacote deve permanecer na rede para evitar o
+congestionamento.
+d) a data/hora que o pacote deve ser descartado caso não tenha alcançado o destino.
+e) o mínimo tempo (em milissegundos) que o pacote deve permanecer na rede para evitar a não
+entrega.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 58
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 59 ---
+André Castro
+Aula 05 - André Castro
+Questão típica a respeito do campo TTL. Lembrando sempre que quando o contador
+armazenado neste campo chegar em 0, o pacote será descartado, indicando um possível loop na
+rede.
+Gabarito: A
+15. (FCC – TJ-AP/Analista Judiciário – TI/2014) O processo de envio de informações pela
+internet é realizado por meio do encaminhamento dos datagramas IPs, pelos roteadores, através
+das redes interconectadas. Para evitar que um datagrama fique indefinidamente circulando pela
+rede, o roteador utiliza a informação do campo do protocolo IPv4 denominado
+a) Offset.
+b) Flags.
+c) IHL.
+d) TTL.
+e) ToS.
+Comentários:
+Reforçando o mesmo conceito que vimos na questão anterior.
+Gabarito: D
+16. (FCC – TCE-CE/Técnico de Controle Externo – Auditoria de TI/2015) Utilizando um
+endereço de rede IPv4, para criar 30 sub-redes com 6 hosts cada, deve-se utilizar a máscara
+Classe C 255.255.255.
+a) 224.
+b) 252.
+c) 192.
+d) 240.
+e) 248.
+Comentários:
+Vamos aplicar as regras que aprendemos. Se queremos 30 sub-redes, precisamos “pegar
+emprestado” quantos bits? Exato. 5 bits, pois 25 = 32. Ou seja, se tínhamos 8 bits na classe C
+padrão e estamos utilizando 5 bits para criar subredes, restam apenas 3 bits para hosts, ou seja,
+23=8. Lembrando sempre de descontar dois endereços (rede e broadcast), nos restam 6
+endereços.
+Assim, se vamos utilizar 5 bits no último octeto além da máscara padrão, teremos algo do tipo
+após abrir o último octeto: 255.255.255.11111000
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 59
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 60 ---
+André Castro
+Aula 05 - André Castro
+Isso nos leva à soma: 128 + 64 +32 +16 +8 = 248.
+Gabarito: E
+17. (FCC – TRT 15ª Região/Técnico Judiciário – TI/2015) Um técnico de informática deseja
+identificar se a placa de rede de um computador que utiliza o recurso DHCP para obter o
+endereço IP está funcionando. Para verificar se a placa responde à requisição do comando ping,
+o técnico deve executar o comando para o endereço
+a) 1.1.1.1
+b) 192.168.0.1
+c) 127.0.0.1
+d) 255.255.255.0
+==9c109==
+e) 255.255.255.255
+Comentários:
+Para se realizar teste na própria interface de um computador, utiliza-se a interface de loopback,
+ou seja, envia-se uma requisição para a própria interface. Nesse caso, o endereço a ser utilizado é
+o 127.0.0.1. Caso haja resposta, em princípio, a placa está em condições plenas de
+funcionamento.
+Gabarito: C
+18. (FCC – ManausPrev/Analista Previdenciário/2015) Cada endereço IPv4 que identifica
+computadores em uma rede é composto por 32 bits separados em 4 octetos. Para permitir que
+o destinatário de pacotes IP diferencie a parte que identifica a rede da parte que identifica o
+host são utilizadas máscaras geralmente no formato ..I.... , em que x é igual a ..II.. para a porção
+do endereço correspondente à rede.
+As lacunas I e II são preenchidas correta e, respectivamente, com
+a) 255.x.x.x e 255.
+b) 192.x.x.x e 192.
+c) 128.x.x.x e 128.
+d) 223.x.x.x e 223.
+e) 254.x.x.x e 254.
+Comentários:
+Pessoal, lembremos sempre que as máscaras são definidas a partir do bit mais significativo para o
+menos significativo, isto é, da esquerda para direita em cada octeto, sem lacunas de 0's entre os
+bits ativados para a máscara. Assim, as possibilidades de máscara para cada octeto são:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 60
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 61 ---
+André Castro
+Aula 05 - André Castro
+10000000 - 128
+11000000 - 192
+11100000 - 224
+11110000 - 240
+11111000 - 248
+11111100 - 252
+11111110 - 254
+11111111 - 255
+Ao realizarmos a substituição proposta pelo enunciado, temos apenas a letra A com bits iguais a
+1 de maneira sequencial. Vamos analisar a expansão das letras A e C:
+A - 255.255.255.255 - Representação em bits: 11111111.11111111.11111111.11111111
+C - 128.128.128.128 - Representação em bits: 10000000.10000000.10000000.10000000
+Como percebemos, a alternativa C é inválida pois temos 0's entre os bits 1's ativados. Quando se
+tem o primeiro bit igual a 0 em uma máscara, todos os demais bits a sua direita também devem
+ser 0's.
+Gabarito: A
+19. (FCC – MPE – PB/ Administrador de Redes/2015) Um Administrador de Redes precisa
+criar 2 sub-redes com 62 hosts cada, a partir de um endereço IPv4 classe C. Para isso terá que
+utilizar a máscara 255.255.255.
+a) 192.
+b) 256.
+c) 224.
+d) 236.
+e) 248.
+Comentários:
+Se a nossa base de cálculo para o dimensionamento da rede é a quantidade de hosts em cada
+subrede, devemos considerar os bits da direita para a esquerda, pois estes são bits da parcela de
+host.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 61
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 62 ---
+André Castro
+Aula 05 - André Castro
+Devemos sempre lembrar que para a contagem de hosts, devemos sempre descontar dois
+endereços que não podem ser utilizados, quais sejam: endereço de rede e de broadcast.
+Assim, de precisamos de 62 hosts, necessitamos de uma quantidade de bits suficientes para
+gerar 64 endereços no total no mínimo. Assim fazendo a análise a partir da base 2, temos:
+21 = 2 -> Não serve
+22 = 4 - > Não serve
+23 = 8 -> Não serve
+24 = 16 -> Não serve
+25 = 32 -> Não serve
+26 = 64 -> SERVE!
+Desse modo, se vamos reservar os 6 bits menos significativos para hosts, nos restam 2 bits
+apenas para criação de subredes. Logo, teremos uma máscara no último octeto do
+tipo: 11000000
+Isso nos leva a um valor decimal de 128 + 64 = 192.
+Gabarito: A
+20. (FCC – MPE – PB/ Administrador de Redes/2015) Quando o usuário clica em um link de
+uma página web, o navegador cria um comando get web page entregue à camada de transporte
+do navegador, na qual o TCP acrescenta várias informações de cabeçalho a serem utilizadas pelo
+software do TCP na extremidade receptora. O pacote então é enviado para a camada de rede
+na qual o IPv4 acrescenta seu cabeçalho, que é composto por diversos campos de 8 bits, dentre
+eles,
+a) Time to Live (TTL), que ajuda a prevenir que os datagramas persistam em uma rede, limitando
+a vida de um datagrama.
+b) Hop Limit, que indica o número máximo de saltos que o datagrama pode dar antes de ser
+descartado.
+c) Traffic Class, usado para assinalar a classe de serviço a que o pacote pertence.
+d) Payload Length, que define o volume de dados em bytes que o pacote transporta.
+e) Next Header, que é usado para especificar o tipo de informação seguinte ao cabeçalho
+corrente.
+Comentários:
+Lembrando da estrutura do nosso cabeçalho IPv4, temos:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 62
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 63 ---
+André Castro
+Aula 05 - André Castro
+Podemos perceber de imediato que o único campo existente que aparece na assertiva é o TTL.
+Gabarito: A
+21. (FCC – MPE – PB/ Administrador de Redes/2015) Um Técnico que trabalha na área de
+Suporte de TI foi solicitado a criar sub-redes com hosts em cada uma delas, a partir de um
+endereço IPv4 classe C cuja máscara é 255.255.255.224.
+O uso da máscara 255.255.255.224 permite afirmar corretamente que
+a) será possível criar no máximo 6 sub-redes.
+b) cada número decimal da máscara equivale a 16 bits.
+c) será possível definir no máximo 62 hosts em cada sub-rede.
+d) o técnico terá que utilizar 255.224 para definir o número de hosts de cada sub-rede.
+e) não é possível definir o número máximo de hosts permitidos em cada sub-rede.
+Comentários:
+Primeiro ponto das questões de endereçamento é entender a estrutura da máscara. Caso não
+tenhamos a devida prática, devemos sempre "abrir" os bits para enxergarmos. Como a variação
+das subredes está presente no último octeto. Vamos abrí-lo:
+1 1 1 0 0 0 0 0 = 1 x (128 + 64 + 32) + 0 x (16 + 8 + 4 + 2 + 1) = 224
+Assim, para calcularmos a quantidade possível de subredes, devemos avaliar a quantidade de
+bits "setados para 1" na máscara. Ou seja, os bits em vermelho.
+Isso nos leva a 23= 8 subredes. Vemos que a questão aplicou erroneamente o desconto dos
+endereços de rede e de Broadcast, apresentando como resultado 23 - 2 = 6 subredes.
+Entendo que esta questão deveria ter sido anulada.
+Gabarito: A (Gabarito do Professor: Anulação)
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 63
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 64 ---
+André Castro
+Aula 05 - André Castro
+22. (FCC – TRT -14ª Região (RO e AC)/Analista Judiciário – TI/2016) A partir de um endereço
+IP 192.168.2.0/27 de uma rede classe C com máscara 255.255.255.224 podem ser criadas até
+8 sub-redes com até 30 hosts utilizáveis cada. Na segunda sub-rede, o endereço de rede e de
+broadcast serão, respectivamente,
+a) 192.168.2.0/27 − 192.168.2.31/27
+b) 192.168.2.128/27 − 192.168.2.159/27
+c) 192.168.2.32/27 − 192.168.2.63/27
+d) 192.168.2.96/27 − 192.168.2.127/27
+e) 192.168.2.64/27 − 192.168.2.95/27
+Comentários:
+Lembrando que o endereço classe C padrão é um /24. Assim, quando se utiliza um /27, implica
+dizer que estão sendo utilizados 3 bits para subredes, restando outros 5 bits para hosts. Assim,
+tem-se a possibilidade de criação de 23 =8 subredes e 25 - 2 = 30 endereços disponíveis para
+hosts, já descontando os endereços de rede e broadcast.
+Assim, sabendo que cada rede possui no total, 32 endereços, basta irmos somando a partir do
+endereço base, que é 192.168.2.0/24, os 32 endereços. Lembremo-nos de contar a partir de 0,
+logo temos:
+192.168.2.0/27 - 1ª Subrede
+192.168.2.32/27 - 2ªSubrede
+192.168.2.64/27 - 3ªSubrede, e assim sucessivamente.
+O endereço de broadcast de cada rede é o endereço imediatamente anterior ao endereço inicial
+da próxima rede. Assim, para a segunda subrede, teremos:
+Endereço de Rede: 192.168.2.32/27
+Endereços de Broadcast: 192.168.2.63/27
+O que nos leva ao item C.
+Gabarito: C
+23. (FCC – TRT -14ª Região (RO e AC)/Técnico Judiciário – TI/2016) Sobre um endereço IPv4
+classe C cuja máscara é 255.255.255.192, é correto afirmar:
+a) Trata-se de uma rede /25, que permitirá a criação de até 14 sub-redes com 14 hosts cada.
+b) Serão usados 26 bits para a rede e 6 bits para os hosts, no caso da criação de sub-redes.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 64
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 65 ---
+André Castro
+Aula 05 - André Castro
+c) O endereço IP é /30, permitindo criar até 6 sub-redes com 30 hosts cada.
+d) Dos 32 bits disponíveis, 26 poderão ser utilizados para criar até 64 sub-redes.
+e) O endereço IP é /28, permitindo criar sub-redes de Classe C com até 14 hosts cada.
+Comentários:
+Questão bem tranquila, certo pessoal? Sabemos que a máscara 255.255.255.0 nos leva a um /24.
+Analisando o último octeto, temos o número 192, que corresponde a 128 + 64, ou seja, apenas
+os dois bits mais significativos do último octeto. Portanto, teríamos 24 + 2 = 26 bits para
+endereçamento de rede, restando apenas 6 bits para endereçamento de hosts.
+Gabarito: B
+24. (FCC – TRT – 23ª Região (MT)/Técnico Judiciário – TI/2016) Uma rede local de
+computadores (LAN) com endereços IPv4 Classe C utiliza a máscara de sub-rede:
+255.255.255.192 o que permite a coexistência de hosts na LAN na quantidade máxima de
+a) 126.
+b) 32.
+c) 30.
+d) 16.
+e) 62.
+Comentários:
+Pessoal, já cansamos de ver que a máscara 255.255.255.192 está utilizando 26 bits, sendo 24
+dois três primeiros octetos, mais 2 do último octeto.
+Nesse sentido, restam para endereçamento 6 bits (32 – 26 = 6). Assim, basta realizarmos 26– 2 =
+62, lembrando que fizemos a subtração dos endereços de rede e broadcast.
+Gabarito: E
+25. (FCC – TRT – 23ª Região (MT)/Técnico Judiciário – TI/2016) A qualidade de serviço (QoS)
+para um determinado serviço de comunicação pela internet pode ser configurada em diferentes
+protocolos e respectivas camadas. No cabeçalho do protocolo IPv4 da camada de rede, o QoS é
+estabelecido pela definição de prioridade no campo
+a) Protocol.
+b) Flags.
+c) IHL.
+d) Time to Live.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 65
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 66 ---
+André Castro
+Aula 05 - André Castro
+e) Type of Service.
+Comentários:
+Questão bem simples a respeito do conhecimento dos principais campos do protocolo IP. Vimos
+que o campo ToS ou Type of Service é utilizado para fins de QoS na camada de rede.
+Atualmente, é utilizado pelo padrão DSCP.
+Gabarito: E
+26. (FCC – TRT – 23ª Região (MT)/Técnico Judiciário – TI/2016) A divisão original em classes
+de endereços IPv4 ocasionou o problema da utilização inadequada de endereços IPs, gerando
+desperdício, principalmente para os endereços Classe B. Para mitigar esse problema foi
+proposto o
+a) CIDR.
+b) VPN.
+c) DHCP.
+d) NAT.
+e) VLAN.
+Comentários:
+Criação de subredes, ou CIDR, certo pessoal?
+Gabarito: A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 66
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 67 ---
+André Castro
+Aula 05 - André Castro
+Q C – PROTOCOLO IPV4 - FGV
+UESTÕES OMENTADAS
+1. 2025 - FGV - TCE-PI - Auditor de Controle Externo
+A equipe de infraestrutura do TCE-PI está planejando a implementação de um novo ambiente de
+rede interna, que será composto por estações de trabalho, servidores e switches gerenciáveis,
+conforme a seguinte distribuição de IPs: 40 estações de trabalho, 5 servidores internos e 2
+switches gerenciáveis. Considerando a necessidade total de endereços IPv4 e a alocação de IPs
+privados, assinale a opção que apresenta a faixa de rede apropriada para atender exatamente a
+essa demanda.
+A) 192.168.1.0/27
+B) 172.32.15.192/26
+C) 192.168.0.0/27
+D) 172.29.15.192/26
+E) 10.1.1.0/27
+Comentário:
+Estamos diante de uma faixa de endereço privado.
+Com uma máscara de subrede /26 permite 64 endereços IP a partir de uma rede /24. Lembrando
+que basta pegar os 256 endereços disponíveis e dividir pela potência de 2 com os dois bits
+emprestados. (2^2=4).
+A partir do endereço 172.29.15.192/26 temos 62 endereços utilizáveis, o que é suficiente para os
+47 dispositivos, e ainda contempla o requisito de endereços privados. Vejam que a letra B
+atenderia a quantidade mas não tem o requisito de endereço privado.
+Gabarito: D
+2. (FGV - Tec (BBTS)/BBTS/Perfil Atendimento/2023)
+A respeito da identificação da aplicação no host, referente à rede de dados TCP/IP, analise as
+afirmativas a seguir.
+I. Cada máquina é identificada unicamente na Internet por um Número IP.
+II. A entidade de rede (IP) identifica o tipo de protocolo de transporte que está sendo utilizado
+pelo cabeçalho IP.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 67
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 68 ---
+André Castro
+Aula 05 - André Castro
+III. Dentro do host, a entidade de enlace identifica a aplicação que está sendo utilizada por meio
+da “porta” de aplicação no host.
+Está correto o que se afirma em
+a) I, apenas.
+b) II, apenas.
+c) III, apenas.
+d) I e II, apenas.
+e) II e III, apenas.
+Comentários:
+Naturalmente, temos os devidos detalhamentos dos protocolos. Mas é importante já termos essa
+qualificação:
+I - CORRETO. Essa é a lógica do endereçamento público na Internet a partir do endereço IP da
+camada de rede.
+II - CORRETO. Exatamente. Vimos que há o campo inicial na estrutura do cabeçalho IP que
+identifica o protocolo da camada superior, ou ainda se é algum outro protocolo interno da
+camada IP a partir dos respectivos códigos.
+III - INCORRETO. Não se trata da entidade de enlace. Essa função seria exercida pelo protocolo
+da camada de transporte, a partir das portas.
+Gabarito: D
+3. (FGV - AJ (TJ RN)/TJ RN/Apoio Especializado/Análise de Suporte/2023)
+Aurélio é um analista de infraestrutura e está remodelando a rede do Tribunal de Justiça do Rio
+Grande do Norte em virtude de alterações administrativas. Com a nova divisão, o Tribunal
+passaria a ter cinco departamentos (Administrativo, Tecnologia, Pessoal, Tesouraria e Chefia)
+que, por determinação da Chefia, deverão ter uma sub-rede segregada para cada
+Departamento. Sabe-se que cada sub-rede deverá ter menos que trinta hospedeiros e o
+endereço de rede é 10.16.0.0/24.
+A máscara de sub-rede utilizada por Aurélio para atender à demanda do tribunal é:
+a) 11111111.11111111.11111111.11100000
+b) 11111111.11111111.11111111.11000000
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 68
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 69 ---
+André Castro
+Aula 05 - André Castro
+c) 11111111.11111111.11111111.10000000
+d) 11111111.11111111.11111111.00000000
+e) 11111111.11111111.11111110.00000000
+Comentários:
+Se precisarmos de menos de 30 endereços em cada rede, devemos buscar a potência de 2
+imediatamente superior a 30. Já vimos bastante exemplos e vamos direto ao ponto. O número
+acima é o 32. Isso equivale a 2^5 = 32.
+Assim, isso equivale aos últimos 5 bits da sequência de máscara iguais a 0. Isso está representado
+na alternativa A.
+Lembrando as respectivas capacidades de cada sub rede para os demais itens:
+==9c109==
+b) 64 endereços
+c) 128 endereços
+d) 256 endereços
+e) 512 endereços
+Gabarito: A
+4. (FGV - Ana (DPE RS)/DPE RS/Apoio Especializado (TI)/Infraestrutura e Redes/2023)
+A Defensoria Pública do Estado do Rio Grande do Sul (DPE/RS) está criando dois novos
+departamentos (Ciência de Dados e Governança de Dados) em sua unidade. Com isso, antes
+havia quatorze departamentos e agora são dezesseis departamentos. Os endereços IPs são
+divididos por departamentos de forma que cada um possua uma subnet individualizada, mas que
+se comunicam com a rede interna.
+Partindo da premissa de que o endereço inicial da primeira rede configurada é 194.24.16.0/20 e
+que o endereço de broadcast da última VLAN configurada será 194.24.31.255, a DPE/RS deve
+implementar a máscara:
+a) 255.255.240.0/20
+b) 255.255.248.0/21
+c) 255.255.252.0/22
+d) 255.255.254.0/23
+e) 255.255.255.0/24
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 69
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 70 ---
+André Castro
+Aula 05 - André Castro
+Se queremos criar 16 sub redes, precisaremos de 2^4 = 16. Ou seja, precisamos utilizar 4 bits
+para subredes. Se temos um /20 como endereço base, passaremos a ter 16 endereços de rede
+/24, conforme alternativa E.
+Gabarito: E
+5. (FGV - TecGes Admin (ALEMA)/ALEMA/Analista de Suporte de Rede/2023)
+Uma corporação possui uma rede local em funcionamento com a faixa de endereços IPv4
+192.168.10.0/24 - 192.168.10.255/24, sendo fixado o endereço 192.168.10.1 para o endereço do
+gateway e servidor DHCP. Um analista de suporte precisa de 5 endereços de rede desse
+intervalo para dedicá-los a 3 impressoras de rede e 2 servidores, sendo um servidor de FTP e
+outro para DNS.
+A solução a ser adotada pelo analista de suporte de forma que os endereços IPv4 continuem
+sendo distribuídos de forma dinâmica é
+a) reservar uma faixa de endereços IPv4 com o mínimo de 5 endereços na configuração do
+servidor DHCP, com intervalo entre 192.168.10.2/24 e 192.168.10.254/24.
+b) reservar uma faixa de endereços IPv4 com o mínimo de 6 endereços na configuração do
+servidor DHCP, com intervalo entre 192.168.10.0/24 e 192.168.10.255/24.
+c) não utilizar mais o serviço de DHCP e distribui-los de forma estática.
+d) reservar uma faixa de endereços IPv4 com o mínimo de 5 endereços na configuração do
+servidor DHCP, utilizando somente endereços entre 192.168.10.240/24 e 192.168.10.254/24.
+e) realizar a instalação e configuração de um servidor NAT para fazer a reserva de 5 endereços
+IPv4.
+Comentários:
+A melhor opção para o analista de suporte é a alternativa a pois foca na reserva de endereços
+para os servidores fora da faixa já em uso pelos demais dispositivos da rede.
+As outras opções não são ideais por vários motivos.
+b) reserva um endereço a mais do que o necessário e inclui o endereço da rede e endereço do
+gateway no intervalo
+c) interrompe a distribuição dinâmica de endereços, o que pode não ser ideal para uma rede em
+crescimento.
+d) A faixa de endereços proposta está sendo utilizada pelos dispositivos de rede da corporação,
+e geraria um impacto em eventuais mudanças.
+e) não tem relação do NAT com o DHCP nesse aspecto
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 70
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 71 ---
+André Castro
+Aula 05 - André Castro
+Gabarito: A
+6. (FGV - AJ (TJ RN)/TJ RN/Apoio Especializado/Análise de Suporte/2023)
+A equipe de suporte de TI da PGM de Niterói recebeu a tarefa de estruturar a rede do
+departamento Novo. A equipe atribuiu ao departamento Novo o bloco de endereços IP
+192.0.0.128/26, na notação CIDR (Classes Inter-Domain Routing).
+Sendo assim, a quantidade de endereços IP e a máscara de sub-rede definidas para o
+departamento Novo foram, respectivamente:
+a) 26 e 255.255.255.26;
+b) 92 e 255.255.255.26;
+c) 128 e 255.255.255.64;
+d) 64 e 255.255.255.192;
+e) 192 e 255.255.255.192.
+Comentários:
+Se temos um /26 como subrede, quer dizer que teremos 32 - 26 = 6 bits para hosts. Logo, 2^6 =
+64. Isso é suficiente para resolver a questão, pois teremos 64 endereços nessa subrede.
+Gabarito: D
+7. (FGV - TecGes Admin (ALEMA)/ALEMA/Analista de Suporte de Rede/2023)
+Assinale a opção que corresponde ao valor binário resultante da conversão do endereço IP
+192.168.10.50:
+a) 11000010.10101000.00001010.00110010
+b) 11000010.10101010.00001010.00110010
+c) 11000000.10101000.00001010.00110011
+d) 11000000.10101000.00001010.00110010
+e) 11000000.10101010.00001010.00110011
+Comentários:
+Dicas iniciais:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 71
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 72 ---
+André Castro
+Aula 05 - André Castro
+Eliminamos C e E, observando octetos que terminam com 1, pois não há nenhum número ímpar
+nos octetos do enunciado.
+Depois, já vimos muitas questões que começamos com 192 no primeiro octeto, que equivale a
+128 + 64 = 192. Isso é representado por 11000000. Assim, eliminamos também os itens A e B.
+Restando só a alternativa D.
+Gabarito: D
+8. INSTITUTO AOCP - 2021 - ITEP - RN - Perito Criminal – Computação
+O campo ‘Flags’ do pacote IPv4 é utilizado para sinalizar a fragmentação de pacotes. Esse
+campo possui um total de 3 bits. Assinale a alternativa que apresenta a sinalização de que a
+fragmentação ocorreu.
+A 0 0 0
+B 1 0 0
+C 0 1 0
+D 0 0 1
+E 1 1 0
+Comentários:
+Questão bem específica, mas que trabalha os conceitos que vimos. Então, lembrando os três
+bits:
+1. Reservado. Então deve estar em 0.
+2. DF – Dont Fragment. Esse deve estar desmarcado, igual a 0, para permitir a fragmentação.
+Caso contrário, em 1, indica que o pacote não deve ser fragmentado.
+3. MF – Indica que há mais framentos quando setado em 1.
+Logo, temos o nosso gabarito: 001
+Gabarito: D
+9. VUNESP - 2018 - Câmara de Indaiatuba -SP - Técnico em Informática
+Na rede mundial de computadores, Internet, a comunicação pode ser realizada por
+diferentes caminhos dentro do emaranhado de roteadores pelos quais trafegam os pacotes
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 72
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 73 ---
+André Castro
+Aula 05 - André Castro
+de dados. Para evitar que os pacotes fiquem trafegando indefinidamente e congestionem a
+rede, os roteadores da Internet verificam uma informação contida no pacote e pertencente
+ao protocolo
+A ARP.
+B ICMP.
+C IP.
+D SNMP.
+ETCP
+Comentários:
+Vimos que o TTL é o principal campo que monitora a vida do pacote. Caso ele chegue em
+zero, o pacote será descartado, evitando com que ele fique em loop indefinidamente.
+Gabarito: C
+10. FGV - 2022 - Câmara de Taubaté - SP - Técnico Legislativo de Informática - Edital nº 01
+Os endereços IPv4, no início da Internet, eram subdivididos em classes A, B, C, D e E.
+A máscara padrão de uma sub-rede da classe C é
+A 0.0.0.0.
+B 255.0.0.0.
+C 255.255.0.0.
+D 255.255.255.0
+E 255.255.255.255.
+Comentários:
+Temos aqui a primeira classificação tradicional estabelecida para as redes IP. Então conforme
+imagem acima, que acabamos de ver, temos a máscara 255.255.255.0.
+Gabarito: D
+11. FGV - 2022 - MPE-GO - Assistente Programador
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 73
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 74 ---
+André Castro
+Aula 05 - André Castro
+Uma equipe de manutenção de redes está configurando os dispositivos de uma rede local
+dividida em várias sub-redes lógicas. O computador Z está conectado à sub-rede 223.1.0.96/30
+e utilizará o último endereço de host desta sub-rede.
+Assim sendo, a equipe deve configurar o computador Z com o seguinte endereço IP de host e
+máscara de sub-rede
+A 223.1.0.100 e 255.255.255.253.
+B 223.1.0.99 e 255.255.255.253.
+C 223.1.0.99 e 255.255.255.252.
+D 223.1.0.98 e 255.255.255.253.
+E 223.1.0.98 e 255.255.255.252.
+Comentários:
+Questão bem tranquila da FGV, certo pessoal?
+Vamos pelo método dos bits faltantes. Logo, se temos um /30, quer dizer que temos 32 – 30 = 2.
+Logo, cada subrede terá 2^2 = 4 endereços brutos. Assim, a referida subrede mencionada
+223.1.0.96/30, terá ainda os endereços 97 e 98 disponíveis para uso, e, por fim, o 99 como
+endereço de broadcast, totalizando assim, os 4 endereços dessa subrede.
+Temos, somente as alternativas D e E como opções com endereço de final 98.
+Agora na ótica da máscara, temos que calcular um /30. Isso quer dizer que somente os 2 últimos
+bits não são contabilizados na máscara. Esses dois últimos bits, somam um valor de 3. Logo, o
+total da soma dos bits de um octeto é igual a 255, diminuindo 3, sobra o valor de máscara igual a
+252.
+Isso nos leva ao gabarito letra E.
+Gabarito: E
+12. FGV - 2022 - MPE-GO - Assistente Programador
+Uma equipe de assistentes está planejando o endereçamento lógico de dois departamentos de
+uma empresa. Uma única rede classe C, utilizando a primeira faixa de endereços desta classe,
+atenderá ambos os departamentos. Porém, a rede será dividida em duas sub-redes de mesmo
+tamanho, uma para cada departamento.
+Portanto, na notação CIDR (Classless Inter-Domain Routing), a equipe utilizará os blocos de
+endereços
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 74
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 75 ---
+André Castro
+Aula 05 - André Castro
+A 192.167.0.0/25 e 192.167.0.128/25.
+B 192.0.0.0/25 e 192.0.0.128/25.
+C 191.0.0.0/28 e 191.0.0.128/28.
+D 191.0.1.0/28 e 191.0.1.128/28.
+E 191.0.128.0/25 e 192.0.128.0/25.
+Comentários:
+Meus amigos, essa questão, nós resolvemos com a lembrança das classes padrões de endereços.
+Primeiro ponto de atenção é que em nenhum momento a questão fala de endereços privados, ou
+seja, ela está utilizando como referência as classes gerais dos endereços IP.
+Assim, temos a tabela:
+Desse modo, a questão nos ajudou bastante ao informar que deveria ser utilizado a primeira faixa
+da classe C, ou seja, deve começar em 192, seguidos de 0’s. Logo, temos somente a alternativa B
+com essa condição.
+Apenas para entendermos o restante, teríamos, portanto, um endereço 192.0.0.0/24 como
+referência. Ao criarmos duas subredes para os dois departamentos, precisaremos pegar 1 bit
+emprestado, passando para o CIDR /25, e dividindo o último octeto em 2, sendo a primeira rede
+começando em 0, e a segunda subrede começando em 128.
+Gabarito: B
+13. FGV/TJDFT/Segurança de TI/2022
+O Tribunal de Justiça está mudando a sua sede para um novo endereço. Nesse processo, a
+equipe de redes está distribuindo os endereços IPs de forma que fiquem com a mesma
+quantidade por departamento. Foi fornecido o endereço 10.210.114.0/20 para a nova sede. Para
+cumprir seu objetivo e atender aos 16 departamentos, a equipe de redes necessita da máscara:
+A 255.255.254.0;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 75
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 76 ---
+André Castro
+Aula 05 - André Castro
+B 255.255.255.128;
+C 255.255.252.0;
+D 255.255.255.192;
+E 255.255.255.0.
+Comentários:
+Vamos partir da notação base CIDR /20. Bom, se precisaremos quebrar em 16 subredes com
+quantidade de hosts iguais, quer dizer que precisaremos de 4 bits emprestados para tal
+necessidade. Lembrando que 2^4 = 16, daí temos nosso total de 4 bits emprestados. Assim,
+passaremos a ter uma máscara /24, que é bem conhecida da nossa parte, pois é representada em
+decimal como 255.255.255.0.
+Gabarito: E
+14. FGV – Analista Técnico – Tecnologia da Informação (TCE-TO)/2022
+A equipe de analistas de infraestrutura de TI do TCE/TO está planejando o endereçamento
+lógico de dois novos departamentos. Uma única rede classe C empregando os últimos
+endereços IP (Internet Protocol) possíveis para redes desta classe atenderá ambos os
+departamentos. A rede será dividida em duas sub-redes de mesmo tamanho, uma para
+cada departamento.
+Portanto, na notação CIDR (Classes Inter-Domain Routing), a equipe utilizará os blocos de
+endereços:
+a) 223.167.0.0/25 e 223.167.0.128/25
+b) 224.255.255.0/28 e 224.255.255.128/28
+c) 223.255.255.0/25 e 223.255.255.128/25
+d) 224.0.1.0/28 e 224.0.1.128/28
+e) 224.0.128.0/25 e 224.0.128.255/25
+Comentários:.
+Vamos lá pessoal. A questão exige, basicamente, dois conhecimentos. O primeiro,
+precisamos lembrar das faixas tradicionais de endereços. Para isso, lembremos da imagem a
+seguir:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 76
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 77 ---
+André Castro
+Aula 05 - André Castro
+Nesse caso, devemos atentar que o enunciado cita “empregando os últimos endereços IP”,
+a partir de rede classe C. Logo, estamos falando de uma rede que considera o primeiro
+Octeto 223, e os segundos e terceiros octetos em 255. Com isso, falaremos da última faixa
+classe C possível: 223.255.255.0.
+Com isso, já teríamos condições de resolver a questão. Entretanto, detalhando mais, temos
+que há a necessidade de se dividir em duas redes. Logo, temos que pegar os 256
+endereços disponíveis na classe C, dividir por 2, que dará 128. Assim, cada rede, deve ter
+128 endereços, o que nos leva ao primeiro começando em 0 e segundo em 128.
+Por isso temos o gabarito como letra C.
+Gabarito: C
+15. FGV - 2021 - FUNSAÚDE - CE - Tecnólogo de Suporte Operacional em Hardware e
+Software
+Com relação ao CIDR, analise as afirmativas a seguir.
+I. O endereço IP de 32 bits é dividido em duas partes e tem a forma decimal com pontos de
+separação a.b.c.d/x.
+II. Os x bits mais significativos de um endereço na forma a.b.c.d/x constituem a parcela da rede
+do endereço IP e são denominados de prefixo.
+III. Os restantes (32 – x) bits de um endereço podem ser considerados os bits que distinguem os
+equipamentos e dispositivos dentro da organização e todos têm o mesmo prefixo de rede.
+Está correto o que se afirma em
+A I, somente.
+B II, somente.
+C III, somente.
+D I e II, somente.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 77
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 78 ---
+André Castro
+Aula 05 - André Castro
+E I, II e III.
+Comentários:
+Vamos aos itens, pessoal:
+I. Exatamente pessoal. Importante destacar que o item trouxe a notação CIDR além da mera
+separação dos pontos no endereço. CORRETO
+II. Novamente, muito bem definido a classificação do endereço. A parcela mais significativa é da
+esquerda para a direita. A separação e definição da parcela de rede será feita pela máscara de
+rede. CORRETO
+III. Essa é a ideia. Depois que se separa os bits de máscara, o restante será bit para host. E assim,
+cada dispositivo terá seu endereço próprio e exclusivo, dentro do mesmo segmento de rede.
+CORRETO
+Gabarito: E
+16. FGV/TJDFT/Segurança de TI/2022
+A divisão de conectividade está implementando um novo segmento de rede local para um
+novo departamento que está sendo criado no Tribunal de Justiça. Durante esse processo
+foi alocado o endereço 10.9.80.0/20 para a rede do novo departamento. Para que a divisão
+de conectividade termine sua tarefa, os endereços do último host válido e seu endereço de
+broadcast são, respectivamente:
+A 10.9.93.254 - 10.9.93.255;
+B 10.9.94.254 - 10.9.94.255;
+C 10.9.95.254 - 10.9.95.255;
+D 10.9.96.254 - 10.9.96.255;
+E 10.9.97.254 - 10.9.97.255;
+Comentários:.
+A questão traz a referência de cálculo de hosts a partir do terceiro octeto, por ser um /20.
+Assim, é importante ter em mente esse cálculo para se chegar ao início e fim de cada
+subrede.
+Desse modo, trabalhando no terceiro octeto, temos que estão sendo utilizados 4 bits para
+rede, pois temos 8 bits do primeiro octeto, mais 8 bits do segundo octeto e 4 bits do
+terceiro octeto, que totalizam 20 bits, como notação /20. Logo, sobram 4 bits do terceiro
+octeto.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 78
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 79 ---
+André Castro
+Aula 05 - André Castro
+Assim, na ótica do terceiro octeto, temos que 2^4 = 16. Cada parcela de cada subrede do
+terceiro octeto deverá respeitar o tamanho de 16 saltos.
+Portanto, temos: 0, 16, 32, 48, 64, 80, 96... Vejam que, de fato, o 80 no terceiro octeto é o
+início de uma subrede. A próxima, começa em 96, o que quer dizer, que a anterior, termina
+em 95. Então, 95, é o valor final do terceiro octeto para a subrede 80.
+Já no quarto octeto, para complementar o nosso cálculo, devemos completar com bits 1’s
+para chegarmos ao endereço de broadcast. Como o quarto octeto é completo para host,
+teremos o valor de 255.
+Assim, o endereço de broadcast será 10.9.95.255. Se este é o broadcast, um endereço a
+menos corresponde ao último endereço de host disponível, que será 10.9.95.254.
+Gabarito: C
+17. FGV - 2022 - Prefeitura de Manaus - AM - Analista de Suporte de Tecnologia da
+Informação
+Um equipamento de um laboratório foi configurado para usar endereço IPv4 10.11.3.12,
+com uma máscara de rede /18.
+O endereço de broadcast dessa rede é
+A 10.11.255.255
+B 10.10.255.255
+C 10.11.63.255
+D 10.11.0.0
+E 10.11.127.255
+Comentários:.
+Observem a tendência da banca FGV em concursos diferentes, explorando o cálculo no
+terceiro octeto.
+Desse modo, vamos novamente. Agora, temos um /18, o que quer dizer que estão sendo
+utilizados somente 2 bits do terceiro octeto para rede. Assim, sobra 6 bits para endereços, o
+que leva a um total de 2^6=64.
+Assim, teremos: 0, 64, 128 e 192, como endereços de rede no terceiro octeto. Se o
+endereço do dispositivo do enunciado é 10.11.3.12, temos que o número 3 no terceiro
+octeto indica que ele faz parte da rede 10.11.0.0/18.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 79
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 80 ---
+André Castro
+Aula 05 - André Castro
+Assim, a segunda subrede tem o terceiro octeto começando em 64, o que nos leva,
+portanto, que o número final da subrede anterior é 63.
+Com isso, resolvemos a questão, pois a única opção que possui 63 no terceiro octeto é a
+letra C. Lembrando que para se chegar no endereço de broadcast, deve-se completar os
+bits de host com 1’s. Isso leva ao preenchimento completo do quarto octeto, portanto, o
+quarto octeto teria o valor equivalente a 255.
+Gabarito: C
+18. FGV - 2021 - Banestes - Analista em Tecnologia da Informação - Suporte e
+Infraestrutura
+Sérgio trabalha como administrador de redes em uma entidade financeira e precisa
+segmentar os endereços de rede de sua nova filial com o mínimo de desperdício de
+endereços IP (Internet Protocol). A filial possui 3 departamentos (Recursos Humanos,
+Integração e Financeiro), que necessitarão, respectivamente, de 1.024, 256 e 8 endereços.
+Sabe-se que existem 2.048 endereços disponíveis e que o endereçamento IP se inicia em
+10.9.0.0.
+Para segmentar a rede, Sérgio deve dividir os endereços pelos departamentos em:
+A Recursos Humanos 10.9.0.0 – 10.9.3.255 com máscara de subnet 255.255.252.0, na
+Integração 10.9.4.0 – 10.9.5.255 com máscara de subnet 255.255.254.0 e no Financeiro
+10.9.6.0 – 10.9.6.7 com máscara de subnet 255.255.255.248;
+B Recursos Humanos 10.9.0.0 – 10.9.3.255 com máscara de subnet 255.255.252.0, na
+Integração 10.9.4.0 – 10.9.4.255 com máscara de subnet 10.9.4.0/24 e no Financeiro
+10.9.5.0 – 10.9.5.255 com máscara de subnet 255.255.255.0;
+C Recursos Humanos 10.9.0.0 – 10.9.4.255 com máscara de subnet 255.255.252.0, na
+Integração 10.9.5.0 – 10.9.5.255 com máscara de subnet 255.255.255.0 e no Financeiro
+10.9.6.0 – 10.9.6.7 com máscara de subnet 255.255.255.248;
+D Recursos Humanos 10.9.0.0 – 10.9.4.255 com máscara de subnet 10.9.0.0/24, na
+Integração 10.9.5.0 – 10.9.5.255 com máscara de subnet 10.9.4.0/24 e no Financeiro
+10.9.6.0 – 10.9.6.7 com máscara de subnet 255.255.255.248;
+E Recursos Humanos 10.9.0.0 – 10.9.3.255 com máscara de subnet 255.255.252.0, na
+Integração 10.9.4.0 – 10.9.4.255 com máscara de subnet 10.9.4.0/24 e no Financeiro
+10.9.5.0 – 10.9.5.7 com máscara de subnet 255.255.255.248.
+Comentários:
+Vejam que a FGV realmente não alivia nesse quesito, agora, com uma questão de VLSM,
+onde há necessidade de se criar subredes com capacidades diferentes. Primeiro ponto de
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 80
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 81 ---
+André Castro
+Aula 05 - André Castro
+atenção é que quando o enunciado fala que serão necessários 1024, 256 e 8 endereços,
+vejam que esse é o total de cada subrede, já incluídos os endereços de rede e subrede.
+Então começamos sempre pela maior necessidade, que é 1024. Temos que 2^10 = 1024.
+Isso quer dizer que teremos 10 bits para hosts, e 22 bits para rede. Logo, teremos 2 bits do
+terceiro octeto sendo utilizado para host. Por isso um /22. Assim, na perspectiva do terceiro
+octeto, tendo a primeira rede começando em 0, temos que esta termina em 3, pois a
+próxima subrede já iniciará no número 4.
+Portanto, para nossa primeira subrede de Recursos Humanos, com 1024 hosts, teremos de
+10.9.0.0 – 10.9.3.255/22, que leva a uma máscara 255.255.252.0.
+Bom, a próxima subrede iniciará em 10.9.4.0. Agora, temos uma necessidade de 256
+endereços. Essa quantidade é 2^8 = 256. Ou seja pessoal, todo o último octeto será
+necessário para suportar essa rede. Assim, ela se inicia em 10.9.4.0 e vai até 10.9.4.255/24,
+que define uma máscara 255.255.255.0.
+Na última necessidade, temos que a próxima subrede começa em 10.9.5.0. Se a
+necessidade agora é somente 8 endereços, nos restringimos à subrede dentro do quarto
+octeto. Temos que 2^3=8. Então cada subrede terá 8 endereços. Se a primeira começa em
+0, a segunda começa em 8. Quer dizer que a primeira deve terminar, portanto, em 7.
+Assiim, a terceira subrede será 10.9.5.0 – 10.9.5.7/29, o que leva a uma máscara
+255.255.255.248.
+Gabarito: E
+19. FGV/TJDFT/Segurança de TI/2022
+A empresa World Coorp está com problemas de alocação de endereços IPs em sua rede local. A
+intenção é reduzir o número de IPs sendo utilizado e a técnica selecionada foi o NAT (Network
+Address Translation). Isso permite que uma máquina da rede local tenha um endereço privado,
+também conhecido como não roteável que, ao sair para a Internet, deve ser convertido para um
+endereço roteável. Para que a empresa possa utilizar o NAT, a faixa de endereços da rede
+interna deve ser:
+A 127.0.0.1/16;
+B 169.254.0.0/16;
+C 186.45.123.69/24;
+D 192.168.0.0/16;
+E 198.133.219.25/24.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 81
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 82 ---
+André Castro
+Aula 05 - André Castro
+Questão bem tranquila, certo pessoal? Todas as outras faixas são totalmente aleatórias e nem
+sequer geram confusão com as faixas existentes. Então, para lembrarmos:
+Classe A: 10.0.0.0/8 – 10.0.0.0 a 10.255.255.255 (16.177.216 hosts)
+Classe B: 172.16.0.0/12 – 172.16.0.0 a 172.31.255.255 (1.048.576 hosts)
+Classe C: 192.168.0.0/16 – 192.168.0.0 a 192.168.255.255 (65.536 hosts)
+Gabarito: D
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 82
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 83 ---
+André Castro
+Aula 05 - André Castro
+L Q – P IPV4 - CESGRANRIO
+ISTA DE UESTÕES ROTOCOLO
+1. (CESGRANRIO - Ana Desenv (AgeRIO)/AgeRIO/Tecnologia da Informação/2023)
+A estação de uma rede IPv4 possui o seguinte endereço: 200.128.164.226. A máscara dessa rede
+é 255.255.255.192.
+Assim sendo, o prefixo da rede IPv4 na qual o host está ligado é
+a) 200.128.164.0
+b) 200.128.164.64
+c) 200.128.164.128
+d) 200.128.164.192
+e) 200.128.164.224
+2. (CESGRANRIO - Tec Cien (BASA)/BASA/Tecnologia da Informação/2022)
+O endereço IPv4 de uma estação de trabalho é formado por uma parte que identifica a rede e
+por outra parte que identifica o host da rede.
+Adotando-se a notação CIDR (Classless Inter-Domain Routing), o prefixo da rede do endereço
+IPv4 10.131.87.243/27 é o
+a) 10.131.87.0
+b) 10.131.87.128
+c) 10.131.87.192
+d) 10.131.87.224
+e) 10.131.87.240
+3. (CESGRANRIO - PNS (ELETRONUCLEAR)/ELETRONUCLEAR/Engenheiro de
+Telecomunicações/2022)
+O protocolo IP pode estar envolvido em tipos de comunicação unicast, anycast, multicast e
+broadcast.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 83
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 84 ---
+André Castro
+Aula 05 - André Castro
+No contextomulticast,
+a) cada roteador no domínio tem uma tabela que define uma árvore de rota mais longa para um
+destino exclusivo.
+b) cada roteador envolvido precisa construir uma árvore de rota mais curta para cada grupo.
+c) o roteador encaminha o pacote recebido por meio exclusivamente de uma única interface.
+d) o roteador encaminha os pacotes recebidos por meio de uma interface única de diversas
+origens.
+e) os roteadores usam um tipo de comunicação, em que existem exclusivamente uma origem e
+um destino, numa relação um-para-um.
+==9c109==
+4. (CESGRANRIO - Tec Cien (BASA)/BASA/Tecnologia da Informação/2021))
+O endereçamento IPv4 tem uma faixa de endereços reservada para multicasting IP.
+Nessa faixa de endereços, a quantidade de bits reservada para identificar o grupo multicast é
+a) 30
+b) 29
+c) 28
+d) 27
+e) 26
+5. CESGRANRIO - 2019 - UNIRIO - Técnico em Tecnologia da Informação
+Na arquitetura da internet, também conhecida como Arquitetura do IETF, há uma camada
+conhecida como “Camada Inter-redes”, na qual se utiliza o protocolo
+A) IP, que fornece um serviço de datagrama
+B) IP, que fornece um serviço de circuito virtual
+C) HTTP, que fornece um serviço de datagrama
+D) TCP, que fornece um serviço de circuito virtual
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 84
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 85 ---
+André Castro
+Aula 05 - André Castro
+E) UDP, que fornece um serviço de datagrama
+G
+ABARITO
+01 02 03 04 05
+D D B C A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 85
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 86 ---
+André Castro
+Aula 05 - André Castro
+L Q – P IPV4 - CESPE
+ISTA DE UESTÕES ROTOCOLO
+1. CESPE / CEBRASPE - 2024 - TSE - Técnico Judiciário – Área: Apoio Especializado –
+Especialidade: Programação de Sistemas
+Na arquitetura TCP/IP, a camada de rede da Internet é responsável pela movimentação de
+datagramas (pacotes da camada de rede) de um hospedeiro para outro.
+2. CEBRASPE (CESPE) - AIS (EMPREL)/EMPREL/Redes/2023 TI - Redes de Computadores
+Para dividir uma rede típica classe C em outras duas sub-redes, é correto utilizar uma máscara de
+redes que, em quantidade de bits, seja equivalente a
+a) \23.
+b) \24.
+c) \25.
+d) \26.
+e) \27.
+3. CESPE / CEBRASPE - 2023 - MPE-RO - Analista de Suporte Computacional
+Se, para permitir a criação de outras sub-redes no futuro, uma rede de comunicação deve
+suportar pelo menos 60.000 endereços, a sua máscara de rede, nesse caso, deverá ter
+a) 24 bits.
+b) 22 bits.
+c) 20 bits.
+d) 18 bits.
+e) 16 bits.
+4. CESPE – TCE-PR/Analista de Controle – Área TI/2016
+Em comunicações típicas de redes TCP/IP, ao detectar que o campo tempo de vida (TTL) de um
+datagrama contém o valor zero, o roteador
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 86
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 87 ---
+André Castro
+Aula 05 - André Castro
+a) interrompe o fluxo de mensagens a que pertence o datagrama até que receba da origem uma
+atualização com o novo valor do TTL.
+b) descarta o datagrama e envia para a sua origem uma mensagem ICMP indicando tempo
+excedido.
+c) ignora o valor do TTL e encaminha o datagrama ao destinatário original, que fará o tratamento
+da condição detectada.
+d) encaminha o datagrama a um roteador da rede paralela que executa os protocolos de
+tratamento de erros.
+e) reinicia o valor do TTL com 255 e encaminha o datagrama ao próximo nó de roteamento.
+5. (CESPE – TCE-PR/Analista de Controle – Área TI/2016) Em comunicações típicas de redes
+TCP/IP, ao detectar que o campo tempo de vida (TTL) de um datagrama contém o valor zero, o
+roteador
+a) interrompe o fluxo de mensagens a que pertence o datagrama até que receba da origem uma
+atualização com o novo valor do TTL.
+b) descarta o datagrama e envia para a sua origem uma mensagem ICMP indicando tempo
+excedido.
+c) ignora o valor do TTL e encaminha o datagrama ao destinatário original, que fará o tratamento
+da condição detectada.
+d) encaminha o datagrama a um roteador da rede paralela que executa os protocolos de
+tratamento de erros.
+e) reinicia o valor do TTL com 255 e encaminha o datagrama ao próximo nó de roteamento.
+6. (CESPE - MPU/Técnico Administrativo/Tecnologia da Informação e Comunicação/2013) O
+protocolo IP utiliza a estratégia de melhor esforço, não apresentando desempenho
+determinístico.
+7. (CESPE - TJ TRT17/Apoio Especializado/Tecnologia da Informação/2013) No cabeçalho do
+IPv4, o campo TOS (Type Of Service) é utilizado para prover serviços diferenciados por meio de
+marcação de pacotes e para mecanismos de qualidade de serviço.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 87
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 88 ---
+André Castro
+Aula 05 - André Castro
+8. (CESPE - TJ CNJ/Apoio Especializado/Programação de Sistemas/2013) Os servidores de
+aplicações web que são expostos para a Internet deverão receber os endereços IP abaixo.
+Classe A: 10.0.0.0 até 10.255.255.255
+Classe B: 172.16.0.0 até 172.31.255.255
+Classe C: 192.168.0.0 até 192.168.255.255
+9. (CESPE - CNJ/Apoio Especializado/Análise de Sistemas/2013) Um segmento de rede que
+possua o endereçamento 200.181.5.176/28 tem capacidade para atuar, simultaneamente, com
+até 62 computadores.
+10. (CESPE - ERSPT (ANATEL)/Engenharia==9c109== /2014) Em um sistema IPv4, considerando uma
+subrede definida pelo prefixo 224.67.3.192/26, é possível definir dois hosts distintos, nessa
+subrede, com os endereços 224.67.3.23 e 224.67.3.198.
+11. (CESPE – TJ-SE/Analista Judiciário – Redes/2014) A direção de uma empresa cuja sede
+passará de um edifício de dois andares para outro de oito andares solicitou à equipe de
+informática a implementação de uma nova faixa de endereços IP para atender a demanda de
+conexão, haja vista que o número de computadores aumentará de 60 para 240 e deverá haver
+30 máquinas por andar. O atual endereço de rede de classe C da empresa é 200.100.67.0/24; na
+nova configuração, em cada andar haverá uma sub-rede.
+Considerando a situação hipotética acima, julgue os próximos itens, relativos aos conceitos de
+redes de computadores, sub-redes e endereçamento IP.
+A seguir, apresenta-se a máscara de rede que deverá ser utilizada para o atendimento da nova
+configuração.
+11111111.11111111.11111111.11110000
+12. (CESPE – TJ-SE/Analista Judiciário – Redes/2014) Considere o enunciado da questão
+anterior.
+O endereço IP 200.100.67.255 deverá ser o endereço do gateway padrão a ser utilizado por
+todas as máquinas.
+13. (CESPE – TJ-SE/Analista Judiciário – Redes/2014) Considere o enunciado da questão
+anterior.
+O endereço IP de broadcast da segunda sub-rede deverá ser 200.100.67.63.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 88
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 89 ---
+André Castro
+Aula 05 - André Castro
+14. (CESPE-TRE-RJ/Técnico Judiciário/2012) O protocolo IP garante a transferência confiável
+da informação, executando funções de detecção e recuperação de erros.
+15. (CESPE – Correios/Analista de Correios/2011) O protocolo IP (Internet protocol) é
+responsável pelo endereçamento das estações nas redes de comunicação. Com a crescente
+demanda por novos acessos e serviços de comunicações, o número de endereços IP disponíveis
+vem-se esgotando, o que levou a IETF (Internet Engineering Task Force) a aumentar os
+endereços IP de 64 bits, na versão 4, para 128 bits, na versão 6.
+16. (CESPE – Correios/Analista de Correios/2011) O protocolo IP tem a capacidade de
+controlar a conexão, verificando erros e reenviando pacotes, se necessário.
+17. (CESPE – TJ-ES/Analista Judiciário – Análise de Sistemas/2011) No datagrama Ipv4, o
+campo TTL indica o tempo máximo de vida do datagrama; o campo protocolo especifica, por
+meio de código numérico, o protocolo que pediu o envio do datagrama; e o checksum é um
+campo usado para verificar se o datagrama está ou não corrompido, tendo como base os valores
+presentes no cabeçalho e no campo de dados.
+18. (CESPE – ABIN/Agente Técnico de Inteligência/2010) A partir da máscara de sub-rede, é
+possível determinar a quantidade máxima de endereços IP.
+19. (CESPE – TRT-21ª Região/Técnico Judiciário – TI/2010) O protocolo IP é um exemplo de
+protocolo não orientado à conexão que se encaixa na camada de rede do modelo de referência
+OSI.
+20. (CESPE – SECONT-ES/Auditor do Estado – TI/2009) Os endereços IP 10.1.120.1 e
+10.1.130.1 pertencerão à mesma rede se utilizarem a máscara 225.255.192.0.
+21. (CESPE – DETRAN-DF/Analista de Sistemas/2009) O internet protocol (IP) admite a
+interconexão de várias tecnologias de rede em uma única inter-rede lógica.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 89
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 90 ---
+André Castro
+Aula 05 - André Castro
+22. (CESPE – TCU/Analista de Controle Interno – TI/2008) Um administrador de rede, ao
+orientar um usuário com dificuldades na configuração de endereçamento IP de sua estação de
+trabalho, informou-o que os números binários que correspondem à máscara de sub-rede e ao
+endereço IP da estação de trabalho são ambos números de 32 bits e que a identificação da
+estação de trabalho do usuário na rede é obtida por meio de uma operação booleana AND
+entre cada bit da máscara e cada bit correspondente ao endereço IP da estação de trabalho.
+23. (CESPE – STJ/Técnico Judiciário – TI/2015) TTL (time to live) é um campo do protocolo IP
+(internet protocol) que determina o tempo que o pacote de dados pode permanecer na rede
+antes que o equipamento de rede o destrua.
+Esse procedimento evita o congestionamento da rede pelos pacotes de dados perdidos.
+24. (CESPE – TRE/RS / Analista Judiciário/2015) Com relação a endereçamento IP e
+protocolos da família TCP/IP v4, assinale a opção correta.
+a) O endereço 11000001.10000011.00011011.11111111 pertence à classe B e corresponde ao
+endereço IP do gateway padrão de todos os nodos da rede em questão.
+b) O uso de sub-redes adiciona um nível de hierarquia intermediário no endereçamento IP.
+c) O número de endereços IP, no bloco em que um dos endereços IP é 140.120.84.24/20, é
+2.048.
+d) Uma comunicação broadcast em nível global é uma técnica utilizada quando há a necessidade
+de sincronização de servidores DNS primários.
+e) A binária e a decimal são as únicas notações existentes para a representação de um endereço
+IP.
+25. (CESPE – TRE/RS / Técnico Judiciário/2015) No endereçamento IPv4, os endereços são
+agrupados em classes (de A a E), os bites iniciais dos endereços possuem uma ordem de
+apresentação, e cada grupo de bites é formado a partir do número de hosts e de redes.
+Considerando essas informações, é correto afirmar que
+a) a classe C possui 21 bytes para a rede e para 16 hosts.
+b) os endereços da classe A iniciam-se com 10.
+c) os endereços da classe C iniciam-se com 110.
+d) a classe B possui 21 bites para a rede e para 8 hosts.
+e) a classe A tem 14 bites para a rede e para 16 hosts.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 90
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 91 ---
+André Castro
+Aula 05 - André Castro
+26. (CESPE – TJDFT/Analista Judiciário – Análise de Sistemas/2015) Se dois roteadores
+devem ser endereçados para se comunicar a partir da interface de rede de cada um deles, uma
+máscara de rede com tamanho de 30 bits poderá ser utilizada.
+27. (CESPE – TJDFT/Analista Judiciário – Análise de Sistemas/2015) Considere que, em uma
+rede classe C, se disponha de 24 bits para endereçar os ativos computacionais. Considere, ainda,
+que seja necessário segmentar os endereços em sub-redes que atendam até vinte e nove ativos
+computacionais. Nessa situação, a máscara de cada sub-rede será de, no máximo, 28 bits.
+28. (CESPE – FUNPRESP/ Área 8/2016) O IPv4 pode ser dividido em endereços de classe A,
+B ou C, os quais, ao serem combinados com uma máscara de rede, aumentam ou diminuem a
+quantidade de hosts por uma sub-rede.
+29. (CESPE – FUNPRESP/ Área 8/2016) O IPv4 é orientado a conexão e trabalha com o
+conceito de circuitos virtuais dedicados.
+30. (CESPE – TRE-PE/Área 1 – Operação de Computadores/2016 - ADAPTADA) O endereço
+IP 164.41.66.22 define, exclusivamente, um host em uma rede local, mas não em nível global,
+como é o caso da Internet.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 91
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 92 ---
+André Castro
+Aula 05 - André Castro
+G
+ABARITO
+4. 5. 6.
+1. 2. 3.
+C C E B B C
+10. 11. 12.
+7. 8. 9.
+C E E E E E
+16. 17. 18.
+13. 14. 15.
+C E E E E C
+22. 23. 24.
+19. 20. 21.
+C E C E E B
+28. 29. 30.
+25. 26. 27.
+C C E C E E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 92
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 93 ---
+André Castro
+Aula 05 - André Castro
+L Q – P IPV4 - FCC
+ISTA DE UESTÕES ROTOCOLO
+1. FCC - AJ TRT18/TRT 18/Apoio Especializado/Tecnologia da Informação/2023
+O primeiro endereço IPv4 válido e o broadcast da segunda sub-rede criada a partir do endereço
+IP 172.18.18.0 /28 são, respectivamente,
+a) 172.18.18.17 e 172.18.18.31
+b) 172.18.18.9 e 172.18.18.15
+c) 172.18.18.33 e 172.18.18.63
+d) 172.18.18.65 e 172.18.18.127
+e) 172.18.18.5 e 172.18.18.7
+2. FCC – TRT-MG/Técnico Judiciário – TI/2015
+A rede de computadores mais conhecida atualmente é a internet, na qual são utilizados os
+protocolos do conjunto TCP/IP. Nesse conjunto, o IPv4, utilizado para a identificação de
+computadores e no processo de roteamento, possui o comprimento, em bits, de
+a) 24.
+b) 54.
+c) 32.
+d) 64.
+e) 48.
+3. (FCC - AJ TRF4/Apoio Especializado/Informática/2014) O protocolo IP (Internet Protocol),
+em sua versão 4, possui 32 bits para identificar um endereço IP. Para facilitar o processo de
+roteamento, os endereços IPs foram divididos em Classes, sendo que a identificação da Classe IP
+de um datagrama IP é feita a partir dos primeiros bits, à esquerda, do endereço IP. Assim, uma
+correta identificação de Classe, e dos respectivos primeiros bits do endereço IP, é a apresentada
+em
+a) Classe B − 11.
+b) Classe C − 01.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 93
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 94 ---
+André Castro
+Aula 05 - André Castro
+c) Classe B − 10.
+d) Classe A – 11.
+e) Classe C − 10.
+4. (FCC – TRT 1ª Região/Técnico Judiciário/2014) O técnico em rede de computadores deve
+configurar os IPs fixos e reais dos computadores da rede local de computadores (LAN) da
+empresa em que atua. Considerando que a máscara de sub-rede utilizada na LAN é Classe C e
+que um dos IPs válidos possui o valor: 144.156.108.201, outro IP que pode ser utilizado nessa
+LAN é
+a) 144.156.108.1
+b) 104.156.108.201
+c) 144.156.208.1
+d) 244.256.208.101
+e) 144.256.108.101
+5. (FCC – TJ TRF1/Operação de Computadores/2011) Em uma rede TCP/IP, ele é um
+endereço IP que executa o loopback no espaço de endereços Ipv4:
+a) 127.0.0.1
+b) 10.0.0.1
+c) 10.0.1.1
+d) 192.168.0.1
+e) 192.168.1.1
+6. (FCC - TJ TRE SP/Apoio Especializado/Operação de Computadores/2012) Uma faixa de
+endereços IP que pode ser usada com segurança ao se configurar uma rede privada com NAT é:
+a) 11.0.0.0/8
+b) 11.0.0.0/16
+c) 161.148.0.0/16
+d) 192.168.0.0/16
+e) 198.162.0.0/16
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 94
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 95 ---
+André Castro
+Aula 05 - André Castro
+7. (FCC – TRT16/Tecnologia da Informação/2014) Atenção: Para responder à questão,
+considere o texto abaixo.
+Um Analista de Redes de Computadores deve planejar a instalação física e a configuração lógica
+de uma rede local de computadores do ambiente de escritório do Tribunal Regional do Trabalho
+da 16ª Região. Dentre as especificações recebidas, estão: a área total do escritório é de 200 m2,
+a rede deve interligar 30 computadores, o uso dos computadores é para aplicativos típicos de
+escritório e TRT da 16ª Região contratou o serviço de acesso (provedor) para 100 Mbps.
+Após a finalização das escolhas do cabeamento e dos equipamentos, o Analista decidiu
+configurar logicamente a rede utilizando o conceito de sub-rede na rede local e otimizar o seu
+desempenho. Para que a sub-rede criada acomode todos os 30 computadores, a máscara de
+sub-rede utilizada deve ser:
+a) 255.255.255.252
+b) 255.255.255.240
+c) 255.255.255.224
+d) 255.255.255.192
+e) 255.255.255.255
+8. (FCC – TJ-AP/Analista Judiciário – TI/2014) Em relação ao endereçamento IP no modelo
+TCP/IP é correto afirmar:
+a) Os endereços IP incluem duas informações: o endereço da rede e o endereço do host dentro
+dela. Em uma rede doméstica, por exemplo, seria possível utilizar os endereços "192.168.1.1",
+"192.168.1.2" e "192.168.1.3", em que o "192.168.1." é o endereço da rede e o último número
+(1, 2 e 3) identifica os 3 computadores que fazem parte dela.
+b) No IPV4, os endereços IP são compostos por 5 blocos de 8 bits (40 bits no total), que são
+representados através de números de 0 a 255 (cobrindo as 256 possibilidades permitidas por 8
+bits).
+c) As faixas de endereços começadas com "10", "192.168" ou de "172.16" até "172.31" são
+reservadas para uso na internet e por isso não são usadas em redes locais. Os roteadores que
+compõem a internet são configurados para aceitar somente pacotes provenientes destas faixas
+de endereços.
+d) Em uma empresa, é possível ter apenas 3 segmentos diferentes: um para a rede cabeada,
+outro para a rede wireless e outro para a internet. O roteador, nesse caso, teria 2 interfaces de
+rede (uma para cada um dos 2 segmentos), já que para a internet não é necessário.
+e) Dentro de redes locais não é possível usar máscaras iguais para utilizar os endereços IP
+disponíveis, então é importante que todos os computadores da rede sejam configurados com
+máscaras diferentes, pois, caso contrário, haverá problemas de conectividade.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 95
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 96 ---
+André Castro
+Aula 05 - André Castro
+9. (FCC – MPE-MA/Analista Ministerial – Rede e Infraestrutura/2013) No protocolo ICMP, a
+não ser que sejam descritos por formatos individuais, os campos do cabeçalho internet (internet
+header) são:
+I. Versão.
+II. IHL (Internet Header Length).
+III. Tipo de Serviço.
+IV. Tamanho Total.
+V. Tempo de Vida (Time To Live).
+VI. Protocolo.
+VII. Checksum.
+==9c109==
+Pode-se afirmar que fazem parte do internet header os campos descritos em
+a) IV, V, VI e VII, apenas
+b) I, V e VII, apenas.
+c) I, II, V e VI, apenas.
+d) I, II, III, IV, V, VI e VII
+e) II, III, V, VI e VII, apenas.
+10. (FCC – CAIXA DESENVOLVIMENTO/Analista de Sistemas/2011) No endereçamento IP
+(IPv4), a faixa compreendida entre 127.0.0.0 a 127.255.255.255, inclusive os extremos, tem seu
+uso classificado como
+a) documentação e exemplos
+b) realimentação, indicam a própria máquina.
+c) conversão IPv4 em IPv6.
+d) conversão IPv6 em IPv4.
+e) dispositivo para teste da rede.
+11. (FCC – TRT – 7ª Região (CE)/Analista Judiciário – TI/2009) Para se determinar qual a parte
+correspondente à identificação da rede e qual a parte do endereço IP que corresponde à
+identificação de Host o TCP/IP utiliza o método
+a) DNS.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 96
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 97 ---
+André Castro
+Aula 05 - André Castro
+b) IPv6.
+c) classe de IP.
+d) máscara de subrede.
+e) default gateway.
+12. (FCC – TRT – 18ª Região (GO)/Analista Judiciário – TI/2013) Um datagrama é um formato
+de pacote definido pelo:
+a) TCP. O parâmetro utilizado para a verificação do descarte, ou não, de um datagrama é o
+TRACEROUTE.
+b) IP. O parâmetro utilizado para a verificação do descarte, ou não, de um datagrama é o TOS.
+c) IP. O parâmetro utilizado para a verificação do descarte, ou não, de um datagrama é o TTL.
+d) HTTP. O parâmetro utilizado para a verificação do descarte, ou não, de um datagrama é o TTL.
+e) TCP. O parâmetro utilizado para a verificação do descarte, ou não, de um datagrama é TOS.
+13. (FCC – TRT – 15ª Região/Analista Judiciário – TI/2015) O administrador de uma rede local
+de computadores (LAN) deve utilizar endereços IPv4, Classe C, para identificar os computadores
+da LAN. Um endereço IP que pode ser utilizado nessa LAN é:
+a) 20.20.100.201
+b) 210.10.20.120
+c) 143.20.10.200
+d) 190.10.10.100
+e) 100.20.107.101
+14. (FCC - TRT-RS/Analista Judiciário/2015) cabeçalho do protocolo IPv4 possui o campo
+denominado TTL (Time to Live) utilizado para configurar
+a) o máximo número de saltos entre roteadores para evitar que um pacote fique indefinidamente
+na rede.
+b) a data/hora que o pacote foi processado e transmitido pelo roteador origem da rede.
+c) o máximo tempo (em milissegundos) que o pacote deve permanecer na rede para evitar o
+congestionamento.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 97
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 98 ---
+André Castro
+Aula 05 - André Castro
+d) a data/hora que o pacote deve ser descartado caso não tenha alcançado o destino.
+e) o mínimo tempo (em milissegundos) que o pacote deve permanecer na rede para evitar a não
+entrega.
+15. (FCC – TJ-AP/Analista Judiciário – TI/2014) O processo de envio de informações pela
+internet é realizado por meio do encaminhamento dos datagramas IPs, pelos roteadores, através
+das redes interconectadas. Para evitar que um datagrama fique indefinidamente circulando pela
+rede, o roteador utiliza a informação do campo do protocolo IPv4 denominado
+a) Offset.
+b) Flags.
+c) IHL.
+d) TTL.
+e) ToS.
+16. (FCC – TCE-CE/Técnico de Controle Externo – Auditoria de TI/2015) Utilizando um
+endereço de rede IPv4, para criar 30 sub-redes com 6 hosts cada, deve-se utilizar a máscara
+Classe C 255.255.255.
+a) 224.
+b) 252.
+c) 192.
+d) 240.
+e) 248.
+17. (FCC – TRT 15ª Região/Técnico Judiciário – TI/2015) Um técnico de informática deseja
+identificar se a placa de rede de um computador que utiliza o recurso DHCP para obter o
+endereço IP está funcionando. Para verificar se a placa responde à requisição do comando ping,
+o técnico deve executar o comando para o endereço
+a) 1.1.1.1
+b) 192.168.0.1
+c) 127.0.0.1
+d) 255.255.255.0
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 98
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 99 ---
+André Castro
+Aula 05 - André Castro
+e) 255.255.255.255
+18. (FCC – ManausPrev/Analista Previdenciário/2015) Cada endereço IPv4 que identifica
+computadores em uma rede é composto por 32 bits separados em 4 octetos. Para permitir que
+o destinatário de pacotes IP diferencie a parte que identifica a rede da parte que identifica o
+host são utilizadas máscaras geralmente no formato ..I.... , em que x é igual a ..II.. para a porção
+do endereço correspondente à rede.
+As lacunas I e II são preenchidas correta e, respectivamente, com
+a) 255.x.x.x e 255.
+b) 192.x.x.x e 192.
+c) 128.x.x.x e 128.
+d) 223.x.x.x e 223.
+e) 254.x.x.x e 254.
+19. (FCC – MPE – PB/ Administrador de Redes/2015) Um Administrador de Redes precisa
+criar 2 sub-redes com 62 hosts cada, a partir de um endereço IPv4 classe C. Para isso terá que
+utilizar a máscara 255.255.255.
+a) 192.
+b) 256.
+c) 224.
+d) 236.
+e) 248.
+20. (FCC – MPE – PB/ Administrador de Redes/2015) Quando o usuário clica em um link de
+uma página web, o navegador cria um comando get web page entregue à camada de transporte
+do navegador, na qual o TCP acrescenta várias informações de cabeçalho a serem utilizadas pelo
+software do TCP na extremidade receptora. O pacote então é enviado para a camada de rede
+na qual o IPv4 acrescenta seu cabeçalho, que é composto por diversos campos de 8 bits, dentre
+eles,
+a) Time to Live (TTL), que ajuda a prevenir que os datagramas persistam em uma rede, limitando
+a vida de um datagrama.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 99
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 100 ---
+André Castro
+Aula 05 - André Castro
+b) Hop Limit, que indica o número máximo de saltos que o datagrama pode dar antes de ser
+descartado.
+c) Traffic Class, usado para assinalar a classe de serviço a que o pacote pertence.
+d) Payload Length, que define o volume de dados em bytes que o pacote transporta.
+e) Next Header, que é usado para especificar o tipo de informação seguinte ao cabeçalho
+corrente.
+21. (FCC – MPE – PB/ Administrador de Redes/2015) Um Técnico que trabalha na área de
+Suporte de TI foi solicitado a criar sub-redes com hosts em cada uma delas, a partir de um
+endereço IPv4 classe C cuja máscara é 255.255.255.224.
+O uso da máscara 255.255.255.224 permite afirmar corretamente que
+a) será possível criar no máximo 6 sub-redes.
+b) cada número decimal da máscara equivale a 16 bits.
+c) será possível definir no máximo 62 hosts em cada sub-rede.
+d) o técnico terá que utilizar 255.224 para definir o número de hosts de cada sub-rede.
+e) não é possível definir o número máximo de hosts permitidos em cada sub-rede.
+22. (FCC – TRT -14ª Região (RO e AC)/Analista Judiciário – TI/2016) A partir de um endereço
+IP 192.168.2.0/27 de uma rede classe C com máscara 255.255.255.224 podem ser criadas até
+8 sub-redes com até 30 hosts utilizáveis cada. Na segunda sub-rede, o endereço de rede e de
+broadcast serão, respectivamente,
+a) 192.168.2.0/27 − 192.168.2.31/27
+b) 192.168.2.128/27 − 192.168.2.159/27
+c) 192.168.2.32/27 − 192.168.2.63/27
+d) 192.168.2.96/27 − 192.168.2.127/27
+e) 192.168.2.64/27 − 192.168.2.95/27
+23. (FCC – TRT -14ª Região (RO e AC)/Técnico Judiciário – TI/2016) Sobre um endereço IPv4
+classe C cuja máscara é 255.255.255.192, é correto afirmar:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 100
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 101 ---
+André Castro
+Aula 05 - André Castro
+a) Trata-se de uma rede /25, que permitirá a criação de até 14 sub-redes com 14 hosts cada.
+b) Serão usados 26 bits para a rede e 6 bits para os hosts, no caso da criação de sub-redes.
+c) O endereço IP é /30, permitindo criar até 6 sub-redes com 30 hosts cada.
+d) Dos 32 bits disponíveis, 26 poderão ser utilizados para criar até 64 sub-redes.
+e) O endereço IP é /28, permitindo criar sub-redes de Classe C com até 14 hosts cada.
+24. (FCC – TRT – 23ª Região (MT)/Técnico Judiciário – TI/2016) Uma rede local de
+computadores (LAN) com endereços IPv4 Classe C utiliza a máscara de sub-rede:
+255.255.255.192 o que permite a coexistência de hosts na LAN na quantidade máxima de
+a) 126.
+b) 32.
+c) 30.
+d) 16.
+e) 62.
+25. (FCC – TRT – 23ª Região (MT)/Técnico Judiciário – TI/2016) A qualidade de serviço (QoS)
+para um determinado serviço de comunicação pela internet pode ser configurada em diferentes
+protocolos e respectivas camadas. No cabeçalho do protocolo IPv4 da camada de rede, o QoS é
+estabelecido pela definição de prioridade no campo
+a) Protocol.
+b) Flags.
+c) IHL.
+d) Time to Live.
+e) Type of Service.
+26. (FCC – TRT – 23ª Região (MT)/Técnico Judiciário – TI/2016) A divisão original em classes
+de endereços IPv4 ocasionou o problema da utilização inadequada de endereços IPs, gerando
+desperdício, principalmente para os endereços Classe B. Para mitigar esse problema foi
+proposto o
+a) CIDR.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 101
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 102 ---
+André Castro
+Aula 05 - André Castro
+b) VPN.
+c) DHCP.
+d) NAT.
+e) VLAN.
+G
+ABARITO
+01 02 03 04 05 06 07
+A C C A A D C
+08 09 10 11 12 13 14
+A D B D C B A
+15 16 17 18 19 20 21
+D E C A A A A*
+22 23 24 25 26
+C B E E A
+*Questão 21, gabarito do professor: Anulação.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 102
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 103 ---
+André Castro
+Aula 05 - André Castro
+L Q – P IPV4 - FGV
+ISTA DE UESTÕES ROTOCOLO
+1. 2025 - FGV - TCE-PI - Auditor de Controle Externo
+A equipe de infraestrutura do TCE-PI está planejando a implementação de um novo ambiente de
+rede interna, que será composto por estações de trabalho, servidores e switches gerenciáveis,
+conforme a seguinte distribuição de IPs: 40 estações de trabalho, 5 servidores internos e 2
+switches gerenciáveis. Considerando a necessidade total de endereços IPv4 e a alocação de IPs
+privados, assinale a opção que apresenta a faixa de rede apropriada para atender exatamente a
+essa demanda.
+A) 192.168.1.0/27
+B) 172.32.15.192/26
+C) 192.168.0.0/27
+D) 172.29.15.192/26
+E) 10.1.1.0/27
+2. (FGV - Tec (BBTS)/BBTS/Perfil Atendimento/2023)
+A respeito da identificação da aplicação no host, referente à rede de dados TCP/IP, analise as
+afirmativas a seguir.
+I. Cada máquina é identificada unicamente na Internet por um Número IP.
+II. A entidade de rede (IP) identifica o tipo de protocolo de transporte que está sendo utilizado
+pelo cabeçalho IP.
+III. Dentro do host, a entidade de enlace identifica a aplicação que está sendo utilizada por meio
+da “porta” de aplicação no host.
+Está correto o que se afirma em
+a) I, apenas.
+b) II, apenas.
+c) III, apenas.
+d) I e II, apenas.
+e) II e III, apenas.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 103
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 104 ---
+André Castro
+Aula 05 - André Castro
+3. (FGV - AJ (TJ RN)/TJ RN/Apoio Especializado/Análise de Suporte/2023)
+Aurélio é um analista de infraestrutura e está remodelando a rede do Tribunal de Justiça do Rio
+Grande do Norte em virtude de alterações administrativas. Com a nova divisão, o Tribunal
+passaria a ter cinco departamentos (Administrativo, Tecnologia, Pessoal, Tesouraria e Chefia)
+que, por determinação da Chefia, deverão ter uma sub-rede segregada para cada
+Departamento. Sabe-se que cada sub-rede deverá ter menos que trinta hospedeiros e o
+endereço de rede é 10.16.0.0/24.
+A máscara de sub-rede utilizada por Aurélio para atender à demanda do tribunal é:
+a) 11111111.11111111.11111111.11100000
+b) 11111111.11111111.11111111.11000000
+c) 11111111.11111111.11111111.10000000
+d) 11111111.11111111.11111111.00000000
+e) 11111111.11111111.11111110.00000000
+4. (FGV - Ana (DPE RS)/DPE RS/Apoio Especializado (TI)/Infraestrutura e Redes/2023)
+A Defensoria Pública do Estado do Rio Grande do Sul (DPE/RS) está criando dois novos
+departamentos (Ciência de Dados e Governança de Dados) em sua unidade. Com isso, antes
+havia quatorze departamentos e agora são dezesseis departamentos. Os endereços IPs são
+divididos por departamentos de forma que cada um possua uma subnet individualizada, mas que
+se comunicam com a rede interna.
+Partindo da premissa de que o endereço inicial da primeira rede configurada é 194.24.16.0/20 e
+que o endereço de broadcast da última VLAN configurada será 194.24.31.255, a DPE/RS deve
+implementar a máscara:
+a) 255.255.240.0/20
+b) 255.255.248.0/21
+c) 255.255.252.0/22
+d) 255.255.254.0/23
+e) 255.255.255.0/24
+5. (FGV - TecGes Admin (ALEMA)/ALEMA/Analista de Suporte de Rede/2023)
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 104
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 105 ---
+André Castro
+Aula 05 - André Castro
+Uma corporação possui uma rede local em funcionamento com a faixa de endereços IPv4
+192.168.10.0/24 - 192.168.10.255/24, sendo fixado o endereço 192.168.10.1 para o endereço do
+gateway e servidor DHCP. Um analista de suporte precisa de 5 endereços de rede desse
+intervalo para dedicá-los a 3 impressoras de rede e 2 servidores, sendo um servidor de FTP e
+outro para DNS.
+A solução a ser adotada pelo analista de suporte de forma que os endereços IPv4 continuem
+sendo distribuídos de forma dinâmica é
+a) reservar uma faixa de endereços IPv4 com o mínimo de 5 endereços na configuração do
+servidor DHCP, com intervalo entre 192.168.10.2/24 e 192.168.10.254/24.
+b) reservar uma faixa de endereços IPv4 com o mínimo de 6 endereços na configuração do
+servidor DHCP, com intervalo entre 192.168.10.0/24 e 192.168.10.255/24.
+c) não utilizar mais o serviço de DHCP e distribui-los de forma estática.
+d) reservar uma faixa de endereços IPv4 com o mínimo de 5 endereços na configuração do
+servidor DHCP, utilizando somente endereços entre 192.168.10.240/24 e 192.168.10.254/24.
+e) realizar a instalação e configuração de um servidor NAT para fazer a reserva de 5 endereços
+IPv4.
+6. (FGV - AJ (TJ RN)/TJ RN/Apoio Especializado/Análise de Suporte/2023)
+A equipe de suporte de TI da PGM de Niterói recebeu a tarefa de estruturar a rede do
+departamento Novo. A equipe atribuiu ao departamento Novo o bloco de endereços IP
+192.0.0.128/26, na notação CIDR (Classes Inter-Domain Routing).
+Sendo assim, a quantidade de endereços IP e a máscara de sub-rede definidas para o
+departamento Novo foram, respectivamente:
+a) 26 e 255.255.255.26;
+b) 92 e 255.255.255.26;
+c) 128 e 255.255.255.64;
+d) 64 e 255.255.255.192;
+e) 192 e 255.255.255.192.
+7. (FGV - TecGes Admin (ALEMA)/ALEMA/Analista de Suporte de Rede/2023)
+Assinale a opção que corresponde ao valor binário resultante da conversão do endereço IP
+192.168.10.50:
+a) 11000010.10101000.00001010.00110010
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 105
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 106 ---
+André Castro
+Aula 05 - André Castro
+b) 11000010.10101010.00001010.00110010
+c) 11000000.10101000.00001010.00110011
+d) 11000000.10101000.00001010.00110010
+e) 11000000.10101010.00001010.00110011
+8. INSTITUTO AOCP - 2021 - ITEP - RN - Perito Criminal – Computação
+O campo ‘Flags’ do pacote IPv4 é utilizado para sinalizar a fragmentação de pacotes. Esse
+campo possui um total de 3 bits. Assinale a alternativa que apresenta a sinalização de que a
+fragmentação ocorreu.
+a) 0 0 0
+b) 1 0 0
+c) 0 1 0
+d) 0 0 1
+e) 1 1 0
+9. VUNESP - 2018 - Câmara de Indaiatuba -SP - Técnico em Informática
+Na rede mundial de computadores, Internet, a comunicação pode ser realizada por diferentes
+caminhos dentro do emaranhado de roteadores pelos quais trafegam os pacotes de dados.
+Para evitar que os pacotes fiquem trafegando indefinidamente e congestionem a rede, os
+roteadores da Internet verificam uma informação contida no pacote e pertencente ao
+protocolo
+a) ARP.
+b) ICMP.
+c) IP.
+d) SNMP.
+e) TCP
+10. FGV - 2022 - Câmara de Taubaté - SP - Técnico Legislativo de Informática - Edital nº 01
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 106
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 107 ---
+André Castro
+Aula 05 - André Castro
+Os endereços IPv4, no início da Internet, eram subdivididos em classes A, B, C, D e E.
+A máscara padrão de uma sub-rede da classe C é
+a) 0.0.0.0.
+b) 255.0.0.0.
+c) 255.255.0.0.
+d) 255.255.255.0
+e) 255.255.255.255.
+11. FGV - 2022 - MPE-GO - Assistente Programador
+Uma equipe de manutenção de redes está configurando os dispositivos de uma rede local
+dividida em várias sub-redes lógicas. O computador Z está conectado à sub-rede 223.1.0.96/30
+e utilizará o último endereço de host desta sub-rede.
+Assim sendo, a equipe deve configurar o computador Z com o seguinte endereço IP de host e
+máscara de sub-rede
+a) 223.1.0.100 e 255.255.255.253.
+b) 223.1.0.99 e 255.255.255.253.
+c) 223.1.0.99 e 255.255.255.252.
+d) 223.1.0.98 e 255.255.255.253.
+e) 223.1.0.98 e 255.255.255.252.
+12. FGV - 2022 - MPE-GO - Assistente Programador
+Uma equipe de assistentes está planejando o endereçamento lógico de dois departamentos de
+uma empresa. Uma única rede classe C, utilizando a primeira faixa de endereços desta classe,
+atenderá ambos os departamentos. Porém, a rede será dividida em duas sub-redes de mesmo
+tamanho, uma para cada departamento.
+Portanto, na notação CIDR (Classless Inter-Domain Routing), a equipe utilizará os blocos de
+endereços
+a) 192.167.0.0/25 e 192.167.0.128/25.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 107
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 108 ---
+André Castro
+Aula 05 - André Castro
+b) 192.0.0.0/25 e 192.0.0.128/25.
+c) 191.0.0.0/28 e 191.0.0.128/28.
+d) 191.0.1.0/28 e 191.0.1.128/28.
+e) 191.0.128.0/25 e 192.0.128.0/25.
+13. FGV/TJDFT/Segurança de TI/2022
+O Tribunal de Justiça está mudando a sua sede para um novo endereço. Nesse processo, a
+equipe de redes está distribuindo os endereços IPs de forma que fiquem com a mesma
+quantidade por departamento. Foi fornecido o endereço 10.210.114.0/20 para a nova sede. Para
+==9c109==
+cumprir seu objetivo e atender aos 16 departamentos, a equipe de redes necessita da máscara:
+a) 255.255.254.0;
+b) 255.255.255.128;
+c) 255.255.252.0;
+d) 255.255.255.192;
+e) 255.255.255.0.
+14. FGV – Analista Técnico – Tecnologia da Informação (TCE-TO)/2022
+A equipe de analistas de infraestrutura de TI do TCE/TO está planejando o endereçamento
+lógico de dois novos departamentos. Uma única rede classe C empregando os últimos
+endereços IP (Internet Protocol) possíveis para redes desta classe atenderá ambos os
+departamentos. A rede será dividida em duas sub-redes de mesmo tamanho, uma para cada
+departamento.
+Portanto, na notação CIDR (Classes Inter-Domain Routing), a equipe utilizará os blocos de
+endereços:
+a) 223.167.0.0/25 e 223.167.0.128/25
+b) 224.255.255.0/28 e 224.255.255.128/28
+c) 223.255.255.0/25 e 223.255.255.128/25
+d) 224.0.1.0/28 e 224.0.1.128/28
+e) 224.0.128.0/25 e 224.0.128.255/25
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 108
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 109 ---
+André Castro
+Aula 05 - André Castro
+15. FGV - 2021 - FUNSAÚDE - CE - Tecnólogo de Suporte Operacional em Hardware e
+Software
+Com relação ao CIDR, analise as afirmativas a seguir.
+I. O endereço IP de 32 bits é dividido em duas partes e tem a forma decimal com pontos de
+separação a.b.c.d/x.
+II. Os x bits mais significativos de um endereço na forma a.b.c.d/x constituem a parcela da rede
+do endereço IP e são denominados de prefixo.
+III. Os restantes (32 – x) bits de um endereço podem ser considerados os bits que distinguem os
+equipamentos e dispositivos dentro da organização e todos têm o mesmo prefixo de rede.
+Está correto o que se afirma em
+a) I, somente.
+b) II, somente.
+c) III, somente.
+d) I e II, somente.
+e) I, II e III.
+16. FGV/TJDFT/Segurança de TI/2022
+A divisão de conectividade está implementando um novo segmento de rede local para um
+novo departamento que está sendo criado no Tribunal de Justiça. Durante esse processo foi
+alocado o endereço 10.9.80.0/20 para a rede do novo departamento. Para que a divisão de
+conectividade termine sua tarefa, os endereços do último host válido e seu endereço de
+broadcast são, respectivamente:
+a) 10.9.93.254 - 10.9.93.255;
+b) 10.9.94.254 - 10.9.94.255;
+c) 10.9.95.254 - 10.9.95.255;
+d) 10.9.96.254 - 10.9.96.255;
+e) 10.9.97.254 - 10.9.97.255;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 109
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 110 ---
+André Castro
+Aula 05 - André Castro
+17. FGV - 2022 - Prefeitura de Manaus - AM - Analista de Suporte de Tecnologia da
+Informação
+Um equipamento de um laboratório foi configurado para usar endereço IPv4 10.11.3.12, com
+uma máscara de rede /18.
+O endereço de broadcast dessa rede é
+a) 10.11.255.255
+b) 10.10.255.255
+c) 10.11.63.255
+d) 10.11.0.0
+e) 10.11.127.255
+18. FGV - 2021 - Banestes - Analista em Tecnologia da Informação - Suporte e
+Infraestrutura
+Sérgio trabalha como administrador de redes em uma entidade financeira e precisa segmentar
+os endereços de rede de sua nova filial com o mínimo de desperdício de endereços IP
+(Internet Protocol). A filial possui 3 departamentos (Recursos Humanos, Integração e
+Financeiro), que necessitarão, respectivamente, de 1.024, 256 e 8 endereços. Sabe-se que
+existem 2.048 endereços disponíveis e que o endereçamento IP se inicia em 10.9.0.0.
+Para segmentar a rede, Sérgio deve dividir os endereços pelos departamentos em:
+a) Recursos Humanos 10.9.0.0 – 10.9.3.255 com máscara de subnet 255.255.252.0, na
+Integração 10.9.4.0 – 10.9.5.255 com máscara de subnet 255.255.254.0 e no Financeiro
+10.9.6.0 – 10.9.6.7 com máscara de subnet 255.255.255.248;
+b) Recursos Humanos 10.9.0.0 – 10.9.3.255 com máscara de subnet 255.255.252.0, na
+Integração 10.9.4.0 – 10.9.4.255 com máscara de subnet 10.9.4.0/24 e no Financeiro 10.9.5.0
+– 10.9.5.255 com máscara de subnet 255.255.255.0;
+c) Recursos Humanos 10.9.0.0 – 10.9.4.255 com máscara de subnet 255.255.252.0, na
+Integração 10.9.5.0 – 10.9.5.255 com máscara de subnet 255.255.255.0 e no Financeiro
+10.9.6.0 – 10.9.6.7 com máscara de subnet 255.255.255.248;
+d) Recursos Humanos 10.9.0.0 – 10.9.4.255 com máscara de subnet 10.9.0.0/24, na Integração
+10.9.5.0 – 10.9.5.255 com máscara de subnet 10.9.4.0/24 e no Financeiro 10.9.6.0 – 10.9.6.7
+com máscara de subnet 255.255.255.248;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 110
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 111 ---
+André Castro
+Aula 05 - André Castro
+e) Recursos Humanos 10.9.0.0 – 10.9.3.255 com máscara de subnet 255.255.252.0, na
+Integração 10.9.4.0 – 10.9.4.255 com máscara de subnet 10.9.4.0/24 e no Financeiro 10.9.5.0
+– 10.9.5.7 com máscara de subnet 255.255.255.248.
+19. FGV/TJDFT/Segurança de TI/2022
+A empresa World Coorp está com problemas de alocação de endereços IPs em sua rede local. A
+intenção é reduzir o número de IPs sendo utilizado e a técnica selecionada foi o NAT (Network
+Address Translation). Isso permite que uma máquina da rede local tenha um endereço privado,
+também conhecido como não roteável que, ao sair para a Internet, deve ser convertido para um
+endereço roteável. Para que a empresa possa utilizar o NAT, a faixa de endereços da rede
+interna deve ser:
+a) 127.0.0.1/16;
+b) 169.254.0.0/16;
+c) 186.45.123.69/24;
+d) 192.168.0.0/16;
+e) 198.133.219.25/24.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 111
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 112 ---
+André Castro
+Aula 05 - André Castro
+G
+ABARITO
+01 02 03 04 05 06
+D D A E A D
+07 08 09 10 11 12
+D D C D E B
+13 14 15 16 17 18
+E C E C C E
+19
+D
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 112
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 113 ---
+André Castro
+Aula 05 - André Castro
+F
+RAGMENTAÇÃO
+Como já vimos, uma capacidade muito importante da camada de rede é a possibilidade de
+fragmentar pacotes. A necessidade de fragmentação surge uma vez que a camada de rede recebe
+pacotes de tamanho superior ao que o enlace ou a rede é capaz de suportar.
+Quando falamos de suporte da rede, diverso==9c109=s= são os pontos que podem limitar o tamanho do
+pacote: Hardware e SO dos equipamentos, protocolos, tamanhos definidos para otimização do
+tráfego na rede, entre outros.
+Essa capacidade, como vimos, é chamada de MTU da rede. No protocolo IP, caso haja a
+fragmentação de pacotes ao longo do caminho, estes só serão remontados no destinatário, ou
+seja, se torna transparente aos demais dispositivos intermediários uma vez que cada fragmento
+será tratado como um pacote original.
+Para a recombinação desses pacotes fragmentados, é necessário criar um controle e dessa forma,
+eles são numerados em sequência, bem como devem ser identificados a fim de se saber qual é o
+último fragmento do pacote original. Já vimos esses campos no cabeçalho do protocolo IP.
+Um ponto muito importante a se mencionar é que quando se fala em MTU de rede, este tamanho
+indica o tamanho total do pacote (Cabeçalho + Dados). Outro fator importante é que, para cada
+fragmento, será gerado um novo cabeçalho. Logo não há o que se falar de uma divisão direta do
+tamanho do conteúdo sem considerar os cabeçalhos.
+Então vamos entender na prática como isso ocorre, até porque será cobrado mais adiante em
+detalhes na parte de ANÁLISE DE TRÁFEGO.
+Suponha que um pacote chegue a um determinado roteador na rede com tamanho 4000 bytes.
+Se assumirmos o protocolo IP, sabemos que o cabeçalho possui um tamanho de 20 bytes, logo,
+de área útil de dados temos 3980 bytes.
+Supondo que seja uma rede Ethernet, o MTU de rede é de 1500 bytes (Cabeçalho + Dados),
+restando 1480 bytes de área máxima de dados. Logo, devemos dividir a área útil de dados original
+(3980 bytes) em 3 partes (1480 + 1480 + 1020). Assim, cada fragmento será acrescido de um
+cabeçalho e enviado pela rede com MTU de 1500 bytes. Percebam que o último pacote não
+utilizará toda a capacidade do MTU da rede.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 113
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 114 ---
+André Castro
+Aula 05 - André Castro
+Complementando o nosso aprendizado, é importante lembrarmos os campos do cabeçalho IP que
+estão relacionados à fragmentação. São eles:
+Total Length Identification
+DF
+Fragment Offset
+MF
+Total Length – Utilizado para dimensionar o tamanho de cada pacote e definir os espaçamentos
+entre eles. Tal espaçamento é representado pelo campo Fragment Offset.
+Identification - Valor que define a qual pacote original os fragmentos pertencem. Todos os
+fragmentos de um mesmo pacote possuem o mesmo identificador.
+DF - Campo que define que o pacote não deve ser fragmentado, ainda que seja necessário. Ou
+seja, nessa condição, o pacote será descartado caso não tenha tamanho suficiente para o meio.
+MF - Quando setado, indica que há mais fragmentos para reconstrução do pacote. O último
+pacote possui esse campo zerado.
+Fragment Offset - Informa o deslocamento para posicionar os fragmentos dentro de um mesmo
+pacote. Opera com múltiplos de 8 bytes.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 114
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 115 ---
+André Castro
+Aula 05 - André Castro
+Q C – FRAGMENTAÇÃO - CESPE
+UESTÕES OMENTADAS
+1. (CESPE – TCE-PR/Analista de Controle – Área TI/2016) Assinale a opção que apresenta os
+campos do cabeçalho do pacote IPv4 que figuram diretamente no processo de fragmentação do
+conteúdo do pacote em vários quadros.
+a) comprimento do cabeçalho, deslocamento de fragmentação, flags e tempo de vida
+b) tipo de serviço, comprimento do pacote, deslocamento de fragmentação e soma de
+verificação do cabeçalho
+c) comprimento do pacote, identificador, flags e deslocamento de fragmentação
+==9c109==
+d) deslocamento de fragmentação, comprimento do pacote, soma de verificação do cabeçalho e
+tempo de vida
+e) comprimento do cabeçalho, identificador, soma de verificação do cabeçalho e deslocamento
+de fragmentação
+Comentários:
+Primeiramente, devemos nos lembrar dos campos do cabeçalho IP:
+Destes, utilizamos os campos:
+Total Length (tamanho total do pacote) - Para definir os espaçamentos entre os fragmentos;
+O campo IDENTIFIER - Define um identificador que representa a qual pacote original cada
+fragmento pertence.
+Já em relação às FLAGS, temos tanto a flag DF - Dont Fragment, que indica que determinado
+pacote não deve ser fragmentado, como a flag MF - More Fragment, que indica que há outros
+fragmentos para complementar o referido pacote. Quando a flag MF é desativada, indica-se que
+este seria o último ou único fragmento.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 115
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 116 ---
+André Castro
+Aula 05 - André Castro
+Por fim, temos o campo Fragment Offset informando o deslocamento para posicionar os
+fragmentos dentro de um mesmo pacote. Lembremos que este campo opera com múltiplos de 8
+bytes.
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 116
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 117 ---
+André Castro
+Aula 05 - André Castro
+Q C – FRAGMENTAÇÃO - FCC
+UESTÕES OMENTADAS
+1. (FCC – TRE – SP/Análise de Sistemas/2012) É um protocolo não orientado à conexão, sem
+controle de erros e sem reconhecimento, no qual o campo denominado Total Length inclui tudo
+o que há no datagrama (cabeçalho e dados) e o campo Identification permite que o host de
+destino determine a qual datagrama pertence um fragmento recém-chegado. Este protocolo é
+chamado de
+a) ICMP.
+b) IGMP.
+c) TCP.
+d) ARP.
+e) IP.
+Comentários:
+Como vimos, o protocolo IP não é orientado à conexão e não garante confiabilidade com a
+confirmação de recebimento. Além disso, o CHECKSUM utilizado é apenas para garantir a
+integridade do cabeçalho.
+O enunciado ainda nos traz aspectos relacionados à fragmentação, que é característica do
+protocolo IP, no qual utiliza diversos campos para tal. Entre eles o “Identification”, com o objetivo
+de permitir a remontagem dos fragmentos no destinatário.
+Gabarito: E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 117
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 118 ---
+André Castro
+Aula 05 - André Castro
+L Q – F - CESPE
+ISTA DE UESTÕES RAGMENTAÇÃO
+1. (CESPE – TCE-PR/Analista de Controle – Área TI/2016) Assinale a opção que apresenta os
+campos do cabeçalho do pacote IPv4 que figuram diretamente no processo de fragmentação do
+conteúdo do pacote em vários quadros.
+a) comprimento do cabeçalho, deslocamento de fragmentação, flags e tempo de vida
+b) tipo de serviço, comprimento do pacote, deslocamento de fragmentação e soma de
+verificação do cabeçalho
+c) comprimento do pacote, identificador, flags e deslocamento de fragmentação
+d) deslocamento de fragmentação, comprimento do pacote, soma de verificação do cabeçalho e
+tempo de vida
+e) comprimento do cabeçalho, identificador, soma de verificação do cabeçalho e deslocamento
+de fragmentação
+G
+ABARITO
+01
+C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 118
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 119 ---
+André Castro
+Aula 05 - André Castro
+L Q – F - FCC
+ISTA DE UESTÕES RAGMENTAÇÃO
+1. (FCC – TRE – SP/Análise de Sistemas/2012) É um protocolo não orientado à conexão, sem
+controle de erros e sem reconhecimento, no qual o campo denominado Total Length inclui tudo
+o que há no datagrama (cabeçalho e dados) e o campo Identification permite que o host de
+destino determine a qual datagrama pertence um fragmento recém-chegado. Este protocolo é
+chamado de
+a) ICMP.
+b) IGMP.
+c) TCP.
+d) ARP.
+e) IP.
+G
+ABARITO
+01
+E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 119
+www.estrategiaconcursos.com.br 120
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA

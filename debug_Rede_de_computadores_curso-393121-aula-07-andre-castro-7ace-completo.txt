@@ -1,0 +1,2888 @@
+
+--- PÁGINA 1 ---
+Aula 07 - André Castro
+DataPrev (Perfil 6: Gestão de Serviços
+de TIC) Redes de Computadores - 2026
+(Pós-Edital)
+Autor:
+André Castro
+08 de Julho de 2026
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 2 ---
+André Castro
+Aula 07 - André Castro
+Índice
+.1..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .C...o..n..c..e..i.t.o..s. .B...á..s..ic..o..s................................................................................................................4
+.2..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .C...o..n..c..e..i.t.o..s. .B...á..s..ic..o..s.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .C...e..b..r.a..s..p..e...................................................1..0
+.3..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .C...o..n..c..e..i.t.o..s. .B...á..s..ic..o..s.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .F..C...C............................................................1..3
+.4..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .C...o..n..c..e..i.t.o..s. .B...á..s..ic..o..s.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .F..G...V............................................................1..4
+.5..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .C...o..n..c..e..i.t.o..s. .B...á..s..ic..o..s.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s.t.õ..e..s.. .-. .C...e..b..r.a..s..p..e...........................................................1..6
+.6..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .C...o..n..c..e..i.t.o..s. .B...á..s..ic..o..s.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s.t.õ..e..s.. .-. .F...C..C....................................................................1..8
+.7..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .C...o..n..c..e..i.t.o..s. .B...á..s..ic..o..s.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s.t.õ..e..s.. .-. .F...G..V....................................................................1..9
+.8..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .R...I.P......................................................................................................................................2..1
+.9..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .R...I.P.. .-.. .Q..u..e..s..t.õ..e..s.. .C...o..m...e..n..t.a..d..a..s. .-.. .C..e..b..r.a..s..p..e...........................................................................2..8
+.1..0..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .R...I.P.. .-.. .Q..u..e..s..t.õ..e..s.. .C...o..m...e..n..t.a..d..a..s. .-.. .F..C..C..................................................................................3..1
+.1..1..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .R...I.P.. .-.. .Q..u..e..s..t.õ..e..s.. .C...o..m...e..n..t.a..d..a..s. .-.. .F..G...V.................................................................................3..2
+.1..2..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .R...I.P.. .-.. .L..is..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s.. .-. .C..e..b..r..a..s.p..e.................................................................................3..4
+.1..3..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .R...I.P.. .-.. .L..is..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s.. .-. .F..C...C.........................................................................................3..6
+.1..4..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .R...I.P.. .-.. .L..is..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s.. .-. .F..G...V.........................................................................................3..7
+.1..5..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .O...S...P..F................................................................................................................................3..9
+.1..6..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .O...S...P..F.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .C...e..b..r.a..s..p..e.....................................................................4..7
+.1..7..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .O...S...P..F.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .F...C..C..............................................................................5..0
+.1..8..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .O...S...P..F.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .F...G..V..............................................................................5..3
+.1..9..). .O..S...P..F.. .-.. .Q..u..e..s..t.õ..e..s.. .C...o..m...e..n..t.a..d..a..s. .-.. .C..e..s..g..r.a..n..r.i.o.................................................................................................................5..7
+.2..0..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .O...S...P..F.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s. .-.. .C..e..b..r.a..s..p..e.............................................................................5..8
+.2..1..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .O...S...P..F.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s. .-.. .F..C..C......................................................................................6..0
+.2..2..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .O...S...P..F.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s. .-.. .F..G...V.....................................................................................6..2
+.2..3..). .O..S...P..F.. .-.. .L..is..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s.. .-. .C..e..s..g..r.a..n..r..io.........................................................................................................................6..5
+.2..4..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .B...G...P..................................................................................................................................6..7
+.2..5..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .B...G...P.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .C...e..b..r.a..s..p..e.......................................................................7..2
+.2..6..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .B...G...P.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .F..C...C................................................................................7..5
+.2..7..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .B...G...P.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s.t.õ..e..s.. .-. .C...e..b..r.a..s..p..e...............................................................................7..8
+.2..8..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .B...G...P.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s.t.õ..e..s.. .-. .F...C..C........................................................................................8..0
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 2
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 3 ---
+André Castro
+Aula 07 - André Castro
+Índice
+.2..9..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .O...u..t.r.o..s.. .P...r.o..t.o..c..o..lo..s.............................................................................................................8..2
+.3..0..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .R...o..t.e..a..m...e..n..t.o.. .M...u..l.t.i.c.a..s..t......................................................................................................8..4
+.3..1..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .R...o..t.e..a..m...e..n..t.o.. .M...u..l.t.i.c.a..s..t. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .C...e..b..r.a..s..p..e............................................9..4
+.3..2..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .R...o..t.e..a..m...e..n..t.o.. .M...u..l.t.i.c.a..s..t. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s. .-.. .C..e..b..r.a..s..p..e....................................................9..6
+.3..3..). .V..R...R..P..............................................................................................................................................................................9..7
+.3..4..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .V...R..R...P.. .-.. .Q..u..e..s..t.õ..e..s.. .C...o..m...e..n..t.a..d..a..s. .-.. .C..e..b..r.a..s..p..e.....................................................................9..9
+.3..5..). .P..r.o..t.o..c..o..l.o..s.. .d..e.. .R..o..t.e..a..m...e..n..t.o.. .-. .V...R..R...P.. .-.. .L..is..t.a.. .d..e.. .Q...u..e..s..t.õ..e..s.. .-. .C..e..b..r..a..s.p..e...........................................................................1..0..1
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 3
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 4 ---
+André Castro
+Aula 07 - André Castro
+PROTOCOLOS DE ROTEAMENTO
+A principal função da camada de rede é realizar o roteamento dos pacotes permitindo que este chegue ao
+seu destino a partir de determinadas origens.
+Nesse contexto, existem dois tipos básicos de roteamento: Estático e Dinâmico. O primeiro possui
+prioridade sobre o segundo quando ambos possuem entradas para um mesmo destino. O roteamento
+estático diz respeito à inserção de uma rota de forma manual, ou seja, simplesmente informando: “Caso o
+destino pertença à rede X, encaminhe o pacote pela interface Y”.
+Tipos básicos de
+roteamento
+Estático Dinâmico
+Algumas características do roteamento estático:
+● Também chamada de não adaptativo;
+● Não reagem às mudanças na rede, tanto na topologia quanto no perfil do tráfego;
+● Implementado em ambientes pequenos e de baixa complexidade, considerando poucas
+mudanças nas rotas;
+Algumas bancas ainda têm cobrado os tipos de algoritmos. Dessa forma, para não deixarmos passar nada
+e estarmos sempre prontos para as provas, vamos abordá-los. Os principais são o Dijkstra e o Flooding
+(inundação).
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 4
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 5 ---
+André Castro
+Aula 07 - André Castro
+Possui como característica a busca pelo
+caminho mais curto independente de
+métrica, ou seja, não leva em
+consideração aspectos lógicos da rede
+como a largura de banda ou latência
+Dijkstra
+dos enlaces de comunicação. Por ser
+estático, ele depende de ser acionado
+para processar as informações do
+momento corrente na rede. Ou seja,
+caso haja uma mudança, o algoritmo só
+detectará se for devidamente acionado.
+A sua aplicação base reside no fato do
+roteador encaminhar um pacote
+recebido em determinada interface
+para todas as demais interfaces de
+saída desse roteador, excluindo a
+interface de recebimento do pacote.
+Tal procedimento busca esgotar todas
+as possibilidades de caminho até o
+destino e consequentemente, o melhor
+Flooding (inundação) c aminho será utilizado. Entretanto, tal
+procedimento gera uma sobrecarga
+muito grande na rede com pacotes
+duplicados trafegando, além dos vários
+recebimentos pelo destino do mesmo
+pacote. Isso é algo impraticável na
+Internet atualmente. Entretanto, para
+algumas aplicações, como as redes
+Wireless, é utilizado esse tipo de
+algoritmo.
+Já o roteamento dinâmico, que veremos a seguir, é capaz de atualizar as informações de sua tabela de
+forma automática analisando diversos aspectos da rede, como distância física em termos de enlaces
+(saltos), qualidade dos links, entre outros fatores. Para tanto, aplicam-se algoritmos de roteamento
+dinâmico que permitem essas definições.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 5
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 6 ---
+André Castro
+Aula 07 - André Castro
+É importante destacar que a função básica do algoritmo é identificar uma árvore lógica de escoamento com
+os melhores caminhos mapeados, o que originalmente era uma árvore física e/ou lógica complexa com
+diversos trajetos possíveis e redundantes. Essa árvore de escoamento é dinâmica e está constantemente
+sendo alterada com as mudanças na rede.
+Esses algoritmos são amplamente utilizados na Internet e são a base das formas de encaminhamento de
+pacotes. Outra característica dos protocolos de roteamento dinâmico é como este enxerga a rede. Há
+algoritmos com uma visão global e completa da rede, portanto exigindo certo grau de centralização de
+informações.
+Há também os algoritmos com visão parcial ou adjacente, ou seja, apenas os vizinhos são conhecidos,
+gerando uma dinamicidade ainda maior no algoritmo, com características de interatividade e ambientes
+distribuídos, também chamados de algoritmos de roteamento descentralizados.
+Os algoritmos de roteamento dinâmico podem ser subdivididos em duas grandes categorias:
+● Vetor Distância
+Utiliza um parâmetro de distância no qual é possível mapear em uma tabela interna do roteador a distância
+para determinados destinos. Dessa forma, o roteador mantém um grande vetor com essas informações. Os
+roteadores trocam as informações entre si baseados em toda a sua tabela. Tal procedimento também gera
+um elevado custo de banda na rede.
+Para determinação das rotas, busca identificar a rota de menor custo com base na quantidade de saltos até
+o destino (hops). Esse procedimento não leva em consideração outros aspectos da rede como latência,
+largura de banda dos enlaces, entre outros. Possui a característica de simplicidade de implementação e
+manutenção, porém, geralmente não é escalável.
+Esses algoritmos possuem uma visibilidade descentralizada, tendo ciência apenas das informações de seus
+vizinhos.
+Como principal protocolo que usa esse algoritmo temos o RIP.
+● Estado de Enlace
+Como os algoritmos de vetor distância trocam muitas tabelas entre si, isso implica em um tempo demasiado
+longo para a estabilização e convergência das tabelas dos roteadores.
+Já no Estado de Enlace, os roteadores mantêm uma comunicação e troca de informações com seus vizinhos
+a respeito dos estados de enlaces conhecidos por eles. É baseado numa relação de aprendizado. Sempre
+que o roteador aprende alguma informação da rede, este envia um pacote aos demais com as referidas
+informações.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 6
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 7 ---
+André Castro
+Aula 07 - André Castro
+Dessa forma, os roteadores, obtendo informações dos enlaces e seus estados, é capaz de ter uma visão
+global da rede, não só do próximo roteador adjacente.
+Cada enlace possui algumas características que são observadas pelos roteadores. Essas características
+permitem que o roteador defina o “custo” de cada enlace. É baseado nesses custos que ele é capaz de definir
+a melhor rota, ou seja, o que tiver o menor custo, será o caminho mais eficiente.
+As unidades de medidas são diversas, desde atrasos no link, capacidade de detectar congestionamentos,
+avaliação das capacidades de transmissão dos enlaces, entre outros fatores, gerando assim informações a
+respeito da carga do link. Ou seja, nem sempre o caminho mais curto, sob a ótica do algoritmo vetor
+distância, implicará na melhor eficiência de roteamento.
+Como principais protocolos que usam este algoritmo, temos o OSPF e o IS-IS.
+Gostaria de ressaltar o papel do roteador de borda/fronteira. Esses roteadores são específicos para tratar
+a comunicação entre diferentes AS’s e rodam protocolos externos e internos. Logo, caso o AS não seja capaz
+de tratar o pacote internamente, encaminha-se o pacote para outros AS’s através desses roteadores. São
+chamados também de GATEWAY PADRÃO ou DEFAULT GATEWAY.
+Vamos então analisar os principais protocolos de roteamento!
+FCC - 2019 - SEFAZ-BA - Auditor Fiscal - Administração Tributária - Prova II
+Para enviar pacotes da Internet para a rede interna de uma instituição e vice-versa utilizam-se
+roteadores, que são dispositivos encarregados de encaminhar pacotes de uma rede para outra
+utilizando protocolos de roteamento como
+A RIP e OSPF.
+B DHCP e LDAP.
+C SNMP e SMTP.
+D DCCP e SCTP.
+E POP e IMAP.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 7
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 8 ---
+André Castro
+Aula 07 - André Castro
+Em que pese ainda não tenhamos entrado no detalhe dos protocolos, sem dúvida, o RIP e o OSPF são os
+dois protocolos que mais aparecem em prova.
+Gabarito: A
+CESPE - AJ TRE MS/Apoio Especializado/Análise de Sistemas/2013
+Assinale a opção correta, acerca de roteamento de Redes.
+A) O roteamento dinâmico, em relação ao estático, apresenta maior controle da internetwork, necessidade
+de maior conhecimento por parte do administrador de rede do processo de roteamento. Esse tipo de
+roteamento é mais indicado para redes de grande porte.
+==9c109==
+B) Ainda que o administrador de redes realize uma configuração de rota estática em um roteador de borda,
+ele irá encontrar e sobrepor, ao negociar com outro roteador de borda por meio do protocolo BGP, a tabela
+de roteamento atual, aprendendo, assim, por meio dos links inter-routers.
+C) A adição de rotas default por meio de protocolos de roteamento entre Sistemas Autônomos (SA)
+distintos não é recomendável, dado que esse tipo de roteamento não é compatível quando se utilizam os
+tipos estático e dinâmico na mesma rede e, também, porque as rotas default não podem ser configuradas
+em redes do tipo stub.
+D) Em relação ao roteamento dinâmico, o roteamento estático oferece, entre outras vantagens, redução
+do overhead na CPU do roteador, menor utilização de largura de banda entre os roteadores e maior
+segurança, uma vez que o administrador de redes possui controle no processo de roteamento.
+E) O roteador guarda e gerencia tabela de roteamento de redes e, no caso de um roteamento IP, se um
+pacote for direcionado para uma rede que não se encontra nessa tabela, o pacote é direcionado para o
+roteador de borda mais próximo daquele que recebeu o pacote por meio de envio de mensagens de unicast.
+Comentários:
+Vamos analisar cada item.
+Em termos de controle, entende-se gerência e domínio sobre o tráfego. Nesse sentido, as rotas estáticas
+possibilitam um maior controle uma vez que o administrador estabelece exatamente as rotas. Em relação
+ao conhecimento da rede, exige-se maior conhecimento também nas rotas estáticas uma vez que o
+administrador precisa mapear todo o ambiente. O roteamento dinâmico surge exatamente para contrapor
+essas questões. Em relação ao tamanho das redes, de fato indica-se o dinâmico para grandes redes.
+INCORRETO
+Uma rota estática possui a menor distância administrativa, não sendo substituído por nenhuma outra rota
+descoberta por protocolo de roteamento. INCORRETO
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 8
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 9 ---
+André Castro
+Aula 07 - André Castro
+Questão fez uma bagunça. As rotas default são compatíveis com roteamento estático ou dinâmico, sem
+problema algum. Deve-se avaliar a sua necessidade de uso caso a caso. Em redes STUB, que possuem
+apenas um ponto de saída, pode-se implementar rotas default sem problema algum. INCORRETO
+Questão perfeita. Redução de overhead pois não há cálculos de roteamento a serem feitos. Menor utilização
+de banda pois não há troca de mensagens do protocolo de roteamento e maior segurança, pois, o
+administrador terá pleno controle das rotas. CORRETO
+O roteador só encaminhará pacotes conforme previsão de rotas em sua tabela de roteamento, caso não
+haja rota, este será descartado com mensagem de erro de resposta. INCORRETO
+Gabarito: D
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 9
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 10 ---
+André Castro
+Aula 07 - André Castro
+Q C – PROTOCOLOS DE
+UESTÕES OMENTADAS
+ROTEAMENTO - CESPE
+1. CEBRASPE (CESPE) - AIS (EMPREL)/EMPREL/Redes/2023
+A infraestrutura de routing permite encaminhar a informação entre dois utilizadores ao longo da
+rede, mediante as tabelas de encaminhamento, as quais indicam o canal a transmitir os dados.
+Comentários:
+Apesar da nomenclatura, no fundo estamos falando justamente de roteamento.
+Gabarito: Certo
+2. (CESPE – TCE-PR/Analista de Controle – Área TI/2016) O conjunto formado por uma
+conexão TCP semipermanente entre dois roteadores na porta 179 e pelo conjunto de
+mensagens relacionadas a informações de roteamento trocadas por meio dessa conexão é
+denominado
+A) estado de enlace.
+B) tabela de roteamento.
+C) sessão BGP.
+D) anúncio RIP.
+E) anúncio OSPF.
+Comentários:
+Pessoal, questão bem simples em que, se lembrássemos a porta utilizada pelo BGP,
+resolveríamos bem tranquilamente, certo? Destacamos mais uma vez o cuidado da banca em
+citar o caráter semipermanente da conexão ao considerar o estabelecimento de sessões BGP
+entre os roteadores. Para se manter a sessão aberta, utiliza-se de mensagens do tipo KEEPALIVE.
+Gabarito: C
+3. (CESPE - AJ TRE MS/Apoio Especializado/Análise de Sistemas/2013) Assinale a opção
+correta, acerca de roteamento de Redes.
+A) O roteamento dinâmico, em relação ao estático, apresenta maior controle da internetwork,
+necessidade de maior conhecimento por parte do administrador de rede do processo de
+roteamento. Esse tipo de roteamento é mais indicado para redes de grande porte.
+B) Ainda que o administrador de redes realize uma configuração de rota estática em um roteador
+de borda, ele irá encontrar e sobrepor, ao negociar com outro roteador de borda por meio do
+protocolo BGP, a tabela de roteamento atual, aprendendo, assim, por meio dos links
+inter-routers.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 10
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 11 ---
+André Castro
+Aula 07 - André Castro
+C) A adição de rotas default por meio de protocolos de roteamento entre Sistemas Autônomos
+(SA) distintos não é recomendável, dado que esse tipo de roteamento não é compatível quando
+se utilizam os tipos estático e dinâmico na mesma rede e, também, porque as rotas default não
+podem ser configuradas em redes do tipo stub.
+D) Em relação ao roteamento dinâmico, o roteamento estático oferece, entre outras vantagens,
+redução do overhead na CPU do roteador, menor utilização de largura de banda entre os
+roteadores e maior segurança, uma vez que o administrador de redes possui controle no
+processo de roteamento.
+E) O roteador guarda e gerencia tabela de roteamento de redes e, no caso de um roteamento IP,
+se um pacote for direcionado para uma rede que não se encontra nessa tabela, o pacote é
+direcionado para o roteador de borda mais próximo daquele que recebeu o pacote por meio de
+envio de mensagens de unicast.
+Comentários:
+==9c109==
+Vamos analisar cada item.
+a) Em termos de controle, entende-se gerência e domínio sobre o tráfego. Nesse sentido, as
+rotas estáticas possibilitam um maior controle uma vez que o administrador estabelece
+exatamente as rotas. Em relação ao conhecimento da rede, exige-se maior conhecimento
+também nas rotas estáticas uma vez que o administrador precisa mapear todo o ambiente. O
+roteamento dinâmico surge exatamente para contrapor essas questões. Em relação ao tamanho
+das redes, de fato indica-se o dinâmico para grandes redes. INCORRETO
+b) Uma rota estática possui a menor distância administrativa, não sendo substituído por
+nenhuma outra rota descoberta por protocolo de roteamento. INCORRETO
+c) Questão fez uma bagunça. As rotas default são compatíveis com roteamento estático ou
+dinâmico, sem problema algum. Deve-se avaliar a sua necessidade de uso caso a caso. Em redes
+STUB, que possuem apenas um ponto de saída, pode-se implementar rotas default sem
+problema algum. INCORRETO
+d) Questão perfeita. Redução de overhead pois não há cálculos de roteamento a serem
+feitos. Menor utilização de banda pois não há troca de mensagens do protocolo de roteamento e
+maior segurança, pois, o administrador terá pleno controle das rotas. CORRETO
+e) O roteador só encaminhará pacotes conforme previsão de rotas em sua tabela de
+roteamento, caso não haja rota, este será descartado com mensagem de erro de resposta.
+INCORRETO
+Gabarito: D
+4. (CESPE – TCU/Analista de Controle Interno – TI/2008) Durante conversas com um dos
+analistas visitantes, um administrador de rede informou que posicionou um roteador que
+implementa o protocolo OSPF para dividir o seu sistema autônomo em áreas interligadas por
+um backbone. Comentou, ainda, que cada uma dessas áreas pode ter seus vários roteadores
+internos. Nessa situação, é correto concluir que, segundo os conceitos do protocolo OSPF, os
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 11
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 12 ---
+André Castro
+Aula 07 - André Castro
+roteadores que estão na fronteira entre áreas não são necessariamente roteadores do backbone,
+mas que cada roteador do backbone sempre estará em uma fronteira.
+Comentários:
+Pessoal, vimos que os roteadores de borda, ou seja, que estão na fronteira, devem
+necessariamente fazer parte da área 0, que é o backbone. Entretanto, existem roteadores no
+backbone que podem ser utilizados apenas na área 0 para compor o link de comunicação do
+backbone, conforme imagem abaixo:
+Gabarito: E
+5. (CESPE – TCU/AUFC/2015) De acordo com o protocolo OSPF para roteamento intra-SA,
+os roteadores devem transmitir informações de roteamento por difusão apenas para os vizinhos
+do sistema autônomo, de modo a obter rapidez e economicidade na atualização das tabelas de
+roteamento.
+Comentários:
+O protocolo OSPF possui como característica o fato de possuir visibilidade completa da rede,
+diferentemente do protocolo RIP que possui visibilidade apenas de seus vizinhos. Para se obter
+tal informação, cada roteador que participa do roteamento OSPF deve enviar suas informações
+de estados de link a todos os demais roteadores e não somente aos seus vizinhos. E é justamente
+após o recebimento de pacotes de todos os demais roteadores que cada roteador executará o
+algoritmo SPF para cálculo de suas rotas, com visibilidade de toda a rede.
+Gabarito: E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 12
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 13 ---
+André Castro
+Aula 07 - André Castro
+Q C – PROTOCOLOS DE
+UESTÕES OMENTADAS
+ROTEAMENTO - FCC
+1. FCC - 2019 - SEFAZ-BA - Auditor Fiscal - Administração Tributária - Prova II
+Para enviar pacotes da Internet para a rede interna de uma instituição e vice-versa utilizam-se
+roteadores, que são dispositivos encarregados de encaminhar pacotes de uma rede para outra
+utilizando protocolos de roteamento como
+A RIP e OSPF.
+B DHCP e LDAP.
+C SNMP e SMTP.
+D DCCP e SCTP.
+E POP e IMAP.
+Comentários:
+Em que pese ainda não tenhamos entrado no detalhe dos protocolos, sem dúvida, o RIP e o
+OSPF são os dois protocolos que mais aparecem em prova.
+Gabarito: A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 13
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 14 ---
+André Castro
+Aula 07 - André Castro
+Q C – PROTOCOLOS DE
+UESTÕES OMENTADAS
+ROTEAMENTO - FGV
+1. FGV - 2024 - TRF - 1ª REGIÃO - Analista Judiciário - Área Apoio Especializado -
+Especialidade: Suporte em Tecnologia da Informação
+Na análise de um roteador, foi identificado que estava ocorrendo um grande atraso no tempo
+para examinar o cabeçalho do pacote e determinar para onde direcioná-lo.
+É correto afirmar que está ocorrendo um atraso de:
+A) fila;
+B) propagação; ==9c109==
+C) transmissão;
+D) processamento;
+E) encapsulamento.
+Comentários:
+Para todo pacote, é necessário análise por parte dos algoritmos e tabelas de roteamento. Esse
+rito acontece com base no desempenho de processamento dos roteadores.
+Sobre os demais itens, temos:
+Fila: refere-se ao tempo de espera em filas de pacotes devido ao congestionamento.
+Propagação: é o tempo que o sinal leva para percorrer o meio físico.
+Transmissão: refere-se ao tempo para colocar os bits do pacote na mídia.
+Encapsulamento: está relacionado à inserção de cabeçalhos e trailers nos pacotes, não ao
+encaminhamento.
+Gabarito: D
+2. (FGV - TecGes Admin (ALEMA)/ALEMA/Analista de Suporte de Rede/2023)
+No contexto de roteamento em redes de computadores, assinale a opção que descreve a
+diferença fundamental entre roteamento estático e roteamento dinâmico.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 14
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 15 ---
+André Castro
+Aula 07 - André Castro
+A) O roteamento estático utiliza tabelas de roteamento atualizadas automaticamente, enquanto
+o roteamento dinâmico requer atualizações manuais.
+B) O roteamento estático possui a habilidade de se adaptar dinamicamente às mudanças na
+topologia da rede, ao passo que o roteamento dinâmico requer uma configuração fixa dos
+roteadores.
+C) No roteamento estático, as rotas são configuradas manualmente pelos administradores de
+rede, enquanto no roteamento dinâmico, as rotas são aprendidas e ajustadas automaticamente
+por um protocolo de roteamento.
+D) O roteamento estático utiliza algoritmos de roteamento avançados, enquanto o roteamento
+dinâmico é baseado em listas de endereços pré-configuradas.
+E) O roteamento estático é exclusivamente empregado em redes de grande escala, enquanto o
+roteamento dinâmico é mais adequado para redes de pequena escala com topologia estável.
+Comentários:
+a) INCORRETO. Tivemos uma inversão de conceitos.
+b) INCORRETO. Inversão de conceitos
+c) CORRETO. Lembrando que há diferentes formas de se implementar os algoritmos de
+roteamento dinâmico.
+d) INCORRETO. Inversão de conceitos.
+e) INCORRETO. Inversão de conceitos.
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 15
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 16 ---
+André Castro
+Aula 07 - André Castro
+L Q – P R - CESPE
+ISTA DE UESTÕES ROTOCOLOS DE OTEAMENTO
+1. CEBRASPE (CESPE) - AIS (EMPREL)/EMPREL/Redes/2023
+A infraestrutura de routing permite encaminhar a informação entre dois utilizadores ao longo da
+rede, mediante as tabelas de encaminhamento, as quais indicam o canal a transmitir os dados.
+2. (CESPE – TCE-PR/Analista de Controle – Área TI/2016) O conjunto formado por uma
+conexão TCP semipermanente entre dois roteadores na porta 179 e pelo conjunto de
+mensagens relacionadas a informações de roteamento trocadas por meio dessa conexão é
+denominado
+A) estado de enlace.
+B) tabela de roteamento.
+C) sessão BGP.
+D) anúncio RIP.
+E) anúncio OSPF.
+3. (CESPE - AJ TRE MS/Apoio Especializado/Análise de Sistemas/2013) Assinale a opção
+correta, acerca de roteamento de Redes.
+A) O roteamento dinâmico, em relação ao estático, apresenta maior controle da internetwork,
+necessidade de maior conhecimento por parte do administrador de rede do processo de
+roteamento. Esse tipo de roteamento é mais indicado para redes de grande porte.
+B) Ainda que o administrador de redes realize uma configuração de rota estática em um roteador
+de borda, ele irá encontrar e sobrepor, ao negociar com outro roteador de borda por meio do
+protocolo BGP, a tabela de roteamento atual, aprendendo, assim, por meio dos links
+inter-routers.
+C) A adição de rotas default por meio de protocolos de roteamento entre Sistemas Autônomos
+(SA) distintos não é recomendável, dado que esse tipo de roteamento não é compatível quando
+se utilizam os tipos estático e dinâmico na mesma rede e, também, porque as rotas default não
+podem ser configuradas em redes do tipo stub.
+D) Em relação ao roteamento dinâmico, o roteamento estático oferece, entre outras vantagens,
+redução do overhead na CPU do roteador, menor utilização de largura de banda entre os
+roteadores e maior segurança, uma vez que o administrador de redes possui controle no
+processo de roteamento.
+E) O roteador guarda e gerencia tabela de roteamento de redes e, no caso de um roteamento IP,
+se um pacote for direcionado para uma rede que não se encontra nessa tabela, o pacote é
+direcionado para o roteador de borda mais próximo daquele que recebeu o pacote por meio de
+envio de mensagens de unicast.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 16
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 17 ---
+André Castro
+Aula 07 - André Castro
+4. (CESPE – TCU/Analista de Controle Interno – TI/2008) Durante conversas com um dos
+analistas visitantes, um administrador de rede informou que posicionou um roteador que
+implementa o protocolo OSPF para dividir o seu sistema autônomo em áreas interligadas por
+um backbone. Comentou, ainda, que cada uma dessas áreas pode ter seus vários roteadores
+internos. Nessa situação, é correto concluir que, segundo os conceitos do protocolo OSPF, os
+roteadores que estão na fronteira entre áreas não são necessariamente roteadores do backbone,
+mas que cada roteador do backbone sempre estará em uma fronteira.
+5. (CESPE – TCU/AUFC/2015) De acordo com o protocolo OSPF para roteamento intra-SA,
+os roteadores devem transmitir informações de roteamento por difusão apenas para os vizinhos
+do sistema autônomo, de modo a obter rapidez e economicidade na atualização das tabelas de
+roteamento.
+==9c109==
+G
+ABARITO
+01 02 03 04 05
+Certo C D E E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 17
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 18 ---
+André Castro
+Aula 07 - André Castro
+L Q – P R - FCC
+ISTA DE UESTÕES ROTOCOLOS DE OTEAMENTO
+1. FCC - 2019 - SEFAZ-BA - Auditor Fiscal - Administração Tributária - Prova II
+Para enviar pacotes da Internet para a rede interna de uma instituição e vice-versa utilizam-se
+roteadores, que são dispositivos encarregados de encaminhar pacotes de uma rede para outra
+utilizando protocolos de roteamento como
+A) RIP e OSPF.
+B) DHCP e LDAP.
+C) SNMP e SMTP.
+==9c109==
+D) DCCP e SCTP.
+E) POP e IMAP.
+G
+ABARITO
+01
+A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 18
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 19 ---
+André Castro
+Aula 07 - André Castro
+L Q – PROTOCOLOS DE ROTEAMENTO
+ISTA DE UESTÕES
+- FGV
+1. FGV - 2024 - TRF - 1ª REGIÃO - Analista Judiciário - Área Apoio Especializado -
+Especialidade: Suporte em Tecnologia da Informação
+Na análise de um roteador, foi identificado que estava ocorrendo um grande atraso no tempo
+para examinar o cabeçalho do pacote e determinar para onde direcioná-lo.
+É correto afirmar que está ocorrendo um atraso de:
+A) fila;
+B) propagação; ==9c109==
+C) transmissão;
+D) processamento;
+E) encapsulamento.
+2. (FGV - TecGes Admin (ALEMA)/ALEMA/Analista de Suporte de Rede/2023)
+No contexto de roteamento em redes de computadores, assinale a opção que descreve a
+diferença fundamental entre roteamento estático e roteamento dinâmico.
+a) O roteamento estático utiliza tabelas de roteamento atualizadas automaticamente, enquanto o
+roteamento dinâmico requer atualizações manuais.
+b) O roteamento estático possui a habilidade de se adaptar dinamicamente às mudanças na
+topologia da rede, ao passo que o roteamento dinâmico requer uma configuração fixa dos
+roteadores.
+c) No roteamento estático, as rotas são configuradas manualmente pelos administradores de
+rede, enquanto no roteamento dinâmico, as rotas são aprendidas e ajustadas automaticamente
+por um protocolo de roteamento.
+d) O roteamento estático utiliza algoritmos de roteamento avançados, enquanto o roteamento
+dinâmico é baseado em listas de endereços pré-configuradas.
+e) O roteamento estático é exclusivamente empregado em redes de grande escala, enquanto o
+roteamento dinâmico é mais adequado para redes de pequena escala com topologia estável.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 19
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 20 ---
+André Castro
+Aula 07 - André Castro
+G
+ABARITO
+1. D
+2. C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 20
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 21 ---
+André Castro
+Aula 07 - André Castro
+RIP 1 RIP 2
+V E V
+O protocolo RIP (Routing Information Protocol) é um protocolo antigo que foi criado em sua
+primeira versão para funcionamento em redes de baixo desempenho e com pouca extensão.
+Dessa forma, ele opera em redes pequenas com baixo overhead na rede em termos do
+protocolo de transporte utilizado, que é o UDP em sua porta 520. Isso quer dizer que o protocolo
+em si não gera grande sobrecarga sob a perspectiva do protocolo de transporte utilizado.
+É importante esclarecer que o RIP é um protocolo que atua na camada de aplicação,
+dependendo, portanto, das camadas inferiores e seus recursos.
+Como já vimos anteriormente, é um protocolo que utiliza o método vetor distância (Distance
+Vector ou também conhecido como algoritmo Bellman-Ford) com parâmetro baseado na
+contagem de saltos (hops) até o limite de 15 saltos para cada rede de destino.
+Logo, este protocolo não avalia questões relacionadas ao estado dos enlaces, como latência,
+banda ou distância, mas tão somente a quantidade de nós (roteadores) entre os possíveis
+destinos.
+É um tipo de protocolo de roteamento interno ou IGP.
+Funcionamento
+Para trocar informações, os roteadores encaminham toda a tabela de roteamento a seus vizinhos.
+Ou seja, todas as entradas de alcances do roteador são enviadas através de mensagens do tipo
+anúncio RIP.
+Caso o roteador que recebe essas informações detecte possíveis rotas com quantidade de saltos
+menores quando comparado com suas entradas atuais, esse atualiza suas informações com a
+nova rota.
+As tabelas são enviadas periodicamente de 30 em 30 segundos aos vizinhos, ou seja, aos
+roteadores adjacentes. O próprio envio das tabelas é considerado como um método de “keep
+alive”, isto é, caso o roteador não receba mensagens do seu vizinho em até 180 segundos,
+considera-se tal vizinho inativo, portanto, não será considerado rotas que possuam o respectivo
+roteador como nó de trânsito.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 21
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 22 ---
+André Castro
+Aula 07 - André Castro
+Em termos operacionais, caso a rota não seja atualizada nesse período de 180 segundos, sua
+distância será alterada para “infinito” e posteriormente, remove-se as entradas na tabela de
+roteamento.
+Como a troca de informações reside entre os vizinhos, tem-se que o algoritmo é descentralizado.
+Além disso, caso o roteador possua duas rotas distintas para um mesmo destino com mesmo
+custo, será realizado de forma automática o balanceamento de carga entre as duas rotas através
+do método ROUND-ROBIN, ou seja, alterna-se o encaminhamento dos pacotes nas respectivas
+rotas.
+Um ponto importante também a ser mencionado é o fato de a convergência da rede se tornar
+lenta à medida que a rede cresce. O CESPE já apresentou em questão que considera tal
+convergência proporcional ao número de nós da rede.
+Como cada roteador envia sua tabela de roteamento de 30 em 30 segundos. Para redes grandes,
+diversos ciclos de 30 segundos precisam acontecer para que todos os roteadores tenham suas
+tabelas atualizadas, considerando assim a rede estabilizada.
+Outro ponto a ser considerado para o protocolo RIP é o problema de loops ocorridos na troca de
+tabelas com informações inconsistentes. Frente a uma falha de um enlace, os roteadores
+começam a repassar informações inválidas sem considerar a falha no enlace, gerando contagem
+infinita na quantidade de saltos para a referida rede.
+Tal problema é conhecido como contagem para o infinito (count to infinity). Nesse sentido, os
+pacotes destinados à rede inalcançável ficarão vagando na rede sem alcançar o destino,
+consumindo banda da rede.
+Algumas técnicas são implementadas com vistas a minimizar esse problema. Entre elas:
+✔ A limitação na quantidade de saltos já mencionada – Quando se tem alguma entrada de
+rota acima do limite, considera-se tal rede inalcançável.
+✔ Split Horizon – Esta técnica diz que não é útil mandar informações sobre uma rota de volta
+na mesma direção por onde a informação original chegou. Ou seja, evita que um roteador
+RIP propague rotas para a mesma interface que ele aprendeu, evitando loop entre nós.
+✔ Route Poison – Implementou algumas mudanças em relação ao Split Horizon. Ao se
+descobrir a falha em um enlace, a rota para aquela rede é definida com uma quantidade
+de salto acima do permitido, informando que esta rede está inalcançável.
+✔ Poison Reverse - Tal técnica permite uma convergência em menor tempo. É utilizado em
+conjunto com as demais técnicas acima. Neste caso, quando o roteador recebe a
+informação de uma rede inalcançável, este roteador envia a informação pela interface na
+qual recebeu a rota reforçando que a rede está inalcançável, ferindo o princípio do Split
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 22
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 23 ---
+André Castro
+Aula 07 - André Castro
+Horizon. Busca-se dessa forma evitar que tabelas futuras sobrescrevam a informação da
+rota inalcançável.
+Outras técnicas também são implementadas como o Holddown timers e o triggered Updates.
+Nunca vi sendo cobrado em provas dessas duas técnicas.
+==9c109==
+RIPv1 x RIPv2
+Pessoal, um ponto que tem sido muito cobrado em provas é a respeito da diferença entre as
+versões do protocolo RIP. Dessa forma, apresento a tabela abaixo antes de comentar:
+RIPv1 RIPv2
+Suporte a CIDR e VLSM Não Sim
+Broadcas
+Forma de Encaminhamento Multicast
+t
+Suporte a autenticação Não Sim
+Bom, primeiramente, o RIPv1 só trabalha com endereços completos não identificando assim
+endereços a partir de máscaras de rede (VLSM) pois não consegue interpretá-las. Já o RIPv2 é
+capaz de diferenciar subredes a partir de máscaras.
+Em relação à forma de encaminhamento, o RIPv1 encaminha as informações a todos os seus
+vizinhos e interfaces, gerando um grande tráfego na rede. Já o RIPv2 é capaz de enviar apenas
+para o grupo multicast a qual se destina sua tabela, diminuindo drasticamente os problemas de
+tráfego desnecessário na rede.
+Tem-se ainda a capacidade de autenticação por parte do RIPv2, impedindo assim que elementos
+indesejados propaguem informações indevidas na rede.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 23
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 24 ---
+André Castro
+Aula 07 - André Castro
+CESPE / CEBRASPE - 2022 - BANRISUL - Analista de Segurança da Tecnologia da Informação
+O protocolo RIP disponível em roteadores gera pacotes que são transmitidos via protocolo UDP,
+carregados em pacotes IP.
+Comentários:
+O RIP usa a porta 520 do UDP. Todas as mensagens RIP são encapsuladas em segmentos UDP.
+O RIP define ainda dois tipos de mensagens:
+Request: são usadas para requerer dos roteadores vizinhos informações de roteamento
+(que eles enviem um update).
+Response: carrega o update.
+Gabarito: C
+CESPE - 2018 - BNB - Especialista Técnico - Analista de Sistema
+Acerca das características de protocolos de roteamento RIP e OSPF, julgue o próximo item.
+O protocolo RIPv2 não suporta autenticação.
+Comentários:
+Um dos principais ganhos do RIPv2 é justamente as funções voltadas para segurança da
+informação.
+Gabarito: E
+CESPE - 2018 - EMAP - Analista Portuário - Tecnologia da Informação
+Acerca das características de protocolos de roteamento RIP e OSPF, julgue o próximo item.
+O RIP é um exemplo de algoritmo de roteamento por vetor de distância no qual cada roteador
+possui uma tabela com as melhores distâncias para cada destino.
+Comentários:
+Um descritivo básico e objetivo sobre as características, de fato, do RIP.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 24
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 25 ---
+André Castro
+Aula 07 - André Castro
+Gabarito: C
+FGV - 2017 - MPE-BA - Analista Técnico – Tecnologia
+Em relação ao protocolo de roteamento RIP, analise as afirmativas a seguir.
+I. Não possui a capacidade de determinar vários caminhos simultâneos para o destino.
+II. É um protocolo de vetor de caminho, indicado para o roteamento de sistemas autônomos.
+III. Utiliza uma métrica para escolher a melhor rota, baseada na distância e velocidade dos canais
+de comunicação.
+Está correto somente o que se afirma em:
+A I;
+B II;
+C III;
+D I e II;
+E II e III.
+Comentários:
+Vamos aos itens:
+a) Como ele utiliza a informação da menor rota dos demais roteadores a partir da troca de
+tabelas, ele não possui a visão de todas as possibilidades, mas tão somente a menor associada.
+CORRETO
+b) Não se trata de verto caminho, mas sim, vetor distância. Cuidado com essas terminologias.
+INCORRETO
+c) A métrica é única, se tratando da distância por meio da quantidade de saltos. Os
+protocolos de Estado de LINK, como o OSPF, o qual trataremos em seguida, têm a capacidade
+de tratar parâmetros dos enlaces. INCORRETO
+Gabarito: A
+FGV - 2015 - TJ-SC - Analista de Sistemas
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 25
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 26 ---
+André Castro
+Aula 07 - André Castro
+Dois roteadores A e B, ligados através de uma comunicação serial, estão configurados para usar
+o protocolo RIP v1. O roteador A está conectado às redes 10.28.0.0/16 e 10.17.0.0/24. O
+roteador B está conectado às redes 10.85.0.0/16 e 10.23.60.0/24. Os roteadores conseguem dar
+ping entre si nas suas interfaces seriais. Porém, eles não conseguem aprender dinamicamente as
+rotas um do outro. A causa mais provável do problema é:
+A bloqueio na porta tcp/520 dos roteadores;
+B falta de suporte a VLSM (variable length subnet mask) pelo protocolo RIP v1;
+C tempo de convergência expirado;
+D falha na autenticação dos pacotes RIP v1 pelos roteadores;
+E ausência de "poison-reverse" na configuração dos roteadores.
+Comentários:
+Vamos aos itens:
+a) O RIP utiliza a porta 520 UDP e não TCP como apresentado na questão. INCORRETO
+b) Esse sem dúvida é um problema, dado que está sendo utilizado o RIPv1. CORRETO
+c) Não há um tempo de convergência limite INCORRETO
+d) O RIPv1 não atua com autenticação. INCORRETO
+e) Não há relação com o fato em si. INCORRETO
+Gabarito: B
+FCC – TJ-SC/Analista/2015
+Dois roteadores A e B, ligados através de uma comunicação serial, estão configurados para usar
+o protocolo RIP v1. O roteador A está conectado às redes 10.28.0.0/16 e 10.17.0.0/24. O
+roteador B está conectado às redes 10.85.0.0/16 e 10.23.60.0/24. Os roteadores conseguem dar
+ping entre si nas suas interfaces seriais. Porém, eles não conseguem aprender dinamicamente as
+rotas um do outro. A causa mais provável do problema é:
+A) bloqueio na porta tcp/520 dos roteadores;
+B) falta de suporte a VLSM (Variable Length Subnet Mask) pelo protocolo RIP v1;
+C) tempo de convergência expirado;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 26
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 27 ---
+André Castro
+Aula 07 - André Castro
+D) falha na autenticação dos pacotes RIP v1 pelos roteadores;
+E) ausência de "poison-reverse" na configuração dos roteadores.
+Comentários:
+Vamos comentar os itens:
+A) O RIP utiliza a porta 520/UDP. Assim, caso essa porta esteja bloqueada, de fato haverá um
+problema na troca de informações. Entretanto, a assertiva aponta para a porta
+520/TCP. INCORRETO
+B) Conforme vimos, de fato, o RIPv1 não suporta VLSM. CORRETO
+C) O tempo de convergência só diz respeito ao tempo necessário para estabilização da
+rede. INCORRETO
+D) O RIPv1 não suporta autenticação. INCORRETO
+E) O Poison Reverse é uma técnica que visa reduzir o tempo de convergência. A sua ausência não
+implica em problemas de troca de tabelas. INCORRETO
+Gabarito: B
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 27
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 28 ---
+André Castro
+Aula 07 - André Castro
+Q C – RIPV1 E RIPV2 - CESPE
+UESTÕES OMENTADAS
+1. CESPE / CEBRASPE - 2022 - BANRISUL - Analista de Segurança da Tecnologia da
+Informação
+O protocolo RIP disponível em roteadores gera pacotes que são transmitidos via protocolo UDP,
+carregados em pacotes IP.
+Comentários:
+O RIP usa a porta 520 do UDP. Todas as mensagens RIP são encapsuladas em segmentos UDP.
+O RIP define ainda dois tipos de mensagens:
+Request: são usadas para requerer dos roteadores vizinhos informações de roteamento
+(que eles enviem um update).
+Response: carrega o update.
+Gabarito: C
+2. CESPE - 2018 - BNB - Especialista Técnico - Analista de Sistema
+Acerca das características de protocolos de roteamento RIP e OSPF, julgue o próximo item.
+O protocolo RIPv2 não suporta autenticação.
+Comentários:
+Um dos principais ganhos do RIPv2 é justamente as funções voltadas para segurança da
+informação.
+Gabarito: E
+3. CESPE - 2018 - EMAP - Analista Portuário - Tecnologia da Informação
+Acerca das características de protocolos de roteamento RIP e OSPF, julgue o próximo item.
+O RIP é um exemplo de algoritmo de roteamento por vetor de distância no qual cada roteador
+possui uma tabela com as melhores distâncias para cada destino.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 28
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 29 ---
+André Castro
+Aula 07 - André Castro
+Comentários:
+Um descritivo básico e objetivo sobre as características, de fato, do RIP.
+Gabarito: C
+4. (CESPE - AJ TRE MS/Apoio Especializado/Análise de Sistemas/2013) Acerca dos
+protocolos de roteamento de redes, assinale a opção correta.
+A) Os protocolos da classe Link State mantêm registros de todas as mudanças ocorridas nas
+redes, por meio de mensagens de broadcast periodicamente trocadas entre os roteadores de
+borda.
+B) O RIP é um protocolo da classe Distan==9c109== ce Vector que utiliza contagem de saltos para
+determinação da melhor rota para uma rede remota. Caso se encontre mais de um link para a
+mesma rede com o mesmo número de saltos para ambas, o referido protocolo executará,
+automaticamente, o round-robin load balance.
+C) O RIP v2, diferentemente do RIP v1, não envia sua tabela completa de roteamento
+periodicamente. Ao contrário, ele envia somente os registros que foram alterados na última
+atualização por meio de broadcast.
+D) Os protocolos da classe Distance Vector utilizam o conceito Hop, pois quanto maior o número
+de hops necessários para se alcançar uma rede remota, mais bem classificada é a rota.
+E) O OSPF é um tipo de protocolo híbrido, pois guarda características do Distance Vector e Link
+State.
+Comentários:
+a) Uma mistura de conceitos. Sabemos que o Link State possui uma visão geral da rede.
+Entretanto, afirmar que as mensagens são de broadcast não é verdade, pois vimos a
+possibilidade de utilização de multicast nesses modelos. Além disso, não há restrição apenas aos
+roteadores de borda, pois envolve todos os roteadores do protocolo em questão. INCORRETO
+b) Questão perfeita. É exatamente como vimos na teoria. CORRETO
+c) Vimos que não há diferença entre as versões do RIP em termos das informações enviadas,
+pois ambos enviam toda a tabela de roteamento. A diferença reside que o RIPv1 envia por
+BROADCAST, já o RIPv2, por MULTICAST. INCORRETO
+d) Vimos que não há obrigatoriedade no uso de HOPS (SALTOS) no vetor distância. Além
+disso, quanto menor o número de saltos, melhor será a classificação da rota. INCORRETO
+e) O OSPF é um protocolo do tipo LINK STATE (Estado de Enlace). INCORRETO
+Gabarito: B
+f) (CESPE - AJ TRT8/Apoio Especializado/Tecnologia da Informação/2013) O RIP (routing
+information protocol) utiliza o algoritmo vetordistância, que informa as possíveis rotas
+dentro da rede e gera tabelas de roteamento. Nesse sentido, quando uma rota não é
+atualizada,
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 29
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 30 ---
+André Castro
+Aula 07 - André Castro
+A) a distância é removida imediatamente das tabelas de roteamento.
+B) a distância é colocada como zero e o pacote é desviado para outro switch.
+C) um broadcast é enviado para toda a rede até que a tabela se atualize.
+D) a rede sofre interrupção devido ao grande número de pacotes.
+E) a distância é colocada em infinito e a entrada será posteriormente removida das tabelas de
+roteamento.
+Comentários:
+Como vimos, o procedimento será o descrito na alternativa “e”. Uma vez que a distância esteja
+igual a infinito, esta rota não será mais uma alternativa devido ao seu alto custo.
+Gabarito: E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 30
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 31 ---
+André Castro
+Aula 07 - André Castro
+Q C – RIPV1 E RIPV2 - FCC
+UESTÕES OMENTADAS
+1. FCC – TJ-SC/Analista/2015
+Dois roteadores A e B, ligados através de uma comunicação serial, estão configurados para usar
+o protocolo RIP v1. O roteador A está conectado às redes 10.28.0.0/16 e 10.17.0.0/24. O
+roteador B está conectado às redes 10.85.0.0/16 e 10.23.60.0/24. Os roteadores conseguem dar
+ping entre si nas suas interfaces seriais. Porém, eles não conseguem aprender dinamicamente as
+rotas um do outro. A causa mais provável do problema é:
+A) bloqueio na porta tcp/520 dos roteadores;
+B) falta de suporte a VLSM (Variable Length Subnet Mask) pelo protocolo RIP v1;
+==9c109==
+C) tempo de convergência expirado;
+D) falha na autenticação dos pacotes RIP v1 pelos roteadores;
+E) ausência de "poison-reverse" na configuração dos roteadores.
+Comentários:
+Vamos comentar os itens:
+A) O RIP utiliza a porta 520/UDP. Assim, caso essa porta esteja bloqueada, de fato haverá um
+problema na troca de informações. Entretanto, a assertiva aponta para a porta
+520/TCP. INCORRETO
+B) Conforme vimos, de fato, o RIPv1 não suporta VLSM. CORRETO
+C) O tempo de convergência só diz respeito ao tempo necessário para estabilização da
+rede. INCORRETO
+D) O RIPv1 não suporta autenticação. INCORRETO
+E) O Poison Reverse é uma técnica que visa reduzir o tempo de convergência. A sua ausência não
+implica em problemas de troca de tabelas. INCORRETO
+Gabarito: B
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 31
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 32 ---
+André Castro
+Aula 07 - André Castro
+Q C – RIPV1 E RIPV2 - FGV
+UESTÕES OMENTADAS
+1. FGV - 2017 - MPE-BA - Analista Técnico – Tecnologia
+Em relação ao protocolo de roteamento RIP, analise as afirmativas a seguir.
+I. Não possui a capacidade de determinar vários caminhos simultâneos para o destino.
+II. É um protocolo de vetor de caminho, indicado para o roteamento de sistemas autônomos.
+III. Utiliza uma métrica para escolher a melhor rota, baseada na distância e velocidade dos canais
+de comunicação.
+==9c109==
+Está correto somente o que se afirma em:
+A I;
+B II;
+C III;
+D I e II;
+E II e III.
+Comentários:
+Vamos aos itens:
+a) Como ele utiliza a informação da menor rota dos demais roteadores a partir da troca de
+tabelas, ele não possui a visão de todas as possibilidades, mas tão somente a menor associada.
+CORRETO
+b) Não se trata de verto caminho, mas sim, vetor distância. Cuidado com essas terminologias.
+INCORRETO
+c) A métrica é única, se tratando da distância por meio da quantidade de saltos. Os
+protocolos de Estado de LINK, como o OSPF, o qual trataremos em seguida, têm a capacidade
+de tratar parâmetros dos enlaces. INCORRETO
+Gabarito: A
+2. FGV - 2015 - TJ-SC - Analista de Sistemas
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 32
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 33 ---
+André Castro
+Aula 07 - André Castro
+Dois roteadores A e B, ligados através de uma comunicação serial, estão configurados para usar
+o protocolo RIP v1. O roteador A está conectado às redes 10.28.0.0/16 e 10.17.0.0/24. O
+roteador B está conectado às redes 10.85.0.0/16 e 10.23.60.0/24. Os roteadores conseguem dar
+ping entre si nas suas interfaces seriais. Porém, eles não conseguem aprender dinamicamente as
+rotas um do outro. A causa mais provável do problema é:
+A bloqueio na porta tcp/520 dos roteadores;
+B falta de suporte a VLSM (variable length subnet mask) pelo protocolo RIP v1;
+C tempo de convergência expirado;
+D falha na autenticação dos pacotes RIP v1 pelos roteadores;
+E ausência de "poison-reverse" na configuração dos roteadores.
+Comentários:
+Vamos aos itens:
+a) O RIP utiliza a porta 520 UDP e não TCP como apresentado na questão. INCORRETO
+b) Esse sem dúvida é um problema, dado que está sendo utilizado o RIPv1. CORRETO
+c) Não há um tempo de convergência limite INCORRETO
+d) O RIPv1 não atua com autenticação. INCORRETO
+e) Não há relação com o fato em si. INCORRETO
+Gabarito: B
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 33
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 34 ---
+André Castro
+Aula 07 - André Castro
+L Q – RIPV1 E RIPV2 - CESPE
+ISTA DE UESTÕES
+1. CESPE / CEBRASPE - 2022 - BANRISUL - Analista de Segurança da Tecnologia da
+Informação
+O protocolo RIP disponível em roteadores gera pacotes que são transmitidos via protocolo UDP,
+carregados em pacotes IP.
+2. CESPE - 2018 - BNB - Especialista Técnico - Analista de Sistema
+Acerca das características de protocolos de roteamento RIP e OSPF, julgue o próximo item.
+O protocolo RIPv2 não suporta autenticação.
+3. CESPE - 2018 - EMAP - Analista Portuário - Tecnologia da Informação
+Acerca das características de protocolos de roteamento RIP e OSPF, julgue o próximo item.
+O RIP é um exemplo de algoritmo de roteamento por vetor de distância no qual cada roteador
+possui uma tabela com as melhores distâncias para cada destino.
+4. (CESPE - AJ TRE MS/Apoio Especializado/Análise de Sistemas/2013) Acerca dos
+protocolos de roteamento de redes, assinale a opção correta.
+A) Os protocolos da classe Link State mantêm registros de todas as mudanças ocorridas nas
+redes, por meio de mensagens de broadcast periodicamente trocadas entre os roteadores de
+borda.
+B) O RIP é um protocolo da classe Distance Vector que utiliza contagem de saltos para
+determinação da melhor rota para uma rede remota. Caso se encontre mais de um link para a
+mesma rede com o mesmo número de saltos para ambas, o referido protocolo executará,
+automaticamente, o round-robin load balance.
+C) O RIP v2, diferentemente do RIP v1, não envia sua tabela completa de roteamento
+periodicamente. Ao contrário, ele envia somente os registros que foram alterados na última
+atualização por meio de broadcast.
+D) Os protocolos da classe Distance Vector utilizam o conceito Hop, pois quanto maior o número
+de hops necessários para se alcançar uma rede remota, mais bem classificada é a rota.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 34
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 35 ---
+André Castro
+Aula 07 - André Castro
+E) O OSPF é um tipo de protocolo híbrido, pois guarda características do Distance Vector e Link
+State.
+5. (CESPE - AJ TRT8/Apoio Especializado/Tecnologia da Informação/2013) O RIP (routing
+information protocol) utiliza o algoritmo vetordistância, que informa as possíveis rotas dentro da
+rede e gera tabelas de roteamento. Nesse sentido, quando uma rota não é atualizada,
+A) a distância é removida imediatamente das tabelas de roteamento.
+B) a distância é colocada como zero e o pacote é desviado para outro switch.
+C) um broadcast é enviado para toda a rede até que a tabela se atualize.
+D) a rede sofre interrupção devido ao grande número de pacotes.
+==9c109==
+E) a distância é colocada em infinito e a entrada será posteriormente removida das tabelas de
+roteamento.
+G
+ABARITO
+01 02 03 04 05
+C E C B E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 35
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 36 ---
+André Castro
+Aula 07 - André Castro
+L Q – RIPV1 E RIPV2 - FCC
+ISTA DE UESTÕES
+1. FCC – TJ-SC/Analista/2015
+Dois roteadores A e B, ligados através de uma comunicação serial, estão configurados para usar
+o protocolo RIP v1. O roteador A está conectado às redes 10.28.0.0/16 e 10.17.0.0/24. O
+roteador B está conectado às redes 10.85.0.0/16 e 10.23.60.0/24. Os roteadores conseguem dar
+ping entre si nas suas interfaces seriais. Porém, eles não conseguem aprender dinamicamente as
+rotas um do outro. A causa mais provável do problema é:
+A) bloqueio na porta tcp/520 dos roteadores;
+B) falta de suporte a VLSM (Variable Length Subnet Mask) pelo protocolo RIP v1;
+==9c109==
+C) tempo de convergência expirado;
+D) falha na autenticação dos pacotes RIP v1 pelos roteadores;
+E) ausência de "poison-reverse" na configuração dos roteadores.
+G
+ABARITO
+01
+B
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 36
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 37 ---
+André Castro
+Aula 07 - André Castro
+L Q – RIPV1 E RIPV2 - FGV
+ISTA DE UESTÕES
+1. FGV - 2017 - MPE-BA - Analista Técnico – Tecnologia
+Em relação ao protocolo de roteamento RIP, analise as afirmativas a seguir.
+I. Não possui a capacidade de determinar vários caminhos simultâneos para o destino.
+II. É um protocolo de vetor de caminho, indicado para o roteamento de sistemas autônomos.
+III. Utiliza uma métrica para escolher a melhor rota, baseada na distância e velocidade dos canais
+de comunicação.
+Está correto somente o que se afirma em:
+A) I;
+B) II;
+C) III;
+D) I e II;
+E) II e III.
+2. FGV - 2015 - TJ-SC - Analista de Sistemas
+Dois roteadores A e B, ligados através de uma comunicação serial, estão configurados para usar
+o protocolo RIP v1. O roteador A está conectado às redes 10.28.0.0/16 e 10.17.0.0/24. O
+roteador B está conectado às redes 10.85.0.0/16 e 10.23.60.0/24. Os roteadores conseguem dar
+ping entre si nas suas interfaces seriais. Porém, eles não conseguem aprender dinamicamente as
+rotas um do outro. A causa mais provável do problema é:
+A) bloqueio na porta tcp/520 dos roteadores;
+B) falta de suporte a VLSM (variable length subnet mask) pelo protocolo RIP v1;
+C) tempo de convergência expirado;
+D) falha na autenticação dos pacotes RIP v1 pelos roteadores;
+E) ausência de "poison-reverse" na configuração dos roteadores.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 37
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 38 ---
+André Castro
+Aula 07 - André Castro
+G
+ABARITO
+01 02
+A B
+==9c109==
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 38
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 39 ---
+André Castro
+Aula 07 - André Castro
+OSPF
+Vamos agora tratar do protocolo mais importante e mais cobrado em provas, o OSPF (Open Shortest Path
+First) que atualmente se encontra em sua versão 3, sendo representado por OSPFv3. O principal avanço
+dessa versão é o suporte ao protocolo IPv6.
+É um protocolo considerado como evolução do RIP eliminando uma série de falhas que foram identificadas
+neste protocolo. É um protocolo IGP, sendo capaz de atuar em redes internas bem mais extensas que o RIP.
+MUITA ATENÇÃO AQUI POIS O CESPE JÁ DEFERIU RECURSO CONSIDERANDO A
+POSSIBILIDADE DE UTILIZAÇÃO DO OSPF COMO EGP, OU SEJA, USO EXTERNO. PORÉM,
+AS DEMAIS BANCAS MANTÊM O ENTENDIMENTO DE QUE O OSPF É IGP
+Utiliza o método de estado do link sendo capaz de considerar aspectos como largura de banda,
+congestionamento, atraso, entre outros fatores na definição das rotas sem o limite de quantidade de saltos
+como o RIP. Um ponto a se observar é a capacidade de gerar rotas distintas com métricas diferentes de
+acordo com o serviço ou aplicação utilizada, aumentando a eficiência da rede sob a ótica dos serviços.
+Por exemplo, uma rota de menor latência é mais importante para um streaming de vídeo do que um tráfego
+de dados comum que pode utilizar a taxa de perdas de pacote por exemplo como métrica.
+Possui uma visibilidade global da rede com menor troca de mensagens quando comparado ao RIP e por esse
+motivo, tem-se que seu tempo de convergência é menor, sendo mais eficiente. O CESPE já apresentou em
+questão que considera o crescimento do OSPF em uma proporção logarítmica ao número de nós na rede.
+A forma de transporte das informações do OSPF é feita a nível da camada de rede com o identificador de
+campo do tipo de protocolo igual a 89. Diferente do RIP que atua na camada de aplicação.
+Funcionamento
+É baseado no algoritmo SPF (Shortest Path First - Menor Rota Primeiro) ou simplesmente algoritmo de
+Dijkstra. É um protocolo baseado no estado do link ou "link state". Por esse motivo, não armazena todas as
+informações das possíveis rotas em suas tabelas.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 39
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 40 ---
+André Castro
+Aula 07 - André Castro
+Dessa forma, cada roteador registra e compartilha parâmetros de suas interfaces e estados dos links, e não
+das tabelas de roteamento como o RIP, o que faz com que o roteador possua uma visão global da rede,
+tendo capacidade de definir o que chamamos de rota de menor custo, isto é, baseado nos parâmetros
+configuráveis, a rota de maior eficiência.
+Para permitir que os roteadores se conheçam de forma detalhada, é utilizado um mecanismo de
+mensagens do tipo LSU (Link State UpdatE) e as respostas de confirmação LSA (Link State ACK). Dessa
+forma, todos os roteadores disponibilizam informações próprias de conexão e estado dos links aos demais
+roteadores através das LSU's, também chamado de broadcasting de informações do estado de enlace.
+A troca de informações ocorre em dois momentos:
+● Quando o roteador detecta uma alteração na rede;
+● A cada 30 minutos;
+Assim, o volume de troca de informações é bem menor quando comparado ao RIP, consumindo menos
+banda da rede.
+O procedimento base de troca de informações reside em 5 etapas:
+A partir de todas
+Criar um pacote as informações
+Validação da
+Teste de informacional recebidas, monta-
+conectividade e
+conectividade com (LSU) com todas Envio do pacote se o grafo da rede
+cálculo de custo
+vizinho com a s características para TODOS os q ue representa as
+com as mensagens
+mensagens de suas conexões demais roteadores conexões entre os
+de resposta do
+HELLO e outras roteadores e
+tipo ECHO
+complementares executa o
+algoritmo SPF
+O OSPF, assim como o RIPv2, permite recursos de autenticação, bem como a utilização de MULTICAST
+para o envio dos LSU’s e interpretação de máscaras para endereços CIDR.
+Hierarquia OSPF
+Outra característica que torna o OSPF extremamente versátil e escalável é a capacidade de estabelecer
+hierarquia dentro de um mesmo AS. Mas como isso é feito?
+Basicamente, divide-se em área com grupos menores de roteadores e essas áreas se interconectam através
+de uma área principal chamada de área de backbone (Área 0), utilizando roteadores de borda dessas áreas.
+A área 0 é a única obrigatória e todas as demais áreas devem necessariamente se interligar a ela.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 40
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 41 ---
+André Castro
+Aula 07 - André Castro
+Destaca-se que essa divisão é realizada de forma inteiramente lógica, não havendo nenhum rearranjo físico
+na rede. Todas as áreas devem utilizar também o OSPF. Cada área pode ser considerada como uma subrede
+independente, ou seja, áreas distintas não se conhecem.
+A seguir temos uma representação de uma divisão em áreas pelo OSPF:
+==9c109==
+Há de se definir que os roteadores que realizam a interligação da área 0 com as outras áreas são chamados
+de roteadores de fronteira. Dessa forma, ele deve ter uma interface conectada em cada área.
+O protocolo OSPF pode ser configurado para funcionar de modo centralizado. Dessa forma, necessita-se
+que um roteador opere como roteador central, possuindo adjacência física com os demais roteadores. Isso
+não impede que os roteadores VIZINHOS também possuam conexões físicas entre si.
+Além disso, os roteadores ADJACENTES (ATENÇÃO, diferente dos vizinhos) trocam informações lógicas
+entre si como o protocolo OSPF atua normalmente, o que implica em que não necessariamente haverá troca
+entre todos os conectados fisicamente.
+Tem-se o papel dos roteadores DESIGNADOS que possuem adjacência com todos os demais roteadores.
+Estes são responsáveis por calcular as rotas e distribuir aos demais roteadores. Essa distribuição é também
+conhecida como distribuição da LSDB (linkstate database).
+Nessa configuração, tem-se um ponto centralizado de falha, o que leva à necessidade de se ter pelo menos
+dois roteadores DESIGNADOS para se ter redundância e garantir a confiabilidade da rede.
+O nível de prioridade dos roteadores é definido pelo menor número de 0 a 255, onde 0 indica que este não
+fará parte da convergência. Caso haja empate de prioridade, o maior ID-Router fica com a designação. Este
+serviço também possui pleno suporte ao balanceamento de carga.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 41
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 42 ---
+André Castro
+Aula 07 - André Castro
+CESPE / CEBRASPE - 2021 - PG-DF - Técnico Jurídico - Tecnologia e Informação
+Um algoritmo de roteamento de estado de enlace estabelece que cada roteador deve enviar e receber
+pacotes de outros roteadores com informações sobre seus roteadores vizinhos entre as quais, os
+endereços de rede e a distância de cada um deles.
+Comentários:
+Essas variáveis são alguns exemplos de métricas que podem ser configuradas, não ficando restritas somente
+a elas.
+Gabarito: C
+CESPE / CEBRASPE - 2022 - Telebras - Especialista em Gestão de Telecomunicações – Engenheiro de
+Redes
+O protocolo OSPF (open shortest path first) é utilizado para roteamento dinâmico e possui suporte a
+enlaces ponto a ponto e redes de broadcast.
+Comentários:
+Essas são algumas características do OSPF. Lembrando que ele possui grande versatilidade nas formas de
+implementação.
+Gabarito: C
+FCC - 2022 - TRT - 14ª Região (RO e AC) - Analista Judiciário - Tecnologia da Informação
+Em relação a eleição do roteador designado (DR) em uma rede de multi-acesso configurada com OSPF,
+A o roteador com valor de prioridade igual a 0 configurada na interface será eleito o DR
+B o roteador com o menor endereço de IP de loopback será eleito o DR
+C roteadores configurados com a prioridade da interface igual a 255 não participam da eleição do DR.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 42
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 43 ---
+André Castro
+Aula 07 - André Castro
+D a eleição do DR ocorre por meio do envio de mensagens em unicast entre os roteadores com
+prioridade da interface configurada com 0.
+E caso ocorra empate entre dois roteadores na eleição do DR, vence aquele que possui maior router-ID.
+Comentários:
+A) Roteador com prioridade 0 é excluído da eleição. INCORRETO
+B) O roteador que possuir a menor prioridade, maior que 0, será eleito. Caso ocorra empate na prioridade,
+o roteador que possuir o MAIOR router ID será eleito. INCORRETO
+C) Os valores de prioridade variam de 0 a 255, sendo 255 é a menor prioridade existente. A prioridade 0 que
+exclui o roteador da eleição. INCORRETO
+D) As mensagens são enviadas via multicast (224.0.0.5). INCORRETO
+E) Conforme nós vimos. CORRETO
+Gabarito: E
+FGV - 2022 - Senado Federal - Analista Legislativo - Análise de Suporte de Sistemas
+O Protocolo OSPF Open Shortest Path First é um protocolo aberto (open), pois sua especificação se
+encontra em um documento de domínio público. Uma de suas características é que, ao utilizá-lo, um
+roteador não precisa manter uma tabela com todas as rotas possíveis na rede.
+Essa característica é possível, pois
+A os roteadores descobrem as rotas dinamicamente por meio do uso de requisições IP ao endereço de
+broadcast da rede.
+B para redes utilizando o protocolo OSPF, rotas não são necessárias.
+C esse protocolo implementa um mecanismo no qual cada roteador indica aos demais somente as rotas
+cuja distância é menor que a média da rede.
+D cada roteador do sistema autônomo é capaz de gerar as rotas por meio do cálculo do menor caminho
+em um grafo compartilhado por todos.
+E nesse tipo de rede, é responsabilidade dos dispositivos finais conhecer as rotas.
+Comentários:
+Vamos comentar os itens pessoal:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 43
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 44 ---
+André Castro
+Aula 07 - André Castro
+a) Lembrando que não há a necessidade de busca da informação pelos roteadores, pois os parâmetros são
+anunciados. INCORRETO
+b) As rotas sempre são necessárias, pois são o ato final de consolidação das rotinas. INCORRETO
+c) Não há o que se falar nesse tipo de troca de informações. Criação da banca. INCORRETO
+d) Exatamente pessoal. A palavra chave aí é grafo, na perspectiva da criação das rotas a partir da sua
+perspectiva. CORRETO
+e) As rotas são definidas e tratadas pelos nós intermediários, ou seja, os roteadores. INCORRETO
+Gabarito: D
+FGV - 2022 - SEFAZ-AM - Analista de Tecnologia da Informação da Fazenda Estadual – Tarde
+Com relação ao protocolo Open Shortest Path First (OSPF), analise as afirmativas a seguir.
+I. Balanceamento de carga: permite que várias rotas para o mesmo local recebam o mesmo custo e
+façam com que o tráfego seja distribuído por igual por essas rotas, fazendo assim um melhor uso da
+capacidade de rede disponível.
+II. Hierarquia adicional: introduz outra camada de hierarquia no roteamento, permitindo que um
+domínio seja particionado em áreas o que significa que um roteador dentro de um domínio não
+necessariamente precisa saber como alcançar cada rede dentro desse domínio.
+III. Limitado suporte: não oferece suporte para enlaces do tipo ponto a ponto (por exemplo, SONET),
+apenas para redes de broadcast. Ele é capaz de suportar redes com vários roteadores, cada um deles
+podendo se comunicar diretamente com os outros, mesmo que eles não tenham capacidade de
+broadcast.
+Está correto o que se afirma em
+A I, apenas.
+B I e II, apenas.
+C I e III, apenas.
+D II e III, apenas.
+E I, II e III.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 44
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 45 ---
+André Castro
+Aula 07 - André Castro
+Vimos em nossa teoria que os recursos de balanceamento de carga e hierarquia adicional são possíveis no
+contexto do OSPF.
+Ainda, não há o que se falar em ausência de suporte ou limitação. Trata-se de um protocolo robusto e muito
+bem consolidado, que é utilizado em larga escala pelas corporações.
+Gabarito: B
+FCC - 2022 - TRT - 22ª Região (PI) - Técnico Judiciário - Tecnologia da Informação
+Os roteadores baseados no OSPF
+A permitem balanceamento de carga no modo router balance somente.
+B tanto quanto aqueles baseados no BGP não contemplam o balanceamento de carga no modo padrão
+de funcionamento.
+C permitem, assim como no BGP, apenas o balanceamento de carga reversa, ou seja, se existir mais de
+uma rota de retorno para uma dada origem, o roteador pode dividir os quadros entre elas de modo a
+reduzir o tráfego de retorno.
+D não contemplam o balanceamento de carga que somente é contemplado pelo protocolo BGP.
+E permitem balanceamento de carga, ou seja, se existir mais de uma rota para um dado destino, o
+roteador pode dividir os datagramas entre elas de modo a reduzir o tráfego em cada um dos caminhos.
+Comentários:
+Vamos aos itens:
+A - Conforme nós vimos, há diferentes formas de se implementar, não ficando somente neste modo.
+INCORRETO
+B - Suporta sim o balanceamento de carga. INCORRETO
+C - Vimos que não há essa restrição. INCORRETO
+D - Conforme item B.
+E - Sem dúvida é possível e, inclusive, é um recurso muito importante em redes corporativas. CORRETO
+Gabarito: E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 45
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 46 ---
+André Castro
+Aula 07 - André Castro
+CESPE - ANTT/Tecnologia da Informação/Infraestrutura de TI/2013
+O protocolo OSPF (open shortest path first) utiliza um algoritmo para traçar o caminho de menor custo
+e um broadcasting de informação do estado de enlace.
+Comentários:
+O algoritmo utilizado é o SPF. Além disso, utiliza-se o broadcasting das informações obtidas dos estados de
+cada link. Cabe uma observação da possibilidade de utilização do multicast. Porém, a questão não entrou
+no mérito da exclusividade de broadcasting, não invalidando assim a assertiva.
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 46
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 47 ---
+André Castro
+Aula 07 - André Castro
+Q C – OSPF - CESPE
+UESTÕES OMENTADAS
+1. CESPE / CEBRASPE - 2021 - PG-DF - Técnico Jurídico - Tecnologia e Informação
+Um algoritmo de roteamento de estado de enlace estabelece que cada roteador deve enviar e
+receber pacotes de outros roteadores com informações sobre seus roteadores vizinhos entre as
+quais, os endereços de rede e a distância de cada um deles.
+Comentários:
+Essas variáveis são alguns exemplos de métricas que podem ser configuradas, não ficando
+restritas somente a elas.
+Gabarito: C
+2. CESPE / CEBRASPE - 2022 - Telebras - Especialista em Gestão de Telecomunicações –
+Engenheiro de Redes
+O protocolo OSPF (open shortest path first) é utilizado para roteamento dinâmico e possui
+suporte a enlaces ponto a ponto e redes de broadcast.
+Comentários:
+Essas são algumas características do OSPF. Lembrando que ele possui grande versatilidade nas
+formas de implementação.
+Gabarito: C
+3. (CESPE - ANTT/Tecnologia da Informação/Infraestrutura de TI/2013) O protocolo OSPF
+(open shortest path first) utiliza um algoritmo para traçar o caminho de menor custo e
+um broadcasting de informação do estado de enlace.
+Comentários:
+O algoritmo utilizado é o SPF. Além disso, utiliza-se o broadcasting das informações obtidas dos
+estados de cada link. Cabe uma observação da possibilidade de utilização do multicast. Porém, a
+questão não entrou no mérito da exclusividade de broadcasting, não invalidando assim a
+assertiva.
+Gabarito: C
+4. (CESPE – ANTAQ/Analista Administrativo – Infraestrutura de TI/2014) O OSPF não utiliza
+protocolos de transporte como TCP e UDP. O OSPF gera os datagramas IP diretamente e
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 47
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 48 ---
+André Castro
+Aula 07 - André Castro
+utiliza, no campo protocolo do cabeçalho IP, o número 89, que, por convenção, representa
+o OSPF.
+Comentários:
+O medo do candidato com certeza fica na numeração que identifica o OSPF no protocolo IP, o
+que eu acho uma maldade cobrar, mas, devemos nos condicionar. Reparem que é difícil a banca
+querer “pegar” o candidato nesse ponto. A exigência é mesmo no entendimento de que se
+utiliza uma identificação específica para o OSPF.
+Gabarito: C
+5. (CESPE – CPRM/Analista em Geociências – Sistemas/2013) A segurança do protocolo
+OSPF (open shortest path first) permite que a troca de informações entre roteadores seja
+autenticada e que somente os roteadores de confiança participem de um sistema
+==9c109==
+autônomo.
+Comentários:
+De fato, cada roteador para participar da troca de informações e das relações de confiança deve
+se autenticar em um ambiente OSPF configurado de forma segura.
+Gabarito: C
+6. (CESPE – MS/Analista Administrativo/2014) O OSPF (open shortest path first) é um
+protocolo implementado na maioria dos roteadores de mercado, devido à sua facilidade
+de configuração e ao seu algoritmo dispensar grande capacidade de processamento e de
+memória dos roteadores ou computadores.
+Comentários
+O algoritmo SPF requer muitos cálculos para montagem da árvore de escoamento de tráfego.
+Dessa forma, não há dispensa em termos de capacidade de processamento e memória, muito
+pelo contrário, algoritmos LINK STATE tendem a requerer uma quantidade maior desses recursos
+computacionais.
+Gabarito: E
+7. (CESPE – PREVIC/Analista de TI/2011) São vantagens do protocolo OSPF, em relação ao
+RIP, a convergência rápida e a ausência de loop. Enquanto o RIP converge
+proporcionalmente ao número de nós da rede, o OSPF converge em uma proporção
+logarítmica ao número de enlaces, o que torna a convergência do OSPF muito mais
+rápida.
+Comentários:
+Conforme comentamos na teoria, essa é a questão que o CESPE apresenta o entendimento da
+proporção entre o Protocolo e o número de nós. Fica uma ressalva a respeito desse crescimento
+linear, pois na prática, ele acaba por ser exponencial.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 48
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 49 ---
+André Castro
+Aula 07 - André Castro
+Gabarito: C
+8. (CESPE – Banco da Amazônia/Técnico Científico – Suporte Técnico/2012)
+O switch 2 pode implementar o protocolo de roteamento OSPF.
+Comentários:
+Questão bem interessante. Apesar de ser um switch, a imagem nos mostra que o switch 2 atua na
+camada 3, ou seja, é capaz de realizar roteamento e tratar pacotes ou datagramas IP. Como
+sabemos, o OSPF é um protocolo de roteamento que atua na camada 3, sendo, portanto,
+devidamente suportado pelo switch 2 em análise. MUITO CUIDADO pois a questão usa o
+“número 2” apenas para identificar o switch, não tendo nada a ver com a sua camada de
+atuação.
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 49
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 50 ---
+André Castro
+Aula 07 - André Castro
+Q C – OSPF - FCC
+UESTÕES OMENTADAS
+1. FCC - AJ TRT18/TRT 18/Apoio Especializado/Tecnologia da Informação/2023
+O OSPF (Open Shortest Path First) é capaz de dividir a rede em áreas ou subdomínios dentro do
+domínio OSPF. Sobre esse tema, considere as seguintes asserções e a relação proposta entre
+elas.
+I. Dividir o domínio OSPF em áreas implica em menos impacto para a CPU do roteador
+PORQUE
+II. reduz o número de LSAs (Link-State Advertisements) e, consequentemente, haverá menos
+LSAs para processar.
+É correto afirmar:
+a) As duas proposições estão incorretas.
+b) A primeira proposição está correta e a segunda, incorreta.
+c) A primeira proposição está incorreta e a segunda, correta.
+d) As duas proposições estão corretas e a segunda é uma justificativa correta da primeira.
+e) As duas proposições estão corretas, mas a segunda não é uma justificativa correta da primeira.
+Comentários:
+Questão bem tranquila, certo pessoal? Sem dúvida, a lógica de segregação de domínios e áreas
+impacta diretamente o processamento. Lembrem-se que o roteamento gera tabelas, e os
+roteadores naturalmente varrerão essas tabelas e isso consome processamento. A quantidade de
+LSA está diretamente associada ao tamanho das áreas e quantidade de dispositivos nelas.
+Gabarito: D
+2. FCC - 2022 - TRT - 14ª Região (RO e AC) - Analista Judiciário - Tecnologia da Informação
+Em relação a eleição do roteador designado (DR) em uma rede de multi-acesso configurada com
+OSPF,
+A o roteador com valor de prioridade igual a 0 configurada na interface será eleito o DR
+B o roteador com o menor endereço de IP de loopback será eleito o DR
+C roteadores configurados com a prioridade da interface igual a 255 não participam da eleição
+do DR.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 50
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 51 ---
+André Castro
+Aula 07 - André Castro
+D a eleição do DR ocorre por meio do envio de mensagens em unicast entre os roteadores com
+prioridade da interface configurada com 0.
+E caso ocorra empate entre dois roteadores na eleição do DR, vence aquele que possui maior
+router-ID.
+Comentários:
+A) Roteador com prioridade 0 é excluído da eleição. INCORRETO
+B) O roteador que possuir a menor prioridade, maior que 0, será eleito. Caso ocorra empate na
+prioridade, o roteador que possuir o MAIOR router ID será eleito. INCORRETO
+C) Os valores de prioridade variam de 0 a 255, sendo 255 é a menor prioridade existente. A
+prioridade 0 que exclui o roteador da eleição. INCORRETO
+==9c109==
+D) As mensagens são enviadas via multicast (224.0.0.5). INCORRETO
+E) Conforme nós vimos. CORRETO
+Gabarito: E
+3. FCC - 2022 - TRT - 22ª Região (PI) - Técnico Judiciário - Tecnologia da Informação
+Os roteadores baseados no OSPF
+A permitem balanceamento de carga no modo router balance somente.
+B tanto quanto aqueles baseados no BGP não contemplam o balanceamento de carga no modo
+padrão de funcionamento.
+C permitem, assim como no BGP, apenas o balanceamento de carga reversa, ou seja, se existir
+mais de uma rota de retorno para uma dada origem, o roteador pode dividir os quadros entre
+elas de modo a reduzir o tráfego de retorno.
+D não contemplam o balanceamento de carga que somente é contemplado pelo protocolo BGP.
+E permitem balanceamento de carga, ou seja, se existir mais de uma rota para um dado destino,
+o roteador pode dividir os datagramas entre elas de modo a reduzir o tráfego em cada um dos
+caminhos.
+Comentários:
+Vamos aos itens:
+A - Conforme nós vimos, há diferentes formas de se implementar, não ficando somente neste
+modo. INCORRETO
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 51
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 52 ---
+André Castro
+Aula 07 - André Castro
+B - Suporta sim o balanceamento de carga. INCORRETO
+C - Vimos que não há essa restrição. INCORRETO
+D - Conforme item B.
+E - Sem dúvida é possível e, inclusive, é um recurso muito importante em redes corporativas.
+CORRETO
+Gabarito: E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 52
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 53 ---
+André Castro
+Aula 07 - André Castro
+Q C – OSPF - FGV
+UESTÕES OMENTADAS
+1. FGV - 2024 - TRF - 1ª REGIÃO - Analista Judiciário - Área Apoio Especializado -
+Especialidade: Suporte em Tecnologia da Informação
+Um usuário abriu um chamado questionando por que, ao realizar um download a partir do
+servidor de arquivos, o tráfego estava sendo encaminhado por dois caminhos distintos. Márcia,
+analista do TRF, explicou que o protocolo de roteamento utilizado é o OSPF, que identificou dois
+caminhos com custos iguais. Durante o encaminhamento dos pacotes, o tráfego é distribuído
+entre esses caminhos, promovendo o balanceamento de carga.
+A técnica mencionada por Márcia é chamada de:
+A) ICMP;
+B) ECMP;
+C) MOSPF;
+D) roteamento estático;
+E) roteamento dinâmico.
+Comentários:
+O balanceamento de carga entre múltiplos caminhos de custo igual no OSPF é realizado pelo
+ECMP, que distribui o tráfego entre esses caminhos.
+Sobre os demais itens, temos:
+ICMP é um protocolo de mensagens de controle.
+MOSPF é uma extensão para multicast.
+Roteamento estático e dinâmico não descrevem a técnica de balanceamento em questão.
+Gabarito: B
+2. (FGV - Ana (DPE RS)/DPE RS/Apoio Especializado (TI)/Infraestrutura e Redes/2023)
+O analista Carlos instalou na DPE/RS o roteador IntraRouter. O IntraRouter efetua o roteamento
+de pacotes entre as redes internas da Defensoria, através do protocolo Open Shortest Path First
+(OSPF). A fim de orientar o IntraRouter a priorizar o tráfego pelos enlaces com maior largura de
+banda, Carlos reconfigurou o roteador, atribuindo, para cada enlace, um peso numérico positivo
+e inversamente proporcional à largura de banda do enlace.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 53
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 54 ---
+André Castro
+Aula 07 - André Castro
+A reconfiguração de pesos no IntraRouter, feita por Carlos, deve-se ao fato de o OSPF ser
+baseado no algoritmo de:
+a) Dijkstra;
+b) Bellman-Ford;
+c) Busca em largura;
+d) Busca bidirecional;
+e) Busca em profundidade.
+Comentários:
+Sem muito o que acrescentar! Estamos diante do Algoritmo de Dijkstra, que utilizará as
+referências de métricas da rede para determinação da melhor rota.
+Trazendo uma complementação do aprendizado:
+b) Bellman-Ford: Trata-se do algoritmo por trás dos protocolos de VETOR DISTÂNCIA, como o
+RIP.
+c) Busca em largura: Trata-se de um algoritmo de busca em grafos.
+d) Busca bidirecional: A busca bidirecional é uma estratégia de busca em grafos que começa
+simultaneamente a partir do nó de origem e do nó de destino e se encontra no meio.
+e) Busca em profundidade: A busca em profundidade é um algoritmo de busca em grafos.
+Gabarito: A
+3. FGV - 2022 - Senado Federal - Analista Legislativo - Análise de Suporte de Sistemas
+O Protocolo OSPF Open Shortest Path First é um protocolo aberto (open), pois sua
+especificação se encontra em um documento de domínio público. Uma de suas características é
+que, ao utilizá-lo, um roteador não precisa manter uma tabela com todas as rotas possíveis na
+rede.
+Essa característica é possível, pois
+A os roteadores descobrem as rotas dinamicamente por meio do uso de requisições IP ao
+endereço de broadcast da rede.
+B para redes utilizando o protocolo OSPF, rotas não são necessárias.
+C esse protocolo implementa um mecanismo no qual cada roteador indica aos demais somente
+as rotas cuja distância é menor que a média da rede.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 54
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 55 ---
+André Castro
+Aula 07 - André Castro
+D cada roteador do sistema autônomo é capaz de gerar as rotas por meio do cálculo do menor
+caminho em um grafo compartilhado por todos.
+E nesse tipo de rede, é responsabilidade dos dispositivos finais conhecer as rotas.
+Comentários:
+Vamos comentar os itens pessoal:
+a) Lembrando que não há a necessidade de busca da informação pelos roteadores, pois os
+parâmetros são anunciados. INCORRETO
+b) As rotas sempre são necessárias, pois são o ato final de consolidação das rotinas. INCORRETO
+c) Não há o que se falar nesse tipo de troca de informações. Criação da banca. INCORRETO
+==9c109==
+d) Exatamente pessoal. A palavra chave aí é grafo, na perspectiva da criação das rotas a partir da
+sua perspectiva. CORRETO
+e) As rotas são definidas e tratadas pelos nós intermediários, ou seja, os roteadores. INCORRETO
+Gabarito: D
+4. FGV - 2022 - SEFAZ-AM - Analista de Tecnologia da Informação da Fazenda Estadual –
+Tarde
+Com relação ao protocolo Open Shortest Path First (OSPF), analise as afirmativas a seguir.
+I. Balanceamento de carga: permite que várias rotas para o mesmo local recebam o mesmo
+custo e façam com que o tráfego seja distribuído por igual por essas rotas, fazendo assim um
+melhor uso da capacidade de rede disponível.
+II. Hierarquia adicional: introduz outra camada de hierarquia no roteamento, permitindo que um
+domínio seja particionado em áreas o que significa que um roteador dentro de um domínio não
+necessariamente precisa saber como alcançar cada rede dentro desse domínio.
+III. Limitado suporte: não oferece suporte para enlaces do tipo ponto a ponto (por exemplo,
+SONET), apenas para redes de broadcast. Ele é capaz de suportar redes com vários roteadores,
+cada um deles podendo se comunicar diretamente com os outros, mesmo que eles não tenham
+capacidade de broadcast.
+Está correto o que se afirma em
+A I, apenas.
+B I e II, apenas.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 55
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 56 ---
+André Castro
+Aula 07 - André Castro
+C I e III, apenas.
+D II e III, apenas.
+E I, II e III.
+Comentários:
+Vimos em nossa teoria que os recursos de balanceamento de carga e hierarquia adicional são
+possíveis no contexto do OSPF.
+Ainda, não há o que se falar em ausência de suporte ou limitação. Trata-se de um protocolo
+robusto e muito bem consolidado, que é utilizado em larga escala pelas corporações.
+Gabarito: B
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 56
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 57 ---
+André Castro
+Aula 07 - André Castro
+Q C – OSPF - CESGRANRIO
+UESTÕES OMENTADAS
+1. (CESGRANRIO - PNS (ELETRONUCLEAR) /ELETRONUCLEAR/Engenheiro de
+Telecomunicações/2022)
+Entre os desafios de um administrador de redes está o conhecimento dos protocolos da
+arquitetura TCP/IP, de modo a bem gerenciar o funcionamento da rede sob sua
+responsabilidade.
+Nesse sentido, o protocolo OSPF tem por característica
+a) permitir balanceamento de carga, se existir mais de uma rota para um dado destino, podendo
+o roteador dividir os datagramas entre eles, de modo a reduzir o tráfego em cada um dos
+caminhos.
+b) funcionar com base no roteamento estático, sempre buscando o caminho mais curto e não o
+mais rápido, eliminando qualquer tipo de congestionamento no caminho até o destino.
+c) funcionar com base no roteamento interdomínio, por meio do armazenamento das
+informações dos roteadores sobre as tabelas com o caminho mais curto, usado para alcançar o
+destino da informação.
+d) utilizar a porta 520 para realizar o tráfego UDP, enviando aos demais roteadores as tabelas de
+roteamento a cada 30 minutos, o que aumenta o tráfego na rede.
+e) utilizar roteamento intradomínio de vetor de caminho e um algoritmo vetor-distância,
+responsável pela construção de uma tabela que informa as rotas possíveis até o destino.
+Comentário:
+A característica na letra A é uma das grandes vantagens dos protocolos LINK-STATE. Pois eles
+são capazes de manter essa dinâmica de alternância das rotas, sempre considerando o
+comportamento e o estado.
+Os demais itens:
+b) Algoritmos estáticos em geral.
+c) Característica do BGP, trazendo o interdomínio como destaque.
+d) Descrição do RIP.
+e) Algo voltado para o EIGRP, por ser intradomínio.
+Gabarito: A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 57
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 58 ---
+André Castro
+Aula 07 - André Castro
+L Q – OSPF - CESPE
+ISTA DE UESTÕES
+1. CESPE / CEBRASPE - 2021 - PG-DF - Técnico Jurídico - Tecnologia e Informação
+Um algoritmo de roteamento de estado de enlace estabelece que cada roteador deve enviar e
+receber pacotes de outros roteadores com informações sobre seus roteadores vizinhos entre as
+quais, os endereços de rede e a distância de cada um deles.
+2. CESPE / CEBRASPE - 2022 - Telebras - Especialista em Gestão de Telecomunicações –
+Engenheiro de Redes
+==9c109==
+O protocolo OSPF (open shortest path first) é utilizado para roteamento dinâmico e possui
+suporte a enlaces ponto a ponto e redes de broadcast.
+3. (CESPE - ANTT/Tecnologia da Informação/Infraestrutura de TI/2013) O protocolo OSPF
+(open shortest path first) utiliza um algoritmo para traçar o caminho de menor custo e
+um broadcasting de informação do estado de enlace.
+4. (CESPE – ANTAQ/Analista Administrativo – Infraestrutura de TI/2014) O OSPF não utiliza
+protocolos de transporte como TCP e UDP. O OSPF gera os datagramas IP diretamente e utiliza,
+no campo protocolo do cabeçalho IP, o número 89, que, por convenção, representa o OSPF.
+5. (CESPE – CPRM/Analista em Geociências – Sistemas/2013) A segurança do protocolo
+OSPF (open shortest path first) permite que a troca de informações entre roteadores seja
+autenticada e que somente os roteadores de confiança participem de um sistema autônomo.
+6. (CESPE – MS/Analista Administrativo/2014) O OSPF (open shortest path first) é um
+protocolo implementado na maioria dos roteadores de mercado, devido à sua facilidade de
+configuração e ao seu algoritmo dispensar grande capacidade de processamento e de memória
+dos roteadores ou computadores.
+7. (CESPE – PREVIC/Analista de TI/2011) São vantagens do protocolo OSPF, em relação ao
+RIP, a convergência rápida e a ausência de loop. Enquanto o RIP converge proporcionalmente ao
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 58
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 59 ---
+André Castro
+Aula 07 - André Castro
+número de nós da rede, o OSPF converge em uma proporção logarítmica ao número de enlaces,
+o que torna a convergência do OSPF muito mais rápida.
+8. (CESPE – Banco da Amazônia/Técnico Científico – Suporte Técnico/2012)
+O switch 2 pode implementar o protocolo de roteamento OSPF.
+G
+ABARITO
+01 02 03 04 05 06 07 08
+C C C C C E C C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 59
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 60 ---
+André Castro
+Aula 07 - André Castro
+L Q – OSPF - FCC
+ISTA DE UESTÕES
+1. FCC - AJ TRT18/TRT 18/Apoio Especializado/Tecnologia da Informação/2023
+O OSPF (Open Shortest Path First) é capaz de dividir a rede em áreas ou subdomínios dentro do
+domínio OSPF. Sobre esse tema, considere as seguintes asserções e a relação proposta entre
+elas.
+I. Dividir o domínio OSPF em áreas implica em menos impacto para a CPU do roteador
+PORQUE
+II. reduz o número de LSAs (Link-State Advertisements) e, consequentemente, haverá menos
+LSAs para processar.
+É correto afirmar:
+a) As duas proposições estão incorretas.
+b) A primeira proposição está correta e a segunda, incorreta.
+c) A primeira proposição está incorreta e a segunda, correta.
+d) As duas proposições estão corretas e a segunda é uma justificativa correta da primeira.
+e) As duas proposições estão corretas, mas a segunda não é uma justificativa correta da primeira.
+2. FCC - 2022 - TRT - 14ª Região (RO e AC) - Analista Judiciário - Tecnologia da Informação
+Em relação a eleição do roteador designado (DR) em uma rede de multi-acesso configurada com
+OSPF,
+A) o roteador com valor de prioridade igual a 0 configurada na interface será eleito o DR
+B) o roteador com o menor endereço de IP de loopback será eleito o DR
+C) roteadores configurados com a prioridade da interface igual a 255 não participam da eleição
+do DR.
+D) a eleição do DR ocorre por meio do envio de mensagens em unicast entre os roteadores com
+prioridade da interface configurada com 0.
+E) caso ocorra empate entre dois roteadores na eleição do DR, vence aquele que possui maior
+router-ID.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 60
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 61 ---
+André Castro
+Aula 07 - André Castro
+3. FCC - 2022 - TRT - 22ª Região (PI) - Técnico Judiciário - Tecnologia da Informação
+Os roteadores baseados no OSPF
+A) permitem balanceamento de carga no modo router balance somente.
+B) tanto quanto aqueles baseados no BGP não contemplam o balanceamento de carga no modo
+padrão de funcionamento.
+C) permitem, assim como no BGP, apenas o balanceamento de carga reversa, ou seja, se existir
+mais de uma rota de retorno para uma dada origem, o roteador pode dividir os quadros entre
+elas de modo a reduzir o tráfego de retorno.
+D) não contemplam o balanceamento de carga que somente é contemplado pelo protocolo BGP.
+==9c109==
+E) permitem balanceamento de carga, ou seja, se existir mais de uma rota para um dado destino,
+o roteador pode dividir os datagramas entre elas de modo a reduzir o tráfego em cada um dos
+caminhos.
+G
+ABARITO
+01 02 03
+D E E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 61
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 62 ---
+André Castro
+Aula 07 - André Castro
+L Q – OSPF - FGV
+ISTA DE UESTÕES
+1. FGV - 2024 - TRF - 1ª REGIÃO - Analista Judiciário - Área Apoio Especializado -
+Especialidade: Suporte em Tecnologia da Informação
+Um usuário abriu um chamado questionando por que, ao realizar um download a partir do
+servidor de arquivos, o tráfego estava sendo encaminhado por dois caminhos distintos. Márcia,
+analista do TRF, explicou que o protocolo de roteamento utilizado é o OSPF, que identificou dois
+caminhos com custos iguais. Durante o encaminhamento dos pacotes, o tráfego é distribuído
+entre esses caminhos, promovendo o balanceamento de carga.
+A técnica mencionada por Márcia é chamada de:
+A) ICMP;
+B) ECMP;
+C) MOSPF;
+D) roteamento estático;
+E) roteamento dinâmico.
+2. (FGV - Ana (DPE RS)/DPE RS/Apoio Especializado (TI)/Infraestrutura e Redes/2023)
+O analista Carlos instalou na DPE/RS o roteador IntraRouter. O IntraRouter efetua o roteamento
+de pacotes entre as redes internas da Defensoria, através do protocolo Open Shortest Path First
+(OSPF). A fim de orientar o IntraRouter a priorizar o tráfego pelos enlaces com maior largura de
+banda, Carlos reconfigurou o roteador, atribuindo, para cada enlace, um peso numérico positivo
+e inversamente proporcional à largura de banda do enlace.
+A reconfiguração de pesos no IntraRouter, feita por Carlos, deve-se ao fato de o OSPF ser
+baseado no algoritmo de:
+a) Dijkstra;
+b) Bellman-Ford;
+c) Busca em largura;
+d) Busca bidirecional;
+e) Busca em profundidade.
+3. FGV - 2022 - Senado Federal - Analista Legislativo - Análise de Suporte de Sistemas
+O Protocolo OSPF Open Shortest Path First é um protocolo aberto (open), pois sua
+especificação se encontra em um documento de domínio público. Uma de suas características é
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 62
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 63 ---
+André Castro
+Aula 07 - André Castro
+que, ao utilizá-lo, um roteador não precisa manter uma tabela com todas as rotas possíveis na
+rede.
+Essa característica é possível, pois
+A) os roteadores descobrem as rotas dinamicamente por meio do uso de requisições IP ao
+endereço de broadcast da rede.
+B) para redes utilizando o protocolo OSPF, rotas não são necessárias.
+C) esse protocolo implementa um mecanismo no qual cada roteador indica aos demais somente
+as rotas cuja distância é menor que a média da rede.
+D) cada roteador do sistema autônomo é capaz de gerar as rotas por meio do cálculo do menor
+caminho em um grafo compartilhado por todos.
+==9c109==
+E) nesse tipo de rede, é responsabilidade dos dispositivos finais conhecer as rotas.
+4. FGV - 2022 - SEFAZ-AM - Analista de Tecnologia da Informação da Fazenda Estadual –
+Tarde
+Com relação ao protocolo Open Shortest Path First (OSPF), analise as afirmativas a seguir.
+I. Balanceamento de carga: permite que várias rotas para o mesmo local recebam o mesmo
+custo e façam com que o tráfego seja distribuído por igual por essas rotas, fazendo assim um
+melhor uso da capacidade de rede disponível.
+II. Hierarquia adicional: introduz outra camada de hierarquia no roteamento, permitindo que um
+domínio seja particionado em áreas o que significa que um roteador dentro de um domínio não
+necessariamente precisa saber como alcançar cada rede dentro desse domínio.
+III. Limitado suporte: não oferece suporte para enlaces do tipo ponto a ponto (por exemplo,
+SONET), apenas para redes de broadcast. Ele é capaz de suportar redes com vários roteadores,
+cada um deles podendo se comunicar diretamente com os outros, mesmo que eles não tenham
+capacidade de broadcast.
+Está correto o que se afirma em
+A) I, apenas.
+B) I e II, apenas.
+C) I e III, apenas.
+D) II e III, apenas.
+E) I, II e III.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 63
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 64 ---
+André Castro
+Aula 07 - André Castro
+G
+ABARITO
+4.
+1. 2. 3.
+B A D B
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 64
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 65 ---
+André Castro
+Aula 07 - André Castro
+L Q – OSPF - CESGRANRIO
+ISTA DE UESTÕES
+1. (CESGRANRIO - PNS (ELETRONUCLEAR) /ELETRONUCLEAR/Engenheiro de
+Telecomunicações/2022)
+Entre os desafios de um administrador de redes está o conhecimento dos protocolos da
+arquitetura TCP/IP, de modo a bem gerenciar o funcionamento da rede sob sua
+responsabilidade.
+Nesse sentido, o protocolo OSPF tem por característica
+==9c109==
+a) permitir balanceamento de carga, se existir mais de uma rota para um dado destino, podendo
+o roteador dividir os datagramas entre eles, de modo a reduzir o tráfego em cada um dos
+caminhos.
+b) funcionar com base no roteamento estático, sempre buscando o caminho mais curto e não o
+mais rápido, eliminando qualquer tipo de congestionamento no caminho até o destino.
+c) funcionar com base no roteamento interdomínio, por meio do armazenamento das
+informações dos roteadores sobre as tabelas com o caminho mais curto, usado para alcançar o
+destino da informação.
+d) utilizar a porta 520 para realizar o tráfego UDP, enviando aos demais roteadores as tabelas de
+roteamento a cada 30 minutos, o que aumenta o tráfego na rede.
+e) utilizar roteamento intradomínio de vetor de caminho e um algoritmo vetor-distância,
+responsável pela construção de uma tabela que informa as rotas possíveis até o destino.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 65
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 66 ---
+André Castro
+Aula 07 - André Castro
+G
+ABARITO
+1. A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 66
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 67 ---
+André Castro
+Aula 07 - André Castro
+BGP
+Falaremos agora sobre o principal protocolo de roteamento da INTERNET, que é o BGP (Border Gateway
+Protocol). É um protocolo do tipo EGP ou externo e se encontra na versão 4 atualmente, BGPv4.
+Assim como o RIP, atua na camada de aplicação, porém com a diferença de utilizar a porta TCP 179 em uma
+comunicação semipermanente, estabelecendo assim sessões BGP entre os pares de roteadores. Nessas
+sessões, há o envio regular de mensagens de keepalive para manter a sessão aberta.
+Assim como o OSPF, é capaz de tratar máscaras de rede (CIDR) com grande capacidade de sumarização de
+rotas com vistas a diminuir o tamanho das tabelas.
+Além disso, por se tratar de comunicação entre sistemas autônomos, implementa o algoritmo de HASH
+MD5 para autenticação.
+Funcionamento
+Por se tratar de um protocolo de interligação de AS’s e que possui atuação a nível internacional, ou seja, de
+grandes operadoras, o protocolo BGP é capaz de implementar políticas nas definições das rotas. Para
+tanto, nos anúncios entre os AS’s, apresenta-se políticas de alto nível considerando diversos aspectos de
+negócio.
+Por se tratar de interligação de AS’s, o suporte ao balanceamento de carga não faz mais sentido, não sendo,
+portanto, aplicado. Além disso, não utiliza métricas de desempenho da rede, mas tão somente se preocupa
+com a interligação entre AS’s aumentando a extensão de alcance do respectivo AS.
+Para efeito de cálculo das rotas, utiliza o algoritmo VETOR CAMINHO (PATH VECTOR), que pode ser
+considerado uma evolução do algoritmo VETOR DISTÂNCIA. A diferença reside que a informação fornece
+a rota integral até o destino e não somente a métrica, evitando assim o problema de loops na rede. Utiliza
+ainda o método similar ao OSPF em termos de envio de tabelas apenas quando há atualizações na rede.
+Após o conhecimento das possíveis rotas através das atualizações, o roteador aplicará as políticas definidas
+previamente excluindo rotas indesejadas e dando preferência àqueles preferíveis. Caso exista ainda mais de
+uma rota possível, só então será avaliado a quantidade menor de saltos, sendo este um critério secundário
+de desempenho.
+Para a aplicação das políticas mencionadas anteriormente, os roteadores devem informar alguns atributos
+específicos juntamente com as informações das rotas. São estes três obrigatórios:
+AS-PATH NEXT-HOP ORIGIN
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 67
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 68 ---
+André Castro
+Aula 07 - André Castro
+● AS-PATH – Caminho completo de cada rota com o identificador de cada AS no caminho. Cada AS
+tem um identificador único de forma global, conhecido como ASN (Autonomous System Number).
+● NEXT-HOP – Interface de saída pela qual será enviada o pacote.
+● ORIGIN – Fonte originária das informações de roteamento.
+Iremos agora caracterizar os dois escopos em termos do estabelecimento de sessões entre os roteadores
+do BGP.
+É utilizado para a comunicação de A partir do conhecimento das rotas pelo
+roteadores de um mesmo AS. Cada ISP iBGP, os roteadores de borda de cada AS se
+pode utilizar mais de um roteador para comunicam entre si atravé do eBGP,
+acessar diferentes AS’s, conforme vimos no trocando informações de alcances entre
+modelo multihomed. AS’s distintos. Vale ressaltar a necessidade
+Dessa forma, esses roteadores trocam de conexão física entre eles.
+informações entre si sobre as possíveis
+redes alcançáveis por cada um dos
+roteadores. Neste caso, pode-se
+estabelecer apenas uma sessão lógica
+entre eles, não havendo necessidade de
+conexão física.
+É obrigatório a criação de uma sessão
+entre todos os roteadores iBGP em uma
+rede lógica FULL.
+iB GP (Interior BGP) e BGP (Exterior BGP)
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 68
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 69 ---
+André Castro
+Aula 07 - André Castro
+FCC - 2022 - TRT - 17ª Região (ES) - Analista Judiciário - Área Apoio Especializado - Especialidade
+Tecnologia
+O analista de tecnologia do TRT necessita configurar o protocolo de roteamento BGP dentro do seu AS
+(Sistema Autônomo) e entre outros dois ASs vizinhos. A respeito dessa configuração e do
+funcionamento do BGP, considere:
+I. É necessário existir rotas IGPs (ex. OSPF e rota estática) para alcançar o neighbors em sessões iBGP
+(BGP interior).
+II. O IBGP utiliza endereços de multicast para descobrir vizinhos.
+III. Para fechar sessões EBGPs é necessário informar o endereço IP e número do AS vizinho.
+IV. O BGP utiliza uma série de atributos para determinar o melhor caminho.
+==9c109==
+Está correto o que se afirma APENAS em
+A II.
+B IV.
+C II e IV
+D I, II e III
+E I, III e IV.
+Comentários:
+Vamos aos itens:
+I. Correta. O BGP (Border Gateway Protocol) é um protocolo de roteamento externo e não possui
+informações completas sobre a topologia da rede interna. Portanto, para alcançar os vizinhos em sessões
+iBGP, é necessário ter rotas IGP (Interior Gateway Protocol) estabelecidas, como OSPF (Open Shortest Path
+First) ou rotas estáticas, para fornecer conectividade interna.
+II. INCORRETO. O iBGP utiliza endereços de multicast para descobrir vizinhos. Essa afirmativa está
+incorreta. O iBGP (Internal BGP) não utiliza endereços de multicast para descobrir vizinhos. Em vez disso,
+os vizinhos iBGP devem ser configurados manualmente, especificando o endereço IP do vizinho na sessão
+BGP.
+III. Correta. Para fechar sessões eBGP é necessário informar o endereço IP e número do AS vizinho. Essa
+afirmativa está correta. O eBGP (External BGP) é utilizado para troca de informações entre sistemas
+autônomos diferentes. Para estabelecer sessões eBGP, é necessário informar o endereço IP do vizinho e o
+número do AS (Autonomous System) vizinho, para garantir a conectividade externa correta.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 69
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 70 ---
+André Castro
+Aula 07 - André Castro
+IV. Correta. O BGP utiliza uma série de atributos para determinar o melhor caminho. Essa afirmativa está
+correta. O BGP utiliza uma variedade de atributos para determinar o melhor caminho para alcançar uma
+determinada rede. Alguns desses atributos incluem comprimento do prefixo, métricas de roteamento,
+política de roteamento, caminho AS e preferência do caminho. Esses atributos ajudam o BGP a tomar
+decisões de roteamento com base em requisitos específicos e preferências configuradas.
+Gabarito: E
+FCC - 2022 - TRT - 5ª Região (BA) - Analista Judiciário - Tecnologia da Informação
+Considere as afirmações a seguir sobre os protocolos BGP e OSPF:
+I. Uma sessão BGP é estabelecida por meio de transmissão em unicast através da porta 179/TCP,
+enquanto o OSPF estabelece adjacência por meio de transmissões em multicast.
+II. Ambos os protocolos são considerados EGPs, uma vez que são utilizados entre sistemas autônomos
+(AS) diferentes.
+III. O OSPF utiliza informação de estado de enlace e um algoritmo de menor custo (dijkstra). Já o BGP
+utiliza como métrica a contagem de salto para seleção do melhor caminho.
+IV. As atualizações de roteamento do OSPF são periódicas e ocorrem a partir do envio de toda a tabela
+de roteamento para os vizinhos, enquanto o BGP envia suas atualizações em multicast para os
+roteadores interconectados.
+É correto o que se afirma APENAS em
+A I.
+B IV.
+C I e III.
+D II e IV.
+E I, III e IV.
+Comentários:
+I. Está correto..
+II. OSPF é IGP (Interior Gateway Protocol). O BGP é EGP (Exterior Gateway Protocol). INCORRETO
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 70
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 71 ---
+André Castro
+Aula 07 - André Castro
+III. A métrica no BGP é definida pela política do administrador (regras de negócio) ou por meio do PATH
+VECTOR (evolução do algoritmo VETOR DISTÂNCIA. INCORRETO
+IV. Em uma área do OSPF, o DR (designated router) é responsável por realizar a distribuição da LSDB (link
+state database) em multicast. Já no BGP, a atualização é feita em unicast. INCORRETO
+Gabarito: A
+CESPE - 2018 - STJ - Técnico Judiciário - Suporte Técnico
+O BGP tem capacidade de estabelecer políticas para o roteamento entre sistemas autônomos, como,
+por exemplo, não transportar tráfego comercial na rede educacional.
+Comentários:
+Lembrando que sua característica, por ser um protocolo de borda, é justamente implementar algumas
+regras de controle de tráfego.
+Gabarito: C
+CESPE – Banco da Amazônia/Técnico Científico/2012
+Uma das principais diferenças entre o BGP e o OSPF consiste no fato de o BGP possibilitar a
+implementação de diversas políticas de roteamento, enquanto o OSPF ocupa-se apenas da eficiência
+no encaminhamento dos pacotes.
+Comentários:
+Exatamente. Como vimos, o BGP trata aspectos além do simples encaminhamento, considerando políticas
+e regras de negócio a serem configuradas e implantadas manualmente.
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 71
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 72 ---
+André Castro
+Aula 07 - André Castro
+Q C – BGP - CESPE
+UESTÕES OMENTADAS
+1. CESPE / CEBRASPE - 2024 - TSE - Técnico Judiciário – Área: Apoio Especializado –
+Especialidade: Programação de Sistemas
+Na prática, o BGP (Border Gateway Protocol) é o padrão para roteamento entre sistemas
+autônomos (SA); ele permite que cada sistema autônomo conheça quais destinos podem ser
+alcançados por meio de seus SA vizinhos, uma vez que os pares de roteadores trocam
+informações de roteamento por conexões TCP semipermanentes.
+Comentários:
+O BGP é o protocolo padrão para roteamento entre Sistemas Autônomos (AS). Inclusive
+considerado um protocolo EGP. Ele usa conexões TCP (porta 179) para trocar informações de
+roteamento e decidir os melhores caminhos na Internet.
+Gabarito: C
+2. CESPE / CEBRASPE - 2024 - STJ - Analista Judiciário - Área: Apoio Especializado -
+Especialidade: Suporte em Tecnologia da Informação
+No protocolo BGP, AS_PATH e NEXT_HOP são exemplos de atributos obrigatórios e
+LOCAL_PREF é um exemplo de atributo não obrigatório.
+Comentários:
+No protocolo BGP os atributos obrigatórios (well-known mandatory) devem estar presentes em
+todas as atualizações. Exemplos desses atributos são o AS_PATH e o NEXT_HOP. Por sua vez, o
+LOCAL_PREF é classificado como um atributo well-known discretionary, ou seja, ele não é
+obrigatório e não precisa estar presente em todas as atualizações, embora seja compreendido
+por todos os implementadores e amplamente utilizado para definir preferências de saída dentro
+de um sistema autônomo.
+Gabarito: C
+3. CEBRASPE (CESPE) - AIS (EMPREL)/EMPREL/Redes/2023
+No protocolo BGP, uma coleção de prefixos de roteamento IP conectados sob o controle de um
+ou mais operadores de rede em nome de uma única entidade administrativa ou domínio que
+apresenta uma política de roteamento comum e claramente definida para a Internet corresponde
+a:
+a) IANA.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 72
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 73 ---
+André Castro
+Aula 07 - André Castro
+b) autonomous system.
+c) next hop.
+d) atomic aggregate.
+e) multi-exit discriminator.
+Comentários:
+Vimos que os AS’s, ou authonomous systems, são responsáveis por gerenciar seus ranges de
+endereços e conectarem-se entre si a partir do BGP com o estabelecimento de fronteiras e
+elementos de borda.
+Gabarito: B
+==9c109==
+4. CESPE - 2018 - STJ - Técnico Judiciário - Suporte Técnico
+O BGP tem capacidade de estabelecer políticas para o roteamento entre sistemas autônomos,
+como, por exemplo, não transportar tráfego comercial na rede educacional.
+Comentários:
+Lembrando que sua característica, por ser um protocolo de borda, é justamente implementar
+algumas regras de controle de tráfego.
+Gabarito: C
+5. (CESPE – Banco da Amazônia/Técnico Científico/2012) Uma das principais diferenças entre
+o BGP e o OSPF consiste no fato de o BGP possibilitar a implementação de diversas políticas de
+roteamento, enquanto o OSPF ocupa-se apenas da eficiência no encaminhamento dos pacotes.
+Comentários:
+Exatamente. Como vimos, o BGP trata aspectos além do simples encaminhamento, considerando
+políticas e regras de negócio a serem configuradas e implantadas manualmente.
+Gabarito: C
+6. (CESPE – TELEBRAS/Especialista em Gestão de Telecomunicações/2013) O BGP não usa
+parâmetros e pacotes de keepalive, devido ao fato de ser um algoritmo de link state.
+Comentários:
+Pessoal, vimos que há o envio de mensagens do tipo keepalive no BGP para manter a sessão
+aberta. Além disso, o BGP utiliza algoritmo PATH VECTOR (Vetor Caminho).
+Gabarito: E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 73
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 74 ---
+André Castro
+Aula 07 - André Castro
+7. (CESPE – Correios/Analista de Correrios – Engenheiro/2011) O estabelecimento de uma
+sessão BGP v4 é efetuado sempre ponto a ponto; portanto, todos os roteadores internos a uma
+rede que tenham necessidade de receber rotas diretamente do protocolo BGP deverão ter rotas
+entre si. Essa é uma configuração topológica do tipo full-meshed.
+Comentários:
+Exatamente como vimos. Vale ressaltar que essas rotas são a nível lógico, assim como a
+topologia, isto é, não implica em conexão física entre eles.
+Gabarito: C
+8. (CESPE - ANAC/Técnico Administrativo – Informática/2009) BGP (border gateway
+protocol) é um protocolo da camada de sessão utilizado para controle de mídia em aplicações
+de voz sobre IP (VoIP).
+Comentários:
+Questão bem tranquila, não é mesmo pessoal? Apenas para verificarmos as possíveis formas de
+cobrança da banca. Primeiro que o BGP é da camada de aplicação e não tem nada a ver com
+controlar mídia em aplicações VoIP.
+Gabarito: E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 74
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 75 ---
+André Castro
+Aula 07 - André Castro
+Q C – BGP - FCC
+UESTÕES OMENTADAS
+1. FCC - 2022 - TRT - 17ª Região (ES) - Analista Judiciário - Área Apoio Especializado -
+Especialidade Tecnologia
+O analista de tecnologia do TRT necessita configurar o protocolo de roteamento BGP dentro do
+seu AS (Sistema Autônomo) e entre outros dois ASs vizinhos. A respeito dessa configuração e do
+funcionamento do BGP, considere:
+I. É necessário existir rotas IGPs (ex. OSPF e rota estática) para alcançar o neighbors em sessões
+iBGP (BGP interior).
+II. O IBGP utiliza endereços de multicast para descobrir vizinhos.
+III. Para fechar sessões EBGPs é necessário informar o endereço IP e número do AS vizinho.
+IV. O BGP utiliza uma série de atributos para determinar o melhor caminho.
+Está correto o que se afirma APENAS em
+A II.
+B IV.
+C II e IV
+D I, II e III
+E I, III e IV.
+Comentários:
+Vamos aos itens:
+I. Correta. O BGP (Border Gateway Protocol) é um protocolo de roteamento externo e não possui
+informações completas sobre a topologia da rede interna. Portanto, para alcançar os vizinhos em
+sessões iBGP, é necessário ter rotas IGP (Interior Gateway Protocol) estabelecidas, como OSPF
+(Open Shortest Path First) ou rotas estáticas, para fornecer conectividade interna.
+II. INCORRETO. O iBGP utiliza endereços de multicast para descobrir vizinhos. Essa afirmativa
+está incorreta. O iBGP (Internal BGP) não utiliza endereços de multicast para descobrir vizinhos.
+Em vez disso, os vizinhos iBGP devem ser configurados manualmente, especificando o endereço
+IP do vizinho na sessão BGP.
+III. Correta. Para fechar sessões eBGP é necessário informar o endereço IP e número do AS
+vizinho. Essa afirmativa está correta. O eBGP (External BGP) é utilizado para troca de informações
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 75
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 76 ---
+André Castro
+Aula 07 - André Castro
+entre sistemas autônomos diferentes. Para estabelecer sessões eBGP, é necessário informar o
+endereço IP do vizinho e o número do AS (Autonomous System) vizinho, para garantir a
+conectividade externa correta.
+IV. Correta. O BGP utiliza uma série de atributos para determinar o melhor caminho. Essa
+afirmativa está correta. O BGP utiliza uma variedade de atributos para determinar o melhor
+caminho para alcançar uma determinada rede. Alguns desses atributos incluem comprimento do
+prefixo, métricas de roteamento, política de roteamento, caminho AS e preferência do caminho.
+Esses atributos ajudam o BGP a tomar decisões de roteamento com base em requisitos
+específicos e preferências configuradas.
+Gabarito: E
+==9c109==
+2. FCC - 2022 - TRT - 5ª Região (BA) - Analista Judiciário - Tecnologia da Informação
+Considere as afirmações a seguir sobre os protocolos BGP e OSPF:
+I. Uma sessão BGP é estabelecida por meio de transmissão em unicast através da porta 179/TCP,
+enquanto o OSPF estabelece adjacência por meio de transmissões em multicast.
+II. Ambos os protocolos são considerados EGPs, uma vez que são utilizados entre sistemas
+autônomos (AS) diferentes.
+III. O OSPF utiliza informação de estado de enlace e um algoritmo de menor custo (dijkstra). Já o
+BGP utiliza como métrica a contagem de salto para seleção do melhor caminho.
+IV. As atualizações de roteamento do OSPF são periódicas e ocorrem a partir do envio de toda a
+tabela de roteamento para os vizinhos, enquanto o BGP envia suas atualizações em multicast
+para os roteadores interconectados.
+É correto o que se afirma APENAS em
+A I.
+B IV.
+C I e III.
+D II e IV.
+E I, III e IV.
+Comentários:
+I. Está correto..
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 76
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 77 ---
+André Castro
+Aula 07 - André Castro
+II. OSPF é IGP (Interior Gateway Protocol). O BGP é EGP (Exterior Gateway Protocol).
+INCORRETO
+III. A métrica no BGP é definida pela política do administrador (regras de negócio) ou por meio
+do PATH VECTOR (evolução do algoritmo VETOR DISTÂNCIA. INCORRETO
+IV. Em uma área do OSPF, o DR (designated router) é responsável por realizar a distribuição da
+LSDB (link state database) em multicast. Já no BGP, a atualização é feita em unicast. INCORRETO
+Gabarito: A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 77
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 78 ---
+André Castro
+Aula 07 - André Castro
+L Q – BGP - CESPE
+ISTA DE UESTÕES
+1. CESPE / CEBRASPE - 2024 - TSE - Técnico Judiciário – Área: Apoio Especializado –
+Especialidade: Programação de Sistemas
+Na prática, o BGP (Border Gateway Protocol) é o padrão para roteamento entre sistemas
+autônomos (SA); ele permite que cada sistema autônomo conheça quais destinos podem ser
+alcançados por meio de seus SA vizinhos, uma vez que os pares de roteadores trocam
+informações de roteamento por conexões TCP semipermanentes.
+2. CESPE / CEBRASPE - 2024 - STJ - Analista Judiciário - Área: Apoio Especializado -
+Especialidade: Suporte em Tecnologia da Infor==9c109==mação
+No protocolo BGP, AS_PATH e NEXT_HOP são exemplos de atributos obrigatórios e
+LOCAL_PREF é um exemplo de atributo não obrigatório.
+3. CEBRASPE (CESPE) - AIS (EMPREL)/EMPREL/Redes/2023
+No protocolo BGP, uma coleção de prefixos de roteamento IP conectados sob o controle de um
+ou mais operadores de rede em nome de uma única entidade administrativa ou domínio que
+apresenta uma política de roteamento comum e claramente definida para a Internet corresponde
+a
+a) IANA.
+b) autonomous system.
+c) next hop.
+d) atomic aggregate.
+e) multi-exit discriminator.
+4. CESPE - 2018 - STJ - Técnico Judiciário - Suporte Técnico
+O BGP tem capacidade de estabelecer políticas para o roteamento entre sistemas autônomos,
+como, por exemplo, não transportar tráfego comercial na rede educacional.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 78
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 79 ---
+André Castro
+Aula 07 - André Castro
+5. (CESPE – Banco da Amazônia/Técnico Científico/2012) Uma das principais diferenças entre
+o BGP e o OSPF consiste no fato de o BGP possibilitar a implementação de diversas políticas de
+roteamento, enquanto o OSPF ocupa-se apenas da eficiência no encaminhamento dos pacotes.
+6. (CESPE – TELEBRAS/Especialista em Gestão de Telecomunicações/2013) O BGP não usa
+parâmetros e pacotes de keepalive, devido ao fato de ser um algoritmo de link state.
+7. (CESPE – Correios/Analista de Correrios – Engenheiro/2011) O estabelecimento de uma
+sessão BGP v4 é efetuado sempre ponto a ponto; portanto, todos os roteadores internos a uma
+rede que tenham necessidade de receber rotas diretamente do protocolo BGP deverão ter rotas
+entre si. Essa é uma configuração topológica do tipo full-meshed.
+8. (CESPE - ANAC/Técnico Administrativo – Informática/2009) BGP (border gateway
+protocol) é um protocolo da camada de sessão utilizado para controle de mídia em aplicações
+de voz sobre IP (VoIP).
+G
+ABARITO
+6. 7. 8.
+1. 2. 3. 4. 5.
+C C B C C E C E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 79
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 80 ---
+André Castro
+Aula 07 - André Castro
+L Q – BGP - FCC
+ISTA DE UESTÕES
+1. FCC - 2022 - TRT - 17ª Região (ES) - Analista Judiciário - Área Apoio Especializado -
+Especialidade Tecnologia
+O analista de tecnologia do TRT necessita configurar o protocolo de roteamento BGP dentro do
+seu AS (Sistema Autônomo) e entre outros dois ASs vizinhos. A respeito dessa configuração e do
+funcionamento do BGP, considere:
+I. É necessário existir rotas IGPs (ex. OSPF e rota estática) para alcançar o neighbors em sessões
+iBGP (BGP interior).
+II. O IBGP utiliza endereços de multicast para descobrir vizinhos.
+==9c109==
+III. Para fechar sessões EBGPs é necessário informar o endereço IP e número do AS vizinho.
+IV. O BGP utiliza uma série de atributos para determinar o melhor caminho.
+Está correto o que se afirma APENAS em
+A) II.
+B) IV.
+C) II e IV
+D) I, II e III
+E) I, III e IV.
+2. FCC - 2022 - TRT - 5ª Região (BA) - Analista Judiciário - Tecnologia da Informação
+Considere as afirmações a seguir sobre os protocolos BGP e OSPF:
+I. Uma sessão BGP é estabelecida por meio de transmissão em unicast através da porta 179/TCP,
+enquanto o OSPF estabelece adjacência por meio de transmissões em multicast.
+II. Ambos os protocolos são considerados EGPs, uma vez que são utilizados entre sistemas
+autônomos (AS) diferentes.
+III. O OSPF utiliza informação de estado de enlace e um algoritmo de menor custo (dijkstra). Já o
+BGP utiliza como métrica a contagem de salto para seleção do melhor caminho.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 80
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 81 ---
+André Castro
+Aula 07 - André Castro
+IV. As atualizações de roteamento do OSPF são periódicas e ocorrem a partir do envio de toda a
+tabela de roteamento para os vizinhos, enquanto o BGP envia suas atualizações em multicast
+para os roteadores interconectados.
+É correto o que se afirma APENAS em
+A) I.
+B) IV.
+C) I e III.
+D) II e IV.
+E) I, III e IV.
+G
+ABARITO
+01 02
+E A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 81
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 82 ---
+André Castro
+Aula 07 - André Castro
+OUTROS PROTOCOLOS DE ROTEAMENTO
+Existem ainda outros protocolos que aparecem com menos frequência nas provas. Com vistas a não
+deixarmos lacunas em nosso aprendizado, vamos verificar as principais características desses outros
+protocolos.
+IS-IS (Intermediate System-Intermediate System)
+Assim como o RIP e o OSPF, é um protocolo iGP ou interno. Utiliza algoritmo de estado de enlace e a
+condição de visibilidade global da rede pelos roteadores, bem como o OSPF. Uma característica que o
+diferencia do OSPF é o fato de ser multiprotocolo a nível da camada de rede, ou seja, suporta o protocolo
+IP, IPX ou appletalk. Tal capacidade advém do fato de seu modelo ter sido proposto pela ISO.
+==9c109==
+IGRP (Interior Gateway Routing Protocol)
+É um protocolo criado pela CISCO para ambientes internos. Foi uma alternativa ao protocolo RIP ainda que
+fosse utilizado o mesmo algoritmo de Vetor Distância. Semelhante ao RIPv1, suporta apenas endereços
+completos ou CLASSFULL, porém, foi capaz de resolver problemas do RIP evitando loops, com maior
+desempenho na convergência da rede e alternativas de métricas além do número de saltos (hops).
+EIGRP (Enhanced Interior Gateway Routing Protocol)
+Como o próprio nome diz, é a evolução do protocolo IGRP, sendo também IGP. Por ser evolução, possui
+plena compatibilidade. Continua utilizando o algoritmo de Vetor Distância com algumas adaptações
+extraídas do algoritmo Estado de Enlace.
+Consegue identificar máscaras de rede, trabalhando assim como endereços CLASSLESS, além de permitir
+balanceamento de carga.
+Vamos definir aqui o conceito de Distância Administrativa pois já foi alvo de cobrança em questões. O
+objetivo da distância administrativa é definir qual rota será utilizada dentre as diversas possibilidades. Mas
+André, não é isso que o protocolo de roteamento faz?
+Aí que está a diferença. A distância administrativa diz respeito a rotas distintas com protocolos de
+roteamento distintos. Ou seja, o mesmo roteador está configurado para trabalhar vários protocolos de
+roteamento.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 82
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 83 ---
+André Castro
+Aula 07 - André Castro
+Dessa forma, ele vai buscar a rota com menor distância administrativa para encaminhar o pacote por
+representar maior confiabilidade e eficiência.
+Abaixo a lista das principais distâncias administrativas em ordem crescente a título de complemento:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 83
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 84 ---
+André Castro
+Aula 07 - André Castro
+R M
+OTEAMENTO ULTICAST
+Como vimos, diversos são os protocolos de roteamento que são utilizados na Internet.
+Entretanto, com vistas a se obter maior qualidade e controle no roteamento dos pacotes,
+passou-se a utilizar o modo de encaminhamento multicast para troca de informações entre os
+roteadores de redes distintas ou até mesmo dentro de uma mesma rede.
+Nesses moldes, passou-se a criar grupos de roteadores que trocavam informações entre e
+permitiam uma qualidade maior na transmissão dos dados, principalmente focado em tráfegos
+de áudio e vídeo que dependiam desses recursos.
+Nesse contexto surge a MBone, ainda nos anos 90. Mas o que vem a ser MBone? É uma rede
+virtual que utiliza de forma compartilhada os recursos físicos da Internet. Os roteadores que
+participam dessa rede possuem suporte ao IP Multicasting e seus protocolos. Tem-se como
+objetivo de uso o aumento de desempenho e qualidade do tráfego para comunicações em
+tempo real.
+É nesse cenário que entram os protocolos de roteamento Multicast, pois permitem aos
+roteadores do MBone mapearem os dispositivos e montar uma topologia própria do MBone.
+Veremos a seguir os principais protocolos de roteamento multicast que têm sido cobrados em
+provas.
+DVMRP (Distance Vector Multicast Routing Protocol)
+É um protocolo de roteamento utilizado para permitir a troca de informações entre roteadores
+com vistas a facilitar a troca de pacotes IP do tipo MULTICAST.
+O DVMRP foi um dos primeiros mecanismos de roteamento multicast. Utiliza algoritmos de Vetor
+Distância para manter as informações da topologia atualizada. O algoritmo implementado é
+conhecido como Truncated Reverse Path. A ideia é montar a tabela de roteamento com a
+definição das rotas em um sentido inverso ou caminho inverso.
+Como característica dos protocolos de Vetor Distância, possui certas limitações em relação à
+escalabilidade da rede, crescendo em complexidade e no consumo de recursos dos
+equipamentos de forma exponencial ou linear.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 84
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 85 ---
+André Castro
+Aula 07 - André Castro
+É importante mencionar que não há exclusividade na utilização do DVMRP no roteamento de
+pacotes IP Multicast. Pode-se utilizar ainda protocolos de roteamento como o MOSPF ou PIM, os
+quais veremos a seguir.
+MOSPF (Multicast OSPF)
+Vimos que o OSPF utiliza o método Broadcast para enviar informações dos estados de enlace.
+Com vistas a se determinar grupos para troca de informações de maneira mais restrita criou-se o
+MOSPF. Agora as mensagens de estado de enlace são trocadas apenas entre os roteadores que
+fazem parte do grupo.
+O MSOPF utiliza a mesma base de dados construída pelo OSPF, porém acrescenta um novo tipo
+de anúncio de estado de enlace com foco na troca de informações entre os membros do grupo.
+O foco do MOSPF tem sido para ambientes sobre uma mesma administração, ou seja, de um
+mesmo provedor de serviços.
+PIM (Protocol Independent Multicast)
+O PIM foi desenvolvido com foco na comunicação entre diferentes sistemas autônomos com a
+mesma ideia de criação de grupos para troca de informações entre os roteadores de borda.
+Foram criadas duas versões desse protocolo: modo denso (PIM-DM) e modo esparso (PIM-SM).
+Ambos buscam refletir o perfil de utilização do grupo. No primeiro, temos a característica de
+quase todos querem obter os dados do grupo, enquanto o segundo quase ninguém quer obter
+os dados do grupo.
+O PIM possui ainda como característica o fato de utilizar as tabelas de roteamento unicast já
+armazenadas nos dispositivos, não gerando uma maior sobrecarga na rede, com mais
+informações para cálculo e armazenamento. Diferentemente do DVMRP e MOSP que possuem
+suas topologias próprias.
+O modo denso foca na troca de informações mais intensa entre os roteadores. Dessa forma,
+muitos estão fornecendo e recebendo informações dos grupos MULTICAST em uma
+infraestrutura compartilhada, diferentemente do modo esparso em que o volume é muito menor,
+ou seja, de uma estrutura física compartilhada, poucos fazem parte do grupo MULTICAST.
+O modo denso busca otimizar a comunicação através da eliminação de possíveis caminhos
+inutilizados ou que não são as melhores alternativas para a comunicação. Quando um roteador
+recebe uma informação por um túnel da rede multicast e percebe que não é a melhor alternativa,
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 85
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 86 ---
+André Castro
+Aula 07 - André Castro
+este envia um pacote de retorno do tipo PRUNE para que o transmissor pare de enviar
+informações recebidas da origem em questão.
+Chamamos de algoritmo RPF (Reverse Path Forwarding). Esse método permite a definição dos
+fluxos de mensagens no grupo de forma automática, com a entrada e saída de roteadores no
+grupo. Essa implementação se torna eficiente para redes pequenas, mas já para redes maiores,
+podemos ter problemas no procedimento de inundação.
+Algumas questões gostam de trazer a definição de funcionamento do modo denso de forma bem
+direta: “O modo denso utiliza a técnica de repasse de caminho inverso – inundar e podar”.
+O modo esparso possui uma atuação distinta. Apesar de ser um protocolo multicast no sentido
+de se ter um grupo que difunda informação para todos do grupo, a forma com que isso acontece
+é diferente. No grupo, existem roteadores chamados de pontos de encontro que são utilizados
+pelos novos roteadores para estabelecimento do túnel e participação do grupo. Desse modo,
+elimina-se o problema de inundação em redes grandes que ocorria no modo denso.
+Dessa forma, tem-se efetivamente um tráfego do tipo unicast entre os roteadores através de seus
+túneis individuais.
+VRRP (Virtual Router Redundancy Protocol)
+Como o próprio nome diz, é um protocolo que objetiva a criação de um roteador virtual
+redundante. É um padrão aberto definido na RFC 2338. Utiliza mensagens do tipo LSA
+(Link-State Advertisament) que demonstram o estado ativo dos links. Utiliza grupos multicast para
+tal funcionalidade.
+Ele possui como principal característica o fato de gerar um endereço virtual para um grupo de
+roteadores ou interfaces de modo que apenas uma interface em um dos roteadores responda às
+requisições destinadas ao endereço virtual em questão.
+Entretanto, caso haja falha física dessa interface ou roteador, o protocolo VRRP é responsável por
+redirecionar o tráfego destinado ao mesmo endereço virtual para outra interface ou outro
+roteador de forma transparente aos usuários ou servidores que possuem como destino o
+endereço IP virtual.
+Vamos definir os papéis existentes no VRRP:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 86
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 87 ---
+André Castro
+Aula 07 - André Castro
+Um ponto a acrescentar é a forma de substituição do roteador Master e Backup e caso de falha.
+Basicamente, utiliza-se a resolução de endereços ARP para tal.
+O cliente continuará requisitando o endereço MAC correspondente ao endereço de IP virtual
+utilizado, sendo transparente. Porém, em caso de falha do MASTER, este não terá condições de
+responder à requisição e fornecer o seu endereço MAC para receber a informação. É nesse
+momento em que o roteador de Backup responde à requisição assumindo o endereço virtual
+requisitado e informando o seu endereço MAC para redirecionar o tráfego ao novo roteador.
+Algo semelhante ao tipo de ataque de envenenamento da tabela ARP em que o impostor
+assume o papel da vítima na rede redirecionando o tráfego.
+Muita atenção a esse protocolo pois ele tem sido objetivo inclusive de questões
+discursivas!!!
+A figura abaixo demonstra um arranjo típico de topologia utilizando o VRRP:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 87
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 88 ---
+André Castro
+Aula 07 - André Castro
+Pessoal, no VRRP a máquina de estados é curta e direta: Init → Backup → Master.
+Em Init, o roteador apenas carrega a configuração do grupo, ajusta prioridade e identifica se é
+owner do VIP (quando a interface tem o próprio IP virtual); não anuncia nada ainda.
+Passa a Backup para aguardar Advertisements do Master (IPv4: 224.0.0.18, protocolo 112),
+mantendo um temporizador; nesse estado não responde pelo VIP nem pelo MAC virtual, só
+escuta e fica pronto para assumir. Se o temporizador expira por ausência de anúncios — ou se
+chega com prioridade superior (no VRRP há preempção por padrão, especialmente quando é
+owner, prioridade 255) — o roteador transita a Master.
+Em Master, anuncia periodicamente o VRRP Advertisement, responde ARP/ND pelo VIP e
+encaminha o tráfego dos hosts; se detectar um vizinho com prioridade maior (ou o verdadeiro
+owner voltar), cede o papel e retorna a Backup.
+Em linhas práticas: Init prepara, Backup vigia e Master lidera; a troca ocorre pela combinação
+“anúncios + prioridade”, com failover ao expirar o timer e takeover imediato quando o owner do
+VIP aparece.
+HSRP (Hot Standby Router Protocol)
+Temos aqui um protocolo proprietário da Cisco que fornece redundância de gateway de
+roteadores e/ou switches/comutadores na rede. Ele permite que dois ou mais roteadores
+compartilhem um endereço IP virtual, garantindo que, se o roteador ativo falhar, um roteador em
+espera assumirá automaticamente o controle, minimizando a interrupção do serviço.
+Do mesmo modo que o VRRP, também utiliza o conceito de Ip Virtual compartilhado, de tal
+modo que este é o endereço que deve ser considerado pelos outros dispositivos em caso de
+encaminhamento de pacotes para esse clusters de dispositivos. Ambos, são classificados como
+FHRP (First Hope Redundancy Protocol).
+No HSRP, existem alguns estados dos roteadores, a saber:
+● Active Router: O roteador principal que encaminha o tráfego.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 88
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 89 ---
+André Castro
+Aula 07 - André Castro
+● Standby Router: O roteador de backup que monitora o Active Router e assume se ele
+falhar.
+● Listen State: Outros roteadores no grupo que estão ouvindo anúncios HSRP, mas não são
+Active nem Standby.
+Dentro dessas características, destaca-se o failover transparente, que é a capacidade de troca
+automática de roteadores em caso de falha, a simplicidade de manutenção e eficiência no
+processo de troca. Em IPv6, o comportamento se mantém, integrando-se ao Neighbor Discovery
+(RA/NS/NA).
+Entretanto, em que pese esses três estados são fundamentais, na prática, o HSRP possui 6
+estados: Initial, Learn, Listen, Speak, Standby, Active.
+O diálogo ocorre via mensagens Hello (UDP/1985 para IPv4; em HSRPv2/IPv4 o multicast é
+224.0.0.102; em IPv6, UDP/2029 e ff02::66). Os temporizadores típicos são hello 3 s e hold 10 s.
+1) Initial
+É o ponto de partida assim que a interface sobe ou o processo HSRP é inicializado.O roteador
+não participa ainda do grupo; somente carrega configuração (grupo, VIP, prioridade,
+autenticação, versão). Ainda não envia Hello; prepara-se para ingressar no grupo.
+Transições típicas:
+● Vai para Learn se a configuração não inclui VIP localmente (modo clássico em IPv4).
+● Pode ir direto para Listen em implementações que só “ouvem” primeiro para aprender
+parâmetros do grupo.
+● Em cenários com preempt e maior prioridade, poderá avançar até Active após a troca
+inicial de pacotes.
+2) Learn
+É o estágio em que o roteador aprende o IP virtual (VIP) e outros parâmetros a partir das
+mensagens do grupo. Ele aguarda anúncios do HSRP contendo o endereço virtual; mas ainda
+não responde por ele.
+Sobre o processo de escuta, ele captura os Hello do grupo; mas não envia anúncios como dono
+do VIP.
+Transições típicas:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 89
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 90 ---
+André Castro
+Aula 07 - André Castro
+● Vai para Listen assim que conhece o VIP (ou imediatamente, se já sabia o VIP por
+configuração em versões/plataformas que permitam).
+● Se não chega nenhum Hello dentro do hold timer, pode vir a disputar a eleição (indo a
+Speak).
+3) Listen
+É o estado de observação; o roteador já conhece o VIP e acompanha o grupo.
+Mantém tabela do grupo, registra quem é o Active e quem é o Standby (se houver). Não
+encaminha pacotes como gateway virtual.
+Escuta Hello do Active (e do Standby, quando aplicável); não anuncia como candidato líder.
+Transições típicas:
+● Se o Active some (expiração do hold timer) e não há Standby conhecido, avança para
+Speak para disputar.
+● Se o Standby some, alguns roteadores em Listen podem disputar a vaga de Standby (via
+Speak).
+● Com preempt e prioridade superior, pode sair de Listen para Speak para ganhar
+Active/Standby.
+4) Speak
+É o estado de disputa; o roteador envia Hellos anunciando sua existência e prioridade para
+participar da eleição. Ele tenta tornar-se Standby (se já existir Active) ou Active (se o Active não
+existir).
+Envia Hello com prioridade, hold-time e, conforme a versão, identificadores adicionais; escuta
+Hellos dos demais para decidir quem vence.
+Transições típicas:
+● Se detecta um Active com prioridade maior (ou empate resolvido por IP/mecanismo do
+protocolo), recua para Listen.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 90
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 91 ---
+André Castro
+Aula 07 - André Castro
+● Se não há Active e possui melhor prioridade (ou preempt habilitado), assume Active.
+● Se há Active estabelecido, mas falta Standby, o melhor candidato passa a Standby.
+5) Standby
+É o segundo em comando. É o roteador pronto para assumir o papel de Active em falha.
+Ele monitora de perto o Active; mantém ARP/ND, VIP e MAC virtual aprendidos, mas não
+responde por eles.
+Troca Hellos com o Active; anuncia-se para os ouvintes como Standby (dependendo da
+plataforma) para que o grupo não “re-elege” desnecessariamente.
+Transições típicas:
+● Se o Active falha (não chegam Hellos dentro do hold), o Standby assume Active
+imediatamente.
+● Se chega um membro com preempt e prioridade superior, o Standby pode ceder sua vaga
+de Standby (ou até Active, se o objetivo do novo for liderar).
+● Se há object tracking (por exemplo, queda de uplink), a prioridade efetiva do Standby
+pode ser decrementada, mudando sua posição na fila.
+6) Active
+É o líder do grupo. É quem responde ao IP/MAC virtuais e encaminha o tráfego dos hosts para
+fora da VLAN/rede.
+Envia Hello periódicos, trata ARP/ND pelo endereço virtual, mantém contadores e sessões ativas.
+Anuncia Hellos, escuta os do Standby e dos demais ouvintes.
+Transições típicas:
+● Falha de interface/grupo ou expiração do hold vista pelo Standby → o Standby assume e
+este equipamento sai de cena (ou retorna em Initial/Listen quando volta).
+● Preempt: se o Active atual não é o de maior prioridade e o de maior prioridade volta com
+preempt, o papel pode ser retomado por este (após delay).
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 91
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 92 ---
+André Castro
+Aula 07 - André Castro
+● Autenticação/versão inconsistente faz o Active “reinar sozinho” e impedir formação
+adequada do grupo.
+Sendo assim, merece um breve destaque as diferenças desses dois protocolos:
+Diferença entre HSRP e VRRP
+7.1 HSRP
+● Proprietário: Protocolo proprietário da Cisco.
+● Configuração: Necessita configuração específica em dispositivos Cisco.
+● Estados Principais: Active, Standby, Listen.
+==9c109==
+7.2 VRRP
+● Padrão: Protocolo padrão aberto definido pelo IETF.
+● Compatibilidade: Suportado por vários fabricantes, não apenas Cisco.
+● Estados: Master, Backup.
+FCC - 2022 - TJ-CE - Analista Judiciário - Ciência da Computação - Infraestrutura de TI
+Considere os protocolos HSRP e VRRP e suas corretas e respectivas características. É correto
+afirmar que
+A no VRRP, o endereço IP do grupo VRRP (o VIP) é o endereço IP de um dos roteadores. No
+HSRP, o endereço VIP do grupo HSRP é um endereço exclusivo.
+B um dos estados que o VRRP pode assumir é o Speak State. Nesse estado, o roteador
+encaminha mensagens hello e participa efetivamente da eleição do roteador.
+C em HSRP, ao invés de termos os papeis “active” e “standby”, usa-se “master e “backup”.
+D o HSRP é independente de fabricante, enquanto o VRRP é proprietário Cisco.
+E o HSRP utiliza somente quatro estados para os roteadores que fazem parte do grupo. O
+protocolo define quais ações eles poderão realizar.
+Comentários:
+A) Verdadeiro. No VRRP, o roteador “dono” pode usar o IP virtual também como IP real da sua
+interface (conceito de owner no Master). No HSRP, o IP virtual é um endereço exclusivo do grupo,
+não configurado como IP físico de interface.
+B) Falso. VRRP tem três estados: Init, Backup e Master. “Speak” é estado de HSRP, não de VRRP.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 92
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 93 ---
+André Castro
+Aula 07 - André Castro
+C) Falso. Em HSRP os papéis são Active e Standby (e há a máquina de estados com
+Initial/Learn/Listen/Speak/Standby/Active). “Master/Backup” é terminologia de VRRP.
+D) Falso. HSRP é proprietário Cisco; VRRP é padrão aberto (RFC 5798). Inverteram.
+E) Falso. O HSRP define seis estados clássicos: Initial, Learn, Listen, Speak, Standby e Active.
+Gabarito: A
+FCC - 2023 - TRT - 15ª Região (SP) - Analista Judiciário - Área Apoio Especializado -
+Especialidade Tecnologia da Informação
+Para fornecer alta disponibilidade de rede, fornecendo redundância de primeiro salto para hosts
+em uma rede IPv4, um Analista configurou o Hot Standby Router (HSRP), ativando o recurso de
+preempção apenas no roteador de maior prioridade HSRP. Ao ativar a preempção nesse
+roteador.
+A ele será eleito o roteador de backup em caso de indisponibilidade do roteador ativo.
+B ele será eleito o standby.
+C ele não será eleito o roteador ativo.
+D será forçado a um novo processo de eleição HSRP, em caso de reinicialização ou falha.
+E o endereço IP mais baixo configurado na sua interface física será utilizado como IP virtual (VIP).
+Comentários:
+Pessoal, foco no que a preempção faz no HSRP: habilitada no roteador de maior prioridade, ela
+permite que ele reassuma o papel de Active quando voltar a ficar disponível, “tomando” o lugar
+do atual Active (após eventual delay). Em qualquer reinicialização ou falha, ocorre novo processo
+de eleição no grupo.
+A: Errado. descreve o papel de backup/standby, não o efeito da preempção.
+B: Errado. idem; com preempt e maior prioridade, o objetivo é ser Active, não ficar Standby.
+C: Errado. contrário ao comportamento esperado com preempt.
+D: Correta — ao haver reinicialização/falha, há nova eleição; com preempt habilitado e maior
+prioridade, ao retornar ele reassume a liderança.
+E: Errado. confunde com conceito de VRRP (owner do VIP); no HSRP o VIP é exclusivo do grupo.
+Gabarito: D
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 93
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 94 ---
+André Castro
+Aula 07 - André Castro
+Q C – ROTEAMENTO MULTICAST -
+UESTÕES OMENTADAS
+CESPE
+1. (CESPE – TCU/AUFC/2015) O PIM (protocol independent multicast) possui dois cenários
+de distribuição: o denso, que é uma técnica de repasse de caminho inverso “inundar e podar”; e
+o esparso, que usa pontos de encontro para definir a árvore de distribuição multicast.
+Comentários:
+De fato, as principais características de cada um dos modos foram apresentadas de forma correta
+na questão. No caso do modo denso, podemos referenciá-lo também como flood and prune.
+Gabarito: C
+2. (CESPE - Ana (BACEN)/Área 2 - Suporte à Infraestrutura de Tecnologia da
+Informação/2013) O uso do protocolo VRRP (Virtual Router Redundancy Protocol) permite
+manter a disponibilidade de tráfego de rede, por intermédio dos roteadores que atuam com o
+VRRP, cujo formato de verificação entre os roteadores é o envio de broadcast.
+Comentários:
+Como vimos, o VRRP utiliza mensagens MULTICAST e não BROADCAST.
+Gabarito: E
+3. (CESPE - AJ CNJ/Apoio Especializado/Análise de Sistemas/2013) No sistema operacional
+Linux, em um ambiente que necessite de alta disponibilidade para servidores
+de firewall localizados entre a rede local e a Internet, pode-se utilizar o VRRP (virtual router
+redundancy protocol). O VRRP trabalha no formato master e slave. Nesse formato, os servidores
+verificam continuamente um ao outro, com troca de mensagens no formato multicast, e o
+servidor considerado slave entra em operação se for identificada uma falha no master.
+Comentários:
+Questão bem tranquila que aborda uma aplicação prática no uso do VRRP em pontos de
+concentração de tráfego, que representam um gargalo e ponto de falha na rede. Destaque para
+a utilização de multicast e arranjo MASTER-SLAVE ou MASTER-BACKUP.
+Gabarito: C
+4. (CESPE - AA (ANCINE)/II/2013) Ao se empregar a técnica por vetor de distância no
+roteamento por multicast, deve-se utilizar o protocolo DVMRP (distance vector multicast routing
+protocol), pois ele realiza a poda da árvore de forma recursiva.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 94
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 95 ---
+André Castro
+Aula 07 - André Castro
+Existem dois erros da assertiva. Primeiro que não há exclusividade na utilização do DVMRP no
+roteamento por multicast, podendo usar MOSPF ou PIM. Além disso, o algoritmo utilizado não
+tem nada de recursivo, mas sim um procedimento de repasse pelo caminho inverso via
+broadcasting ou (reverse path broadcasting).
+Gabarito: E
+5. (CESPE – MEC/Gerente de Telecomunicações/2011) O VRRP (virtual router redundancy
+protocol) permite a utilização de pares de roteadores, operando um roteador do par como
+master e o outro como backup, que somente entra em operação se o master falhar.
+Comentários:
+Conforme vimos, este é o procedimento padrão de funcionamento do VRRP a nível de
+roteadores na camada de rede. Lembremos sempre que será utilizado um endereço IP virtual em
+==9c109==
+que ambos respondem por estes endereços individualmente.
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 95
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 96 ---
+André Castro
+Aula 07 - André Castro
+L Q – R M - CESPE
+ISTA DE UESTÕES OTEAMENTO ULTICAST
+1. (CESPE – TCU/AUFC/2015) O PIM (protocol independent multicast) possui dois cenários
+de distribuição: o denso, que é uma técnica de repasse de caminho inverso “inundar e podar”; e
+o esparso, que usa pontos de encontro para definir a árvore de distribuição multicast.
+2. (CESPE - Ana (BACEN)/Área 2 - Suporte à Infraestrutura de Tecnologia da
+Informação/2013) O uso do protocolo VRRP (Virtual Router Redundancy Protocol) permite
+manter a disponibilidade de tráfego de rede, por intermédio dos roteadores que atuam com o
+VRRP, cujo formato de verificação entre os roteadores é o envio de broadcast.
+==9c109==
+3. (CESPE - AJ CNJ/Apoio Especializado/Análise de Sistemas/2013) No sistema operacional
+Linux, em um ambiente que necessite de alta disponibilidade para servidores
+de firewall localizados entre a rede local e a Internet, pode-se utilizar o VRRP (virtual router
+redundancy protocol). O VRRP trabalha no formato master e slave. Nesse formato, os servidores
+verificam continuamente um ao outro, com troca de mensagens no formato multicast, e o
+servidor considerado slave entra em operação se for identificada uma falha no master.
+4. (CESPE - AA (ANCINE)/II/2013) Ao se empregar a técnica por vetor de distância no
+roteamento por multicast, deve-se utilizar o protocolo DVMRP (distance vector multicast routing
+protocol), pois ele realiza a poda da árvore de forma recursiva.
+5. (CESPE – MEC/Gerente de Telecomunicações/2011) O VRRP (virtual router redundancy
+protocol) permite a utilização de pares de roteadores, operando um roteador do par como
+master e o outro como backup, que somente entra em operação se o master falhar.
+G
+ABARITO
+01 02 03 04 05
+C E C E C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 96
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 97 ---
+André Castro
+Aula 07 - André Castro
+VRRP (V R R P )
+IRTUAL OUTER EDUNDANCY ROTOCOL
+Como o próprio nome diz, é um protocolo que objetiva a criação de um roteador virtual redundante.
+É um padrão aberto definido na RFC 2338. Utiliza mensagens do tipo LSA (Link-State
+Advertisament) que demonstram o estado ativo dos links. Utiliza grupos multicast para tal
+funcionalidade.
+Ele possui como principal característica o fato de gerar um endereço virtual para um grupo de
+roteadores ou interfaces de modo que apenas uma interface em um dos roteadores responda às
+requisições destinadas ao endereço virtual em questão.
+Entretanto, caso haja falha física dessa interface ou roteador, o protocolo VRRP é responsável por
+redirecionar o tráfego destinado ao mesmo endereço virtual para outra interface ou outro roteador
+de forma transparente aos usuários ou servidores que possuem como destino o endereço IP virtual.
+Vamos definir os papéis existentes no VRRP:
+● Virtual Router Master – É o responsável pela resposta às requisições ao endereço virtual.
+Envia constantemente a cada 1 segundo LSA’s para os roteadores de backup.
+● Virtual Router Backup ou Slave– Caso o roteador de backup não receba uma mensagem do
+Master em 3 segundos, o roteador de maior prioridade de backup assumirá o papel do
+Master. Repare na possibilidade de se ter vários roteadores de backup.
+Um ponto a acrescentar é a forma de substituição do roteador Master e Backup e caso de falha.
+Basicamente, utiliza-se a resolução de endereços ARP para tal.
+O cliente continuará requisitando o endereço MAC correspondente ao endereço de IP virtual
+utilizado, sendo transparente. Porém, em caso de falha do MASTER, este não terá condições de
+responder à requisição e fornecer o seu endereço MAC para receber a informação. É nesse momento
+em que o roteador de Backup responde à requisição assumindo o endereço virtual requisitado e
+informando o seu endereço MAC para redirecionar o tráfego ao novo roteador.
+Algo semelhante ao tipo de ataque de envenenamento da tabela ARP em que o impostor assume o
+papel da vítima na rede redirecionando o tráfego.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 97
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 98 ---
+André Castro
+Aula 07 - André Castro
+Muita atenção a esse protocolo pois ele tem sido objetivo inclusive de questões
+discursivas!!!
+A figura abaixo demonstra um arranjo típico de topologia utilizando o VRRP:
+==9c109==
+A título de referência, merece mencionar que há protocolos proprietários dos fabricantes
+que implementam as mesmas funcionalidades. No caso, um que aparece constantemente em
+prova é o HSRP, da CISCO.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 98
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 99 ---
+André Castro
+Aula 07 - André Castro
+QUESTÕES COMENTADAS - VRRP - CEBRASPE
+1. (CESPE - Ana (BACEN)/Área 2 - Suporte à Infraestrutura de Tecnologia da Informação/2013) O uso
+do protocolo VRRP (Virtual Router Redundancy Protocol) permite manter a disponibilidade de tráfego
+de rede, por intermédio dos roteadores que atuam com o VRRP, cujo formato de verificação entre os
+roteadores é o envio de broadcast.
+Comentários:
+Como vimos, o VRRP utiliza mensagens MULTICAST e não BROADCAST.
+Gabarito: E
+2. (CESPE - AJ CNJ/Apoio Especializado/Análise ==9c109==de Sistemas/2013) No sistema operacional Linux, em
+um ambiente que necessite de alta disponibilidade para servidores de firewall localizados entre a rede
+local e a Internet, pode-se utilizar o VRRP (virtual router redundancy protocol). O VRRP trabalha no
+formato master e slave. Nesse formato, os servidores verificam continuamente um ao outro, com troca
+de mensagens no formato multicast, e o servidor considerado slave entra em operação se for
+identificada uma falha no master.
+Comentários:
+Questão bem tranquila que aborda uma aplicação prática no uso do VRRP em pontos de concentração de
+tráfego, que representam um gargalo e ponto de falha na rede. Destaque para a utilização de multicast e
+arranjo MASTER-SLAVE ou MASTER-BACKUP.
+Gabarito: C
+3. (CESPE - AA (ANCINE)/II/2013) Ao se empregar a técnica por vetor de distância no roteamento
+por multicast, deve-se utilizar o protocolo DVMRP (distance vector multicast routing protocol), pois ele
+realiza a poda da árvore de forma recursiva.
+Comentários:
+Existem dois erros da assertiva. Primeiro que não há exclusividade na utilização do DVMRP no roteamento
+por multicast, podendo usar MOSPF ou PIM. Além disso, o algoritmo utilizado não tem nada de recursivo,
+mas sim um procedimento de repasse pelo caminho inverso via broadcasting ou (reverse path
+broadcasting).
+Gabarito: E
+4. (CESPE – MEC/Gerente de Telecomunicações/2011) O VRRP (virtual router redundancy protocol)
+permite a utilização de pares de roteadores, operando um roteador do par como master e o outro como
+backup, que somente entra em operação se o master falhar.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 99
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 100 ---
+André Castro
+Aula 07 - André Castro
+Conforme vimos, este é o procedimento padrão de funcionamento do VRRP a nível de roteadores na
+camada de rede. Lembremos sempre que será utilizado um endereço IP virtual em que ambos respondem
+por estes endereços individualmente.
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 100
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 101 ---
+André Castro
+Aula 07 - André Castro
+LISTA DE QUESTÕES - VRRP - CEBRASPE
+1. (CESPE - Ana (BACEN)/Área 2 - Suporte à Infraestrutura de Tecnologia da Informação/2013) O uso
+do protocolo VRRP (Virtual Router Redundancy Protocol) permite manter a disponibilidade de tráfego
+de rede, por intermédio dos roteadores que atuam com o VRRP, cujo formato de verificação entre os
+roteadores é o envio de broadcast.
+2. (CESPE - AJ CNJ/Apoio Especializado/Análise de Sistemas/2013) No sistema operacional Linux, em
+um ambiente que necessite de alta disponibilidade para servidores de firewall localizados entre a rede
+local e a Internet, pode-se utilizar o VRRP (virtual router redundancy protocol). O VRRP trabalha no
+formato master e slave. Nesse formato, os servidores verificam continuamente um ao outro, com troca
+de mensagens no formato multicast, e o servidor considerado slave entra em operação se for
+identificada uma falha no master.
+3. (CESPE - AA (ANCINE)/II/2013) Ao se empregar a técnica por vetor de distância no roteamento
+por multicast, deve-se utilizar o protocolo DVMRP (distance vector multicast routing protocol), pois ele
+realiza a poda da árvore de forma recursiva.
+4. (CESPE – MEC/Gerente de Telecomunicações/2011) O VRRP (virtual router redundancy protocol)
+permite a utilização de pares de roteadores, operando um roteador do par como master e o outro como
+backup, que somente entra em operação se o master falhar.
+GABARITO
+GABARITO – QUESTÕES CESPE
+1 - E 2 - C 3 - E 4 - C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 101
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA

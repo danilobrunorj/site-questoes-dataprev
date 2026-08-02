@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Área do Aluno Dataprev</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans min-h-screen flex flex-col justify-center items-center p-4 selection:bg-blue-500 selection:text-white">
+
+    <div class="w-full max-w-lg bg-slate-800/80 backdrop-blur-xl border border-slate-700/80 rounded-3xl shadow-2xl p-8 sm:p-10">
+        
+        <div class="text-center mb-8">
+            <div class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-blue-500/10 text-blue-400 border border-blue-500/20 mb-3 shadow-inner text-xl">
+                <i class="fa-solid fa-user-lock"></i>
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">Área do Aluno</h2>
+            <p class="text-sm sm:text-base text-slate-400 mt-1">Dataprev &bull; Perfil Gestão de TIC</p>
+        </div>
+
+        {% if form.errors %}
+        <div class="mb-6 bg-red-500/10 border border-red-500/30 rounded-xl p-3.5 text-center text-sm text-red-400">
+            Usuário ou senha inválidos. Verifique os dados digitados.
+        </div>
+        {% endif %}
+
+        <form method="POST" class="space-y-5">
+            {% csrf_token %}
+            
+            <div>
+                <label class="block text-xs sm:text-sm font-semibold uppercase tracking-wider text-slate-300 mb-2">Usuário / E-mail:</label>
+                <input type="text" name="username" required class="w-full bg-slate-900/80 border border-slate-700 rounded-xl px-4 py-3.5 text-base text-slate-200 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-all" placeholder="Seu usuário ou e-mail">
+            </div>
+
+            <div>
+                <label class="block text-xs sm:text-sm font-semibold uppercase tracking-wider text-slate-300 mb-2">Senha:</label>
+                <input type="password" name="password" required class="w-full bg-slate-900/80 border border-slate-700 rounded-xl px-4 py-3.5 text-base text-slate-200 focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition-all" placeholder="••••••••">
+            </div>
+
+            <div class="pt-2">
+                <button type="submit" class="w-full py-4 bg-blue-600 hover:bg-blue-500 text-white font-semibold text-base rounded-xl shadow-lg shadow-blue-600/30 transition-all duration-200 flex items-center justify-center space-x-2">
+                    <span>Entrar</span>
+                    <i class="fa-solid fa-arrow-right text-sm"></i>
+                </button>
+            </div>
+        </form>
+
+        <div class="text-center mt-6 text-sm text-slate-400">
+            <a href="{% url 'password_reset' %}" class="hover:text-blue-400 transition-colors">Esqueceu sua senha?</a>
+            <span class="mx-2">&bull;</span>
+            <a href="{% url 'registrar' %}" class="text-blue-400 font-semibold hover:underline">Criar uma conta</a>
+        </div>
+
+        <!-- Rodapé Profissional com Ícones Destacados, Ano e Marca Registrada -->
+        <div class="mt-8 pt-6 border-t border-slate-700/60 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="text-center sm:text-left">
+                <p class="text-[11px] uppercase tracking-wider text-slate-400 font-semibold">Desenvolvido por</p>
+                <p class="text-sm font-bold text-white">Danilo Bruno &reg; <span class="text-xs text-slate-400 font-normal">2026</span></p>
+            </div>
+            
+            <div class="flex items-center space-x-3">
+                <!-- Botão WhatsApp Destacado -->
+                <a href="https://wa.me/5521998775380" target="_blank" title="Falar no WhatsApp" class="w-11 h-11 bg-emerald-500/10 hover:bg-emerald-500 text-emerald-400 hover:text-slate-900 border border-emerald-500/40 hover:border-emerald-500 rounded-2xl transition-all duration-300 flex items-center justify-center shadow-md hover:scale-105">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                </a>
+                
+                <!-- Botão GitHub Destacado -->
+                <a href="https://github.com/danilobrunorj/" target="_blank" title="Ver GitHub" class="w-11 h-11 bg-slate-700/50 hover:bg-white text-slate-200 hover:text-slate-900 border border-slate-600 hover:border-white rounded-2xl transition-all duration-300 flex items-center justify-center shadow-md hover:scale-105">
+                    <i class="fa-brands fa-github text-xl"></i>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

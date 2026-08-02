@@ -1,0 +1,2893 @@
+
+--- PÁGINA 1 ---
+Aula 00 - André Castro
+DataPrev (Perfil 6: Gestão de Serviços
+de TIC) Redes de Computadores - 2026
+(Pós-Edital)
+Autor:
+André Castro
+09 de Julho de 2026
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 2 ---
+André Castro
+Aula 00 - André Castro
+Índice
+.1..). .A..p..r.e..s..e..n..t.a..ç..ã..o.. .d..o.. .C..u..r..s.o.. .-.. .P..r.o..f... .A...n..d..r.é.. .C..a..s..t.r.o.....................................................................................................................3
+.2..). .A..p..r.e..s..e..n..t.a..ç..ã..o.. .F..l.a..s..h..c.a..r..d..s..................................................................................................................................................8
+.3..). .C..o..n..c..e..i.t.o..s.. .B..á..s..i.c.o..s.. .d..e.. .R...e..d..e..s...........................................................................................................................................1..0
+.4..). .I.n..t.r.o..d..u..ç..ã..o.. .a.. .R..e..d..e..s.. .-. .R...e..s..u..m...o.........................................................................................................................................1..2
+.5..). .T..i.p..o..s. .d..e.. .R...e..d..e..s................................................................................................................................................................1..5
+.6..). .T..i.p..o..s. .d..e.. .R...e..d..e..s.. .-. .Q...u..e..s..t.õ..e..s. .C...o..m...e..n..t.a..d..a..s.. .-. .C...e..b..r.a..s..p..e.....................................................................................................1..8
+.7..). .T..i.p..o..s. .d..e.. .R...e..d..e..s.. .-. .Q...u..e..s..t.õ..e..s. .C...o..m...e..n..t.a..d..a..s.. .-. .F..C...C..............................................................................................................1..9
+.8..). .T..i.p..o..s. .d..e.. .R...e..d..e..s.. .-. .Q...u..e..s..t.õ..e..s. .C...o..m...e..n..t.a..d..a..s.. .-. .F..G...V..............................................................................................................2..0
+.9..). .T..i.p..o..s. .d..e.. .R...e..d..e..s.. .-. .L..i.s..t.a.. .d..e.. .Q..u..e..s..t.õ..e..s.. .-. .C...e..b..r.a..s..p..e.............................................................................................................2..1
+.1..0..). .T..i.p..o..s. .d..e.. .R...e..d..e..s.. .-. .L..i.s..t.a.. .d..e.. .Q..u..e..s..t.õ..e..s.. .-. .F..C...C....................................................................................................................2..2
+.1..1..). .T..i.p..o..s. .d..e.. .R...e..d..e..s.. .-. .L..i.s..t.a.. .d..e.. .Q..u..e..s..t.õ..e..s.. .-. .F..G...V....................................................................................................................2..3
+.1..2..). .T..i.p..o..s. .d..e.. .C...o..n..e..x..õ..e..s........................................................................................................................................................2..4
+.1..3..). .T..o..p..o..l.o..g..ia..s.. .d..e.. .R...e..d..e..s.. .F..í.s..ic..a..s.. .-. .T..e..o..r..ia............................................................................................................................2..6
+.1..4..). .T..o..p..o..l.o..g..ia..s.. .d..e.. .R...e..d..e..s.. .F..í.s..ic..a..s.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .C...e..s..g..r.a..n..r.i.o............................................................................4..5
+.1..5..). .T..o..p..o..l.o..g..ia..s.. .d..e.. .R...e..d..e..s.. .F..í.s..ic..a..s.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .C...e..b..r.a..s..p..e..............................................................................4..7
+.1..6..). .T..o..p..o..l.o..g..ia..s.. .d..e.. .R...e..d..e..s.. .F..í.s..ic..a..s.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .F..G...V.......................................................................................5..2
+.1..7..). .T..o..p..o..l.o..g..ia..s.. .d..e.. .R...e..d..e..s.. .F..í.s..ic..a..s.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s.t.õ..e..s.. .-. .C...e..s..g..r.a..n..r.i.o....................................................................................6..2
+.1..8..). .T..o..p..o..l.o..g..ia..s.. .d..e.. .R...e..d..e..s.. .F..í.s..ic..a..s.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s.t.õ..e..s.. .-. .C...e..b..r.a..s..p..e......................................................................................6..4
+.1..9..). .T..o..p..o..l.o..g..ia..s.. .d..e.. .R...e..d..e..s.. .F..í.s..ic..a..s.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s.t.õ..e..s.. .-. .F...G..V...............................................................................................6..7
+.2..0..). .C..l.a..s..s..if.i.c..a..ç..ã..o.. .d..a..s.. .R..e..d..e..s.. .d..e.. .C...o..m...u..n..ic..a..ç..ã..o.. .-. .T..e..o..r..ia.......................................................................................................7..4
+.2..1..). .C..l.a..s..s..if.i.c..a..ç..ã..o.. .d..a..s.. .R..e..d..e..s.. .d..e.. .C...o..m...u..n..ic..a..ç..ã..o.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .C...e..b..r.a..s..p..e.........................................................8..1
+.2..2..). .C..l.a..s..s..if.i.c..a..ç..ã..o.. .d..a..s.. .R..e..d..e..s.. .d..e.. .C...o..m...u..n..ic..a..ç..ã..o.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .F..G...V..................................................................8..3
+.2..3..). .C..l.a..s..s..if.i.c..a..ç..ã..o.. .d..a..s.. .R..e..d..e..s.. .d..e.. .C...o..m...u..n..ic..a..ç..ã..o.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s.t.õ..e..s.. .-. .C...e..b..r.a..s..p..e.................................................................9..4
+.2..4..). .C..l.a..s..s..if.i.c..a..ç..ã..o.. .d..a..s.. .R..e..d..e..s.. .d..e.. .C...o..m...u..n..ic..a..ç..ã..o.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s.t.õ..e..s.. .-. .F...G..V..........................................................................9..5
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 2
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 3 ---
+André Castro
+Aula 00 - André Castro
+A
+PRESENTAÇÃO
+Olá, pessoal! Como estão? Espero que bem e animados para essa jornada.
+Aqui é o André Castro, professor de Redes de Computadores e Segurança da Informação do
+Estratégia Concursos. Sou formado em Engenharia de Redes de Comunicação pela Universidade
+de Brasília – UnB e pós-graduado na área de Segurança e Administração de Redes também pela
+UnB.
+Atualmente, após um ciclo de 14 anos no serviço público como servidor público, fiz uma
+transição de carreira para o setor privado. Hoje, estou exercendo a função de Estrategista de
+Governo e Especialista em Transformação Digital na Microsoft Brasil, em Brasília.
+Na trajetória de Governo, exerci o último cargo de Analista em Tecnologia do Ministério da
+Economia ou atual Ministério da Gestão e Inovação, tendo exercido cargos de relevância à frente
+de unidades de tecnologia do Governo Federal. No último ciclo de Governo, estive como
+Assessor Especial de Tecnologia na AGU e antes disso, atuei como Subsecretário/CIO de
+Tecnologia da Informação do Ministério da Educação.
+Fui aprovado ainda nos concursos de Analista Administrativo da Câmara dos Deputados,
+realizado em 2011 e aprovado no concurso de Analista para o Banco Central do Brasil em 2013.
+Exerci ainda atividades de instrução e apoio em alguns cursos na área de Redes e Segurança pela
+Escola Superior de Redes – ESR, da Rede Nacional de Pesquisa – RNP, além de outros projetos
+relacionados a concursos públicos, incluindo aulas presenciais.
+Para você que se prepara para concursos públicos na área de tecnologia... Pois bem... preparei
+um material muito bacana e bem completo sobre os assuntos voltados para a nossa temática,
+que possuem algumas variações a depender do cargo e do concurso, e por isso buscamos trazer
+uma abordagem bem completa e eficiente para não deixar lacunas e não exceder conteúdos
+desnecessariamente.
+A ideia é que você possa conhecer os tópicos mais importantes e ter uma abordagem
+diferenciada e com didática adequada para sua preparação. O meu foco é sempre buscar ser o
+mais preciso possível nos assuntos, otimizando e muito o seu tempo de preparação. Você
+perceberá isso ao longo do curso.
+Abraço,
+Prof. André Castro
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 3
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 4 ---
+André Castro
+Aula 00 - André Castro
+Também gostaria de convidá-lo a conhecer alguns projetos da equipe de TI:
+Nossopodcastalternativo:
+https://anchor.fm/estrategia-tech
+NossogrupodoTelegram:
+https://t.me/estrategia_ti
+PerfilnoInstagram:
+http://instagram.com/estrategiaconcursosti
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 4
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 5 ---
+André Castro
+Aula 00 - André Castro
+I G
+NFORMAÇÕES ERAIS
+É nítida a evolução conjunta das partes envolvidas em concursos públicos, uma vez que temos
+provas cada vez mais difíceis, com um nível maior de inteligência e preparação das questões,
+bem como o surgimento constante de novos conceitos e abordagens.
+Além disso, o nível dos candidatos que têm concorrido às vagas de cargos públicos tem
+aumentado e tende a continuar aumentando, como se pode verificar pela simples análise das
+melhores notas obtidas em diversos concursos.
+A preparação para concursos considerados de médio e alto nível demanda tempo e dedicação
+prévia.
+Quando você tiver se preparando para o seu concurso, seja com edital ou não, tenho a intenção
+de possibilitar ao candidato a preparação, especificamente para o propósito a que propomos,
+bem como para os mais diversos editais na área de TI. A minha expectativa é que os nossos
+alunos estejam passos à frente dos demais candidatos nessa fase de preparação.
+I S C
+NFORMAÇÕES OBRE O URSO
+Abordaremos nesse curso todos os tópicos apresentados em nosso cronograma. Faremos juntos
+muitos exercícios para fixação do conteúdo ao final de cada aula, sempre de forma objetiva,
+prática e complementar.
+Entretanto, gostaria de lembrar da dificuldade de esgotar as possibilidades de cada assunto até o
+seu nível máximo de detalhe em cada aula por se tratar de assuntos demasiadamente extensos.
+O ponto chave de cada assunto é entender o perfil da banca e o perfil do órgão para o qual a
+banca está prestando o serviço. Diante disso, buscarei estar alinhado a esses pontos para
+direcioná-los da melhor forma possível, realizando diversos exercícios, principalmente dos últimos
+concursos ou concursos equivalentes. Contem comigo para isso!
+Ressalto ainda o meu compromisso de buscar cumprir o cronograma da melhor maneira possível.
+No entanto, ao longo do curso, posso identificar alguns ajustes na ordem da apresentação dos
+conteúdos ou ainda a necessidade de adaptação a alguma alteração do Edital em caso de
+divulgação, portanto, digo a vocês que o cronograma não é de todo rígido.
+Desde já eu agradeço a confiança de cada um de vocês e tenham certeza que esse curso irá
+auxiliá-los bastante nessa jornada. Não deixem de me procurar no fórum para esclarecimentos de
+dúvidas, por favor!
+Não deixem acumular lacunas em seu aprendizado pois a “leideMurphy” se aplica aqui...!!! Vai
+ser exatamente essa lacuna que será cobrada na prova e você vai se arrepender depois de não
+ter perguntado.Digoporexperiênciaprópria!
+Críticas, reclamações, sugestões, comentários ou identificação de erros de digitação podem ser
+enviados para o nosso fórum. Tentarei responder com a maior brevidade possível.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 5
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 6 ---
+André Castro
+Aula 00 - André Castro
+I S A
+NFORMAÇÕES OBRE AS ULAS
+Apresento a vocês algumas metodologias adotadas em nossas aulas que aprendi ao estudar para
+concursos e que me ajudaram bastante, bem como no compartilhamento de experiências com
+outros professores:
+1 - Parágrafos curtos e objetivos: Sempre que possível, os parágrafos serão reduzidos para
+facilitar a leitura e não a tornar cansativa, buscando sempre maior fluidez. O cronograma também
+segue esse princípio, deixando as aulas objetivas e eficazes em termos de organização e
+==9c109==
+extensão do conteúdo. De repente vocês terão tempo até para estudar as demais outras
+matérias...!!!
+2 - Entender o Básico (Princípios e Fundamentos): IssonãoéóbvioAndré?Não, não é! Muitas
+das vezes nos preocupamos em aprender ou “decorar” os detalhes de determinada disciplina ou
+matéria, buscar tabelas e figuras para memorizar e esquecemos os princípios, o básico, aquilo
+que com certeza te ajudará a entender os detalhes. Portanto, estejam atentos a isso, por favor,
+ok?
+3 - Linguagem Comum: Tentarei fazer com que a sua leitura se aproxime de um diálogo ou uma
+aula expositiva e presencial. O objetivo é não deixar a leitura cansativa para aqueles que talvez
+tenham dificuldades com leituras extensas, como eu. Combinado?
+4 - Exercícios: Ler por si só já é bem cansativo. Imagina leituras bibliográficas, como o livro do
+Tanembaum, Forouzan ou Kurose com mais de 600 páginas? Convenhamos, né? Na maioria das
+vezes não vale a pena, a não ser para dúvidas pontuais e consolidação de determinado
+conteúdo. Além disso, deixe esse trabalho comigo, a não ser que você tenha tempo sobrando.
+Invista seu tempo em uma boa leitura do material e principalmente na resolução de exercícios!!!
+A essência dos exercícios muitas vezes se repete, portanto, se você já tiver feito muitos, mas
+muitos exercícios, é provável que você se depare com questões iguais ou semelhantes nas provas
+seguintes.
+Utilizarei exercícios também para esclarecer ou mencionar algum ponto que tenha passado na
+parte teórica. Vamos nos esforçar para que você precise de apenas mais uma prova para sua
+aprovação, certo?
+Focaremos nos exercícios da Banca Examinadora do Concurso. Porém, sempre que houver
+necessidade, seja para complementarmos o conteúdo ou por falta de exercícios da banca sobre
+determinada matéria, utilizaremos exercícios de outras bancas também.
+5 - Artifícios Complementares: O conteúdo de redes possui a vantagem de ter muita figura
+ilustrativa, o que nos ajuda a entender o conteúdo. Então sempre buscarei trazer figuras,
+imagens, tabelas e diagramas para tornar a leitura mais saudável e clara. Geralmente, é mais fácil
+memorizar uma figura ilustrativa do que puramente o conteúdo escrito.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 6
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 7 ---
+André Castro
+Aula 00 - André Castro
+6 - Linhas Destacadas em vermelho: Utilizarei esse recurso de destaque em negrito e vermelho
+das palavras e frases que são mais importantes dentro de alguns parágrafos para uma posterior
+leitura vertical (Segunda leitura do material com o objetivo de revisão dos pontos destacados).
+7 - Revisão em Exercícios: Pessoal, a tendência é que nos assuntos iniciais, façamos a leitura e
+façamos os exercícios com um bom índice de acerto, pois você ainda estará com a memória
+fresca. Porém, tal índice nem sempre se mantém após semanas da leitura daquele conteúdo.
+Portanto, é muito importante que estejam sempre voltando e fazendo alguns exercícios avulsos
+para fixar o conhecimento, além do que, será a oportunidade para descobrir onde você está
+tendo mais dificuldade de memorização e aprendizado.
+ATENÇÃO
+As videoaulas estão sendo constantemente gravadas e, dessa forma, não há garantia
+de que teremos todo o conteúdo disponível em vídeo. Então seu curso pode ou não
+ter as gravações a depender do edital.
+Mas tenham certeza de que tudo e mais um pouco estará em seus PDF’s.
+Ufa, chega de apresentações e informações, certo? Vamos ao que interessa! Procurem estar
+descansados e tranquilos com vistas a obter uma leitura suave do conteúdo para otimizarmos os
+resultados das nossas aulas.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 7
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 8 ---
+André Castro
+Aula 00 - André Castro
+E F
+STRATÉGIA LASHCARDS
+Você tem dificuldade de estudar, memorizar e revisar os conteúdos que estuda em nossas
+aulas? Então nós temos a ferramenta perfeita para você!
+Apresentamos o Estratégia Cards: app de flashcards que vai revolucionar sua forma de
+estudar e revisar conteúdos de provas de concurso público. Com nossa tecnologia inovadora e
+interface amigável, você dominará os tópicos mais complexos de maneira eficiente e divertida.
+Recursos do Estratégia Cards:
+Curadoria de Flashcards criados e revisados por professores especializados em cada área, com
+Flashcards qualidade e voltados para concursos públicos.
+Flashcards Crie seus próprios flashcards, cobrindo os principais tópicos e matérias dos
+Personalizados concursos públicos.
+Repetição Técnica de aprendizagem que envolve revisar informações em intervalos
+Espaçada crescentes para melhorar a retenção de longo prazo e combater o esquecimento.
+Estatísticas Visualize graficamente o percentual de acertos, erros ou dúvidas dos decks
+Personalizadas estudados.
+Modo Estude em qualquer lugar, mesmo sem conexão à internet, fazendo o download
+Offline dos decks.
+Estudo Está dirigindo ou fazendo esteira e quer continuar estudando? Basta utilizar a
+por Áudio opção “Escutar”.
+Decks Você pode escolher decks específicos como favoritos e visualizá-los em uma aba
+Favoritos separada do app.
+Opções Você poderá estudar todos os cards de um deck; ou apenas os que você errou; ou
+de Estudo apenas os que você não estudou ainda; entre outras opções.
+E como eu consigo baixar?
+É muito fácil! Basta pesquisar por “Estratégia Cards” na loja
+oficial do seu smartphone.
+Se você tiver um Android, basta acessar a Google Play;
+Se for tiver um iPhone, basta acessar a App Store (iOS).
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 8
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 9 ---
+André Castro
+Aula 00 - André Castro
+E para acessar?
+Para acessar, basta ter uma conta no Estratégia Concursos. Em seguida, utilize suas credenciais
+de login e senha para acessar o aplicativo. Por fim, acessa a carreira de Tecnologia da Informação.
+Como utilizar o app:
+==9c109==
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 9
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 10 ---
+André Castro
+Aula 00 - André Castro
+C B R
+ONCEITOS ÁSICOS DE EDES
+Uma rede de computadores é caracterizada pela interconexão de estações de trabalho,
+periféricos, terminais ou outros dispositivos. Uma definição, segundo Stallings, uma rede de
+computadores surge “quando dois ou mais computadores estão interconectados via uma rede de
+comunicação”.
+==9c109==
+Quando dois ou mais computadores
+REDE DE COMPUTADORES estão interconectados via uma rede
+de comunicação
+Além disso, a norma ISO/IEC 7498-1, diz:
+“Um conjunto de um ou mais computadores, ou software associado, periféricos,
+terminais, operadores humanos, processos físicos, meios de transferência de
+informação, entre outros componentes, formando um conjunto autônomo capaz
+de executar o processamento e a transferência de informações”.
+Isto é, entendemos que quando há a troca de informações e/ou o processamento dessas por
+intermédio de um meio de comunicação, tem-se uma rede de computadores.
+A estrutura da rede pode ser dividida basicamente em três categorias:
+1. Estações de trabalho: desktops, laptops e dispositivos móveis em geral
+(smartphones, tablet, etc).
+2. Meios de Comunicação: Cabos, ar, eletricidade etc.
+3. Equipamentos de infraestrutura de rede: hubs, switches, roteadores etc.
+Diante disso, as redes podem suprir algumas necessidades, como:
+1. Permitir aos usuários acesso remoto a serviços e aplicações: correio eletrônico,
+comércio eletrônico e Internet Banking;
+2. Permitir comunicação entre os usuários: Chat, voz sobre IP, Videoconferência
+e troca de arquivos;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 10
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 11 ---
+André Castro
+Aula 00 - André Castro
+3. Compartilhamento de recursos: Impressora de rede, armazenamento e
+processamento remoto (ex. grids computacionais). Explicaremos mais tarde
+alguns desses conceitos.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 11
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 12 ---
+André Castro
+Aula 00 - André Castro
+R
+ESUMO
+REDE DE COMPUTADORES - CONCEITOS:
+● Quando dois ou mais computadores estão interconectados via uma rede de
+comunicação.
+TIPOS DE REDES QUANTO À FORMA DE INTERAÇÃO:
+● As redes podem ser classificadas em dois tipos quando nos referimos à forma de
+interação entre os terminais:
+o Redes par-a-par: não existe hierarquia ou exclusividade no fornecimento das
+informações trafegadas.
+o Redes cliente-servidor: nessa categoria, surge o computador responsável por
+fornecer as informações de forma centralizada.
+TIPOS DE CONEXÕES DAS REDES:
+● Conexão ponto-a-ponto: É o tipo mais simples de ligação entre redes, em que os
+terminais são conectados entre si por uma única linha de comunicação.
+● Conexão multiponto: Em contraponto ao tipo anterior, a conexão do tipo multiponto é
+caracterizada por vários pontos ligados ao mesmo meio físico proporcionando a devida
+escalabilidade da rede.
+TOPOLOGIAS DE REDES FÍSICAS:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 12
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 13 ---
+André Castro
+Aula 00 - André Castro
+● Barramento: Utiliza o método de difusão (broadcast) para conexões do tipo multiponto,
+ou seja, todos os computadores veem a informação trafegada.
+● Anel: Nesta topologia, as conexões são feitas ponto-a-ponto e por consequência, a
+mensagem é trafegada terminal por terminal até chegar ao destino, ou dependendo
+do protocolo utilizado, até voltar à origem da transmissão.
+● Estrela: É caracterizada por conexões ponto-a-ponto em torno de um nó central o qual
+direcionará as mensagens.
+==9c109==
+● Mesh: Também conhecida como malha. É caracterizada pela interconexão entre quase
+todos os nós da rede entre si. Possui características de conexão ponto-a-ponto. O
+problema da escalabilidade aumenta de forma exponencial à medida que se aumenta a
+quantidade de terminais na rede.
+● Full Mesh: Esta rede é caracterizada pela interconexão de todos os pontos entre si,
+como a conexão ponto-a-ponto completa e pura. Ampliam-se os pontos positivos da
+rede MESH e agravam-se os pontos negativos da rede MESH.
+● Árvore: Possui a característica de hierarquização entre os pontos. Em termos de
+analogia, pode-se ligar várias redes em estrela através de seus nós centrais para gerar
+uma estrutura hierarquizada ou em árvore. Atualmente, a interligação entre os
+roteadores e switches na Internet segue esse padrão. Possui uma boa escalabilidade
+além de uma boa tolerância a falhas.
+CLASSIFICAÇÃO DAS REDES DE COMUNICAÇÃO:
+● LAN (Local Area Network): Também são denominadas como redes locais. É usada para
+a interligação de computadores e demais equipamentos em uma área limitada (par
+metálico, fibra ótica, sem fio).
+o As redes LAN, assim como as redes MAN, são consideradas redes não
+comutadas (definição de FOROUZAN por não dependerem de roteadores em
+sua estrutura), enquanto as redes WAN são consideradas redes comutadas
+(dependem de roteadores). Essa é uma classificação um tanto difusa e gera
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 13
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 14 ---
+André Castro
+Aula 00 - André Castro
+discordância entre os autores. Entretanto, já caiu uma vez em prova e resolvi
+trazer para vocês esses aspectos.
+● MAN (Metropolitan Area Network): Possuem área de cobertura do tamanho de um
+bairro ou cidade. Pode-se considerar que a interligação de várias LAN’s em uma região
+geográfica um pouco mais extensa se torna uma MAN, ainda que delimitadores de
+distâncias mais preciso não sejam mais amplamente usados para essa classificação.
+● WAN (Wide Area Network): Permite a interligação entre LAN’s e MAN’s em uma esfera
+geográfica a nível de país ou continente. Nem todas as WAN’s são comutadas por
+pacotes, podendo ser utilizado também a transmissão via Satélite.
+● WLAN (Wireless Local Area Network): Outra categoria de nomenclatura bastante
+utilizada é com o prefixo da letra “W” que significa Wireless, ou em sua melhor
+tradução, rede sem fio.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 14
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 15 ---
+André Castro
+Aula 00 - André Castro
+T R
+IPOS DE EDES QUANTO À FORMA DE INTERAÇÃO
+As redes podem ser classificadas em dois tipos quando nos referimos à forma de interação entre
+os terminais:
+● Redes par-a-par
+● Redes cliente-servidor
+REDES PAR-A-PAR: Nessa categoria de rede, não existe hierarquia ou exclusividade no
+fornecimento das informações trafegadas. Todos os computadores são iguais e por esse motivo
+são chamados de pares.
+Uma rede par-a-par pura não possui servidor dedicado para o fornecimento de informações ou
+atendimento às requisições. Cada usuário compartilha e coleta as informações ou conteúdo que
+desejar. Podemos então dizer que cada computador funciona como cliente e como servidor de
+forma dinâmica.
+Devido a essa característica, quando funcionam como servidor, devem liberar recursos de seus
+dispositivos para o fornecimento de informações ou funcionalidades, recursos estes que são
+determinados pelo próprio usuário do terminal que está funcionando como servidor. Quando
+estiver funcionando como cliente, irá consumir os recursos daqueles que funcionam como servidor.
+Algumas redes buscam aperfeiçoar a distribuição de recursos em termos de consumo de banda.
+Nesse sentido, pode-se utilizar a distribuição de determinada funcionalidade de forma a agrupar
+serviços inter-relacionados.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 15
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 16 ---
+André Castro
+Aula 00 - André Castro
+Atualmente, na popularização dos nomes, as redes par-a-par também estão sendo chamadas de
+ponto-a-ponto ou peer-to-peer (P2P). Atenção quando as questões abordarem essa nomenclatura
+em relação à forma de fornecimento do serviço em oposição ao modelo cliente-servidor!!!
+REDES CLIENTE-SERVIDOR: Nessa categoria, surge o computador responsável por fornecer as
+informações de forma centralizada, o qual se denomina Servidor Dedicado, quando fornece
+apenas um serviço, ou ainda um Servidor Compartilhado, que fornece vários serviços em um
+mesmo dispositivo.
+Ao contrário das redes par-a-par, os computadores que funcionam como clientes não fornecem
+recursos e serviços aos outros usuários da rede. Com vistas à diversificação do ambiente e
+otimização no atendimento das requisições, utilizam-se servidores dedicados para serviços ou
+conjunto de serviços específicos (Servidor de arquivo e Impressão, Servidor de Correio Eletrônico,
+Servidor de Comunicação etc.). ==9c109==
+Redes par-a-par
+TIPOS DE REDES QUANTO À
+FORMA DE INTERAÇÃO
+Redes cliente-servidor
+(FCC – SABESP/Analista de Gestão – Sistemas/2014) A imagem abaixo descreve um modelo de
+comunicação em redes que provavelmente teve seu auge com um serviço de troca de músicas
+chamado Napster.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 16
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 17 ---
+André Castro
+Aula 00 - André Castro
+Neste modelo de comunicação não existem clientes e servidores fixos. Recebe o nome de
+comunicação não hierárquica ou
+a) torrent.
+b) token ring.
+c) ad hoc.
+d) newsgroups.
+e) peer-to-peer.
+Comentários:
+Pessoal, o NAPSTER foi um programa pioneiro no compartilhamento de arquivos P2P.
+Atualmente, temos o Torrent como o maior programa que implementa a arquitetura peer-to-peer.
+Entretanto, percebam que a questão está interessada no modelo e não no nome da aplicação.
+Logo, temos que o modelo é o peer-to-peer.
+Gabarito: letra E.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 17
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 18 ---
+André Castro
+Aula 00 - André Castro
+Q C – TIPOS DE REDES - C
+UESTÕES OMENTADAS EBRASPE
+1. CEBRASPE (CESPE) - Per Crim (POLC AL)/POLC AL/Análise de Sistemas, Ciências da
+Computação, Informática. Processamento de Dados ou Sistemas da Informação/2023
+Em uma rede ponto a ponto (peer to peer) de computadores, que não depende de servidores
+interconectados, cada ponto torna-se tanto um cliente quanto um servidor, possibilitando a troca
+de informações entre si ou até mesmo compartilhando periféricos conectados à rede.
+Comentários:
+Essa é a ideia! Todos atuam como clientes e servidores. Não há muito o que acrescentar por aqui.
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 18
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 19 ---
+André Castro
+Aula 00 - André Castro
+Q C – TIPOS DE REDES - FCC
+UESTÕES OMENTADAS
+1. FCC – SABESP/Analista de Gestão – Sistemas/2014
+A imagem abaixo descreve um modelo de comunicação em redes que provavelmente teve seu
+auge com um serviço de troca de músicas chamado Napster.
+Neste modelo de comunicação não existem clientes e servidores fixos. Recebe o nome de
+comunicação não hierárquica ou
+a) torrent.
+b) token ring.
+c) ad hoc.
+d) newsgroups.
+e) peer-to-peer.
+Comentários:
+Pessoal, o NAPSTER foi um programa pioneiro no compartilhamento de arquivos P2P.
+Atualmente, temos o Torrent como o maior programa que implementa a arquitetura peer-to-peer.
+Entretanto, percebam que a questão está interessada no modelo e não no nome da aplicação.
+Logo, temos que o modelo é o peer-to-peer.
+Gabarito: E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 19
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 20 ---
+André Castro
+Aula 00 - André Castro
+Q C – TIPOS DE REDES - FGV
+UESTÕES OMENTADAS
+1. FGV - 2021 - Câmara de Aracaju - SE - Técnico de Tecnologia da Informação
+Com relação à arquitetura de uma rede de computadores, o modelo de rede em que todos os
+computadores se conectam através de um computador central, que recebe e entrega os dados
+aos participantes da rede, é conhecido como:
+A ponto a ponto;
+B barramento;
+C cliente-servidor; ==9c109==
+D estrela;
+E nó-controlador.
+Comentários:
+Vejam que temos a descrição e foco no regime de receber e entregar os dados aos participantes
+da rede. Esse modelo é apresentado justamente pela arquitetura Cliente-Servidor.
+Essa questão acabou confundindo alguns alunos com a topologia em estrela, que veremos mais
+à frente. Mas é importante ficar atento no foco da questão, que não é a conexão, mas sim, o
+regime de recebimento e oferta de dados e serviços.
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 20
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 21 ---
+André Castro
+Aula 00 - André Castro
+L Q – TIPOS DE REDES - C
+ISTA DE UESTÕES EBRASPE
+1. CEBRASPE (CESPE) - Per Crim (POLC AL)/POLC AL/Análise de Sistemas, Ciências da
+Computação, Informática. Processamento de Dados ou Sistemas da Informação/2023
+Em uma rede ponto a ponto (peer to peer) de computadores, que não depende de servidores
+interconectados, cada ponto torna-se tanto um cliente quanto um servidor, possibilitando a troca
+de informações entre si ou até mesmo compartilhando periféricos conectados à rede.
+G
+ABARITO
+01
+Correta
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 21
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 22 ---
+André Castro
+Aula 00 - André Castro
+L Q – T R - FCC
+ISTA DE UESTÕES IPOS DE EDES
+1. FCC – SABESP/Analista de Gestão – Sistemas/2014
+A imagem abaixo descreve um modelo de comunicação em redes que provavelmente teve seu
+auge com um serviço de troca de músicas chamado Napster.
+Neste modelo de comunicação não existem clientes e servidores fixos. Recebe o nome de
+comunicação não hierárquica ou
+a) torrent.
+b) token ring.
+c) ad hoc.
+d) newsgroups.
+e) peer-to-peer.
+G
+ABARITO
+01
+E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 22
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 23 ---
+André Castro
+Aula 00 - André Castro
+L Q – T R - FGV
+ISTA DE UESTÕES IPOS DE EDES
+1. FGV - 2021 - Câmara de Aracaju - SE - Técnico de Tecnologia da Informação
+Com relação à arquitetura de uma rede de computadores, o modelo de rede em que todos os
+computadores se conectam através de um computador central, que recebe e entrega os dados
+aos participantes da rede, é conhecido como:
+A) ponto a ponto;
+B) barramento;
+C) cliente-servidor;
+D) estrela;
+E) nó-controlador.
+G
+ABARITO
+01
+C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 23
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 24 ---
+André Castro
+Aula 00 - André Castro
+T C R
+IPOS DE ONEXÕES DAS EDES
+Após a definição das formas de interação, podemos definir agora como são feitas as conexões
+entre os pares, seja ele par-a-par ou cliente-servidor.
+Os tipos básicos de conexão podem ser divididos em dois:
+PONTO-A-PONTO
+TIPOS BÁSICOS DE
+CONEXÃO
+==9c109==
+MULTIPONTO
+● Conexão ponto-a-ponto: É o tipo mais simples de ligação entre redes, em que os terminais
+são conectados entre si por uma linha única de comunicação. Esse tipo de conexão não é
+o mais adequado para uma quantidade grande de conexões, como podemos ver na figura
+a seguir:
+Podemos identificar a dificuldade de se gerar um meio de comunicação para cada par de
+computadores. A quantidade de conexões segue a seguinte fórmula, para uma quantidade “n”
+de computadores:
+C = n.(n-1) / 2
+Em que C é a quantidade de conexões.
+No exemplo acima, para 5 computadores, teríamos 10 conexões.
+Querem contar a setinhas para conferir? Rsrs.
+Em um primeiro momento, não parece muito. Agora imagine para centenas ou milhares de
+computadores. Torna-se algo inviável.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 24
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 25 ---
+André Castro
+Aula 00 - André Castro
+● Conexão multiponto: Em contraponto ao tipo anterior, a conexão do tipo multiponto é
+caracterizada por vários pontos ligados ao mesmo meio físico proporcionando a devida
+escalabilidade da rede. As suas mensagens são trafegadas por difusão, isto é, a informação
+trafegada chega a todos os pontos conectados. Isso gera alguns pontos negativos que
+veremos adiante.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 25
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 26 ---
+André Castro
+Aula 00 - André Castro
+T R
+OPOLOGIAS DE EDES
+De posse das definições anteriores, podemos agora definir as derivações das conexões básicas
+acima, que são determinadas como topologias de redes. Elas influenciam alguns fatores
+relacionados às redes como a confiabilidade e redundância, segurança, velocidade e custo de
+manutenção:
+● Barramento: Utiliza o método de difusão (broadcast) para conexões do tipo multiponto, ou
+seja, todos os computadores acessam a informação trafegada. Para evitar conflito de
+acesso ao meio físico, pode ser utilizado um controle de acesso centralizado ou
+descentralizado.
+Quando um computador transmite qualquer informação, ele ocupa todo o meio de transmissão,
+impossibilitando os demais de transmitir naquele instante, caso contrário, haverá colisão e a
+informação necessitará ser retransmitida. Possui a característica de ser escalável sempre limitada
+ao tamanho do barramento.
+Possui uma boa tolerância a falhas, pois caso algum computador pare de funcionar, não afetará
+os demais.
+CESPE/SEFAZ-CE/2021
+A respeito de topologias, arquiteturas e protocolos de redes de comunicação, julgue o item que
+se segue.
+Em uma rede em topologia de barramento, as comunicações de mensagens do tipo difusão são
+facilitadas porque todos os nós conectados ao barramento são capazes de ouvir todas as
+transmissões realizadas.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 26
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 27 ---
+André Castro
+Aula 00 - André Castro
+Exatamente pessoal. Lembrem-se que não há qualquer filtro nesse tráfego. Todo
+mundo escuta todo mundo.
+Gabarito: C
+CESPE / CEBRASPE - 2022 - BANRISUL - Suporte à Infraestrutura de Tecnologia da Informação
+Na topologia em barramento, a rede não pode ser expandida, porque todos os computadores
+estão conectados a um único cabo.
+Comentários:
+Há possibilidade de expansão sim, ao se conectar os demais dispositivos
+diretamente na estrutura de barramento, por meio dos transceivers.
+Gabarito: E
+CESPE / CEBRASPE - 2022 - Petrobras - Analista de Sistemas – Infraestrutura
+Nas redes com topologia em barramento, a informação é transmitida a partir dos vários nós de
+rede, não havendo necessidade de controle de colisão dos pacotes.
+Comentários:
+Muito pelo contrário pessoal. Há sim a necessidade de controle de colisão. Mais a
+frente, inclusive, detalharemos como funciona esse controle de acesso.
+Gabarito: E
+CESPE / CEBRASPE - 2022 - Telebras - Especialista em Gestão de Telecomunicações –
+Engenheiro de Telecomunicações
+Na topologia de barramento, vários computadores são conectados entre si por meio de um
+servidor localizado no nó central.
+Comentários:
+Vimos que não há esse elemento central. Essa característica será explorada a
+seguir, com a topologia em estrela.
+Gabarito: E
+FGV - 2022 - SEAD-AP - Perito Criminal - Ciência da Computação - Analista de Sistema
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 27
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 28 ---
+André Castro
+Aula 00 - André Castro
+As LANs de difusão admitem diversas topologias. Em relação à topologia Barramento, é correto
+afirmar que
+A o mecanismo de arbitragem para resolver conflitos pode ser centralizado ou distribuído.
+B cada nó da rede pode ouvir apenas os dados destinados a ele.
+C todos os nós são conectados a um dispositivo central por meios físicos distintos
+D a rede continua funcionando mesmo se for danificado o cabo principal ao qual se ligam os
+computadores.
+E essa topologia requer cabeamento por par trançado para cancelar as interferências
+eletromagnéticas.
+Comentários:
+Vamos aos itens:
+a) Exatamente pessoal. Geralmente, na estrutura nativa de barramento, tem-se o
+controle descentralizado. Mas esse também pode ser centralizado. CORRETO
+b) Todos os nós ouvem de todos. INCORRETO.
+c) Eles são conectados a uma estrutura de cabeamento e não a um dispositivo.
+INCORRETO
+d) Um dano no cabo principal prejudica o funcionamento do todo. Ainda que
+parcialmente se sustente algo. INCORRETO
+e) Não tem relação com tipo de cabo e interferência. Importante é ter a estrutura
+para conexão. Muito se utiliza cabos coaxiais. INCORRETO
+Gabarito: A
+● Anel: Nesta topologia, as conexões são feitas ponto-a-ponto e por consequência, a
+mensagem é trafegada terminal por terminal até chegar ao destino, ou dependendo do
+protocolo utilizado, até voltar à origem da transmissão. A mensagem pode ser trafegada
+em qualquer direção, ainda que usualmente seja configurada para trafegar de forma
+unidirecional.
+A limitação dessa rede se encontra na sua baixa tolerância à falha.
+Nos casos unidirecionais, ou seja, a implementação nativa, caso um computador falhe ou o meio
+de comunicação entre dois pontos pare de funcionar, interromperá todo o meio de comunicação.
+Para amenizar este problema, pode-se habilitar o modo bidirecional com rota redundante ou
+configurar o sistema para utilizar o outro sentido no caso de falha, não afetando, portanto, todo o
+sistema, tendo assim um funcionamento parcial.
+Um ponto importante para se mencionar é o protocolo TOKEN RING que pode ser utilizado
+nessa topologia. Basicamente, um token é passado de estação a estação por um período
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 28
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 29 ---
+André Castro
+Aula 00 - André Castro
+determinado de tempo e enquanto se possui o token, há a liberação para transmissão dos
+dados. Isso evita a colisão de quadros transportados na rede.
+CESPE/PG-DF/2021
+Em se tratando da topologia de rede em anel, quando o token e o quadro de dados transmitidos
+percorrem todo o anel e não encontram a estação destinatária, faz-se necessária a retirada de
+ambos da rede, o que pode ser feito pela própria estação que os enviou.
+Comentários:
+Exatamente pessoal. Lembrem-se que não há qualquer filtro nesse tráfego. Todo
+mundo escuta todo mundo.
+Gabarito: C
+● Estrela: É caracterizada por conexões ponto-a-ponto em torno de um nó central o qual
+direcionará as mensagens. Necessita de controle de acesso ao meio, seja centralizado ou
+descentralizado. O nó central funcionará como um comutador de mensagens. Possui uma
+capacidade de gerência na rede, situação em que você pode, por exemplo, configurar
+limitador de velocidade por conexão.
+Pode interpretar diferentes tipos de protocolos para diferentes pontos da rede. Possui uma boa
+tolerância a falhas, pois se ocorrer algum problema com algum terminal ou link de comunicação,
+apenas este último ficará fora da rede. Entretanto, se o nó central falhar, toda a rede ficará fora.
+Para solucionar esse problema, pode-se utilizar uma redundância do nó central.
+A expansão da rede depende da capacidade do nó central. O que se pratica nas redes é a
+interligação entre várias redes estrelas de forma hierárquica. O desempenho da rede depende da
+capacidade de comutação e processamento do nó central.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 29
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 30 ---
+André Castro
+Aula 00 - André Castro
+FGV - 2022 - MPE-GO - Assistente Programador
+A equipe de especialistas de uma empresa está implantando uma rede de computadores. Nesta
+rede haverá um único ponto central, e todos os dispositivos serão conectados a ele.
+Logo, a equipe de redes deve implantar uma topologia física
+A em anel.
+B em estrela.
+C de barramento.
+D em malha.
+E em árvore.
+Comentários:
+Foco no termo “único ponto central”.
+Gabarito: B
+VUNESP/Prefeitura de Ilhabela - SP/2020
+Uma rede possui uma topologia que levou a sua implementação a ter as seguintes
+características: – utiliza cabos de par trançado; – possui um concentrador como ponto central da
+rede; – esse concentrador retransmite todos os dados para os computadores da rede. Essa rede
+possui uma topologia do tipo
+A anel.
+B árvore.
+C barramento.
+D malha (mesh).
+E estrela.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 30
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 31 ---
+André Castro
+Aula 00 - André Castro
+Temos a nossa palavra-chave no enunciado, certo pessoal? O nó concentrador.
+Logo, temos a topologia em estrela.
+Gabarito: E
+● Mesh: Também conhecida como malha. É caracterizada pela interconexão entre quase
+todos os nós da rede entre si. Possui características de conexão ponto-a-ponto. O
+problema da escalabilidade aumenta de forma exponencial à medida que se aumenta a
+quantidade de terminais na rede.
+Possui uma excelente tolerância a falhas, uma vez que não há nós centralizados. Isso possibilita o
+uso de caminhos alternativos para redes de longo alcance, como as conhecidas WAN’s.
+Falaremos mais à frente delas. O desempenho depende de cada link de comunicação, porém
+tende a possuir um bom desempenho uma vez que a comunicação é, em regra, direta entre os
+pontos. O custo operacional para manter uma rede desse tipo é alto e muitas vezes inviabiliza o
+projeto dependendo da quantidade e da configuração desejada.
+CESPE / CEBRASPE - 2022 - Telebras - Especialista em Gestão de Telecomunicações –
+Engenheiro de Telecomunicações
+Topologias em malha, que permitem rotas alternativas entre nós, são adotadas para se garantir
+disponibilidade em WANs.
+Comentários:
+Perfeito pessoal. As redes de longo alcance, com as WAN’s, precisam dessas vias
+alternativas para seu bom funcionamento e redundância.
+Gabarito: C
+● Full Mesh: Esta rede é caracterizada pela interconexão de todos os pontos entre si, como a
+conexão ponto-a-ponto completa e pura. Ampliam-se os pontos positivos da rede MESH e
+agravam-se os pontos negativos da rede MESH.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 31
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 32 ---
+André Castro
+Aula 00 - André Castro
+CESPE/MPE-AP/2021
+Acerca das topologias de rede de computadores, assinale a opção correta.
+A Na topologia em barramento, quando um nó da rede está danificado, a comunicação continua
+a ser efetuada na rede normalmente.
+B A topologia em anel apresenta a ligação de vários nós da rede em círculo, com caminhos
+duplos para a comunicação, e tem poucas falhas e baixo custo de manutenção, sendo fácil inserir
+novos nós na rede.
+C As topologias das redes estão fundamentadas nas tecnologias LAN, MAN e WAN, como as
+topologias em anel, as em estrela e as em barramento, com grande predominância da topologia
+em anel.
+D Em todos os tipos de topologias para redes do tipo LAN, só se permite atingir taxas de até 10
+Mbps.
+E A topologia em estrela é uma evolução da topologia em barramento: possui um aparelho
+concentrador (hub ou switch) que interconecta todos os cabos que vêm dos computadores (nós)
+e pode, ainda, interconectar outras redes facilmente, sendo a topologia mais utilizada para redes
+locais.
+Comentários:
+Pessoal, entendo que este gabarito deveria ser anulado, uma vez que a letra A e E
+estão corretas.
+Vamos ver:
+a) De fato, um nó, não interfere nos demais. Entretanto, o CESPE entendeu que
+sim. Importante termos esses entendimentos no horizonte por banca. Então
+cuidado aqui.
+b) A topologia em anel nativa não contempla a ligação em caminhos duplos.
+INCORRETO
+c) A predominância se dá para as topologias em estrela. INCORRETO
+d) Pessoal, basta olhar para o ambiente da sua casa ou do seu trabalho. Não há
+essa restrição. Hoje temos redes na ordem de 1000 Mbps facilmente, chegando a
+10.000 Mbps. INCORRETO
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 32
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 33 ---
+André Castro
+Aula 00 - André Castro
+e) Exatamente pessoal. Sem dúvida, a que mais tem assertividade. CORRETO
+Gabarito: E (Gabarito do professor: Anulação)
+● Árvore: Possui a característica de hierarquização entre os pontos. Em termos de analogia,
+pode-se ligar várias redes em estrela através de seus nós centrais para gerar uma estrutura
+hierarquizada ou em árvore. Atualmente, a interligação entre os roteadores e switches na
+Internet segue esse padrão. Possui uma boa escalabilidade além de uma boa tolerância a
+falhas.
+==9c109==
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 33
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 34 ---
+André Castro
+Aula 00 - André Castro
+Acesso ao Meio
+Além do CSMA, é importante entendermos também o ALOHA, que traz consigo a história da
+Internet. Indo direto ao ponto, é importante validarmos um conceito importante.
+A subcamada MAC, do inglês Media Access Control, integra a camada de enlace de dados e tem
+como principal função controlar o acesso ao meio físico de transmissão (nós trataremos deste
+assunto mais a fundo em aula posterior). Essa função se torna especialmente importante quando
+diversos dispositivos compartilham o mesmo canal, como ocorria nas redes Ethernet com
+barramento, em enlaces de rádio, em redes sem fio e em sistemas via satélite.
+Pessoal, o ponto central é simples: quando vários dispositivos querem transmitir usando o
+mesmo meio, é necessário definir uma regra de convivência. Caso contrário, duas ou mais
+estações podem transmitir ao mesmo tempo, provocando colisões, perda de quadros e
+necessidade de retransmissão.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 34
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 35 ---
+André Castro
+Aula 00 - André Castro
+Os protocolos de acesso múltiplo surgem justamente para disciplinar esse acesso ao canal
+compartilhado. Eles procuram responder a perguntas como: quando uma estação pode
+transmitir? O que deve ser feito se o canal estiver ocupado? Como tratar colisões? O dispositivo
+deve aguardar, insistir, sortear um tempo aleatório ou transmitir apenas em determinados
+intervalos?
+Esses protocolos podem ser vistos como formas de organização do uso do meio. Alguns são mais
+simples e permitem transmissões com pouca coordenação, como o ALOHA original. Outros
+tentam reduzir colisões escutando o canal antes de transmitir, como os protocolos CSMA. Há
+ainda protocolos com reserva, divisão em slots, passagem de permissão ou controle centralizado.
+ALOHA
+Um outro protocolo histórico importante é o ALOHA. ELe pode ser dividido em diversas
+categorias e assim, vamos conhecê-las:
+ALOHA original
+O ALOHA original é um dos protocolos clássicos de acesso múltiplo. Sua ideia básica é bastante
+simples: quando uma estação possui um quadro para transmitir, ela transmite imediatamente,
+sem verificar previamente se o canal está ocupado.
+Essa simplicidade tem custo. Como várias estações podem transmitir a qualquer momento, existe
+possibilidade de duas transmissões se sobreporem no tempo. Quando isso ocorre, há colisão. A
+colisão corrompe os quadros envolvidos, e eles não são reconstruídos pelo checksum. O
+checksum serve para detectar erro, não para reconstruir automaticamente quadros destruídos por
+colisão.
+Após uma colisão, a estação deve aguardar um tempo aleatório e tentar retransmitir. Esse atraso
+aleatório evita que as mesmas estações voltem a transmitir exatamente no mesmo instante, o que
+poderia gerar colisões repetidas.
+Acompanhem comigo: no ALOHA original, não há a lógica de “escutar antes de falar”. A estação
+simplesmente transmite quando tem dados. Por isso, não é correto afirmar que ALOHA garante
+que nenhuma estação transmitirá quando o canal estiver ocupado. Essa característica está
+associada ao CSMA, não ao ALOHA.
+Em termos didáticos, pode-se comparar o ALOHA original a uma sala em que qualquer pessoa
+fala no momento em que deseja. Se duas pessoas falarem ao mesmo tempo, a mensagem se
+perde, e ambas precisam repetir depois de algum tempo.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 35
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 36 ---
+André Castro
+Aula 00 - André Castro
+Slotted ALOHA
+O Slotted ALOHA é uma evolução do ALOHA original. A principal diferença é que o tempo é
+dividido em intervalos discretos, chamados de slots. Uma estação somente pode iniciar uma
+transmissão no começo de um slot.
+Essa organização reduz a janela de colisão. No ALOHA original, uma transmissão pode colidir
+com outra que comece em diversos momentos próximos. No Slotted ALOHA, como as
+transmissões só começam no início de slots, a possibilidade de colisão fica mais controlada.
+Ainda assim, o Slotted ALOHA não elimina colisões. Se duas estações transmitirem no início do
+mesmo slot, haverá colisão. Portanto, o protocolo melhora a eficiência em relação ao ALOHA
+original, mas não oferece garantia absoluta de ausência de colisões.
+É importante não confundir o Slotted ALOHA com a ideia de transmitir toda vez que o usuário
+digita uma linha. Essa descrição se aproxima mais do contexto histórico do ALOHA original, em
+que terminais transmitiam quando tinham dados. No Slotted ALOHA, a estação precisa respeitar
+o início do slot.
+Em termos práticos, o Slotted ALOHA funciona como uma conversa em que só é permitido
+começar a falar em batidas de tempo previamente marcadas. Se duas pessoas começarem a falar
+na mesma batida, ainda assim haverá colisão.
+CSMA/CD x CSMA/CA
+O CSMA, ou Carrier Sense Multiple Access, representa uma evolução em relação ao ALOHA
+porque introduz a ideia de escutar o meio antes de transmitir. A estação verifica se o canal está
+livre; se estiver livre, transmite; se estiver ocupado, adota uma estratégia de espera.
+A lógica do CSMA é resumida pela expressão “escutar antes de falar”. Essa abordagem reduz
+colisões porque evita transmissões quando o meio já está claramente ocupado. Entretanto, o
+CSMA também não garante ausência total de colisões, pois atrasos de propagação podem fazer
+com que duas estações percebam o canal como livre e transmitam quase simultaneamente.
+Esse ponto é muito importante para provas: CSMA reduz colisões em comparação ao ALOHA,
+mas não as elimina completamente. A eliminação total exigiria outras formas de coordenação,
+como reserva, controle centralizado ou mecanismos específicos de detecção e tratamento de
+colisão.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 36
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 37 ---
+André Castro
+Aula 00 - André Castro
+CSMA/CD
+É um método de acesso ao meio caracterizado pela detecção de colisão, conforme a sua sigla
+CSMA/CD (Carrier Sense Multiple Access with Collision Detection). O nó que deseja transmitir
+deve verificar antes de transmitir se o meio está livre, caso esteja, ele está apto a transmitir a
+informação.
+Enquanto ele está transmitindo, ele se usa da tecnologia LWT (Listen While Talk), isto é, ele
+monitora o meio enquanto está transmitindo o sinal. Dessa forma, ele é capaz de identificar um
+sinal diferente do que está sendo enviado e assim confirmar a colisão. Caso isso ocorra,
+dispara-se o sinal JAM para que todos do meio saibam da colisão. Em seguida, os nós aguardam
+um tempo aleatório para tentar a retransmissão do sinal sem novas colisões.
+Percebe-se então que o referido protocolo não evita a colisão, apenas detecta e reinicia a
+transmissão. A principal tecnologia que implementa esse recurso é o protocolo ETHERNET.
+Abaixo temos uma figura clássica que representa este fluxo:
+https://pplware.sapo.pt/tutoriais/networking/redes-sabe-para-que-serve-o-protocolo-csm
+a-cd/
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 37
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 38 ---
+André Castro
+Aula 00 - André Castro
+CSMA/CA
+Já o CSMA/CA, sucessor do CSMA/CD possui o recurso de evitar a colisão, conforme a sigla CA
+(Colision Avoidance). Após a verificação da ociosidade do meio, ele envia um quadro que
+informa que o meio será utilizado pelo nó em questão e por quanto tempo este estará ocupado,
+conforme o tamanho do quadro a ser transmitido. Assim os demais nós aguardarão esse tempo
+antes de tentar uma nova transmissão. A principal tecnologia que implementa esse recurso é
+para redes sem fio. A seguir um pouco da referência de fluxo de mensagens e tempos
+associados ao processo:
+VUNESP/Prefeitura de Cerquilho - SP/2019
+Em certas tecnologias de redes locais pode ocorrer um fenômeno chamado colisão. Esse
+fenômeno é caracterizado por dois ou mais
+A dispositivos estarem configurados com o mesmo endereço IP, gerando problemas de
+roteamento.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 38
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 39 ---
+André Castro
+Aula 00 - André Castro
+B servidores na rede proverem serviços baseados em protocolos que funcionam na mesma porta
+TCP.
+C servidores na rede estarem configurados com o mesmo nome, gerando problemas no serviço
+de resolução de nomes em endereços IP.
+D dispositivos na rede transmitirem dados no mesmo meio físico simultaneamente, ou quase
+simultaneamente, de modo que uma transmissão seja afetada pelas outras.
+E usuários efetuarem login remoto no mesmo servidor simultaneamente, utilizando a mesma
+conta (login e senha).
+Comentários:
+A colisão é caracterizada pela dinâmica do conflito de transmissão no meio. Então
+eles podem começar a transmitir ao mesmo tempo, ou logo depois, um do outro,
+de tal modo que não deu tempo da primeira transmissão chegar até o destino.
+Uma espécie de via única que gera a colisão.
+Temos aí, o gabarito na letra D.
+Gabarito: D
+FGV/FUNSAÚDE/2021
+Com relação ao protocolo CSMA, analise as afirmativas a seguir e assinale (V) para a verdadeira e
+(F) para a falsa.
+( ) Se um quadro de outro nó estiver atualmente sendo transmitido para dentro do canal, o nó
+então esperará até que não detecte transmissões por um período de tempo curto, e então
+iniciará a transmissão.
+( ) Se esse nó detectar que outro nó está transmitindo um quadro interferente, ele repetirá sua
+transmissão por algum tempo repetindo o ciclo de detectar-e-transmitir-quando-desocupado.
+( ) Se esse nó detectar que outro nó está transmitindo um quadro interferente, ele para de
+transmitir e espera por algum tempo antes de repetir o ciclo de
+detectar-e-transmitir-quando-ocioso.
+As afirmativas são, na ordem apresentada, respectivamente,
+A V – V – F.
+B V – F – V.
+C F – V – V.
+D F – F – V.
+E F – V – F.
+Comentários:
+Vamos aos itens:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 39
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 40 ---
+André Castro
+Aula 00 - André Castro
+I – Essa é a ideia pessoal. Monitora-se o meio antes de enviar. Como se estivesse
+avaliando a entrada em uma rotatória de carro. Caso esteja vazio, entra. CORRETO
+II – Ele não repetirá. A atividade dele está refletida no item III. INCORRETO
+III – Exatamente. Aqui sim tem o procedimento adequado. CORRETO
+Gabarito: B
+Existem variações do CSMA conforme a forma como a estação se comporta quando encontra o
+canal ocupado, ou seja, está associado diretamente à política de transmissão.
+As principais são CSMA 1-persistente, CSMA não persistente e CSMA p-persistente.
+CSMA 1-persistente
+No CSMA 1-persistente, a estação escuta o canal. Se o canal estiver livre, transmite
+imediatamente. Se estiver ocupado, continua escutando até que o canal fique livre. Assim que o
+canal fica livre, a estação transmite com probabilidade 1, isto é, transmite imediatamente.
+Essa estratégia reduz o atraso quando há apenas uma estação aguardando, pois ela transmite
+logo que o meio fica disponível. Porém, quando várias estações estão esperando o canal ficar
+livre, todas podem transmitir ao mesmo tempo assim que perceberem o meio ocioso. Isso
+aumenta a chance de colisão.
+Portanto, o CSMA 1-persistente tende a ter menor atraso em determinadas situações, mas pode
+desperdiçar o canal com colisões quando há muitas estações competindo pelo meio.
+Um exemplo prático seria uma fila de pessoas esperando alguém terminar de falar. Assim que há
+silêncio, todas as pessoas que estavam esperando começam a falar imediatamente. O silêncio é
+aproveitado rapidamente, mas a colisão de falas pode ocorrer.
+CSMA não persistente
+No CSMA não persistente, a estação também escuta o canal antes de transmitir. Se o canal
+estiver livre, ela transmite. Porém, se o canal estiver ocupado, a estação não fica escutando
+continuamente até o canal liberar. Em vez disso, aguarda um tempo aleatório e só depois volta a
+verificar o meio.
+Essa estratégia reduz a probabilidade de várias estações transmitirem simultaneamente no
+instante em que o canal fica livre. Como cada estação espera um tempo aleatório antes de tentar
+novamente, as tentativas tendem a ficar mais espalhadas no tempo.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 40
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 41 ---
+André Castro
+Aula 00 - André Castro
+Por essa razão, o CSMA não persistente pode utilizar melhor o canal sob determinadas condições
+de disputa, pois reduz colisões em comparação ao CSMA 1-persistente. Por outro lado, ele tende
+a gerar atrasos maiores, porque uma estação pode estar aguardando seu tempo aleatório mesmo
+depois de o canal já ter ficado livre.
+Meus amigos, esse é exatamente o ponto cobrado na questão da imagem: o CSMA não
+persistente reduz colisões e pode melhorar a utilização do canal, mas paga esse ganho com
+aumento de atraso em relação ao CSMA 1-persistente.
+Em analogia simples, imagine uma pessoa que deseja falar em uma reunião. Se alguém já está
+falando, ela não fica tentando entrar imediatamente no primeiro silêncio. Ela aguarda um tempo
+aleatório e tenta novamente. Isso reduz interrupções simultâneas, mas pode fazer com que a
+conversa tenha pequenos períodos ociosos.
+CSMA p-persistente
+O CSMA p-persistente é utilizado em canais com tempo dividido em slots. A estação escuta o
+canal. Se o canal estiver ocupado, aguarda o próximo momento de verificação. Se estiver livre,
+transmite com probabilidade p. Com probabilidade 1 - p, ela adia a transmissão para o próximo
+slot e repete o procedimento.
+A ideia é equilibrar agressividade e cautela. Se todas as estações transmitissem imediatamente
+quando o canal ficasse livre, haveria muitas colisões. Ao transmitir apenas com certa
+probabilidade, o protocolo reduz a chance de várias estações transmitirem simultaneamente.
+Esse protocolo não deve ser confundido com protocolos de mapa de bits ou de reserva por slots,
+nos quais cada estação possui um slot específico para indicar intenção de transmissão. No CSMA
+p-persistente, a decisão é probabilística: transmite com probabilidade p ou espera com
+probabilidade 1 - p.
+Portanto, está incorreta a ideia de que, no CSMA p-persistente, os períodos de disputa são
+mapeados em N slots e cada estação transmite um bit por slot até completar os slots. Essa
+descrição corresponde a outro tipo de protocolo de disputa/reserva, não ao CSMA p-persistente.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 41
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 42 ---
+André Castro
+Aula 00 - André Castro
+Quadro-resumo para memorização
+Protocolo Escuta o canal antes Quando transmite? Principal característica
+de transmitir?
+ALOHA Não Assim que possui Simples, mas com
+original dados muitas colisões
+Slotted Não necessariamente Apenas no início de Reduz colisões em
+ALOHA slots relação ao ALOHA
+original
+CSMA Sim Se o canal estiver “Escutar antes de
+livre falar”
+CSMA Sim Imediatamente Menor atraso, maior
+1-persistente quando o canal fica risco de colisão
+livre
+CSMA não Sim Se ocupado, aguarda Menos colisões, maior
+persistente tempo aleatório atraso
+CSMA Sim Se livre, transmite Decisão probabilística
+p-persistente com probabilidade p em canal com slots
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 42
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 43 ---
+André Castro
+Aula 00 - André Castro
+Um outro ponto importante a observar é a diferenças dos dois tipos de topologias:
+● Topologia Física – Forma de conexão física entre os equipamentos, ou seja, como
+os nós são interligados.
+● Topologia Lógica - Forma em que os dados serão trafegados entre os dispositivos.
+Assim, a topologia lógica funciona sobre a topologia física. A topologia lógica é configurável sem
+necessariamente mudar o equipamento de conexão física. Um ponto a ressaltar é que as
+topologias física e lógica não são necessariamente iguais. Nesse cenário, pode-se ter, por
+exemplo:
+● Topologia Física em estrela com topologia lógica em barramento;
+● Topologia Física em estrela com topologia lógica em anel;
+● Entre outros.
+FGV - 2022 - Câmara de Taubaté - SP - Técnico Legislativo de Informática - Edital nº 01
+A topologia física se refere à maneira pela qual uma rede de computadores é fisicamente
+organizada. Dois ou mais dispositivos se conectam a um link; dois ou mais links formam uma
+topologia. Em relação ao tema, avalie as afirmativas a seguir e assinale V para a afirmativa
+verdadeira e F para a falsa.
+I. Existem quatro topologias físicas básicas possíveis: anel, barramento, estrela e sem fio.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 43
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 44 ---
+André Castro
+Aula 00 - André Castro
+II. Na topologia de malha, cada dispositivo possui um link ponto a ponto dedicado com cada um
+dos demais dispositivos. O termo dedicado significa que o link transporta tráfego apenas entre
+os dois dispositivos que ele conecta.
+III. Na topologia estrela, cada dispositivo tem um link ponto a ponto dedicado ligado apenas
+com o controlador central que não permite tráfego direto entre os dispositivos.
+As afirmativas são, respectivamente,
+A V, F e V.
+B V, V e F.
+C V, F e F.
+D F, V e V.
+E F, F e V.
+Comentários:
+Vamos aos itens:
+I – INCORRETO. Vimos que há também a MESH. A Sem fio não é bem uma
+topologia
+II – Pessoal, vejam que a banca deu esse item como certo. O que não é bem por aí.
+Quando se diz “com cada um dos demais”, estamos falando da “Full Mesh” ou
+“malha completa”. Então temos que ficar atentos com a FGV nesse sentido.
+CORRETO , porém, na ótica do professor, estaria ERRADO.
+III – Exatamente. Aqui sim temos a descrição adequada para a topologia em
+estrela. CORRETO
+Gabarito: D, porém, pelo professor, seria a alternativa E.
+Referências:
+1. Kurose - Redes de Computadores e a Internet - Uma abordagem Top Down - 6ª Edição -
+Oficial
+2. Tanenbaum - Redes de Computadores - 5ª Edição
+3. Forouzan - Comunicação de Dados e Redes de Computadores 4ª Edição
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 44
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 45 ---
+André Castro
+Aula 00 - André Castro
+Q C – T - CESGRANRIO
+UESTÕES OMENTADAS OPOLOGIAS
+1. CESGRANRIO - 2024 - UNEMAT - Técnico em Informática
+No processo de implantação de uma rede para uma determinada empresa, é necessário
+interligar dez filiais distantes vários quilômetros entre si, dentro da mesma cidade. Todas as filiais
+devem ser capazes de se comunicar entre si. Nesse processo, busca-se minimizar,
+principalmente, os custos de cabeamento, além de minimizar problemas de colisão,
+considerando-se as distâncias entre as filiais.
+Qual topologia física de rede é a mais adequada para essa implantação?
+==9c109==
+A) Anel
+B) BUS
+C) Estrela
+D) Mesh
+E) Túnel
+Comentário:
+Questão com algum detalhe a ser considerado. Primeiro, estamos focando no menor custo de
+cabeamento. Sem dúvida, buscar formar um anel com as adjacências reduz a distância e
+quantidade de cabos nesse processo.
+A situação de minimização das colisões pode ser endereçada com controles de acesso ao meio,
+por exemplo, com uso de controle e gestão de tokens com tempo de uso. Modelo semelhante
+ao que temos no TOKEN RING.
+Entretanto, devemos lembrar que essa última característica é ainda mais robusta e precisa em
+redes de topologia em estrela. Porém, essa última, perde em termos de custo quando
+comparado à topologia em ANEL para o cenário apresentado.
+Gabarito: A
+2. CESGRANRIO - 2023 - Transpetro - Profissional Transpetro de Nível Superior - Junior:
+Ênfase: 4: Análise de Sistemas - Infraestrutura
+A topologia de rede está relacionada ao modo como os vários nós (nodes), dispositivos e
+conexões da rede estão organizados entre si, de forma física ou lógica. A topologia física se
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 45
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 46 ---
+André Castro
+Aula 00 - André Castro
+refere à forma física de como interligar os nós e os dispositivos, enquanto a topologia lógica se
+refere ao aspecto de funcionamento das redes. Dentre as várias formas de topologia física, há
+uma na qual o sinal transmitido passa do nó que quer enviar os dados para o dispositivo central
+da rede que, por sua vez, repete o sinal para os demais nós da rede.
+Trata-se da topologia
+A ponto a ponto
+B em barramento
+C em anel simples
+D em anel duplo
+E em estrela
+Comentários:
+Conforme comentamos em nossa teoria, fiquemos atentos às palavras chaves. No caso, veja a
+referência ao nó central que concentra o repasse das informações para todos os outros
+dispositivos. Isso é característica da topologia em estrela.
+Gabarito: E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 46
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 47 ---
+André Castro
+Aula 00 - André Castro
+Q C – T - C
+UESTÕES OMENTADAS OPOLOGIAS EBRASPE
+1. CESPE / CEBRASPE - 2025 - PC-DF - Gestor de Apoio as Atividades Policiais Civis -
+Especialidade: Analista de Informática: Rede de Computadores
+O diagrama lógico precedente ilustra uma rede cujos roteadores estão conectados via cabo
+metálico, com velocidade de transmissão de dados igual a 1 Gbps, e funcionam no nível de rede
+do modelo OSI. Os serviços de rede (DNS, FTP, SSH, DNS, SMTP, POP, IMAP, HTTP, HTTPS, SSL,
+DNS, RDP, DHCP) funcionam nos servidores conectados ao Switch 0 e o Ponto de Acesso Sem
+Fio fornece segurança para os dispositivos que se conectarem de forma sem fio.
+Considerando o diagrama apresentado, julgue o próximo item.
+A conexão física que liga os servidores ao barramento é realizada através de transceptores ou
+transceptores-vampiros.
+Comentários:
+Vejam que há múltiplas composições de topologias. Porém, a questão observa somente a área
+de servidores.
+Considerando o diagrama apresentado na questão anterior, julgue o item.
+A rede formada pelo Switch 1 e pelos Computadores Corporativos possui topologia em estrela.
+Gabarito: C
+Comentários:
+Exatamente pessoal. Vejam que o switch 1 funciona como nó central e cria a estrutura da
+topologia em estrela.
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 47
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 48 ---
+André Castro
+Aula 00 - André Castro
+2. CESPE / CEBRASPE - 2024 - STJ - Analista Judiciário - Área: Apoio Especializado -
+Especialidade: Suporte em Tecnologia da Informação
+O padrão IEEE 802.11 (WLAN) possui o protocolo CSMA/CA no nível MAC, que faz a
+encriptação dos dados entre o cliente e o ponto de acesso..
+Comentários:
+O CSMA/CA não faz encriptação de dados, ele gerencia o acesso ao meio de transmissão no
+Wi-Fi. Importante lembrar que, de fato, o CSMA/CA é usado pelas redes sem fio. A segurança é
+garantida por protocolos como WPA, WPA2 e WPA3.
+Gabarito: E
+3. CESPE/SEFAZ-CE/2021
+A respeito de topologias, arquiteturas e protocolos de redes de comunicação, julgue o item que
+se segue.
+Em uma rede em topologia de barramento, as comunicações de mensagens do tipo difusão são
+facilitadas porque todos os nós conectados ao barramento são capazes de ouvir todas as
+transmissões realizadas.
+Comentários:
+Exatamente pessoal. Lembrem-se que não há qualquer filtro nesse tráfego. Todo mundo escuta
+todo mundo.
+Gabarito: Correta
+4. CESPE / CEBRASPE - 2022 - BANRISUL - Suporte à Infraestrutura de Tecnologia da
+Informação
+Na topologia em barramento, a rede não pode ser expandida, porque todos os computadores
+estão conectados a um único cabo.
+Comentários:
+Há possibilidade de expansão sim, ao se conectar os demais dispositivos diretamente na
+estrutura de barramento, por meio dos transceivers.
+Gabarito: Errado
+5. CESPE / CEBRASPE - 2022 - Petrobras - Analista de Sistemas – Infraestrutura
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 48
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 49 ---
+André Castro
+Aula 00 - André Castro
+Nas redes com topologia em barramento, a informação é transmitida a partir dos vários nós de
+rede, não havendo necessidade de controle de colisão dos pacotes.
+Comentários:
+Muito pelo contrário pessoal. Há sim a necessidade de controle de colisão. Mais a frente,
+inclusive, detalharemos como funciona esse controle de acesso.
+Gabarito: Errado
+6. CESPE / CEBRASPE - 2022 - Telebras - Especialista em Gestão de Telecomunicações –
+Engenheiro de Telecomunicações
+Na topologia de barramento, vários computadores são conectados entre si por meio de um
+==9c109==
+servidor localizado no nó central.
+Comentários:
+Vimos que não há esse elemento central. Essa característica será explorada a seguir, com a
+topologia em estrela.
+Gabarito: E
+7. CESPE / CEBRASPE - 2022 - Telebras - Especialista em Gestão de Telecomunicações –
+Engenheiro de Redes
+Em uma LAN com topologia anel, a rede inteira é desativada se houver ruptura em um dos
+cabos.
+Comentários:
+Exatamente pessoal. Lembrando que seja o rompimento do cabo ou ainda de equipamento, ou
+computador, teremos uma interrupção total da rede.
+Gabarito: C
+8. CESPE/PG-DF/2021
+Em se tratando da topologia de rede em anel, quando o token e o quadro de dados transmitidos
+percorrem todo o anel e não encontram a estação destinatária, faz-se necessária a retirada de
+ambos da rede, o que pode ser feito pela própria estação que os enviou.
+Comentários:
+Exatamente pessoal. Lembrem-se que não há qualquer filtro nesse tráfego. Todo mundo escuta
+todo mundo.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 49
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 50 ---
+André Castro
+Aula 00 - André Castro
+Gabarito: C
+9. CESPE / CEBRASPE - 2022 - Telebras - Especialista em Gestão de Telecomunicações –
+Analista de TI
+O único requisito obrigatório ao se projetar uma rede de computadores é realizar um
+levantamento da quantidade de computadores a serem conectados à rede.
+Comentários:
+A questão básica reside na própria topologia, que se somará à quantidade de dispositivos, locais
+de distribuição, entre outras variáveis. Então dizer que somente a quantidade é importante é um
+erro.
+Gabarito: E
+10. CESPE / CEBRASPE - 2022 - Telebras - Especialista em Gestão de Telecomunicações –
+Engenheiro de Telecomunicações
+Topologias em malha, que permitem rotas alternativas entre nós, são adotadas para se garantir
+disponibilidade em WANs.
+Comentários:
+Perfeito pessoal. As redes de longo alcance, com as WAN’s, precisam dessas vias alternativas
+para seu bom funcionamento e redundância.
+Gabarito: C
+11. CESPE / CEBRASPE - 2022 - Petrobras - Engenharia de Equipamentos – Eletrônica
+Na topologia de redes em anel, o envio de mensagens é realizado somente no sentido horário.
+Comentários:
+Muita gente se confundiu nesta questão. O fato de ser unidirecional de forma nativa, isto é, só
+funciona em um único sentido, não quer dizer que, necessariamente, tenha que ser no sentido
+horário. Ela pode ocorrer ou no sentido horário ou anti horário. Esse é o erro.
+Lembrando que há implementações variantes que consideram os modelos de fluxo bidirecional
+ou ainda de anel duplo.
+Gabarito: E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 50
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 51 ---
+André Castro
+Aula 00 - André Castro
+12. CESPE/MPE-AP/2021
+Acerca das topologias de rede de computadores, assinale a opção correta.
+A Na topologia em barramento, quando um nó da rede está danificado, a comunicação continua
+a ser efetuada na rede normalmente.
+B A topologia em anel apresenta a ligação de vários nós da rede em círculo, com caminhos
+duplos para a comunicação, e tem poucas falhas e baixo custo de manutenção, sendo fácil inserir
+novos nós na rede.
+C As topologias das redes estão fundamentadas nas tecnologias LAN, MAN e WAN, como as
+topologias em anel, as em estrela e as em barramento, com grande predominância da topologia
+em anel.
+D Em todos os tipos de topologias para redes do tipo LAN, só se permite atingir taxas de até 10
+Mbps.
+E A topologia em estrela é uma evolução da topologia em barramento: possui um aparelho
+concentrador (hub ou switch) que interconecta todos os cabos que vêm dos computadores (nós)
+e pode, ainda, interconectar outras redes facilmente, sendo a topologia mais utilizada para redes
+locais.
+Comentários:
+Pessoal, entendo que este gabarito deveria ser anulado, uma vez que a letra A e E estão corretas.
+Vamos ver:
+a) De fato, um nó, não interfere nos demais. Entretanto, o CESPE entendeu que sim. Importante
+termos esses entendimentos no horizonte por banca. Então cuidado aqui.
+b) A topologia em anel nativa não contempla a ligação em caminhos duplos. INCORRETO
+c) A predominância se dá para as topologias em estrela. INCORRETO
+d) Pessoal, basta olhar para o ambiente da sua casa ou do seu trabalho. Não há essa restrição.
+Hoje temos redes na ordem de 1000 Mbps facilmente, chegando a 10.000 Mbps. INCORRETO
+e) Exatamente pessoal. Sem dúvida, a que mais tem assertividade. CORRETO
+Gabarito: E (Gabarito do professor: Anulação)
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 51
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 52 ---
+André Castro
+Aula 00 - André Castro
+Q C – T - FGV
+UESTÕES OMENTADAS OPOLOGIAS
+1. 2025 - FGV – SEFAZ-RS – Auditor do Estado
+O TCE-PI está realizando uma modernização completa de sua infraestrutura interna de rede para
+garantir maior segurança, desempenho e escalabilidade.
+Durante o projeto, serão analisadas diversas topologias de rede, modelos de referência, como o
+OSI e TCP/IP, e a escolha de equipamentos adequados para suportar as novas demandas. A
+eficiência da comunicação dependerá de uma integração harmoniosa entre protocolos de
+camada de transporte, dispositivos de conectividade e a arquitetura de rede subjacente.
+Considerando a modernização da infraestrutura de rede do TCE-PI, assinale a opção que oferece
+a melhor combinação de topologia, equipamentos e protocolos para maximizar a eficiência e a
+segurança dessa nova rede corporativa.
+A) Implementar uma topologia em estrela utilizando switches de camadas 2 e 3 para segmentar
+as redes e aplicar o protocolo TCP no transporte, para garantir a entrega confiável dos dados.
+B) Utilizar uma topologia em malha, para garantir a redundância na rede, combinando roteadores
+e switches, e aplicar o protocolo UDP para garantir uma maior confiabilidade nas transmissões
+dos dados.
+C) Adotar uma topologia em barramento com switches de camada 3, integrando o protocolo
+TCP/IP para fornecer maior controle sobre o roteamento, e utilizar hubs para reduzir a
+complexidade da estrutura.
+D) Implementar uma topologia híbrida (estrela e malha) utilizando switches de camada 2 e hubs,
+com protocolos de roteamento dinâmico e um sistema de controle de uxos utilizando a camada
+de enlace.
+E) Adotar a topologia em anel com roteadores de camada 3 para isolar diferentes redes e utilizar
+o protocolo UDP para reduzir a latência nas transmissões, garantindo maior eficiência e entrega
+confiável em aplicações críticas.
+Comentário:
+Estamos diante de uma organização padrão de redes corporativas. Utilizar a topologia em estrela
+com switches de camada 2 e 3 para fazer a comutação e roteamento entre os dispositivos da
+rede. Com isso, há segregação dos domínios de Colisão e Broadcast na rede.
+Gabarito: A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 52
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 53 ---
+André Castro
+Aula 00 - André Castro
+2. FGV - 2024 - TJ-AP - Analista Judiciário - Apoio Especializado - Tecnologia da Informação
+- Telecomunicações
+Relacione os tipos de topologias de redes de computadores às suas definições:
+1. Anel
+2. Estrela
+3. Malha
+4. Barramento
+( ) Todos os computadores estão conectados e compartilham o mesmo meio de transmissão.
+( ) Todos os computadores se comunicam somente com o nó central da rede, que distribui o
+tráfego de dados entre os demais integrantes da rede.
+( ) Os computadores estão conectados em série, em um circuito fechado. Cada computador
+recebe a informação e passa adiante o tráfego endereçado aos demais integrantes da rede.
+( ) Os dispositivos de rede estão conectados entre si.
+A relação correta entre a topologia de rede e sua definição, na ordem apresentada, é:
+A) 3-2-4-1;
+B) 3-2-1-4;
+C) 1-3-4-2;
+D) 4-2-1-3;
+E) 4-3-1-2.
+Comentário:
+Vamos aos itens:
+( ) “Todos os computadores estão conectados e compartilham o mesmo meio de transmissão.” →
+Barramento (4)
+( ) “Todos os computadores se comunicam somente com o nó central da rede, que distribui o
+tráfego…” → Estrela (2)
+( ) “Os computadores estão conectados em série, em um circuito fechado…” → Anel (1)
+( ) “Os dispositivos de rede estão conectados entre si.” → Malha (3)
+Gabarito: D
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 53
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 54 ---
+André Castro
+Aula 00 - André Castro
+3. FGV - 2024 - DATAPREV - ATI - Gestão de Serviços de TIC
+Em redes de computadores, diversas topologias podem ser adotadas, com o objetivo de
+organizar fisicamente a conexão entre as suas estações.
+Assinale a opção que revela uma topologia multiponto.
+A) Barra.
+B) Distribuída.
+C) Estrela.
+D) Hierárquica.
+E) Totalmente ligada.
+Comentário:
+As topologias em estrela e hierárquica são ponto a ponto. As demais, estão apenas para
+confundir.
+Gabarito: A
+4. FGV - 2024 - DATAPREV - ATI - Arquitetura, Engenharia e Sustentação Tecnológica
+Sobre topologias de redes de computadores, assinale a opção indica uma escolha topológica
+que apresenta como desvantagem a possibilidade de indisponibilidade de toda a rede, na
+hipótese de falha de uma estação crítica.
+A) Barra.
+B) Concorrente.
+C) Paralela.
+D) Estrela.
+E) Totalmente ligada.
+Comentário:
+A topologia em estrela possui o elemento central que interconecta todos os dispositivos. Caso
+este elemento falhei, toda a rede irá parar de funcionar.
+Gabarito: D
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 54
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 55 ---
+André Castro
+Aula 00 - André Castro
+5. FGV - 2024 - Prefeitura de Caraguatatuba - SP - Técnico em Informática
+A respeito das topologias de redes de computadores, assinale V para a afirmativa verdadeira e F
+para falsa.
+( ) Em uma rede em topologia de barramento, todos os nós conectados ao barramento são
+capazes de ouvir todas as transmissões realizadas. ( ) Em uma rede em topologia de anel, a falha
+de um nó pode interromper a comunicação em toda a rede. ( ) Em uma rede em topologia de
+estrela, a falha de um nó não afeta a comunicação nos demais nós.
+As afirmativas são, respectivamente,
+A) V – F – V.
+B) V – V – F.
+C) F – V – V.
+D) V – V – V.
+E) F – F – V.
+Comentário:
+Primeiro item: Correto. Em topologia de barramento, todos os nós podem ouvir as transmissões.
+Segundo item: Correto. Em topologia de anel, a falha de um nó pode interromper toda a
+comunicação.
+Terceiro item: Correto. Em topologia de estrela, a falha de um nó não interfere na comunicação
+dos demais.
+Gabarito: D
+6. FGV - 2024 - MF - Auditor Federal de Finanças e Controle - Área de Tecnologia da
+Informação (Operação e Infraestrutura) - manhã
+Marta projetou a rede de computadores da sua empresa considerando uma topologia full-mesh.
+Se essa rede possui 28 computadores, o número total de conexões entre computadores nessa
+rede é igual a
+A) 56.
+B) 94.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 55
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 56 ---
+André Castro
+Aula 00 - André Castro
+C) 122.
+D) 378.
+E) 440.
+Comentários:
+Conforme já observamos, em uma topologia full-mesh o número total de conexões entre “n”
+computadores é dado por n×(n−1)/2.
+Substituindo n=28, temos:
+==9c109==
+Gabarito: D
+7. FGV - 2023 - TJ-SE - Analista Judiciário - Especialidade - Análise de Sistemas - Redes
+O TJSE vai implementar uma rede local no seu setor de atendimento ao público, que deve
+funcionar sem interrupção mesmo quando novos computadores forem adicionados a ela. Além
+disso, eles desejam que a rede possua um gerenciamento centralizado do tráfego de dados.
+O setor de TI, responsável pela especificação de rede, definiu que a rede terá uma topologia do
+tipo:
+A) anel;
+B) barramento;
+C) estrela;
+D) malha;
+E) ponto a ponto.
+Comentários:
+Como a tendência de cobrança das questões de topologia em torno da ESTRELA, que tem foco
+no nó central como item de gerenciamento e comutação. Além disso, vale destacar a
+característica de ser possível acrescentar e retirar dispositivos da rede sem interrupção. Vimos
+que é uma característica de resiliência da rede em estrela.
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 56
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 57 ---
+André Castro
+Aula 00 - André Castro
+8. FGV - 2023 - Banco do Brasil - Técnico Perfil Interno
+Numa topologia de rede mesh, é correto afirmar que todos os computadores são
+A) configurados em um padrão circular e compartilham a largura de banda, o que pode limitar a
+taxa de transferência.
+B) conectados a um hub central que gerencia a transmissão de dados e isola problemas de
+desempenho.
+C) conectados a um único cabo de transmissão, o que requer um mecanismo para arbitrar os
+acessos simultâneos.
+D) interconectados entre si e por isso há diversos caminhos para se chegar ao mesmo destino.
+E) conectados a um servidor master que monitora as perdas de pacote e determina a rota mais
+rápida de transmissão.
+Comentários:
+Vamos aos itens:
+a) Temos a descrição de uma rede em anel.
+b) Temos a descrição de uma rede em estrela
+c) Temos a descrição de uma rede em barramento. O mecanismo de arbitragem citado é o
+CSMA/CD.
+d) Essa é a ideia pessoal. Lembrando que a rede MESH é uma conexão parcial entre os
+dispositivos, ou seja, não se fala de todos conectados com todos, até porque, nesse último
+caso, temos as redes FULL MESH.
+e) Não se trata de uma topologia, mas um recurso de QoS e Roteamento.
+Gabarito: C
+9. FGV - 2022 - SEAD-AP - Perito Criminal - Ciência da Computação - Analista de Sistema
+As LANs de difusão admitem diversas topologias. Em relação à topologia Barramento, é correto
+afirmar que
+A) o mecanismo de arbitragem para resolver conflitos pode ser centralizado ou distribuído.
+B) cada nó da rede pode ouvir apenas os dados destinados a ele.
+C) todos os nós são conectados a um dispositivo central por meios físicos distintos
+D) a rede continua funcionando mesmo se for danificado o cabo principal ao qual se ligam os
+computadores.
+E) essa topologia requer cabeamento por par trançado para cancelar as interferências
+eletromagnéticas.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 57
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 58 ---
+André Castro
+Aula 00 - André Castro
+Comentários:
+Vamos aos itens:
+a) Exatamente pessoal. Geralmente, na estrutura nativa de barramento, tem-se o controle
+descentralizado. Mas esse também pode ser centralizado. CORRETO
+b) Todos os nós ouvem de todos. INCORRETO.
+c) Eles são conectados a uma estrutura de cabeamento e não a um dispositivo. INCORRETO
+d) Um dano no cabo principal prejudica o funcionamento do todo. Ainda que parcialmente se
+sustente algo. INCORRETO
+e) Não tem relação com tipo de cabo e interferência. Importante é ter a estrutura para conexão.
+Muito se utiliza cabos coaxiais. INCORRETO
+Gabarito: A
+10. FGV - 2022 - MPE-GO - Assistente Programador
+A equipe de especialistas de uma empresa está implantando uma rede de computadores. Nesta
+rede haverá um único ponto central, e todos os dispositivos serão conectados a ele.
+Logo, a equipe de redes deve implantar uma topologia física
+A) em anel.
+B) em estrela.
+C) de barramento.
+D) em malha.
+E) em árvore.
+Comentários:
+Foco no termo “único ponto central”. O que nos leva a ter a característica da topologia em
+estrela. Sem muito o que acrescentar.
+Gabarito: B
+11. VUNESP/Prefeitura de Ilhabela - SP/2020
+Uma rede possui uma topologia que levou a sua implementação a ter as seguintes
+características: – utiliza cabos de par trançado; – possui um concentrador como ponto central da
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 58
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 59 ---
+André Castro
+Aula 00 - André Castro
+rede; – esse concentrador retransmite todos os dados para os computadores da rede. Essa rede
+possui uma topologia do tipo
+A) anel.
+B) árvore.
+C) barramento.
+D) malha (mesh).
+E) estrela.
+Comentários:
+Temos a nossa palavra-chave no enunciado, certo pessoal? O nó concentrador. Logo, temos a
+topologia em estrela.
+Gabarito: E
+12. VUNESP/Prefeitura de Cerquilho - SP/2019
+Em certas tecnologias de redes locais pode ocorrer um fenômeno chamado colisão. Esse
+fenômeno é caracterizado por dois ou mais
+A) dispositivos estarem configurados com o mesmo endereço IP, gerando problemas de
+roteamento.
+B) servidores na rede proverem serviços baseados em protocolos que funcionam na mesma porta
+TCP.
+C) servidores na rede estarem configurados com o mesmo nome, gerando problemas no serviço
+de resolução de nomes em endereços IP.
+D) dispositivos na rede transmitirem dados no mesmo meio físico simultaneamente, ou quase
+simultaneamente, de modo que uma transmissão seja afetada pelas outras.
+E) usuários efetuarem login remoto no mesmo servidor simultaneamente, utilizando a mesma
+conta (login e senha).
+Comentários:
+A colisão é caracterizada pela dinâmica do conflito de transmissão no meio. Então eles podem
+começar a transmitir ao mesmo tempo, ou logo depois, um do outro, de tal modo que não deu
+tempo da primeira transmissão chegar até o destino. Uma espécie de via única que gera a
+colisão.
+Temos aí, o gabarito na letra D.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 59
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 60 ---
+André Castro
+Aula 00 - André Castro
+Gabarito: D
+13. FGV/FUNSAÚDE/2021
+Com relação ao protocolo CSMA, analise as afirmativas a seguir e assinale (V) para a verdadeira e
+(F) para a falsa.
+( ) Se um quadro de outro nó estiver atualmente sendo transmitido para dentro do canal, o nó
+então esperará até que não detecte transmissões por um período de tempo curto, e então
+iniciará a transmissão.
+( ) Se esse nó detectar que outro nó está transmitindo um quadro interferente, ele repetirá sua
+transmissão por algum tempo repetindo o ciclo de detectar-e-transmitir-quando-desocupado.
+( ) Se esse nó detectar que outro nó está transmitindo um quadro interferente, ele para de
+transmitir e espera por algum tempo antes de repetir o ciclo de
+detectar-e-transmitir-quando-ocioso.
+As afirmativas são, na ordem apresentada, respectivamente,
+A) V – V – F.
+B) V – F – V.
+C) F – V – V.
+D) F – F – V.
+E) F – V – F.
+Comentários:
+Vamos aos itens:
+I – Essa é a ideia pessoal. Monitora-se o meio antes de enviar. Como se estivesse avaliando a
+entrada em uma rotatória de carro. Caso esteja vazio, entra. CORRETO
+II – Ele não repetirá. A atividade dele está refletida no item III. INCORRETO
+III – Exatamente. Aqui sim tem o procedimento adequado. CORRETO
+Gabarito: B
+14. FGV - 2022 - Câmara de Taubaté - SP - Técnico Legislativo de Informática - Edital nº 01
+A topologia física se refere à maneira pela qual uma rede de computadores é fisicamente
+organizada. Dois ou mais dispositivos se conectam a um link; dois ou mais links formam uma
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 60
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 61 ---
+André Castro
+Aula 00 - André Castro
+topologia. Em relação ao tema, avalie as afirmativas a seguir e assinale V para a afirmativa
+verdadeira e F para a falsa.
+I. Existem quatro topologias físicas básicas possíveis: anel, barramento, estrela e sem fio.
+II. Na topologia de malha, cada dispositivo possui um link ponto a ponto dedicado com cada um
+dos demais dispositivos. O termo dedicado significa que o link transporta tráfego apenas entre
+os dois dispositivos que ele conecta.
+III. Na topologia estrela, cada dispositivo tem um link ponto a ponto dedicado ligado apenas
+com o controlador central que não permite tráfego direto entre os dispositivos.
+As afirmativas são, respectivamente,
+A) V, F e V.
+B) V, V e F.
+C) V, F e F.
+D) F, V e V.
+E) F, F e V.
+Comentários:
+Vamos aos itens:
+I – INCORRETO. Vimos que há também a MESH. A Sem fio não é bem uma topologia
+II – Pessoal, vejam que a banca deu esse item como certo. O que não é bem por aí. Quando se
+diz “com cada um dos demais”, estamos falando da “Full Mesh” ou “malha completa”. Então
+temos que ficar atentos com a FGV nesse sentido. CORRETO , porém, na ótica do professor,
+estaria ERRADO.
+III – Exatamente. Aqui sim temos a descrição adequada para a topologia em estrela. CORRETO
+Gabarito: D, porém, pelo professor, seria a alternativa E.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 61
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 62 ---
+André Castro
+Aula 00 - André Castro
+L Q – T - CESGRANRIO
+ISTA DE UESTÕES OPOLOGIAS
+1. CESGRANRIO - 2024 - UNEMAT - Técnico em Informática
+No processo de implantação de uma rede para uma determinada empresa, é necessário
+interligar dez filiais distantes vários quilômetros entre si, dentro da mesma cidade. Todas as filiais
+devem ser capazes de se comunicar entre si. Nesse processo, busca-se minimizar,
+principalmente, os custos de cabeamento, além de minimizar problemas de colisão,
+considerando-se as distâncias entre as filiais.
+Qual topologia física de rede é a mais adequada para essa implantação?
+A) Anel
+B) BUS
+C) Estrela
+D) Mesh
+E) Túnel
+2. CESGRANRIO - 2023 - Transpetro - Profissional Transpetro de Nível Superior - Junior:
+Ênfase: 4: Análise de Sistemas - Infraestrutura
+A topologia de rede está relacionada ao modo como os vários nós (nodes), dispositivos e
+conexões da rede estão organizados entre si, de forma física ou lógica. A topologia física se
+refere à forma física de como interligar os nós e os dispositivos, enquanto a topologia lógica se
+refere ao aspecto de funcionamento das redes. Dentre as várias formas de topologia física, há
+uma na qual o sinal transmitido passa do nó que quer enviar os dados para o dispositivo central
+da rede que, por sua vez, repete o sinal para os demais nós da rede.
+Trata-se da topologia
+a) ponto a ponto
+b) em barramento
+c) em anel simples
+d) em anel duplo
+e) em estrela
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 62
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 63 ---
+André Castro
+Aula 00 - André Castro
+G
+ABARITO
+01 02
+A E
+==9c109==
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 63
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 64 ---
+André Castro
+Aula 00 - André Castro
+L Q – T - C
+ISTA DE UESTÕES OPOLOGIAS EBRASPE
+1. CESPE / CEBRASPE - 2025 - PC-DF - Gestor de Apoio as Atividades Policiais Civis -
+Especialidade: Analista de Informática: Rede de Computadores
+O diagrama lógico precedente ilustra uma rede cujos roteadores estão conectados via cabo
+metálico, com velocidade de transmissão de dados igual a 1 Gbps, e funcionam no nível de rede
+do modelo OSI. Os serviços de rede (DNS, FTP, SSH, DNS, SMTP, POP, IMAP, HTTP, HTTPS, SSL,
+DNS, RDP, DHCP) funcionam nos servidores conectados ao Switch 0 e o Ponto de Acesso Sem
+Fio fornece segurança para os dispositivos que se conectarem de forma sem fio.
+Considerando o diagrama apresentado, julgue o próximo item.
+A conexão física que liga os servidores ao barramento é realizada através de transceptores ou
+transceptores-vampiros.
+Considerando o diagrama apresentado na questão anterior, julgue o item.
+A rede formada pelo Switch 1 e pelos Computadores Corporativos possui topologia em estrela.
+2. CESPE / CEBRASPE - 2024 - STJ - Analista Judiciário - Área: Apoio Especializado -
+Especialidade: Suporte em Tecnologia da Informação
+O padrão IEEE 802.11 (WLAN) possui o protocolo CSMA/CA no nível MAC, que faz a
+encriptação dos dados entre o cliente e o ponto de acesso..
+3. CESPE/SEFAZ-CE/2021. A respeito de topologias, arquiteturas e protocolos de redes de
+comunicação, julgue o item que se segue.
+Em uma rede em topologia de barramento, as comunicações de mensagens do tipo difusão são
+facilitadas porque todos os nós conectados ao barramento são capazes de ouvir todas as
+transmissões realizadas.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 64
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 65 ---
+André Castro
+Aula 00 - André Castro
+4. CESPE / CEBRASPE - 2022 - BANRISUL - Suporte à Infraestrutura de Tecnologia da
+Informação. Na topologia em barramento, a rede não pode ser expandida, porque todos os
+computadores estão conectados a um único cabo.
+5. CESPE / CEBRASPE - 2022 - Petrobras - Analista de Sistemas – Infraestrutura. Nas redes
+com topologia em barramento, a informação é transmitida a partir dos vários nós de rede, não
+havendo necessidade de controle de colisão dos pacotes.
+6. CESPE / CEBRASPE - 2022 - Telebras - Especialista em Gestão de Telecomunicações –
+Engenheiro de Telecomunicações. Na topologia de barramento, vários computadores são
+conectados entre si por meio de um servidor localizado no nó central.
+==9c109==
+7. CESPE / CEBRASPE - 2022 - Telebras - Especialista em Gestão de Telecomunicações –
+Engenheiro de Redes. Em uma LAN com topologia anel, a rede inteira é desativada se houver
+ruptura em um dos cabos.
+8. CESPE/PG-DF/2021. Em se tratando da topologia de rede em anel, quando o token e o
+quadro de dados transmitidos percorrem todo o anel e não encontram a estação destinatária,
+faz-se necessária a retirada de ambos da rede, o que pode ser feito pela própria estação que os
+enviou.
+9. CESPE / CEBRASPE - 2022 - Telebras - Especialista em Gestão de Telecomunicações –
+Analista de TI. O único requisito obrigatório ao se projetar uma rede de computadores é realizar
+um levantamento da quantidade de computadores a serem conectados à rede.
+10. CESPE / CEBRASPE - 2022 - Telebras - Especialista em Gestão de Telecomunicações –
+Engenheiro de Telecomunicações. Topologias em malha, que permitem rotas alternativas entre
+nós, são adotadas para se garantir disponibilidade em WANs.
+11. CESPE / CEBRASPE - 2022 - Petrobras - Engenharia de Equipamentos – Eletrônica. Na
+topologia de redes em anel, o envio de mensagens é realizado somente no sentido horário.
+12. CESPE/MPE-AP/2021. Acerca das topologias de rede de computadores, assinale a opção
+correta.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 65
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 66 ---
+André Castro
+Aula 00 - André Castro
+a) Na topologia em barramento, quando um nó da rede está danificado, a comunicação
+continua a ser efetuada na rede normalmente.
+b) A topologia em anel apresenta a ligação de vários nós da rede em círculo, com caminhos
+duplos para a comunicação, e tem poucas falhas e baixo custo de manutenção, sendo fácil inserir
+novos nós na rede.
+c) As topologias das redes estão fundamentadas nas tecnologias LAN, MAN e WAN, como
+as topologias em anel, as em estrela e as em barramento, com grande predominância da
+topologia em anel.
+d) Em todos os tipos de topologias para redes do tipo LAN, só se permite atingir taxas de
+até 10 Mbps.
+e) A topologia em estrela é uma evolução da topologia em barramento: possui um aparelho
+concentrador (hub ou switch) que interconecta todos os cabos que vêm dos computadores (nós)
+e pode, ainda, interconectar outras redes facilmente, sendo a topologia mais utilizada para redes
+locais.
+G
+ABARITO
+01 02 03 04 05
+C/C E Correta Errado Errado E
+06 07 08 09 10
+C C E C E E*
+● Questão 10: Gabarito do professor: Anulação
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 66
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 67 ---
+André Castro
+Aula 00 - André Castro
+L Q – T - FGV
+ISTA DE UESTÕES OPOLOGIAS
+1. 2025 - FGV – SEFAZ-RS – Auditor do Estado
+O TCE-PI está realizando uma modernização completa de sua infraestrutura interna de rede para
+garantir maior segurança, desempenho e escalabilidade.
+Durante o projeto, serão analisadas diversas topologias de rede, modelos de referência, como o
+OSI e TCP/IP, e a escolha de equipamentos adequados para suportar as novas demandas. A
+eficiência da comunicação dependerá de uma integração harmoniosa entre protocolos de
+camada de transporte, dispositivos de conectividade e a arquitetura de rede subjacente.
+Considerando a modernização da infraestrutura de rede do TCE-PI, assinale a opção que oferece
+a melhor combinação de topologia, equipamentos e protocolos para maximizar a eficiência e a
+segurança dessa nova rede corporativa.
+A) Implementar uma topologia em estrela utilizando switches de camadas 2 e 3 para segmentar
+as redes e aplicar o protocolo TCP no transporte, para garantir a entrega confiável dos dados.
+B) Utilizar uma topologia em malha, para garantir a redundância na rede, combinando roteadores
+e switches, e aplicar o protocolo UDP para garantir uma maior confiabilidade nas transmissões
+dos dados.
+C) Adotar uma topologia em barramento com switches de camada 3, integrando o protocolo
+TCP/IP para fornecer maior controle sobre o roteamento, e utilizar hubs para reduzir a
+complexidade da estrutura.
+D) Implementar uma topologia híbrida (estrela e malha) utilizando switches de camada 2 e hubs,
+com protocolos de roteamento dinâmico e um sistema de controle de uxos utilizando a camada
+de enlace.
+E) Adotar a topologia em anel com roteadores de camada 3 para isolar diferentes redes e utilizar
+o protocolo UDP para reduzir a latência nas transmissões, garantindo maior eficiência e entrega
+confiável em aplicações críticas.
+2. FGV - 2024 - TJ-AP - Analista Judiciário - Apoio Especializado - Tecnologia da Informação -
+Telecomunicações
+Relacione os tipos de topologias de redes de computadores às suas definições:
+1. Anel
+2. Estrela
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 67
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 68 ---
+André Castro
+Aula 00 - André Castro
+3. Malha
+4. Barramento
+( ) Todos os computadores estão conectados e compartilham o mesmo meio de transmissão.
+( ) Todos os computadores se comunicam somente com o nó central da rede, que distribui o
+tráfego de dados entre os demais integrantes da rede.
+( ) Os computadores estão conectados em série, em um circuito fechado. Cada computador
+recebe a informação e passa adiante o tráfego endereçado aos demais integrantes da rede.
+( ) Os dispositivos de rede estão conectados entre si.
+A relação correta entre a topologia de rede e sua definição, na ordem apresentada, é:
+A) 3-2-4-1;
+B) 3-2-1-4;
+C) 1-3-4-2;
+D) 4-2-1-3;
+E) 4-3-1-2.
+3. FGV - 2024 - DATAPREV - ATI - Gestão de Serviços de TIC
+Em redes de computadores, diversas topologias podem ser adotadas, com o objetivo de
+organizar fisicamente a conexão entre as suas estações.
+Assinale a opção que revela uma topologia multiponto.
+A) Barra.
+B) Distribuída.
+C) Estrela.
+D) Hierárquica.
+E) Totalmente ligada.
+4. FGV - 2024 - DATAPREV - ATI - Arquitetura, Engenharia e Sustentação Tecnológica
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 68
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 69 ---
+André Castro
+Aula 00 - André Castro
+Sobre topologias de redes de computadores, assinale a opção indica uma escolha topológica
+que apresenta como desvantagem a possibilidade de indisponibilidade de toda a rede, na
+hipótese de falha de uma estação crítica.
+A) Barra.
+B) Concorrente.
+C) Paralela.
+D) Estrela.
+E) Totalmente ligada.
+5. FGV - 2024 - Prefeitura de Caraguatatuba - SP - Técnico em Informática
+A respeito das topologias de redes de computadores, assinale V para a afirmativa verdadeira e F
+para falsa.
+( ) Em uma rede em topologia de barramento, todos os nós conectados ao barramento são
+capazes de ouvir todas as transmissões realizadas. ( ) Em uma rede em topologia de anel, a falha
+de um nó pode interromper a comunicação em toda a rede. ( ) Em uma rede em topologia de
+estrela, a falha de um nó não afeta a comunicação nos demais nós.
+As afirmativas são, respectivamente,
+A) V – F – V.
+B) V – V – F.
+C) F – V – V.
+D) V – V – V.
+E) F – F – V.
+6. FGV - 2024 - MF - Auditor Federal de Finanças e Controle - Área de Tecnologia da
+Informação (Operação e Infraestrutura) - manhã
+Marta projetou a rede de computadores da sua empresa considerando uma topologia full-mesh.
+Se essa rede possui 28 computadores, o número total de conexões entre computadores nessa
+rede é igual a
+A) 56.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 69
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 70 ---
+André Castro
+Aula 00 - André Castro
+B) 94.
+C) 122.
+D) 378.
+E) 440.
+7. FGV - 2023 - TJ-SE - Analista Judiciário - Especialidade - Análise de Sistemas - Redes.
+O TJSE vai implementar uma rede local no seu setor de atendimento ao público, que deve
+funcionar sem interrupção mesmo quando novos computadores forem adicionados a ela. Além
+disso, eles desejam que a rede possua um gerenciamento centralizado do tráfego de dados.
+O setor de TI, responsável pela especificação de rede, definiu que a rede terá uma topologia do
+tipo:
+A) anel;
+B) barramento;
+C) estrela;
+D) malha;
+E) ponto a ponto.
+8. FGV - 2023 - Banco do Brasil - Técnico Perfil Interno.
+Numa topologia de rede mesh, é correto afirmar que todos os computadores são
+A) configurados em um padrão circular e compartilham a largura de banda, o que pode limitar a
+taxa de transferência.
+B) conectados a um hub central que gerencia a transmissão de dados e isola problemas de
+desempenho.
+C) conectados a um único cabo de transmissão, o que requer um mecanismo para arbitrar os
+acessos simultâneos.
+D) interconectados entre si e por isso há diversos caminhos para se chegar ao mesmo destino.
+E) conectados a um servidor master que monitora as perdas de pacote e determina a rota mais
+rápida de transmissão.
+9. FGV - 2022 - SEAD-AP - Perito Criminal - Ciência da Computação - Analista de Sistema.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 70
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 71 ---
+André Castro
+Aula 00 - André Castro
+As LANs de difusão admitem diversas topologias. Em relação à topologia Barramento, é correto
+afirmar que
+A) o mecanismo de arbitragem para resolver conflitos pode ser centralizado ou distribuído.
+B) cada nó da rede pode ouvir apenas os dados destinados a ele.
+C) todos os nós são conectados a um dispositivo central por meios físicos distintos
+D) a rede continua funcionando mesmo se for danificado o cabo principal ao qual se ligam os
+computadores.
+E) essa topologia requer cabeamento por par trançado para cancelar as interferências
+eletromagnéticas.
+==9c109==
+10. FGV - 2022 - MPE-GO - Assistente Programador.
+A equipe de especialistas de uma empresa está implantando uma rede de computadores. Nesta
+rede haverá um único ponto central, e todos os dispositivos serão conectados a ele.
+Logo, a equipe de redes deve implantar uma topologia física
+A) em anel.
+B) em estrela.
+C) de barramento.
+D) em malha.
+E) em árvore.
+11. VUNESP/Prefeitura de Ilhabela - SP/2020. Uma rede possui uma topologia que levou a sua
+implementação a ter as seguintes características: – utiliza cabos de par trançado; – possui um
+concentrador como ponto central da rede; – esse concentrador retransmite todos os dados
+para os computadores da rede. Essa rede possui uma topologia do tipo
+A) anel.
+B) árvore.
+C) barramento.
+D) malha (mesh).
+E) estrela.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 71
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 72 ---
+André Castro
+Aula 00 - André Castro
+12. VUNESP/Prefeitura de Cerquilho - SP/2019.
+Em certas tecnologias de redes locais pode ocorrer um fenômeno chamado colisão. Esse
+fenômeno é caracterizado por dois ou mais
+A) dispositivos estarem configurados com o mesmo endereço IP, gerando problemas de
+roteamento.
+B) servidores na rede proverem serviços baseados em protocolos que funcionam na mesma porta
+TCP.
+C) servidores na rede estarem configurados com o mesmo nome, gerando problemas no serviço
+de resolução de nomes em endereços IP.
+D) dispositivos na rede transmitirem dados no mesmo meio físico simultaneamente, ou quase
+simultaneamente, de modo que uma transmissão seja afetada pelas outras.
+E) usuários efetuarem login remoto no mesmo servidor simultaneamente, utilizando a mesma
+conta (login e senha).
+13. FGV/FUNSAÚDE/2021.
+Com relação ao protocolo CSMA, analise as afirmativas a seguir e assinale (V) para a verdadeira e
+(F) para a falsa.
+( ) Se um quadro de outro nó estiver atualmente sendo transmitido para dentro do canal, o nó
+então esperará até que não detecte transmissões por um período de tempo curto, e então
+iniciará a transmissão.
+( ) Se esse nó detectar que outro nó está transmitindo um quadro interferente, ele repetirá sua
+transmissão por algum tempo repetindo o ciclo de detectar-e-transmitir-quando-desocupado.
+( ) Se esse nó detectar que outro nó está transmitindo um quadro interferente, ele para de
+transmitir e espera por algum tempo antes de repetir o ciclo de
+detectar-e-transmitir-quando-ocioso.
+As afirmativas são, na ordem apresentada, respectivamente,
+A) V – V – F.
+B) V – F – V.
+C) F – V – V.
+D) F – F – V.
+E) F – V – F.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 72
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 73 ---
+André Castro
+Aula 00 - André Castro
+14. FGV - 2022 - Câmara de Taubaté - SP - Técnico Legislativo de Informática - Edital nº 01
+A topologia física se refere à maneira pela qual uma rede de computadores é fisicamente
+organizada. Dois ou mais dispositivos se conectam a um link; dois ou mais links formam uma
+topologia. Em relação ao tema, avalie as afirmativas a seguir e assinale V para a afirmativa
+verdadeira e F para a falsa.
+I. Existem quatro topologias físicas básicas possíveis: anel, barramento, estrela e sem fio.
+II. Na topologia de malha, cada dispositivo possui um link ponto a ponto dedicado com cada um
+dos demais dispositivos. O termo dedicado significa que o link transporta tráfego apenas entre
+os dois dispositivos que ele conecta.
+III. Na topologia estrela, cada dispositivo tem um link ponto a ponto dedicado ligado apenas
+com o controlador central que não permite tráfego direto entre os dispositivos.
+As afirmativas são, respectivamente,
+A) V, F e V.
+B) V, V e F.
+C) V, F e F.
+D) F, V e V.
+E) F, F e V.
+G
+ABARITO
+01 02 03 04
+A D A D
+05 06 07 08
+D D C C
+09 10 11 12
+A B E D
+13 14
+B D*
+● Questão 14, pelo professor, o gabarito seria a alternativa E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 73
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 74 ---
+André Castro
+Aula 00 - André Castro
+C R C
+LASSIFICAÇÃO DAS EDES DE OMUNICAÇÃO
+Essa classificação leva em consideração o seu alcance geográfico ou organizacional. E finalmente
+introduzimos os termos que tanto ouvimos quando tratamos de redes de comunicação, a saber:
+● LAN (Local Area Network): Também são denominadas como redes locais. É usada para a
+interligação de computadores e demais equipamentos em uma área limitada (par metálico,
+fibra ótica, sem fio).
+É a classificação mais comum, pois é esta que utilizamos em nossa residência, sala de aula,
+escritórios etc. Utiliza geralmente a tecnologia Ethernet, que não é escopo de entendimento dessa
+aula.
+Possui como características:
+● Alta taxa de transmissão (Gbps, Mbps);
+● Baixa taxa de erros e retransmissões;
+● Baixo custo de cabeamento;
+● Utiliza-se geralmente das topologias em estrela, anel ou barramento;
+● Por possuírem tamanho limitado, o gerenciamento é facilitado pois há o
+devido conhecimento dos limites e gargalos na rede em um ambiente
+controlado.
+Pessoal, gostaria de destacar um ponto que tem caído em algumas questões. As redes LAN, assim
+como as redes MAN, são consideradas redes não comutadas (definição de FOROUZAN por não
+dependerem de roteadores em sua estrutura), enquanto as redes WAN são consideradas redes
+comutadas (dependem de roteadores). Essa é uma classificação um tanto difusa e gera
+discordância entre os autores. Entretanto, já caiu uma vez em prova e resolvi trazer para vocês
+esses aspectos.
+- Também são denominadas como
+LAN (LOCAL AREA NETWORK)
+redes locais.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 74
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 75 ---
+André Castro
+Aula 00 - André Castro
+● MAN (Metropolitan Area Network): Possuem área de cobertura do tamanho de um bairro
+ou cidade. Pode-se considerar que a interligação de várias LAN’s em uma região geográfica
+um pouco mais extensa se torna uma MAN, ainda que delimitadores de distâncias mais
+preciso não sejam mais amplamente usados para essa classificação.
+Essas redes geralmente utilizam fibras ópticas alcançando taxas de dezenas Gbps. Atualmente,
+essas redes utilizam a tecnologia característica da LAN’s, a Ethernet, e por esse motivo, muitas são
+chamadas de redes METRO Ethernet.
+Possui como características:
+● Alta taxa de transmissão (Gbps, Mbps);
+● Baixa taxa de erros;
+● Custo de cabeamento médio devido às maiores distâncias;
+● Utiliza-se geralmente a topologia em anel por ser mais econômica em
+regiões metropolitanas;
+- Possuem área de cobertura do
+MAN (Metropolitan Area Network)
+tamanho de um bairro ou cidade.
+● WAN (Wide Area Network): Permite a interligação entre LAN’s e MAN’s em uma esfera
+geográfica a nível de país ou continente. Nem todas as WAN’s são comutadas por pacotes,
+podendo ser utilizado também a transmissão via Satélite.
+Possui como características:
+● Taxa de transmissão variada devido as diversas intemperes no trajeto da
+comunicação. (Gpbs, Mbps, Kbps).
+● Taxas de erros mais elevadas;
+● Alto custo de cabeamento
+Abaixo um exemplo da rede de ensino e pesquisa do Brasil, gerida pela Organização Social
+vinculada ao Ministério da Ciência e Tecnologia e Ministério da Educação (Rede Nacional de
+Pesquisa) com âmbito nacional. O destaque, conforme mencionamos, fica por conta dos alcances
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 75
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 76 ---
+André Castro
+Aula 00 - André Castro
+dos enlaces e conexões, bem como das estruturas variáveis de velocidades/banda da rede. Essa é
+a versão da Rede ativa no ano corrente.
+A título de comparação, vejam como era essa rede, ainda em 2014... Como é o processo de
+expansão de alcance e aumento de velocidade constante. Partiu-se de um backbone de
+velocidade mínima em 2014 na ordem de 40 Mb/s, para 1Gb/s no ano corrente. E já as velocidades
+de pico, saindo de 20 Gb/s, chegando a 200 Gb/s.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 76
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 77 ---
+André Castro
+Aula 00 - André Castro
+==9c109==
+- Permite a interligação entre LAN’s e
+WAN (Wide Area Network) MAN’s em uma esfera geográfica a
+nível de país ou continente.
+● WLAN (Wireless Local Area Network): Outra categoria de nomenclatura bastante utilizada
+é com o prefixo da letra “W” que significa Wireless, ou em sua melhor tradução, rede sem
+fio.
+Dessa forma, quaisquer categorias das redes mencionadas anteriormente podem também ser
+utilizadas através de meio não guiados. No tópico em questão, temos a WLAN, que nada mais é
+do que a rede local sem fio. Dentro dessa categoria, temos o serviço sem fio mais utilizado
+atualmente por usuários comuns, que é o WI-FI.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 77
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 78 ---
+André Castro
+Aula 00 - André Castro
+Assim já desmistificamos o conceito de que Wi-Fi e Wireless são a mesma coisa. Podemos dizer
+que o primeiro é uma espécie do segundo, que é o gênero. Dentro da categoria, outras diversas
+tecnologias podem ser usadas, como o próprio Bluetooth ou infravermelho.
+Assim, apenas para exemplificação, podemos ter redes sem fio do tipo WMAN e WWAN.
+W LAN (Wireless Local Area Network) - Rede local sem fio.
+Para termos uma perspectiva em termos de distâncias, apresento a vocês uma tabela de
+referência. Destaca-se que essa tabela não é rígida! É uma referência didática.
+CLASSIFICAÇÃO DAS REDES PELA DISTÂNCIA
+1 M PESSOAL PAN
+10 M SALA REDES LOCAIS
+100 M PRÉDIO
+(LAN)
+1 KM CAMPUS
+S/FIO (WLAN)
+REDES METROPOLITANAS (MAN)
+10 KM CIDADE
+S/FIO (WMAN)
+100 KM PAÍS REDES DE LONGA DISTÂNCIA
+(WAN)
+1000 KM CONTINENTE
+S/FIO (WWAN)
+INTERCONEXÃO DE WAN’S
+10000 KM PLANETA S/FIO WWAN’S
+INTERNET
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 78
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 79 ---
+André Castro
+Aula 00 - André Castro
+(CESPE – TRE-PE/Área 1 – Operação de Computadores/2016) Com relação às redes locais (LANs)
+e às redes de longa distância (WANs), assinale a opção correta.
+A) A limitação na velocidade de transmissão de uma LAN atualmente é de 1 Gbps.
+B) Uma WAN comutada é uma rede que conecta dois dispositivos de comunicação, usando um
+cabo como meio de transmissão.
+C) O encaminhamento de pacotes em uma LAN é feito por meio de um roteador, que é capaz de
+reconhecer o endereço de destino do pacote e encaminhá-lo diretamente, sem enviá-lo a toda a
+rede.
+D) A Internet atual é composta de muitas LANs e WANs ligadas por dispositivos de conexão e
+comutação.
+E) A capacidade de uma LAN está limitada a 254 computadores, devido à restrição dos endereços
+IPs de classe C, comumente utilizados em redes locais.
+Comentários:
+Vamos aos itens:
+a) Utilizando-se cabos de par trançado ou fibras ópticas, pode-se implantar redes LAN com taxas
+superiores a 1 Gbps, sem maiores dificuldades. INCORRETO
+b) A descrição em tela apresenta o conceito de WAN ponto a ponto. A WAN comutada interliga
+vários pontos. INCORRETO
+c) Quando falamos de LAN, basicamente falamos de Switch. O roteador promoverá a interligação
+de LANs distintas. A questão do envio a toda rede depende ainda de algumas características,
+como por exemplo a existência de hubs na rede. INCORRETO
+d) Podemos complementar a resposta apresentada citando ainda as diversas MANs que também
+fazem parte da Internet. CORRETO
+e) Uma mistura de conceitos, certo pessoal? Pode-se implantar uma LAN com muito mais
+dispositivos. Basta utilizar outros tipos de configuração ou classes em relação ao endereçamento.
+INCORRETO
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 79
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 80 ---
+André Castro
+Aula 00 - André Castro
+Gabarito: letra D
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 80
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 81 ---
+André Castro
+Aula 00 - André Castro
+Q C – C -
+UESTÕES OMENTADAS LASSIFICAÇÃO DAS REDES
+C
+EBRASPE
+1. CESPE/POLÍCIA FEDERAL/2021
+Uma LAN (local area network) fornece conectividade em tempo integral para os serviços de
+conexão da Internet.
+Comentários:
+Esse é o foco da WAN pessoal. A Lan tem contexto interno a uma instituição, organização ou
+contexto específico como residência doméstica==9c109== .
+Gabarito: E
+2. CESPE – TRE-PE/Área 1 – Operação de Computadores/2016
+Com relação às redes locais (LANs) e às redes de longa distância (WANs), assinale a opção
+correta.
+A) A limitação na velocidade de transmissão de uma LAN atualmente é de 1 Gbps.
+B) Uma WAN comutada é uma rede que conecta dois dispositivos de comunicação, usando
+um cabo como meio de transmissão.
+C) O encaminhamento de pacotes em uma LAN é feito por meio de um roteador, que é
+capaz de reconhecer o endereço de destino do pacote e encaminhá-lo diretamente, sem
+enviá-lo a toda a rede.
+D) A Internet atual é composta de muitas LANs e WANs ligadas por dispositivos de conexão
+e comutação.
+E) A capacidade de uma LAN está limitada a 254 computadores, devido à restrição dos
+endereços IPs de classe C, comumente utilizados em redes locais.
+Comentários:
+Vamos aos itens:
+a) Utilizando-se cabos de par trançado ou fibras ópticas, pode-se implantar redes LAN com taxas
+superiores a 1 Gbps, sem maiores dificuldades. INCORRETO
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 81
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 82 ---
+André Castro
+Aula 00 - André Castro
+b) A descrição em tela apresenta o conceito de WAN ponto a ponto. A WAN comutada interliga
+vários pontos. INCORRETO
+c) Quando falamos de LAN, basicamente falamos de Switch. O roteador promoverá a interligação
+de LANs distintas. A questão do envio a toda rede depende ainda de algumas características,
+como por exemplo a existência de hubs na rede. INCORRETO
+d) Podemos complementar a resposta apresentada citando ainda as diversas MANs que também
+fazem parte da Internet. CORRETO
+e) Uma mistura de conceitos, certo pessoal? Pode-se implantar uma LAN com muito mais
+dispositivos. Basta utilizar outros tipos de configuração ou classes em relação ao endereçamento.
+INCORRETO
+Gabarito: D
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 82
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 83 ---
+André Castro
+Aula 00 - André Castro
+Q C – CLASSIFICAÇÃO DAS REDES
+UESTÕES OMENTADAS
+DE COMUNICAÇÃO - FGV
+1. FGV - 2024 - TJ-RR - Analista Judiciário - Infraestrutura de Tecnologia da Informação
+Com relação aos tipos de redes de computadores e suas arquiteturas, considere as afirmativas a
+seguir.
+I. Uma rede LAN e uma rede WAN se diferenciam apenas pelo fato de a WAN ser uma
+rede sem fio.
+II. As WAN costumam usar meios físicos apropriados para longas distâncias, como fibras
+óticas, pois os enlaces entre dois nós podem ter que cobrir distâncias grandes.
+III. A topologia em estrela minimiza o tamanho do cabeamento necessário em uma rede
+de mais de 8 nós regularmente espaçados pela área de uma WAN.
+Está correto o que se afirma em
+A) I, apenas.
+B) II, apenas.
+C) III, apenas.
+D) I e II, apenas.
+E) II e III, apenas.
+Comentário:
+I: Errada. LAN e WAN se diferenciam pela área de cobertura, não pelo uso de redes sem fio.
+II: Correta. WANs utilizam meios como fibra ótica para longas distâncias. Geralmente são fibras
+conhecidas como fibras monomodo ou de longo alcance.
+III: Errada. Topologia em estrela não é eficiente para WANs devido ao grande cabeamento
+necessário.
+Gabarito: B
+2. FGV - 2024 - DATAPREV - Analista de Processamento
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 83
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 84 ---
+André Castro
+Aula 00 - André Castro
+Em uma empresa de médio porte que possui diversas filiais espalhadas por diferentes cidades, o
+departamento de TI está desenvolvendo um projeto de infraestrutura de rede. O objetivo é
+garantir a comunicação eficiente entre as filiais, além de manter uma conexão estável entre os
+computadores e dispositivos dentro de cada unidade. Durante uma reunião, um dos analistas de
+sistemas sugere que é necessário entender a diferença entre as redes locais (LANs) e as redes de
+longa distância (WANs) para que se possa escolher a melhor tecnologia de comunicação para
+cada cenário.
+Considerando o contexto, assinale a opção correta.
+A) As LANs cobrem áreas extensas, usando satélite e fibra óptica, enquanto as WANs se limitam a
+pequenos espaços com cabos coaxiais.
+B) As WANs conectam áreas dispersas usando satélite e redes públicas, enquanto as LANs se
+limitam a pequenas áreas e usam cabos de par trançado ou fibra óptica.
+C) As LANs são mais suscetíveis a interferências, pois usam tecnologias sem fio, enquanto as
+WANs utilizam cabos blindados e infravermelho.
+D) Tanto WANs quanto LANs utilizam redes sem fio, mas as WANs são mais rápidas que as LANs
+E) As WANs usam apenas fibras ópticas, enquanto as LANs utilizam principalmente enlaces sem
+fio para flexibilidade.
+Comentário:
+Vamos aos itens errados:
+A: Inversão de conceitos. WANs cobrem áreas extensas; LANs são para áreas pequenas.
+C: Errada. LANs não são mais suscetíveis a interferências, e WANs não dependem de
+infravermelho.
+D: Errada. WANs geralmente têm menor velocidade que LANs devido à distância e latência.
+Ainda, possui uma grande variação pois depende da região e do meio utilizado.
+E: Errada. WANs não utilizam exclusivamente fibra óptica, e LANs frequentemente utilizam cabos
+de par trançado, não apenas enlaces sem fio.
+Gabarito: B
+3. FGV - 2024 - TRF - 1ª REGIÃO - Analista Judiciário - Área Apoio Especializado -
+Especialidade: Governança e Gestão de Tecnologia da Informação
+Três amigos trabalham para uma multinacional. Como forma de facilitar o trabalho, eles
+montaram um escritório no qual trabalham remotamente e podem dividir as despesas com
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 84
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 85 ---
+André Castro
+Aula 00 - André Castro
+infraestrutura (Internet, ar-condicionado etc.). Nesse escritório, eles possuem computadores com
+mouse e teclado que operam via bluetooth, uma rede particular dentro do escritório de forma a
+fazer compartilhamento de recursos e também conexão com a rede da sede da empresa
+localizada em outro país.
+Para isso, os três amigos precisaram configurar uma:
+A) PAN, LAN e MAN;
+B) LAN, MAN, WAN;
+C) MAN, WAN, WAN;
+D) PAN, LAN e WAN;
+E) PAN, PAN, WAN.
+Comentário:
+Lembrando:
+● PAN: É a rede pessoal usada pelos dispositivos bluetooth (mouse e teclado).
+● LAN: É a rede local do escritório, utilizada para compartilhamento de recursos entre os
+computadores.
+● WAN: É a conexão com a rede da sede da empresa em outro país, que caracteriza uma
+rede de longa distância.
+Gabarito: D
+4. FGV - 2024 - CVM - Analista CVM - Perfil 8 - TI / Sistemas e Desenvolvimento - Tarde
+O analista sênior de redes Ribeirão recebeu a incumbência de esclarecer as nuances e atributos
+fundamentais das redes de computadores para um grupo de estagiários em uma corporação de
+grande porte.
+No que se refere às propriedades e funcionalidades vitais das redes P2P, WAN, LAN e WLAN, é
+correto afirmar que:
+A) as redes LAN (Local Area Networks) são projetadas para cobrir áreas geográficas extensas,
+como cidades ou estados, facilitando a comunicação de longa distância com alta latência;
+B) redes WAN (Wide Area Networks) operam exclusivamente dentro do espectro de frequência
+sem fio, o que as torna indistinguíveis das WLANs (Wireless Local Area Networks) em termos de
+tecnologia de transmissão;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 85
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 86 ---
+André Castro
+Aula 00 - André Castro
+C) a tecnologia WLAN (Wireless Local Area Network) é inerentemente incapaz de suportar
+protocolos de criptografia, o que limita severamente sua aplicabilidade em ambientes que
+requerem comunicações seguras;
+D) em redes P2P (Peer-to-Peer), a presença de um servidor central é crucial para a gestão de
+tráfego e autorização de acesso, garantindo a estabilidade e segurança da rede;
+E) as redes WAN (Wide Area Networks) são utilizadas para conectar redes menores em distâncias
+geograficamente extensas, incluindo LANs (Local Area Networks) entre diferentes locais, cidades
+ou até países.
+Comentários:
+O texto da letra E pode ter ficado confuso, mas, no final, ele diz que são conexões de múltiplas
+LAN’s e WAN’s.
+Sobre os demais itens:
+A: LAN não é projetada para cobrir áreas extensas com alta latência.
+B: WAN não opera apenas no espectro sem fio.
+C: WLAN suporta protocolos de criptografia (WPA etc.).
+D: P2P não depende de um servidor central para gerenciar tráfego.
+Gabarito: E
+5. FGV - 2024 - INPE - Tecnologista Júnior I
+As redes de computadores podem ser classificadas quanto à escala. Com relação às redes locais
+(LAN - Local Area Network), metropolitanas (MAN - Metropolitan Area Network) e de longa
+distância (WAN - Wide Area Network), analise as afirmativas a seguir.
+I. Uma LAN física pode ser dividida em redes lógicas chamadas redes locais virtuais.
+II. Os dispositivos de uma rede MAN devem ser fixos, uma vez que a mesma não suporta
+transmissão de dados sem fio.
+III. Para conectar os nós de uma rede WAN é necessário o uso de enlaces via satélite.
+Está correto o que se afirma em
+A) I, apenas.
+B) II, apenas.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 86
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 87 ---
+André Castro
+Aula 00 - André Castro
+C) III, apenas.
+D) I e II, apenas.
+E) I e III, apenas.
+Comentários:
+Sobre o item I, é verdade, e não tratamos desse assunto ainda. Caso no seu edital tenha o
+assunto, veremos nas aulas seguintes.
+Comentando os demais itens:
+II: Incorreta. Não é obrigatório que dispositivos de uma MAN sejam fixos, pois há
+tecnologias sem fio para redes metropolitanas como o WiMAX.
+III: Incorreta. Uma WAN pode usar satélite, mas isso não é obrigatório; enlaces terrestres
+também são comuns.
+Gabarito: E
+6. FGV - 2024 - INPE - Tecnologista Júnior I
+A empresa multinacional J está mudando sua sede nacional do campus X para o campus Y na
+mesma cidade. Para isso, será necessário reconfigurar todas as redes existentes e novas no novo
+local. Inicialmente serão configuradas as seguintes redes: PAN, LAN, VLAN e MAN.
+A empresa J precisará configurar cada uma dessas redes, respectivamente, para:
+A) a impressora reservada para o chefe de departamento; as máquinas locais de um
+departamento; a subdivisão da rede física em redes lógicas por departamento; e a conexão da
+nova sede com a matriz em outro país;
+B) mouse e teclado sem fio dos colaboradores; uma impressora disponível a todos de um
+departamento; a segmentação da rede física em redes lógicas para departamentos diferentes; e
+a conexão da sede nova com a sede antiga;
+C) as máquinas locais de um departamento; a conexão da sede nova com a antiga; uma
+impressora sem fio de uso exclusivo; e uma impressora disponível a todos de um departamento;
+D) uma impressora disponível a todos de um departamento; as máquinas locais de um
+departamento; a conexão da sede nova com a antiga; e a conexão da nova sede com a matriz
+em outro país;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 87
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 88 ---
+André Castro
+Aula 00 - André Castro
+E) uma impressora sem fio de uso exclusivo; a subdivisão da rede física em redes lógicas por
+departamento; as máquinas locais de um departamento; a impressora reservada para o chefe de
+departamento.
+Comentários:
+PAN → mouse e teclado sem fio, pois esses dispositivos formam uma rede pessoal de
+curto alcance.
+LAN → uma impressora disponível a todos de um departamento, típica de uma rede local
+que atende a um grupo de usuários em um mesmo espaço.
+VLAN → a segmentação da rede física em redes lógicas para departamentos diferentes,
+como já visto, pois é possível dividir uma única rede física em múltiplas redes lógicas
+isoladas.
+MAN → a conexão da sede nova com a sede antiga, pois trata-se de uma rede
+metropolitana que conecta pontos geograficamente separados, mas dentro de uma
+mesma região urbana.
+As demais alternativas associam de forma errada as redes PAN, LAN, VLAN e MAN aos
+cenários descritos, seja confundindo impressora pessoal com rede local, ou descrevendo
+conexões internacionais (que estariam mais próximas de WAN) como MAN, o que não
+condiz com a classificação adequada.
+Gabarito: B
+7. FGV - 2024 - TJ-AP - Analista Judiciário - Apoio Especializado - Tecnologia da Informação
+- Telecomunicações
+Redes de computadores podem ser classificadas de acordo com a distância máxima entre dois
+dispositivos da rede. Essa distância determina a sua abrangência geográfica, que pode ser
+definida como LAN (Local Area Network), MAN (Metropolitan Area Network), PAN (Personal Area
+Network) e WAN (Wide Area Network).
+Os tipos de redes, em ordem crescente de abrangência geográfica, são:
+A) WAN, MAN, LAN e PAN;
+B) LAN, PAN, MAN e WAN;
+C) LAN, MAN, PAN e WAN;
+D) PAN, LAN, WAN e MAN;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 88
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 89 ---
+André Castro
+Aula 00 - André Castro
+E) PAN, LAN, MAN e WAN.
+Comentário:
+Sem muito segredo aqui, certo pessoal? Conversamos bastante em nossa aula sobre essa
+evolução.
+Gabarito: E
+8. FGV - 2023 - TCE-SP - Auxiliar Técnico da Fiscalização - TI
+No trabalho de Mônica, todos os computadores se conectam por meio de uma rede WiFi com
+uma impressora compartilhada e cada computador possui teclado e mouse sem fio.
+Os tipos de redes descritos são, respectivamente:
+A LAN e LAN;
+B WAN e PAN;
+C WLAN e PAN;
+D WAN e WLAN;
+E WLAN e WLAN.
+Comentários:
+Questão bem interessante, pessoal. Vejam que a primeira parte, está falando de uma conexão
+sem fio, com características de rede corporativa, ou seja, empresarial. Temos, nesse contexto,
+uma WLAN. Se a questão não tivesse falado da conexão de rede sem fio, teríamos uma LAN.
+Já no segundo contexto, temos um conjunto de conexões em caráter ainda mais restrito, sendo
+somente na perspetiva de um usuário e seus dispositivos e periféricos. Temos aí um contexto de
+PAN, e, se fosse seguir a lógica, por também ser sem fio, o mais correto seria um WPAN. Porém,
+por não haver essa alternativa, ficamos com PAN mesmo. Logo, alternativa correta é a letra C.
+Gabarito: C
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 89
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 90 ---
+André Castro
+Aula 00 - André Castro
+9. FGV - 2023 - TJ-SE - Analista Judiciário - Especialidade - Análise de Sistemas - Redes
+O setor de protocolo do TJSE passará por uma reforma e os funcionários precisarão ser
+colocados em uma sala alugada em um prédio ao lado do Tribunal. O setor de TI do TJSE
+providenciou um Access Point (AP) sem fio para interligar os computadores dessa sala à rede do
+Tribunal.
+Os computadores desses funcionários estão em uma:
+A VLAN;
+B WLAN;
+C WAN;
+D MAN;
+E PAN.
+Comentários:
+Estamos falando de uma rede corporativa, com acesso sem fio. Logo, temos a WLAN. Não tem
+muito o que acrescentar aqui, dados os diversos computadores corporativos nessa rede.
+Gabarito: B
+10. FGV - 2023 - AL-MA - Técnico de Gestão Administrativa - Analista de Suporte de Rede
+As redes de computadores que possuem uma área geográfica extensa, como países ou até
+mesmo uma extensão global, são classificadas como
+A LANs.
+B WANs.
+C PANs.
+D MANs.
+E SANs.
+Comentários:
+Questão bem tranquila pessoal. Estamos falando de uma rede ampla e com caráter global, logo,
+temos a WAN.
+Apenas a título de informação que as SAN’s, que aparecem na alternativa E, são redes específicas
+e próprias para armazenamento de dados corporativos, não se confundindo com as classificações
+que já vimos. Foi apenas para confundir o candidato.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 90
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 91 ---
+André Castro
+Aula 00 - André Castro
+Gabarito: B
+11. CESPE / CEBRASPE - 2023 - MPE-RO - Analista de Suporte Computacional
+Determinada tecnologia de rede de comunicação é implementada para disponibilizar acesso a
+serviços web a usuários localizados em cidades geograficamente distantes. Os equipamentos
+utilizados na rede são conectados por meio de cabos de fibras ópticas, o que torna privado o
+formato das conexões entre os usuários.
+Nessa situação, o modelo da rede adotada é do tipo
+A LAN.
+B VPN.
+C MAN.
+D WAN.
+E ISP.
+Comentários:
+Muita gente confunde essa questão com as MAN’s. Cuidado pessoal, pois a questão não
+restringe a área a uma só cidade. Ela considera cidades geograficamente distantes, ou seja, há
+um caráter mais amplo. Logo, temos uma WAN.
+Gabarito: D
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 91
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 92 ---
+André Castro
+Aula 00 - André Castro
+12. FGV - 2022 - MPE-GO - Assistente Programador
+Uma equipe de suporte foi contratada para melhorar o desempenho da rede de computadores
+de uma grande empresa. A empresa informou à equipe que sua rede interliga duas ou mais
+redes de área local, geograficamente distantes.
+Logo, a equipe de suporte deve se preparar para otimizar uma rede
+A Wide Area Network.
+B Personal Area Network.
+C Metropolitan Area Network.
+D Local Area Network.
+==9c109==
+E Wireless Local Area Network.
+Comentários:
+Vejam que a questão deixa explícita a necessidade de interligar duas redes locais
+geograficamente distantes, ou seja, é necessário interligar duas LAN’s. Dado esse caráter, temos
+justamente uma WAN. E por que não uma MAN? Porque não estão no contexto da mesma
+região metropolitana, mas sim, geograficamente bem distantes.
+Gabarito: A
+13. FGV/FUNSAÚDE/2021
+Leia o fragmento a seguir. “Na maioria das _______, a sub-rede consiste em dois componentes
+distintos: ______e _____. Os primeiros componentes transportam os bits entre as máquinas. Elas
+podem ser formadas por fios de cobre, fibra óptica, ou mesmo enlaces de rádio. Os segundos
+componentes são computadores especializados que conectam três ou mais linhas de
+transmissão. Quando os dados chegam a uma linha de entrada, o segundo componente deve
+escolher uma linha de saída para encaminhá-los.”
+Assinale a opção cujos itens completam corretamente as lacunas do fragmento acima.
+A LAN - placas de redes – hubs.
+B MAN - roteadores – switches.
+C MAN - bridges – servidores.
+D WAN - roteadores – barramento.
+E WAN - linhas de transmissão - elementos de comutação.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 92
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 93 ---
+André Castro
+Aula 00 - André Castro
+Pessoal, o ponto chave aqui está no segundo elemento. Porque quando se fala de componente
+que transporta bit, estamos falando das linhas de transmissão. O primeiro poderia ser LAN, MAN
+ou WAN. Não vejo problema. E o último, também poderia ser algumas combinações, como
+Switches. Mas sem dúvida, para o último, a melhor opção também é algo mais genérico de
+elementos de comutação.
+Gabarito: E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 93
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 94 ---
+André Castro
+Aula 00 - André Castro
+L Q - C R - C
+ISTA DE UESTÕES LASSIFICAÇÃO DAS EDES EBRASPE
+1. CESPE/POLÍCIA FEDERAL/2021. Uma LAN (local area network) fornece conectividade em
+tempo integral para os serviços de conexão da Internet.
+2. CESPE – TRE-PE/Área 1 – Operação de Computadores/2016. Com relação às redes locais
+(LANs) e às redes de longa distância (WANs), assinale a opção correta.
+A) A limitação na velocidade de transmissão de uma LAN atualmente é de 1 Gbps.
+B) Uma WAN comutada é uma rede que conecta dois dispositivos de comunicação, usando um
+cabo como meio de transmissão.
+C) O encaminhamento de pacotes em uma LAN é feito por meio de um roteador, que é capaz de
+reconhecer o endereço de destino do pacote e encaminhá-lo diretamente, sem enviá-lo a toda a
+rede.
+D) A Internet atual é composta de muitas LANs e WANs ligadas por dispositivos de conexão e
+comutação.
+E) A capacidade de uma LAN está limitada a 254 computadores, devido à restrição dos
+endereços IPs de classe C, comumente utilizados em redes locais.
+G
+ABARITO
+01 02
+E D
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 94
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 95 ---
+André Castro
+Aula 00 - André Castro
+L Q - C R
+ISTA DE UESTÕES LASSIFICAÇÃO DAS EDES DE
+C - FGV
+OMUNICAÇÃO
+1. FGV - 2024 - TJ-RR - Analista Judiciário - Infraestrutura de Tecnologia da Informação
+Com relação aos tipos de redes de computadores e suas arquiteturas, considere as afirmativas a
+seguir.
+I. Uma rede LAN e uma rede WAN se diferenciam apenas pelo fato de a WAN ser uma
+rede sem fio.
+II. As WAN costumam usar meios físicos apropriados para longas distâncias, como fibras
+óticas, pois os enlaces entre dois nós podem ter que cobrir distâncias grandes.
+III. A topologia em estrela minimiza o tamanho do cabeamento necessário em uma rede
+de mais de 8 nós regularmente espaçados pela área de uma WAN.
+Está correto o que se afirma em
+A) I, apenas.
+B) II, apenas.
+C) III, apenas.
+D) I e II, apenas.
+E) II e III, apenas.
+2. FGV - 2024 - DATAPREV - Analista de Processamento
+Em uma empresa de médio porte que possui diversas filiais espalhadas por diferentes cidades, o
+departamento de TI está desenvolvendo um projeto de infraestrutura de rede. O objetivo é
+garantir a comunicação eficiente entre as filiais, além de manter uma conexão estável entre os
+computadores e dispositivos dentro de cada unidade. Durante uma reunião, um dos analistas de
+sistemas sugere que é necessário entender a diferença entre as redes locais (LANs) e as redes de
+longa distância (WANs) para que se possa escolher a melhor tecnologia de comunicação para
+cada cenário.
+Considerando o contexto, assinale a opção correta.
+A) As LANs cobrem áreas extensas, usando satélite e fibra óptica, enquanto as WANs se limitam a
+pequenos espaços com cabos coaxiais.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 95
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 96 ---
+André Castro
+Aula 00 - André Castro
+B) As WANs conectam áreas dispersas usando satélite e redes públicas, enquanto as LANs se
+limitam a pequenas áreas e usam cabos de par trançado ou fibra óptica.
+C) As LANs são mais suscetíveis a interferências, pois usam tecnologias sem fio, enquanto as
+WANs utilizam cabos blindados e infravermelho.
+D) Tanto WANs quanto LANs utilizam redes sem fio, mas as WANs são mais rápidas que as LANs
+E) As WANs usam apenas fibras ópticas, enquanto as LANs utilizam principalmente enlaces sem
+fio para flexibilidade.
+3. FGV - 2024 - TRF - 1ª REGIÃO - Analista Judiciário - Área Apoio Especializado -
+Especialidade: Governança e Gestão de Tecnologia da Informação
+==9c109==
+Três amigos trabalham para uma multinacional. Como forma de facilitar o trabalho, eles
+montaram um escritório no qual trabalham remotamente e podem dividir as despesas com
+infraestrutura (Internet, ar-condicionado etc.). Nesse escritório, eles possuem computadores com
+mouse e teclado que operam via bluetooth, uma rede particular dentro do escritório de forma a
+fazer compartilhamento de recursos e também conexão com a rede da sede da empresa
+localizada em outro país.
+Para isso, os três amigos precisaram configurar uma:
+A) PAN, LAN e MAN;
+B) LAN, MAN, WAN;
+C) MAN, WAN, WAN;
+D) PAN, LAN e WAN;
+E) PAN, PAN, WAN.
+4. FGV - 2024 - CVM - Analista CVM - Perfil 8 - TI / Sistemas e Desenvolvimento - Tarde
+O analista sênior de redes Ribeirão recebeu a incumbência de esclarecer as nuances e atributos
+fundamentais das redes de computadores para um grupo de estagiários em uma corporação de
+grande porte.
+No que se refere às propriedades e funcionalidades vitais das redes P2P, WAN, LAN e WLAN, é
+correto afirmar que:
+A) as redes LAN (Local Area Networks) são projetadas para cobrir áreas geográficas extensas,
+como cidades ou estados, facilitando a comunicação de longa distância com alta latência;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 96
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 97 ---
+André Castro
+Aula 00 - André Castro
+B) redes WAN (Wide Area Networks) operam exclusivamente dentro do espectro de frequência
+sem fio, o que as torna indistinguíveis das WLANs (Wireless Local Area Networks) em termos de
+tecnologia de transmissão;
+C) a tecnologia WLAN (Wireless Local Area Network) é inerentemente incapaz de suportar
+protocolos de criptografia, o que limita severamente sua aplicabilidade em ambientes que
+requerem comunicações seguras;
+D) em redes P2P (Peer-to-Peer), a presença de um servidor central é crucial para a gestão de
+tráfego e autorização de acesso, garantindo a estabilidade e segurança da rede;
+E) as redes WAN (Wide Area Networks) são utilizadas para conectar redes menores em distâncias
+geograficamente extensas, incluindo LANs (Local Area Networks) entre diferentes locais, cidades
+ou até países.
+5. FGV - 2024 - INPE - Tecnologista Júnior I
+As redes de computadores podem ser classificadas quanto à escala. Com relação às redes locais
+(LAN - Local Area Network), metropolitanas (MAN - Metropolitan Area Network) e de longa
+distância (WAN - Wide Area Network), analise as afirmativas a seguir.
+I. Uma LAN física pode ser dividida em redes lógicas chamadas redes locais virtuais.
+II. Os dispositivos de uma rede MAN devem ser fixos, uma vez que a mesma não suporta
+transmissão de dados sem fio.
+III. Para conectar os nós de uma rede WAN é necessário o uso de enlaces via satélite.
+Está correto o que se afirma em
+A) I, apenas.
+B) II, apenas.
+C) III, apenas.
+D) I e II, apenas.
+E) I e III, apenas.
+6. FGV - 2024 - INPE - Tecnologista Júnior I
+A empresa multinacional J está mudando sua sede nacional do campus X para o campus Y na
+mesma cidade. Para isso, será necessário reconfigurar todas as redes existentes e novas no novo
+local. Inicialmente serão configuradas as seguintes redes: PAN, LAN, VLAN e MAN.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 97
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 98 ---
+André Castro
+Aula 00 - André Castro
+A empresa J precisará configurar cada uma dessas redes, respectivamente, para:
+A) a impressora reservada para o chefe de departamento; as máquinas locais de um
+departamento; a subdivisão da rede física em redes lógicas por departamento; e a conexão da
+nova sede com a matriz em outro país;
+B) mouse e teclado sem fio dos colaboradores; uma impressora disponível a todos de um
+departamento; a segmentação da rede física em redes lógicas para departamentos diferentes; e
+a conexão da sede nova com a sede antiga;
+C) as máquinas locais de um departamento; a conexão da sede nova com a antiga; uma
+impressora sem fio de uso exclusivo; e uma impressora disponível a todos de um departamento;
+D) uma impressora disponível a todos de um departamento; as máquinas locais de um
+departamento; a conexão da sede nova com a antiga; e a conexão da nova sede com a matriz
+em outro país;
+E) uma impressora sem fio de uso exclusivo; a subdivisão da rede física em redes lógicas por
+departamento; as máquinas locais de um departamento; a impressora reservada para o chefe de
+departamento.
+7. FGV - 2024 - TJ-AP - Analista Judiciário - Apoio Especializado - Tecnologia da Informação
+- Telecomunicações
+Redes de computadores podem ser classificadas de acordo com a distância máxima entre dois
+dispositivos da rede. Essa distância determina a sua abrangência geográfica, que pode ser
+definida como LAN (Local Area Network), MAN (Metropolitan Area Network), PAN (Personal Area
+Network) e WAN (Wide Area Network).
+Os tipos de redes, em ordem crescente de abrangência geográfica, são:
+A) WAN, MAN, LAN e PAN;
+B) LAN, PAN, MAN e WAN;
+C) LAN, MAN, PAN e WAN;
+D) PAN, LAN, WAN e MAN;
+E) PAN, LAN, MAN e WAN.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 98
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 99 ---
+André Castro
+Aula 00 - André Castro
+8. FGV - 2023 - TCE-SP - Auxiliar Técnico da Fiscalização - TI. No trabalho de Mônica, todos
+os computadores se conectam por meio de uma rede WiFi com uma impressora compartilhada e
+cada computador possui teclado e mouse sem fio.
+Os tipos de redes descritos são, respectivamente:
+A) LAN e LAN;
+B) WAN e PAN;
+C) WLAN e PAN;
+D) WAN e WLAN;
+E) WLAN e WLAN.
+9. FGV - 2023 - TJ-SE - Analista Judiciário - Especialidade - Análise de Sistemas - Redes. O
+setor de protocolo do TJSE passará por uma reforma e os funcionários precisarão ser colocados
+em uma sala alugada em um prédio ao lado do Tribunal. O setor de TI do TJSE providenciou um
+Access Point (AP) sem fio para interligar os computadores dessa sala à rede do Tribunal.
+Os computadores desses funcionários estão em uma:
+A) VLAN;
+B) WLAN;
+C) WAN;
+D) MAN;
+E) PAN.
+10. FGV - 2023 - AL-MA - Técnico de Gestão Administrativa - Analista de Suporte de Rede. As
+redes de computadores que possuem uma área geográfica extensa, como países ou até mesmo
+uma extensão global, são classificadas como
+A) LANs.
+B) WANs.
+C) PANs.
+D) MANs.
+E) SANs.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 99
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 100 ---
+André Castro
+Aula 00 - André Castro
+11. CESPE / CEBRASPE - 2023 - MPE-RO - Analista de Suporte Computacional. Determinada
+tecnologia de rede de comunicação é implementada para disponibilizar acesso a serviços web a
+usuários localizados em cidades geograficamente distantes. Os equipamentos utilizados na rede
+são conectados por meio de cabos de fibras ópticas, o que torna privado o formato das
+conexões entre os usuários.
+Nessa situação, o modelo da rede adotada é do tipo
+A) LAN.
+B) VPN.
+C) MAN.
+D) WAN.
+E) ISP.
+12. FGV - 2022 - MPE-GO - Assistente Programador. Uma equipe de suporte foi contratada
+para melhorar o desempenho da rede de computadores de uma grande empresa. A empresa
+informou à equipe que sua rede interliga duas ou mais redes de área local, geograficamente
+distantes.
+Logo, a equipe de suporte deve se preparar para otimizar uma rede
+A) Wide Area Network.
+B) Personal Area Network.
+C) Metropolitan Area Network.
+D) Local Area Network.
+E) Wireless Local Area Network.
+13. FGV/FUNSAÚDE/2021. Leia o fragmento a seguir. “Na maioria das _______, a sub-rede
+consiste em dois componentes distintos: ______e _____. Os primeiros componentes transportam
+os bits entre as máquinas. Elas podem ser formadas por fios de cobre, fibra óptica, ou mesmo
+enlaces de rádio. Os segundos componentes são computadores especializados que conectam
+três ou mais linhas de transmissão. Quando os dados chegam a uma linha de entrada, o segundo
+componente deve escolher uma linha de saída para encaminhá-los.”
+Assinale a opção cujos itens completam corretamente as lacunas do fragmento acima.
+A) LAN - placas de redes – hubs.
+B) MAN - roteadores – switches.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 100
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 101 ---
+André Castro
+Aula 00 - André Castro
+C) MAN - bridges – servidores.
+D) WAN - roteadores – barramento.
+E) WAN - linhas de transmissão - elementos de comutação.
+G
+ABARITO
+01 02 03 04 05 06
+B B D E E B
+07 08 09 10 11 12
+E C B B D A
+13
+E
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Redes de Computadores - 2026 (Pós-Edital) 101
+www.estrategiaconcursos.com.br 102
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA

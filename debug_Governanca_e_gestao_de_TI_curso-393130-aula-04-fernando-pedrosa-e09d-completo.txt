@@ -1,0 +1,2680 @@
+
+--- PÁGINA 1 ---
+Aula 04 - Fernando
+Pedrosa
+DataPrev (Perfil 6: Gestão de Serviços
+de TIC) Governança e Gestão de TI -
+2026 (Pós-Edital)
+Autor:
+Paolla Ramos, Antonio Daud
+08 de Julho de 2026
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 2 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Índice
+.1..). .C..o..n..t.r.a..t.o..s.. .d..e.. .T..I. .e.. .I.N... .9..4.. .d..e.. .2..0..2..2.. .-. .T..e..o..r..ia...........................................................................................................................3
+.2..). .C..o..n..t.r.a..t.o..s.. .d..e.. .T..I. .e.. .I.N... .9..4.. .d..e.. .2..0..2..2.. .-. .M...a..p..a.. .M...e..n..t.a..l.............................................................................................................4..3
+.3..). .C..o..n..t.r.a..t.o..s.. .d..e.. .T..I. .e.. .I.N... .9..4.. .d..e.. .2..0..2..2.. .-. .R...e..s..u..m...o.....................................................................................................................4..4
+.4..). .C..o..n..t.r.a..t.o..s.. .d..e.. .T..I. .e.. .I.N... .9..4.. .d..e.. .2..0..2..2.. .-. .Q...u..e..s..t.õ..e..s.. .C..o..m...e..n..t.a..d..a..s.. .-. .F..G...V....................................................................................5..0
+.5..). .C..o..n..t.r.a..t.o..s.. .d..e.. .T..I. .e.. .I.N... .9..4.. .d..e.. .2..0..2..2.. .-. .L..i.s..t.a.. .d..e.. .Q...u..e..s.t.õ..e..s.. .-. .F...G..V............................................................................................6..5
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 2
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 3 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Sumário
+Introdução ....................................................................................................................................................... 2
+Preâmbulo e Capítulo I – Disposições Gerais ................................................................................................. 2
+Capítulos II e III – Programação Estratégica e Processo de Contratação ....................................................... 8
+Fase de Planejamento da Contratação ........................................................................................................ 11
+Fase de Seleção do Fornecedor ................................................................................................................... 23
+Fase de Gestão do Contrato ........................................................................................................................ 25
+Gerenciamento de Riscos .............................................................................................................................. 31
+Disposições Finais .......................................................................................................................................... 32
+ANEXO I - Diretrizes específicas de planejamento da contratação ............................................................. 35
+1. Contratação de licenciamento de software e serviços agregados ....................................................... 35
+2. Contratação de solução de autenticação para serviços públicos digitais ............................................ 37
+3. Contratação de serviços de desenvolvimento, sustentação e manutenção de software ....................... 37
+4. Contratação de infraestrutura de centro de dados, serviços em nuvem, sala-cofre e sala segura ...... 37
+5. Contratação de empresas públicas de tecnologia da informação e comunicação ............................... 38
+6. Contratação de serviços de desenvolvimento, sustentação e manutenção de portais na internet ........ 39
+7. Requisitos e obrigações quanto à segurança da informação e privacidade ....................................... 39
+8. Aquisições de ativos de tecnologia da informação e comunicação ...................................................... 40
+1
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 3
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 4 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+C B S TI
+ONTRATAÇÃO DE ENS E ERVIÇOS DE
+Introdução
+Olá, coruja!
+Hoje vamos aprender sobre a Instrução Normativa nº 94/2022, que regulamenta o processo de contratação
+de bens e serviços de Tecnologia da Informação e Comunicação (TIC) no âmbito da administração pública
+federal, em conformidade com a Lei nº 14.133/2021, a nova Lei de Licitações e Contratos Administrativos.
+Esse normativo estabelece diretrizes específicas para garantir que as contratações de soluções de TI sejam
+realizadas de forma planejada, eficiente, segura e alinhada aos princípios da governança digital,
+considerando as peculiaridades técnicas e os riscos inerentes a esse tipo de aquisição.
+Ao longo do estudo, veremos como a IN 94/2022 estrutura o processo de contratação em três fases
+principais: planejamento, seleção do fornecedor e gestão contratual. Cada uma delas possui etapas e
+responsabilidades bem definidas, buscando assegurar transparência, economicidade e resultados efetivos
+para a administração pública. Com isso, compreenderemos não apenas as exigências normativas, mas
+também a importância de aplicar boas práticas de governança e gestão de riscos nas contratações de TI,
+tornando-as instrumentos estratégicos para a transformação digital do Estado.
+Vamos lá?
+Preâmbulo e Capítulo I – Disposições Gerais
+Art. 1º – Âmbito e finalidade da norma
+O primeiro artigo define as regras que os órgãos e entidades do Sistema de Administração dos Recursos de
+Tecnologia da Informação (SISP) devem seguir ao contratar soluções de Tecnologia da Informação e
+Comunicação (TIC). Trata-se do manual que orienta como a Administração Pública deve proceder quando
+precisa contratar softwares, serviços em nuvem, manutenção de sistemas, redes ou qualquer outro item
+ligado à infraestrutura digital do governo.
+Esse tipo de contratação, como se pode imaginar, tem uma complexidade própria. Diferente da compra de
+material de escritório, por exemplo, adquirir um serviço de TI envolve aspectos técnicos, riscos de segurança
+e uma necessidade constante de atualização. Por isso, o artigo inaugura a norma estabelecendo que essas
+aquisições merecem um tratamento específico, o que faz sentido, já que falhas em contratações de TI
+costumam gerar prejuízos não apenas financeiros, mas também operacionais e reputacionais.
+§§ 1º a 3º – Exceções, valores e controle técnico
+2
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 4
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 5 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+O § 1º abre uma exceção importante: se o valor da contratação for baixo, isto é, dentro do limite de dispensa
+de licitação previsto na Lei nº 14.133/2021, artigo 75, inciso II, o órgão público pode optar por não aplicar
+integralmente as regras da IN 94. Essa liberdade, contudo, não é total, pois há dispositivos que continuam
+obrigatórios, especialmente os artigos 6º e 24, que tratam de pontos considerados essenciais (como
+planejamento e gestão da execução). Isso evita burocracia excessiva em pequenas contratações, sem abrir
+mão da mínima governança exigida.
+O § 2º e o § 3º reforçam um aspecto de controle e supervisão técnica. Ambos preveem situações em que o
+Órgão Central do SISP precisa dar uma espécie de “aval técnico” antes que certas contratações avancem.
+Isso ocorre, por exemplo, quando o valor do contrato é expressivo ou quando a aquisição pode gerar
+impactos mais amplos, como a formação de atas de registro de preços para serviços de TI que outros órgãos
+poderão aderir.
+Saiba mais: A ata de registro de preços é o documento resultante de uma licitação ou
+contratação direta pelo sistema de registro de preços, no qual ficam registrados os
+fornecedores vencedores, os itens, os preços, as condições de fornecimento e o prazo de
+validade para futuras contratações pela Administração Pública. Ela não obriga o órgão a
+contratar imediatamente, mas funciona como uma espécie de “cardápio oficial” de preços
+previamente selecionados: quando surgir a necessidade, o órgão pode contratar o objeto
+registrado, respeitando as condições da ata. Por isso, a ata de registro de preços é muito
+utilizada para compras frequentes, demandas previsíveis ou contratações em que não se
+sabe exatamente, desde o início, a quantidade que será necessária ao longo do tempo.
+Art. 2º – Definições
+O artigo 2º organiza o vocabulário próprio das contratações de TIC no âmbito do SISP, esclarecendo o papel
+de cada área envolvida, os principais documentos utilizados, as noções de risco e até os tipos de bens e
+serviços contratados.
+De modo geral, o artigo reforça a ideia a de que contratar tecnologia não é apenas “comprar um sistema”. É
+um processo que envolve planejamento conjunto entre as áreas técnica, administrativa e requisitante, exige
+documentos específicos para dar transparência e rastreabilidade, e deve sempre considerar riscos e
+responsabilidades.
+Veja a tabela abaixo com os principais termos definidos pela IN:
+Termo Definição (conforme IN 94/2022) Explicação
+Área Requisitante da Unidade que demanda a contratação É quem “pede” a solução, por
+Solução de uma solução de TIC. exemplo, um setor que precisa de
+um novo sistema de gestão de
+processos.
+Área de TIC Unidade do SISP responsável por É o setor técnico de TI, que avalia a
+planejar e gerenciar a tecnologia da viabilidade e acompanha o
+informação e comunicação. desenvolvimento da solução.
+3
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 5
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 6 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Área Administrativa Unidade do SISG encarregada das Cuida da parte burocrática da
+atividades de contratação. compra: licitação, contratos, notas
+de empenho etc.
+Equipe de Grupo responsável por planejar a É a equipe multidisciplinar que
+Planejamento da contratação, formado por integrante desenha o “como” e o “porquê” da
+Contratação técnico, administrativo e requisitante. contratação.
+Equipe de Fiscalização Grupo que fiscaliza a execução É quem acompanha o contrato no
+do Contrato contratual, incluindo gestor e fiscais dia a dia, garantindo que o
+(técnico, administrativo, requisitante e fornecedor entregue o que
+setorial). prometeu.
+Preposto Representante da empresa contratada É o ponto de contato da empresa
+que atua como interlocutor com a com o órgão, responsável por
+administração. resolver pendências.
+Solução de TIC Conjunto de bens e/ou serviços que Pode ser um sistema, um serviço de
+apoiam processos de negócio com uso nuvem ou uma combinação de
+de TIC. hardware e software.
+Processo de Negócio Conjunto de atividades que entrega Exemplo: o processo de concessão
+valor ao cidadão ou apoia a gestão de um benefício social é um
+pública. “processo de negócio”.
+Requisitos da Características e especificações da São os “detalhes técnicos” que
+Contratação de TIC solução a ser contratada. definem o que será comprado e
+como deve funcionar.
+Documento de Documento que detalha a necessidade É o primeiro passo formal: descreve
+Formalização da da área requisitante. o problema e o que se espera da
+Demanda (DFD) solução.
+Estudo Técnico Documento que caracteriza o Serve para justificar a contratação e
+Preliminar (ETP) interesse público e avalia alternativas. demonstrar que é a melhor opção
+disponível.
+Identificação, Análise, Conjuntos de processos que Parte central da gestão moderna:
+Avaliação e Tratamento reconhecem, classificam e tratam evita surpresas e protege o interesse
+de Riscos riscos da contratação. público.
+Mapa de Registro formal dos riscos e suas É um instrumento de
+Gerenciamento de medidas de controle. acompanhamento contínuo, usado
+Riscos até o fim do contrato.
+Listas de Verificação Ferramentas com elementos São checklists que ajudam os fiscais
+padronizados para fiscalização. a manter o controle da execução.
+Ordem de Serviço / Documento que solicita a execução de É o “start” operacional do contrato.
+Fornecimento um serviço ou entrega de bens.
+Termos de Recebimento Documentos que registram a entrega Formalizam que o órgão recebeu o
+(Provisório e Definitivo) e a conferência do objeto contratado. serviço ou bem conforme o previsto.
+Critérios de Aceitação Parâmetros objetivos para verificar Garantem que o produto final
+conformidade com os requisitos. atenda às especificações
+combinadas.
+Amostra do Objeto Amostra entregue pelo licitante Usada para validar a qualidade antes
+vencedor para testes. da assinatura do contrato.
+4
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 6
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 7 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Plano Diretor de TIC Documento que planeja e orienta a É o “norte estratégico” da TI
+(PDTIC) gestão de recursos de TIC do órgão. institucional, revisado
+periodicamente.
+Catálogo de Soluções de Lista de soluções padronizadas pelo Facilita contratações uniformes e
+TIC com Condições Órgão Central do SISP. evita retrabalho entre órgãos.
+Padronizadas
+Preço Máximo de Valor máximo permitido para compras Evita sobrepreço e dá base para
+Compra (PMC-TIC) de itens de TIC padronizados. controle de gastos.
+Plano de Contratações Documento que consolida as É o “planejamento de compras” do
+Anual (PCA) contratações previstas para o próximo órgão, exigido por lei.
+exercício.
+Matriz de Alocação de Cláusula que define responsabilidades Estabelece quem arca com o quê se
+Riscos e impactos de riscos contratuais. algo inesperado ocorrer.
+Bens e Serviços Aqueles de alta complexidade ou Exigem descrição técnica detalhada
+Especiais de TIC heterogeneidade. e justificativa da escolha.
+Sistemas Estruturantes Sistemas centrais para áreas comuns Exemplo: SIAPE, SIAFI, e-Social.
+de TI (pessoal, orçamento, contabilidade
+etc.).
+Bens e Serviços Comuns Itens padronizados e de fácil definição Por exemplo, licenças de software
+em edital. de mercado ou periféricos comuns.
+Registro de Prática de fabricantes e revendas que A norma busca coibir esse tipo de
+Oportunidade prejudica a competição. comportamento anticompetitivo.
+Órgão ou Entidade Responsável pelo registro de preços e É quem coordena o processo de
+Gerenciadora pela gestão da ata decorrente. registro de preços para que outros
+órgãos possam aderir.
+5
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 7
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 8 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Art. 3º – Limites do objeto contratual
+O artigo 3º estabelece o que não pode ser contratado pela Administração Pública quando se trata de
+soluções de tecnologia.
+O inciso I proíbe reunir mais de uma solução de TIC em um único contrato. Imagine um órgão que queira,
+ao mesmo tempo, contratar um novo sistema de gestão de documentos e um serviço de hospedagem em
+nuvem. Apesar de ambos serem “tecnologia”, as naturezas são distintas, as métricas de desempenho
+também, e o risco de execução inadequada cresce exponencialmente. Assim, a norma impõe que cada
+solução tenha seu contrato próprio, permitindo maior controle e especialização.
+O inciso II, por sua vez, veda a contratação de serviços considerados de gestão administrativa, como aqueles
+relacionados à gestão de processos de TIC e à gestão de segurança da informação, que o Decreto nº
+9.507/2018 reserva à atuação direta do Estado. A ideia é proteger as funções estratégicas do poder público,
+evitando que áreas sensíveis, como a segurança dos dados governamentais, sejam transferidas a terceiros.
+6
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 8
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 9 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Entretanto, o parágrafo único traz uma informação importante: o apoio técnico a essas atividades pode ser
+contratado, desde que sob supervisão exclusiva de servidores públicos. É o caso, por exemplo, de um
+consultor contratado para auxiliar no diagnóstico de vulnerabilidades, mas sempre subordinado à direção
+técnica do órgão. Em outras palavras, pode-se contratar o apoio, mas não a autoridade.
+(CEBRASPE - 2024 - Analista em Ciência e Tecnologia I (CNPq)/Gestão e Governança de Tecnologia da
+Informação) À luz da Instrução Normativa SGD n.º 94/2022, julgue o próximo item. Tanto a gestão de
+processos de tecnologia da informação e comunicação (TIC) quanto a gestão de segurança da informação
+não poderão ser objeto de contratação.
+Comentários:
+Correto. A IN SGD nº 94/2022 veda que tanto a gestão de processos de TIC quanto a gestão de segurança da
+informação sejam terceirizadas ou contratadas externamente. Essas atividades são consideradas estratégicas
+e devem ser exercidas diretamente pelo órgão, pois envolvem decisões críticas e responsabilidades
+indelegáveis da Administração Pública.
+Gabarito: Correto
+Art. 4º – Separação entre quem faz e quem fiscaliza
+O artigo 4º diz que ninguém deve avaliar o próprio trabalho. Ele determina que a empresa responsável por
+fornecer a solução de TIC não pode ser a mesma que a avalia, mensura ou apoia a fiscalização dessa mesma
+solução. A razão é que quem implementa o sistema tem interesse direto em mostrar bons resultados, o que
+comprometeria a imparcialidade da análise. É o mesmo raciocínio que impede, por exemplo, que uma
+construtora faça a perícia da obra que ela mesma executou.
+O parágrafo único reforça essa lógica de integridade, exigindo que a empresa ou o profissional contratado
+para realizar a avaliação assuma responsabilidade civil objetiva sobre as informações fornecidas, assine
+termo de confidencialidade e não exerça funções típicas de fiscalização, como previsto no Decreto nº
+11.246/2022. I
+Art. 5º – Vedações de práticas indevidas
+O artigo 5º reúne uma lista extensa de proibições que refletem lições aprendidas a duras penas pela
+Administração Pública. Cada inciso aqui é uma tentativa de evitar distorções que, no passado, geraram
+problemas de gestão, fraudes ou simples ineficiência.
+Os primeiros incisos (I a IV) cuidam da relação entre o órgão público e os terceirizados. Eles vedam, por
+exemplo, criar vínculo de subordinação com funcionários da contratada ou exigir que esses empregados
+realizem tarefas fora do escopo do contrato. Esse cuidado é fundamental porque o terceirizado não é
+servidor público, e tratá-lo como tal, o que, infelizmente, ainda ocorre, pode gerar passivos trabalhistas e
+administrativos. Além disso, o inciso V proíbe o reembolso de despesas com transporte ou hospedagem,
+lembrando que tais custos pertencem à contratada, não ao contratante.
+7
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 9
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 10 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Nos incisos seguintes, o foco muda para o conteúdo do edital e da execução contratual. A norma veda, por
+exemplo, que o edital imponha exigências indevidas sobre a gestão interna da contratada (inciso VI) ou exija
+que ela já possua funcionários certificados antes da contratação (inciso VII), uma prática que restringia a
+competição injustamente. Outro ponto de destaque é a proibição do uso indiscriminado da métrica homem-
+hora (inciso VIII), um modelo tradicional, mas muitas vezes impreciso, que mede esforço em tempo e não
+em resultados. A ideia é migrar para um modelo de entregas concretas, com produtos definidos, prazos e
+padrões de qualidade.
+Os incisos IX e X complementam essa visão moderna, vedando contratações baseadas apenas em postos de
+trabalho alocados e referências a regras externas de fabricantes, que poderiam permitir alterações
+contratuais unilaterais.
+Por fim, os incisos XI a XIII reforçam a busca por transparência e isonomia e proíbem critérios técnicos que
+distorçam a competição, autodeclarações de exclusividade (em que a empresa se autoproclama única no
+mercado) e formas de pagamento baseadas exclusivamente em reembolso de salários.
+(CEBRASPE - 2024 - Especialista em Regulação de Serviços de Transportes Terrestres (ANTT)/Direito) No
+tocante aos contratos de terceirização e à contratação de bens e serviços de tecnologia da informação e
+comunicação (TIC) pelos órgãos e entidades integrantes do Sistema de Administração dos Recursos de
+Tecnologia da Informação, julgue o item que se segue. Como regra geral, não é permitido contratar por
+postos de trabalho nem adotar a métrica homem-hora ou equivalente para a aferição de esforço.
+Comentários:
+Correto. Na contratação de TIC pelo SISP, a regra é medir resultados, não esforço. Por isso, contratar por
+postos de trabalho ou usar a métrica homem-hora é vedado como regra geral — o foco deve ser na entrega,
+não no tempo trabalhado.
+Gabarito: Correto
+Capítulos II e III – Programação Estratégica e Processo de
+Contratação
+Art. 6º – A lógica da programação estratégica
+Esse artigo diz que cada contratação precisa estar inserida em um contexto maior, o do planejamento
+estratégico do órgão e, mais amplamente, do próprio Estado.
+O inciso I é bastante direto ao exigir que toda contratação esteja em consonância com o Plano Diretor de
+Tecnologia da Informação e Comunicação (PDTIC). Esse plano funciona como um mapa, onde o órgão define
+suas necessidades, prioridades e metas de TI para um determinado período.
+8
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 10
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 11 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+O inciso II amplia o horizonte, determinando que as contratações também devem estar alinhadas à
+Estratégia de Governo Digital. Essa estratégia, instituída por decreto, é o esforço coordenado do governo
+para digitalizar serviços, integrar sistemas e simplificar a vida do cidadão. Ou seja, não basta atender à
+demanda interna do órgão, mas sim olhar para o todo, para o projeto maior de transformação digital do
+Estado brasileiro.
+Já o inciso III traz uma exigência mais técnica, que as contratações voltadas à oferta de serviços digitais
+devem ser integradas à plataforma gov.br. Isso significa que, se um órgão pretende criar um novo serviço
+eletrônico, ele precisa fazê-lo dentro do ecossistema digital já existente, em vez de criar soluções paralelas
+e desconectadas. Essa integração é o que garante a unidade de experiência para o cidadão, o mesmo login,
+o mesmo padrão visual, a mesma sensação de estar lidando com “um só governo”.
+Art. 7º – O planejamento como pré-condição
+O artigo 7º determina que todas as contratações constem do Plano de Contratações Anual (PCA), previsto
+no Decreto nº 10.947/2022. Esse plano consolida todas as demandas de compras e serviços que o órgão
+pretende realizar no ano seguinte, e, no caso das soluções de TI, serve para garantir que elas passem por um
+crivo prévio de planejamento e priorização.
+Há um ditado antigo na administração pública que cabe bem aqui: “a falta de planejamento é o início da
+emergência”. O PCA existe justamente para romper com esse ciclo, integrando o planejamento orçamentário
+e o tecnológico em um mesmo calendário racional.
+Art. 8º – As três fases do processo de contratação
+Chegando ao artigo 8º, temos a estrutura formal do processo de contratação de TIC, dividido em três grandes
+fases: planejamento da contratação, seleção do fornecedor e gestão do contrato. Essa tríade é o esqueleto
+de todo o processo e cada fase tem responsabilidades diferentes.
+O planejamento da contratação é o coração do processo. É aqui que se definem as necessidades, se
+elaboram o Estudo Técnico Preliminar e o Termo de Referência, e se estruturam os critérios técnicos e de
+risco. Uma boa contratação nasce nesse momento; se o planejamento for falho, o restante do processo tende
+a desandar.
+A segunda fase, de seleção do fornecedor, é a mais visível, é nela que ocorrem a licitação ou a dispensa, a
+análise das propostas e a adjudicação. Mas ela só será eficiente se o planejamento anterior tiver sido bem-
+feito. Não é raro ver editais desastrosos porque o órgão não soube traduzir suas necessidades em
+especificações claras.
+Por fim, a gestão do contrato envolve fiscalização técnica, controle de qualidade, gestão de riscos e registro
+de ocorrências. Um contrato de TI não termina com a assinatura, ele se desenvolve, evolui e exige
+acompanhamento constante.
+O § 1º adiciona uma dimensão transversal a esse processo: a gestão de riscos, que deve ser mantida em
+todas as fases. Isso é um avanço em relação a práticas antigas, em que o risco só era considerado no final,
+quando o problema já havia acontecido. Hoje, o gerenciamento é contínuo, preventivo e documentado.
+9
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 11
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 12 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+O § 2º fecha o artigo lembrando que as contratações devem seguir não só o texto da IN, mas também os
+guias, manuais e modelos do Órgão Central do SISP.
+(CEBRASPE - 2024 - Pesquisador Associado (CTI)/Tecnologias Habilitadoras/Micro e Nanoeletrônica (e mais
+18 concursos)) No processo de contratação de soluções de tecnologia da informação e comunicação de
+acordo com a Instrução Normativa SGD/ME n.º 94/2022, primeiramente é feita a seleção do fornecedor,
+em seguida, o planejamento da contratação e, por fim, a gestão do contrato.
+Comentários:
+Errado. A IN SGD/ME nº 94/2022 estabelece uma ordem diferente: primeiro vem o planejamento da
+contratação, depois a seleção do fornecedor e, por fim, a gestão do contrato. A questão inverteu as duas
+primeiras fases, trocando a ordem do planejamento com a seleção do fornecedor.
+Gabarito: Errado
+(CEBRASPE - 2024 - Técnico Judiciário (CNJ)/Apoio Especializado/Programação de Sistemas) Julgue o item
+subsequente, em relação a governança e gestão de contratos de TIC. A contratação de soluções de TIC deve
+seguir as seguintes fases: planejamento da contratação, seleção do fornecedor e gestão do contrato.
+Comentários:
+Correto. Segundo a IN SGD/ME nº 94/2022, a contratação de soluções de TIC passa exatamente por essas
+três fases: Planejamento da Contratação, Seleção do Fornecedor e Gestão do Contrato. É a estrutura oficial
+que rege as contratações de TIC no âmbito da Administração Pública Federal.
+Gabarito: Correto
+10
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 12
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 13 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Fase de Planejamento da Contratação
+Art. 9º – Planejamento
+O artigo 9º estabelece o Planejamento da Contratação. Planejar, nesse contexto, é construir a base técnica,
+jurídica e estratégica que sustentará todas as decisões futuras, desde o edital até a execução contratual.
+O caput divide o planejamento em três etapas: a instituição da equipe de planejamento, a elaboração do
+Estudo Técnico Preliminar (ETP) e a elaboração do Termo de Referência (TR). Essas etapas formam uma
+sequência lógica e encadeada: primeiro, define-se quem vai planejar; depois, o que e por que contratar; e,
+por fim, como isso será feito.
+11
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 13
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 14 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+O § 1º reforça que esse processo é obrigatório para praticamente todas as modalidades de contratação,
+inclusive inexigibilidade, dispensa e adesão a atas de registro de preços. Mesmo quando há urgência, a
+Administração deve planejar minimamente, sob pena de repetir erros antigos, como comprar soluções
+incompatíveis, subutilizadas ou redundantes.
+Os §§ 2º e 3º tratam das contratações conjuntas e da adesão a atas de registro de preços, modalidades cada
+vez mais comuns no governo digital. Nesses casos, o órgão interessado precisa justificar a compatibilidade
+do seu planejamento com o Termo de Referência do órgão gerenciador e registrar ganhos de eficiência e
+economicidade. Isso impede o chamado “carona sem análise”, prática em que órgãos aderiam a atas apenas
+por conveniência, sem verificar se a solução realmente atendia suas necessidades.
+O § 4º destaca que a Equipe de Planejamento da Contratação deve conduzir todas as etapas dessa fase e,
+quando necessário, apoiar também a seleção do fornecedor. Essa equipe, formada por representantes das
+áreas requisitante, técnica e administrativa, é o cérebro coletivo do processo, um grupo interdisciplinar.
+Já o § 5º reforça a necessidade de registro histórico: atas de reunião, e-mails, decisões, consultas públicas e
+qualquer documento que explique as escolhas feitas. Isso é essencial não apenas para a transparência, mas
+também para a memória institucional.
+O § 6º introduz o uso dos Catálogos de Soluções de TIC com Condições Padronizadas. Esses catálogos
+funcionam como uma espécie de “cardápio” tecnológico do governo, reunindo soluções já validadas, com
+especificações, níveis de serviço e preços de referência (o chamado PMC-TIC). Assim, se o item desejado
+estiver no catálogo, o órgão deve seguir esses parâmetros, evitando dispersão e garantindo
+interoperabilidade entre sistemas públicos.
+O § 7º reforça que todo o planejamento deve ser feito em meio digital, em sistemas disponibilizados pela
+Secretaria de Gestão. Isso representa uma evolução importante, pois padroniza os registros, facilita
+auditorias e cria um repositório nacional de boas práticas. O § 8º vai além e determina que o Estudo Técnico
+Preliminar deve ser publicado em sítio eletrônico de fácil acesso quando houver adesão a atas de registro
+de preços. Essa publicidade é uma salvaguarda contra adesões apressadas e permite o controle social sobre
+a motivação das contratações.
+12
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 14
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 15 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Os §§ 9º e 10º enumeram situações excepcionais em que a elaboração do Estudo Técnico Preliminar pode
+ser facultada ou dispensada. São hipóteses bem delimitadas: guerra, calamidade pública, perturbação da
+ordem ou contratações emergenciais. Em cenários como esses, a prioridade é a continuidade do serviço
+público, e não a formalidade. Mesmo assim, a norma mantém a exigência de registrar a motivação, claro.
+Já o § 10º trata de uma situação bastante prática: quando a administração realiza uma nova licitação com as
+mesmas condições de um edital recente (menos de um ano) que não teve interessados ou propostas
+válidas. Nesse caso, não há necessidade de refazer o ETP, desde que as condições permaneçam as mesmas.
+Art. 10 – Equipe de Planejamento da Contratação
+A IN começa o detalhamento do planejamento explicando como nasce a Equipe de Planejamento da
+Contratação (EPC). Se a equipe for mal escolhida ou formada sem clareza de papéis, o processo inteiro tende
+a se tornar confuso.
+O artigo 10 descreve um verdadeiro passo a passo institucional. Tudo começa com o envio, pela área
+requisitante, do Documento de Formalização da Demanda (DFD), um tipo de memorial que explica o que se
+quer contratar, por que é necessário e qual o grau de prioridade. Esse documento é, por assim dizer, o
+“pedido de compra” da Administração, mas com um conteúdo mais técnico e estratégico. É ele que alimenta
+o Plano de Contratações Anual (PCA) e que permite avaliar se a demanda está em sintonia com o Plano
+Diretor de TIC (PDTIC) do órgão.
+Na sequência, a área de TIC analisa essa solicitação e confirma se a proposta realmente se alinha ao PDTIC e
+ao PCA. Isso evita que cada setor do órgão siga seus próprios rumos tecnológicos, o que já foi um problema
+recorrente na história da administração pública brasileira, havia quem comprasse softwares incompatíveis
+entre si, gerando um verdadeiro “Frankenstein digital”.
+Depois dessa análise, a área administrativa avalia a viabilidade do processo, indica seu representante e
+decide se a contratação prosseguirá. Ato contínuo, publica-se o documento que institui oficialmente a EPC,
+marcando o início formal do planejamento.
+13
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 15
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 16 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+O § 1º detalha o conteúdo mínimo do DFD, e é interessante notar o grau de maturidade que o texto exige.
+Não basta pedir um sistema; é preciso justificar a necessidade, estimar custos, dimensionar quantidades e
+até indicar dependências com outras contratações. Esse nível de precisão é o que transforma um pedido
+informal em um planejamento de verdade.
+Outro ponto importante está nos §§ 2º e 3º: a equipe deve ter ciência expressa de suas atribuições, e seus
+papéis não podem ser acumulados, salvo em casos excepcionais. A exceção, permitida apenas com
+justificativa e aval do Comitê de Governança Digital, demonstra a preocupação em equilibrar flexibilidade e
+controle, veja:
+§ 3º Os papéis de integrantes da Equipe de Planejamento da Contratação não poderão ser
+acumulados pelo mesmo servidor, salvo quanto aos papéis de Integrante Requisitante e Técnico,
+em casos excepcionais, mediante justificativa fundamentada nos autos, e aprovados pelo Comitê
+de Governança Digital do órgão ou entidade.
+Por fim, o § 4º reforça que a autoridade máxima da área de TIC só pode integrar a EPC em casos devidamente
+justificados. Faz sentido, pois quem supervisiona a execução não deve ser, simultaneamente, quem planeja,
+sob pena de perder a isenção crítica necessária.
+Art. 11 – Estudo Técnico Preliminar
+Se o artigo anterior mostrou quem planeja, o artigo 11 explica como se planeja. Ele trata do Estudo Técnico
+Preliminar (ETP), talvez o documento mais decisivo de toda a contratação de TI. É aqui que o órgão analisa
+suas necessidades, avalia alternativas, calcula custos e justifica a escolha da solução.
+O ETP deve ser elaborado pelos integrantes técnico e requisitante da equipe.
+14
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 16
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 17 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Entre as tarefas listadas, o inciso I é o ponto de partida: definir as necessidades de negócio e tecnológicas,
+detalhando o objeto, os requisitos e a quantidade de bens e serviços. É diferente dizer “precisamos de um
+sistema” e “precisamos de uma plataforma de gestão documental com assinatura digital integrada e trilhas
+de auditoria”. O primeiro enunciado é um desejo; o segundo, um requisito técnico.
+O inciso II exige uma análise de alternativas, tanto de soluções adotadas por outros órgãos quanto das
+existentes no mercado. Essa comparação deve considerar custo, qualidade, benefícios e adequação aos
+padrões de governo, como os famosos ePing, eMAG e Design System de Governo.
+O inciso III, por sua vez, introduz o conceito de custo total de propriedade (TCO), um termo emprestado do
+setor privado, mas extremamente útil no setor público. Ele lembra que o custo de uma solução não se resume
+ao preço da compra. Inclui manutenção, treinamento, suporte, migração de dados, e até o descarte do
+equipamento ao final do ciclo.
+Depois de avaliar alternativas e custos, o órgão deve estimar o valor global da contratação (inciso IV) e
+elaborar a declaração de viabilidade (inciso V), justificando a escolha da solução mais eficiente e econômica.
+Essa é a alma do ETP: um documento que precisa convencer, com base em dados, de que a solução escolhida
+é a melhor resposta para o problema apresentado.
+(CEBRASPE - 2025 - Analista de Previdência Complementar (FUNPRESP-EXE)/Sistemas e Governança de
+Tecnologia da Informação) Acerca de contratações de TI, julgue o item subsequente. O estudo técnico
+preliminar da contratação descreve análises realizadas em relação às condições da contratação em termos
+de necessidades, requisitos e demais características, bem como demonstra sua viabilidade técnica e
+econômica.
+Comentários:
+Correto. O Estudo Técnico Preliminar (ETP) é exatamente isso: um documento que reúne as análises sobre
+necessidades, requisitos e características da contratação, além de demonstrar se ela é viável técnica e
+economicamente. É o "dever de casa" feito antes de contratar.
+Gabarito: Correto
+15
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 17
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 18 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+O § 1º diz que, se alguma solução for considerada inviável, basta registrá-la, sem necessidade de cálculos
+detalhados. Já os §§ 2º e 3º tratam da aprovação do ETP, que deve ser assinada pelos integrantes técnico e
+requisitante e, obrigatoriamente, pela autoridade máxima da área de TIC. Caso esta tenha participado da
+equipe, a assinatura sobe um degrau hierárquico, preservando a imparcialidade.
+Art. 12 – Termo de Referência
+O Termo de Referência (TR) é o documento que transforma o planejamento em algo operacional. Ele nasce
+do Estudo Técnico Preliminar (ETP), mas fala uma linguagem mais voltada à execução: é nele que a
+Administração explica, em termos claros, o que quer contratar, por que quer contratar e sob quais condições
+isso deve ocorrer. Pode-se dizer que o ETP é o raciocínio, e o TR é o corpo do raciocínio, aquilo que o torna
+visível e verificável.
+O artigo 12 lista os elementos mínimos do TR, e cada um cumpre uma função importante. A definição do
+objeto, por exemplo, precisa ser exata, porque um termo de referência vago é o primeiro passo para uma
+licitação confusa e um contrato problemático. Em seguida, o documento deve conter os códigos dos
+catálogos de materiais e serviços (Catmat e Catser), que servem para padronizar as contratações no âmbito
+federal.
+Outros pontos reforçam a necessidade de coerência e transparência. A descrição da solução, a justificativa
+da contratação e os requisitos técnicos (arts. 14, 15 e 16, que o artigo 12 menciona) garantem que a
+proposta faça sentido tanto do ponto de vista tecnológico quanto administrativo. Além disso, o TR precisa
+explicitar as responsabilidades de cada parte, contratante, contratada e, se houver, órgão gerenciador da
+ata de registro de preços, e o modelo de execução e gestão do contrato, com estimativas de preço,
+cronograma físico-financeiro e critérios técnicos de seleção.
+16
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 18
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 19 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Em outras palavras, o TR funciona como um contrato em esboço, esboçando as regras do jogo antes que o
+edital seja publicado. É nesse documento que a equipe de planejamento amarra o que o órgão quer, quanto
+pretende gastar, como será feita a entrega e como medirá os resultados.
+Vale observar, contudo, que o artigo também abre espaço para decisões estratégicas. Os §§ 2º e 3º permitem
+avaliar se vale a pena parcelar a solução, permitir consórcios ou subcontratações, ou separar itens em
+licitações distintas.
+Por exemplo, em uma contratação ampla de infraestrutura de TIC, o órgão pode decidir parcelar
+a solução em lotes distintos: um lote para aquisição de equipamentos, outro para licenças de
+software, outro para serviços de instalação e outro para suporte técnico continuado. Essa divisão
+pode aumentar a competitividade, pois permite que empresas especializadas em cada segmento
+participem da disputa, em vez de restringir a licitação a grandes fornecedores capazes de
+entregar tudo de uma só vez.
+Em outro cenário, a Administração pode admitir consórcio quando a solução exigir competências
+complementares, como desenvolvimento de sistema, hospedagem em nuvem, segurança da
+informação e migração de dados legados. Também pode autorizar subcontratação de atividades
+acessórias, como treinamento de usuários ou atendimento de primeiro nível, desde que mantida
+a responsabilidade da contratada principal.
+Por outro lado, se a integração entre os componentes for muito sensível, como ocorre em
+sistemas críticos de arrecadação, segurança pública ou prontuário eletrônico, pode ser
+tecnicamente mais adequado evitar o parcelamento excessivo, para reduzir riscos de
+incompatibilidade, falhas de coordenação e disputas de responsabilidade entre fornecedores.
+A escolha entre dividir, agrupar, admitir consórcio ou permitir subcontratação não deve ser
+automática: precisa decorrer de análise técnica, econômica e operacional, demonstrando qual
+arranjo melhor atende ao interesse público.
+O § 4º reforça a exigência de transparência nas licitações por preço global, determinando que cada serviço
+ou produto esteja discriminado com valor individual. Isso evita distorções e facilita o controle, especialmente
+quando há aplicação de margens de preferência para produtos nacionais.
+Outro ponto interessante está no § 5º: a possibilidade de consulta ou audiência pública sobre o termo de
+referência. Essa abertura é uma tendência positiva no campo das contratações públicas, porque ouvir o
+mercado e a sociedade antes de lançar um edital pode ajudar a corrigir falhas de especificação ou de
+viabilidade.
+Por fim, o § 6º trata da assinatura e aprovação do TR, que devem passar pela Equipe de Planejamento e pela
+autoridade máxima da área de TIC, consolidando o controle técnico.
+17
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 19
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 20 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Art. 13 – A definição do objeto
+O texto exige que a descrição do objeto seja precisa, suficiente e clara, vedando tanto o excesso de detalhes
+quanto a falta deles. O desafio é encontrar o ponto de equilíbrio, ou seja, especificar o bastante para garantir
+qualidade, mas sem restringir indevidamente a competição.
+Imagine uma licitação para aquisição de notebooks. Especificar “notebook com 16 GB de RAM e processador
+i7” é razoável. Mas exigir “marca X, modelo Y, cor prata” já se torna restritivo. O artigo 13 combate
+justamente esse tipo de viés, que, no passado, acabou abrindo brechas para direcionamentos e
+impugnações.
+O parágrafo primeiro apenas remete à Lei nº 14.133/2021, lembrando que os prazos contratuais devem
+respeitar os limites legais. Já o § 2º traz uma inovação relevante, ou seja, contratos de operação continuada
+de sistemas estruturantes de TI (como o SIAFI, o eSocial ou o SEI) podem ter vigência de até 15 anos. Essa
+exceção reconhece a natureza peculiar desses sistemas, essenciais e de longa maturação, em que trocas
+==9c109==
+frequentes de fornecedor poderiam causar prejuízos graves à administração.
+Curiosidade: este que vos escreve (sim, eu mesmo!) já foi Líder de Projeto e Arquiteto Chefe do SIAFI – Sistema
+de Administração Financeira do Governo Federal, algo que me dá muito orgulho.
+(CEBRASPE - 2025 - Especialista em Recursos Minerais (ANM)/Tecnologia da Informação/Ciência de Dados
+(e mais 2 concursos)) Com relação à Lei n.º 14.133/2021 e às Instruções Normativas SGD/ME n.º 94/2022
+e SEGES/ME n.º 65/2021, n.º 58/2022 e n.º 81/2022, julgue o item subsequente. Embora disposto que a
+definição do objeto de contratação deve ser precisa, clara e suficiente, são vedadas especificações
+excessivas, irrelevantes ou desnecessárias que limitem ou frustrem a competição ou a realização do
+fornecimento da solução.
+Comentários:
+Correto. A IN SEGES/ME nº 65/2021 traz exatamente isso: o objeto deve ser bem definido, mas sem exageros.
+Especificações desnecessárias ou excessivas que restrinjam a competição são proibidas — o objetivo é
+garantir que a contratação seja competitiva e eficiente, sem direcionar o resultado.
+Gabarito: Correto
+Art. 14 e 15 – Descrição e Justificativa
+O art. 14 exige que a descrição da solução de TIC considere não apenas o que será entregue, mas todo o ciclo
+de vida do objeto, desde a aquisição até a manutenção, a substituição e o descarte. Isso evita o erro comum
+de planejar apenas a compra, esquecendo a sustentabilidade e o custo de operação.
+Já o art. 15 trata da justificativa para a contratação. A norma exige que se demonstre, de forma clara e
+fundamentada, o alinhamento da contratação com os instrumentos de planejamento (PDTIC, Estratégia de
+Governo Digital, PCA), bem como os benefícios esperados, eficiência, eficácia, efetividade e economicidade.
+18
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 20
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 21 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Art. 16 – Requisitos
+A norma reparte a tarefa de especificação de requisitos entre dois atores: o Integrante Requisitante, que
+entende o negócio e as necessidades da área usuária, e o Integrante Técnico, que domina os aspectos
+tecnológicos.
+Ao Integrante Requisitante, cabe definir os requisitos de negócio, tudo aquilo que traduz o que o órgão
+precisa resolver, sem entrar no “como”. Se o problema é a gestão de processos judiciais, por exemplo, o
+requisito pode ser “disponibilizar consulta eletrônica em tempo real aos magistrados”. Não se fala em
+linguagem de programação ou banco de dados, isso virá depois. Além disso, o requisitante também cuida de
+requisitos legais, sociais, ambientais e de capacitação, refletindo a preocupação de que a tecnologia deve
+ser inclusiva, acessível e sustentável.
+Um ponto interessante são os requisitos de segurança e privacidade, definidos em conjunto com o
+Integrante Técnico (requisitos de LGPD, por exemplo).
+Já o Integrante Técnico assume a parte mais especializada, que são os requisitos tecnológicos. Ele define as
+arquiteturas, padrões de interoperabilidade, linguagens, formas de implantação, garantias, manutenção e
+até os perfis da equipe que executará o serviço.
+A norma ainda exige que ambos garantam alinhamento entre os requisitos de negócio e os tecnológicos
+(parágrafo único). É comum ver contratações em que a área técnica desenvolve um produto excelente, mas
+que não atende às necessidades práticas do usuário. O artigo 16, ao exigir esse diálogo, tenta prevenir
+justamente esse descompasso, aquele clássico caso de “o sistema funciona, mas ninguém usa”.
+Art. 17 – Responsabilidades
+O artigo 17 explicita o papel de cada parte, contratante, contratada e, quando for o caso, o órgão
+gerenciador do registro de preços.
+Do lado da contratante, a lista de deveres é extensa. O órgão público deve, antes de tudo, designar um
+gestor e fiscais, técnico, administrativo e requisitante, cada um com atribuições claras. Além disso, cabe à
+contratante emitir ordens de serviço ou de fornecimento, receber formalmente o objeto, aplicar sanções
+quando necessário e, claro, pagar dentro do prazo.
+Um ponto de destaque é a obrigação de prever que os direitos de propriedade intelectual sobre o que for
+produzido pertençam à Administração. Isso é fundamental em contratações de software. Imagine um
+tribunal que encomenda um sistema de gestão processual e, no fim, descobre que o código-fonte pertence
+à empresa contratada, a cada mudança, seria preciso pagar novamente. A norma evita esse tipo de
+dependência, garantindo que o Estado seja dono daquilo que financia.
+Já a contratada tem deveres igualmente precisos. Deve manter um preposto formalmente designado,
+atender às orientações da fiscalização, reparar danos, manter a equipe técnica habilitada e, quando for o
+caso, fazer a transição contratual, ou seja, entregar ao novo fornecedor tudo o que for necessário para a
+continuidade do serviço.
+19
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 21
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 22 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+O artigo também define as atribuições do órgão gerenciador da ata de registro de preços, figura típica em
+contratações centralizadas. Ele é o mediador entre as partes, responsável por manter o registro atualizado,
+coordenar renegociações e assegurar que a comunicação entre os órgãos participantes funcione de forma
+transparente. É ele quem garante que uma ata nacional, por exemplo, não se torne um instrumento caótico,
+com filas mal geridas ou produtos descontinuados.
+Art. 18 – Modelo de Execução
+O artigo 18 define o Modelo de Execução do Contrato, que nada mais é do que o roteiro operacional da
+contratação. Ele descreve o passo a passo da entrega, os prazos, os responsáveis e as rotinas de
+acompanhamento.
+A norma sugere que o modelo traga rotinas bem definidas, como prazos, locais de entrega, modelos de
+relatórios e procedimentos para o fornecimento da solução. Por exemplo, a falta de um modelo padrão de
+relatório pode fazer com que cada técnico apresente informações de forma diferente, tornando o controle
+praticamente impossível.
+Outro ponto essencial é a forma de pagamento atrelada a resultados. Essa é uma mudança de cultura: a
+Administração deixa de pagar apenas por esforço, horas de trabalho ou postos de serviço, e passa a
+remunerar com base no que foi entregue e aprovado. Essa lógica, mais meritocrática, busca desestimular
+contratos que se eternizam sem gerar valor real.
+Há ainda um cuidado especial com a segurança da informação. O artigo exige a elaboração de dois
+documentos: o Termo de Compromisso de Sigilo, assinado pelo representante da contratada, e o Termo de
+Ciência, assinado por cada profissional que tiver acesso a dados do órgão.
+Saiba Mais: Embora a regra geral seja o pagamento após a liquidação do serviço, a Lei nº
+14.133/2021 (Art. 145) permite o pagamento antecipado em situações excepcionais. No
+contexto de TIC, isso ocorre na contratação de licenciamento na modalidade SaaS
+(Software as a Service) ou subscrições anuais, onde o pagamento à vista no início do
+período de cobertura proporciona descontos significativos em comparação ao pagamento
+mensal, configurando a "sensível economia" exigida pela norma, desde que prevista no
+edital e acompanhada de garantias.
+Art. 19 – Modelo de Gestão
+Se o artigo anterior trata da execução, o artigo 19 cuida da gestão, ou seja, de como o órgão vai garantir que
+o contrato seja bem cumprido.
+O texto propõe uma série de instrumentos para medir desempenho, como critérios de aceitação, métricas,
+indicadores e níveis mínimos de serviço. É o que se vê, por exemplo, em contratos de suporte técnico, onde
+não se mede apenas se o chamado foi atendido, mas em quanto tempo, com que qualidade e quantas vezes
+o problema reapareceu.
+O artigo também prevê procedimentos de teste e inspeção, o equivalente, em TI, ao que uma obra pública
+faz quando inspeciona o concreto antes de liberar o pagamento. São mecanismos para verificar, de maneira
+20
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 22
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 23 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+técnica e documentada, se a solução realmente atende ao que foi contratado. Isso inclui desde listas de
+verificação e roteiros de testes até inspeções presenciais e diligências.
+Outro aspecto sensível é o das glosas e sanções. O texto determina que o pagamento só pode ser reduzido
+ou retido quando a contratada descumprir cláusulas ou não atingir os níveis mínimos de desempenho. Além
+disso, o artigo exige que o contrato detalhe, de forma proporcional, quando aplicar advertências, multas,
+rescisão, suspensão ou declaração de inidoneidade. A intenção é evitar arbitrariedades e, ao mesmo tempo,
+coibir o comportamento negligente.
+Art. 20 – Estimativa de preços
+O artigo 20 trata da estimativa de preços, ou seja, a equipe precisa saber quanto a solução realmente custa
+no mercado, para evitar tanto o superfaturamento quanto o fracasso da licitação por preço irreal.
+A norma exige que o Integrante Técnico, com apoio do Integrante Administrativo, elabore um orçamento
+detalhado, com base em pesquisas de preço, catálogos oficiais e dados de órgãos públicos. O texto também
+faz uma distinção importante: propostas diretas de fornecedores só podem ser usadas como referência em
+último caso, e mediante justificativa. Isso evita manipulações e incentiva o uso de fontes confiáveis, como o
+Painel de Preços ou os Catálogos de Soluções de TIC (PMC-TIC).
+Art. 21 – Orçamento e cronograma
+O artigo 21 completa o raciocínio anterior. De nada adianta estimar o custo se não houver adequação
+orçamentária nem cronograma físico-financeiro.
+Os integrantes requisitante e técnico precisam demonstrar de onde virão os recursos e quando serão
+liberados. O cronograma deve mostrar, de forma didática, as fases de entrega, os marcos de pagamento e o
+impacto de cada etapa no orçamento do órgão. É um instrumento de transparência e, ao mesmo tempo, de
+responsabilidade fiscal.
+Art. 22 – Regimes de execução
+O artigo 22 define os regimes de execução do contrato, isto é, as diferentes formas de estruturar a entrega,
+onde cada modelo serve a um tipo de necessidade.
+A empreitada por preço unitário é indicada quando é possível dividir o objeto em partes mensuráveis (como
+horas de consultoria ou licenças de software). A empreitada por preço global, por outro lado, é o modelo
+clássico: paga-se um valor total pela entrega de um produto ou serviço completo. Já a empreitada integral
+é a mais ampla, englobando desde o projeto até a operação final, como no caso de um grande sistema
+corporativo de gestão pública.
+Os demais regimes, tarefa e fornecimento com serviço associado, são mais específicos e usados em
+situações pontuais, como manutenção técnica ou fornecimento de equipamentos com suporte. O
+importante é escolher o modelo que melhor se ajusta à natureza do objeto, sem engessar o contrato.
+21
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 23
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 24 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Art. 23 – Critérios de julgamento
+Como escolher a proposta vencedora? A norma reafirma os quatro critérios possíveis previstos na Lei
+14.133/2021: menor preço, maior desconto, técnica e preço ou maior retorno econômico.
+A regra geral continua sendo o menor preço, mas o texto reconhece que, em contratações tecnológicas, nem
+sempre o mais barato é o melhor. É por isso que o artigo admite, de forma expressa, o uso do critério de
+técnica e preço para bens e serviços de maior complexidade, desde que haja justificativa. Isso é mais
+relevante em contratações de softwares sob medida, em que a qualidade técnica da proposta pesa mais que
+o custo isolado.
+Outro ponto notável é a preocupação em evitar exigências desnecessárias que restrinjam a competição. A
+norma proíbe, por exemplo, a exigência de certificações específicas emitidas por fabricantes ou de
+atestados de parceria exclusiva, práticas comuns que acabam direcionando o certame.
+(CEBRASPE - 2024 - Auditor de Controle Externo (TCE PR)/Informática) No desenvolvimento dos estudos
+preliminares para a contratação de serviços, identificou-se que o objeto a ser contratado era classificado
+como bens e serviços especiais de tecnologia da informação e comunicação. Deliberou-se, então, que, no
+processo de licitação, seria admitido o julgamento com base em técnica e preço. Conforme a Lei n.º
+14.133/2021 e a Instrução Normativa SGD/ME n.º 94/2022, na situação hipotética apresentada,
+A) deve ser adotado o critério de julgamento baseado em maior retorno econômico, caso os estudos
+preliminares comprovem que haja economia efetivamente obtida na execução do contrato, sendo vedada,
+nesse caso, a celebração de contrato de eficiência.
+B) a adoção do critério de julgamento baseado em técnica e preço é lícita, desde que devidamente justificada
+nos autos.
+C) para se utilizar o critério de julgamento baseado em técnica e preço, faz-se necessário combinar as
+modalidades de licitação pregão e diálogo competitivo, desde que o objeto possua padrões de desempenho
+e qualidade que possam ser objetivamente definidos no edital e, concomitantemente, seja caracterizado
+como inovação tecnológica ou técnica.
+D) a licitação é inexigível, sendo suficiente que o estudo técnico preliminar comprove que o objeto é
+composto de serviços especiais e majoritariamente dependentes de tecnologia sofisticada e de domínio
+restrito.
+E) cabe a dispensa da licitação, sendo suficiente que estudo técnico preliminar demonstre que a avaliação e
+a ponderação da qualidade técnica das propostas dos serviços especiais superam os requisitos mínimos
+relevantes aos fins pretendidos pela administração pública e estabelecidos no edital.
+Comentários:
+(a) Errado. O contrato de eficiência não é vedado nesse contexto — essa alternativa mistura conceitos de
+forma incorreta, criando uma restrição que a lei não prevê; (b) Correto. Para bens e serviços especiais de TIC,
+a IN SGD/ME nº 94/2022 admite o critério técnica e preço, desde que haja justificativa adequada nos autos
+do processo; (c) Errado. Não há essa exigência de combinar pregão com diálogo competitivo para usar técnica
+e preço — a alternativa inventa requisitos que não existem na legislação; (d) Errado. A inexigibilidade tem
+22
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 24
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 25 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+requisitos próprios na Lei nº 14.133/2021 e não se aplica automaticamente só por o objeto envolver
+tecnologia sofisticada; (e) Errado. A dispensa de licitação também tem hipóteses taxativas na lei, e a situação
+descrita não se enquadra em nenhuma delas.
+Gabarito: Letra B
+Art. 24 – Reajuste
+O artigo 24 define o índice de correção monetária aplicável às contratações de TI: o ICTI (Índice de Custos
+de Tecnologia da Informação), calculado pelo IPEA. Essa escolha é coerente porque a inflação de
+equipamentos e serviços tecnológicos não segue a mesma lógica dos índices gerais como o IPCA. O ICTI
+reflete variações específicas do setor, tornando os reajustes mais justos e equilibrados.
+Fase de Seleção do Fornecedor
+Art. 25 – A escolha do fornecedor e as modalidades de licitação
+A fase de Seleção do Fornecedor é o momento em que o planejamento, até então teórico, encontra o
+mercado. É quando o Estado abre as portas para a competição e busca a proposta mais vantajosa,
+observando as regras da Lei nº 14.133/2021. O artigo 25 deixa claro que, nessa etapa, o processo deve seguir
+rigorosamente os procedimentos da nova lei de licitações, que modernizou e unificou os modelos anteriores.
+O ponto mais relevante está no parágrafo único: a obrigatoriedade de utilizar o Pregão para contratações de
+bens e serviços de TI considerados comuns. O termo “comum” aqui não significa banal, mas padronizável,
+ou seja, itens que podem ser comparados objetivamente quanto à qualidade e ao preço. É o caso, por
+exemplo, de licenças de software de prateleira, equipamentos de informática e serviços de suporte técnico
+rotineiro.
+Já o Diálogo Competitivo, mencionado como exceção, é uma modalidade nova e ainda pouco aplicada na
+prática. Ela é indicada para contratações complexas, quando o Estado ainda não sabe exatamente qual
+solução tecnológica precisa, como no desenvolvimento de uma plataforma inovadora ou de um sistema
+integrado entre vários órgãos. Nesses casos, a Administração dialoga com potenciais fornecedores antes de
+definir o objeto da licitação.
+Art. 26 – O início e o fim da seleção
+O artigo 26 estabelece o marco temporal da fase de Seleção do Fornecedor: começa com o
+encaminhamento do Termo de Referência à área de licitações e termina com a publicação do resultado da
+licitação, após adjudicação e homologação.
+Até aqui, o protagonismo era da Equipe de Planejamento da Contratação; a partir deste ponto, o foco se
+desloca para a Área de Licitações, que assume o papel de conduzir o certame. Esse “repasse de bastão” é
+fundamental para que o processo seja linear e sem sobreposição de funções.
+23
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 25
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 26 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Saiba Mais: Nas licitações regidas pela Lei nº 14.133/2021, a regra é a condução pelo
+Agente de Contratação. Todavia, a Administração pode substituí-lo por uma Comissão de
+Contratação quando a licitação envolver bens ou serviços especiais. É fundamental notar
+que essa substituição é motivada pela complexidade técnica do objeto e não pela mera
+presença de consórcios ou previsão de subcontratação, que são estratégias de execução e
+não critérios de definição da autoridade condutora.
+Art. 27 – O papel da Área de Licitações
+O artigo 27 reforça que a Área de Licitações é quem conduz efetivamente todas as etapas dessa fase. Isso
+inclui a publicação do edital, a recepção das propostas, a análise de habilitação e julgamento, além da
+adjudicação e da homologação. É o setor que, na prática, operacionaliza a escolha do fornecedor.
+O parágrafo único traz uma regra de controle financeiro: nas licitações que envolvam itens constantes dos
+Catálogos de Soluções de TIC com Condições Padronizadas (PMC-TIC), a área não pode aceitar preços acima
+do limite estabelecido no catálogo, a não ser em situações excepcionais, e mesmo assim, mediante
+justificativa formal da autoridade máxima da área de TIC.
+Esse cuidado tem uma razão de ser, porque o PMC-TIC funciona como uma espécie de “tabela de referência
+nacional”, garantindo que todos os órgãos comprem dentro de parâmetros razoáveis e evitem sobrepreços.
+Art. 28 – A função da Equipe de Planejamento durante a seleção
+Embora a fase de seleção seja conduzida pela área de licitações, o artigo 28 mostra que o trabalho da Equipe
+de Planejamento da Contratação (EPC) não termina quando o Termo de Referência é enviado. Ela continua
+a participar, agora em um papel mais técnico e consultivo.
+Essa equipe deve analisar as sugestões e questionamentos vindos da área jurídica, da comissão de
+contratação ou dos próprios licitantes, além de auxiliar na análise das propostas e recursos. Esse
+envolvimento garante que as decisões tomadas durante a licitação estejam alinhadas com o que foi
+planejado, e não distorçam a intenção original da contratação.
+A norma também menciona a verificação de amostras, uma prática comum em licitações de bens de TI,
+como equipamentos de rede, periféricos ou cabos ópticos. Nesses casos, a EPC ajuda a avaliar se a amostra
+apresentada realmente atende aos requisitos técnicos.
+Imagine um pregão para aquisição de 1.000 monitores de vídeo. O fornecedor classificado em primeiro lugar
+envia uma amostra. A equipe técnica, com base no TR, verifica resolução, compatibilidade elétrica e
+durabilidade. Se o produto não corresponder às especificações, o fornecedor pode ser desclassificado.
+24
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 26
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 27 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Fase de Gestão do Contrato
+Art. 29 – Gestão do Contrato
+A fase de Gestão do Contrato marca o momento em que o planejamento e a licitação finalmente se tornam
+realidade. É aqui que o contrato “sai do papel” e passa a ser acompanhado em sua execução cotidiana. O
+artigo 29 estabelece a estrutura dessa fase e define quem serão os responsáveis diretos por garantir que a
+Administração receba exatamente o que contratou.
+O primeiro passo é a nomeação do Gestor e da Equipe de Fiscalização do Contrato, composta por diferentes
+perfis de fiscais, técnico, requisitante, administrativo e, se necessário, setorial. O fiscal técnico, por exemplo,
+garante que a solução funcione do ponto de vista tecnológico; o fiscal requisitante verifica se atende às
+necessidades do órgão; o fiscal administrativo cuida da documentação, prazos e pagamentos. Já o fiscal
+setorial atua em unidades descentralizadas, quando o contrato tem abrangência maior.
+Ao separar responsabilidades, a norma evita sobrecarga e reduz o risco de erro ou omissão. Ainda assim, o
+texto é prudente ao permitir que, em casos excepcionais, alguns papéis possam ser acumulados, desde que
+haja justificativa e aprovação formal. Isso reconhece a realidade da administração pública, onde muitas vezes
+o quadro de pessoal é limitado e a especialização, escassa.
+Outro ponto digno de nota é a responsabilidade pessoal dos fiscais e do gestor. Ambos devem ter ciência
+expressa de suas atribuições e não podem recusar o encargo, salvo por motivo devidamente justificado. Ao
+mesmo tempo, o § 8º protege o servidor ao exigir que a administração forneça os meios necessários para
+que ele exerça suas funções.
+Por fim, o § 9º encerra um ciclo: a Equipe de Planejamento da Contratação é automaticamente destituída
+com a assinatura do contrato. A equipe que planejou dá lugar à que executa, porque planejar e fiscalizar são
+papéis distintos, ainda que complementares.
+(CEBRASPE - 2025 - Tecnologista (AEB)/Tecnologia da Informação/Júnior) Assinale a opção que
+corresponde ao papel executado pelo servidor representante da área administrativa, indicado pela
+autoridade competente dessa área para fiscalizar o contrato quanto aos aspectos administrativos, segundo
+a Instrução Normativa SGD/ME n.º 94/2022.
+A) fiscal administrativo do contrato
+B) fiscal técnico do contrato
+C) gestor do contrato
+D) fiscal setorial do contrato
+E) preposto
+Comentários:
+25
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 27
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 28 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+(a) Correto. O fiscal administrativo é exatamente o servidor da área administrativa indicado pela autoridade
+competente para fiscalizar o contrato nos aspectos administrativos, conforme a IN SGD/ME nº 94/2022; (b)
+Errado. O fiscal técnico cuida dos aspectos técnicos do contrato, não dos administrativos; (c) Errado. O gestor
+do contrato coordena e acompanha o contrato de forma geral, não representa especificamente a área
+administrativa; (d) Errado. O fiscal setorial atua em unidades descentralizadas, fiscalizando aspectos técnicos
+em locais específicos; (e) Errado. O preposto é o representante da empresa contratada, não do órgão
+contratante.
+Gabarito: Letra A
+Art. 30 – Garantia de resultados
+O artigo 30 tem como propósito acompanhar e garantir a adequada execução do contrato, ou seja,
+assegurar que o fornecedor entregue o que foi prometido e que o órgão obtenha o resultado esperado.
+Parece óbvio, mas, por muito tempo, a fiscalização se limitava a checar se as entregas estavam completas.
+Hoje, o foco é mais sofisticado: avaliar se o serviço gera valor público, se melhora processos, se reduz custos,
+se resolve o problema que motivou a contratação. Em outras palavras, não basta “cumprir o contrato”; é
+preciso que o contrato cumpra sua função.
+Art. 31 – Alinhamento de expectativas e responsabilidades
+O início do contrato é o momento mais delicado da execução. É quando se alinham as expectativas entre a
+Administração e a contratada, e os papéis são, de fato, postos à prova. O artigo 31 trata desse momento, ao
+exigir a realização de uma reunião inicial, registrada em ata e conduzida pelo gestor do contrato.
+Nessa reunião, o representante legal da contratada apresenta o preposto, ou seja, a pessoa que atuará como
+interlocutor direto com o órgão. Também são entregues os termos de compromisso e ciência sobre sigilo e
+segurança da informação que são essenciais quando se lida com dados sensíveis.
+Além disso, o artigo determina que sejam esclarecidas questões operacionais, administrativas e de gestão,
+algo que evita mal-entendidos posteriores. É o momento de combinar, literalmente, “como o jogo será
+jogado”: como serão feitos os pedidos, como será comprovada a entrega, quem valida, quem paga, e assim
+por diante.
+O dispositivo também prevê que o órgão repasse à contratada conhecimentos necessários à execução do
+contrato e disponibilize, quando for o caso, a infraestrutura necessária. Não é razoável exigir eficiência de
+uma empresa que não recebeu as informações ou o ambiente técnico adequados para trabalhar.
+O parágrafo único simplifica as coisas quando o objeto é apenas o fornecimento de bens de TI, como
+equipamentos, por exemplo. Nesse caso, a reunião inicial é dispensável, já que o processo tende a ser mais
+direto e com menor interação entre as partes.
+26
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 28
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 29 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Art. 32 – Encaminhamento formal de demandas
+Depois de tudo acertado, o contrato começa a “andar” por meio das Ordens de Serviço (OS) ou Ordens de
+Fornecimento de Bens, documentos que formalizam cada solicitação à contratada. O artigo 32 é o detalhe
+desse procedimento.
+Essas ordens devem conter a descrição detalhada do serviço ou bem, o volume estimado, o cronograma de
+execução e a identificação do responsável pela demanda. Em outras palavras, cada ordem é um mini-
+contrato dentro do contrato, com começo, meio e fim bem definidos. Essa formalidade é o que permite
+rastrear o histórico de execução e evitar disputas sobre prazos e escopo.
+Um ponto relevante está no planejamento do encaminhamento das demandas. O parágrafo único exige
+que tudo seja programado dentro do prazo de vigência do contrato. É comum que órgãos deixem pedidos
+para a última hora, sobrecarregando a contratada e comprometendo a qualidade das entregas. A norma,
+portanto, atua preventivamente, impondo uma gestão de prazos mais responsável.
+Art. 33 – Monitoramento e a fiscalização
+O artigo 33 define como o Estado acompanha, registra e corrige o que acontece após a assinatura do
+contrato.
+A fiscalização de um contrato de TI exige atenção a múltiplas dimensões: técnica, administrativa, financeira
+e operacional. Não se trata apenas de “ver se o serviço foi prestado”, mas de observar se foi bem prestado,
+no tempo certo, dentro dos padrões de qualidade, segurança e confidencialidade exigidos.
+O papel do Gestor do Contrato
+O primeiro grupo de responsabilidades recai sobre o Gestor do Contrato, figura central dessa história toda.
+É ele quem articula todas as atividades de acompanhamento, coordena os fiscais e garante que cada
+ocorrência registrada durante a execução seja devidamente tratada.
+O gestor tem um papel mais estratégico do que operacional: ele não está em campo o tempo todo, mas
+precisa ter uma visão panorâmica. Um bom gestor sabe que cada contrato de TI tem suas próprias
+peculiaridades - um serviço em nuvem, por exemplo, demanda um tipo de controle diferente daquele exigido
+na manutenção de um datacenter físico.
+Entre suas funções estão: coordenar as fiscalizações, acompanhar as condições de habilitação da contratada,
+elaborar relatórios periódicos e, ao final, um relatório conclusivo sobre o cumprimento dos objetivos do
+contrato. Esse documento é o que alimenta a memória institucional e permite aprimorar contratações
+futuras.
+O gestor também é responsável por emitir o Termo de Recebimento Definitivo, documento que atesta que
+tudo foi entregue conforme o previsto, e por autorizar o faturamento.
+Vale lembrar que, na administração pública, o gestor não é um executor solitário, pois ele atua dentro de
+uma rede de papéis e controles. E é justamente aí que entram os fiscais, figuras que complementam e dão
+base técnica à gestão.
+27
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 29
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 30 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+A IN 94/2022 inova ao detalhar minuciosamente os deveres de cada fiscal. Isso é um avanço, pois a
+experiência mostra que muitos contratos falham não por má-fé, mas por falta de clareza sobre “quem faz o
+quê”.
+O Fiscal Técnico é, por assim dizer, o “engenheiro de campo” do contrato. Ele confere se os serviços e
+produtos entregues atendem às especificações do termo de referência, aplica listas de verificação e, quando
+necessário, emite notificações para corrigir falhas. É ele quem faz o recebimento provisório, atestando que
+a entrega ocorreu, ainda que sujeita a verificação mais detalhada.
+Na prática, é o fiscal técnico quem enfrenta o dia a dia da execução, lidando com cronogramas,
+acompanhando entregas e precisa ter um olhar clínico para detectar inconformidades que, se passarem
+despercebidas, podem custar caro depois.
+Já o Fiscal Requisitante é a voz da área usuária, a que solicitou a contratação. Ele verifica se o serviço ou
+produto atende à necessidade real do órgão, o que é diferente de verificar apenas a conformidade técnica.
+Um sistema pode estar tecnicamente impecável, mas ser ineficiente para o usuário final.
+O Fiscal Administrativo, por sua vez, é o guardião dos aspectos formais e legais do contrato. Ele confere
+documentação, controla prazos, acompanha pagamentos e verifica a regularidade fiscal e trabalhista da
+contratada.
+Imagine o órgão contratando uma plataforma de atendimento digital ao cidadão, com chat, abertura de
+chamados e acompanhamento de solicitações.
+Ao receber uma nova versão do sistema, o Fiscal Técnico verifica se a solução foi entregue conforme o Termo
+de Referência: testa se o login funciona, se os perfis de acesso foram configurados, se há registro de logs, se
+o tempo de resposta atende ao nível mínimo exigido e se as integrações com outros sistemas estão operando
+corretamente.
+Em seguida, o Fiscal Requisitante, representando a área que usará a solução, avalia se aquilo resolve o
+problema prático que motivou a contratação: se o cidadão consegue abrir uma solicitação sem dificuldade,
+se os servidores conseguem acompanhar os chamados, se os relatórios ajudam a gestão e se o fluxo de
+atendimento ficou realmente mais eficiente.
+Paralelamente, o Fiscal Administrativo confere se a contratada apresentou a documentação exigida, se os
+prazos contratuais foram cumpridos, se a nota fiscal corresponde ao que foi efetivamente entregue, se há
+regularidade fiscal e trabalhista e se o pagamento pode seguir.
+Assim, a mesma entrega é examinada por três ângulos complementares: o técnico verifica a conformidade
+da solução, o requisitante verifica a utilidade para o negócio, e o administrativo verifica a regularidade formal
+da execução contratual.
+O parágrafo único diz que, sempre que houver substituição ou inclusão de empregados da contratada, o
+preposto deve entregar os Termos de Ciência assinados pelos novos envolvidos, garantindo que todos
+tenham conhecimento das regras de sigilo e segurança do contrato.
+A cultura da fiscalização
+28
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 30
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 31 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+É importante fazer aqui uma breve digressão. A leitura do artigo 33 pode dar a impressão de que
+o processo é mecanicamente organizado, quase automático. Mas quem vive o cotidiano da
+administração pública sabe que a realidade é mais complexa. Muitos gestores e fiscais acumulam
+funções, lidam com sobrecarga e com a ausência de capacitação específica para exercer essas
+atribuições.
+A IN 94/2022 tenta, com esse detalhamento, institucionalizar uma cultura de fiscalização
+sistemática, uma cultura que ainda está em formação. E isso é algo a se valorizar: o normativo
+não apenas distribui tarefas, mas profissionaliza a gestão contratual, exigindo registros,
+relatórios e evidências.
+Um bom exemplo prático é o uso de checklists e sistemas de acompanhamento eletrônico. Esses
+instrumentos tornam a fiscalização menos dependente da memória ou da boa vontade individual
+e mais vinculada a processos objetivos.
+Art. 34 – Transparência
+No caso das contratações de tecnologia da informação, transparência é mais do que uma exigência legal, é
+um instrumento de controle social e de confiança institucional. O artigo 34 traduz esse princípio de forma
+prática, determinando que o órgão ou entidade publique, em site de fácil acesso, documentos-chave do
+processo de contratação.
+O dispositivo lista dois conjuntos de informações obrigatórias: o Estudo Técnico Preliminar (ETP) e o Termo
+de Referência (TR), que devem ser divulgados antes da licitação ou da assinatura do contrato, conforme o
+caso, e o inteiro teor do contrato e seus aditivos, que devem estar disponíveis em até trinta dias após a
+assinatura.
+O cidadão, o órgão de controle ou mesmo outro servidor deve conseguir, sem dificuldade, compreender o
+que foi contratado, por quanto e por quê. O que antes ficava restrito a pastas físicas ou sistemas internos
+agora precisa estar disponível à consulta pública.
+É interessante observar que a norma não se limita à publicação do contrato em si, mas inclui também os
+documentos preparatórios, o ETP e o TR. É nesses documentos que se revelam as motivações, comparações
+e escolhas técnicas que antecedem a licitação. Publicá-los é permitir que a sociedade enxergue o raciocínio
+por trás da decisão pública, e não apenas o resultado final.
+Art. 35 – Transição e o encerramento contratual
+Todo contrato tem um fim, mas a forma como ele termina é tão importante quanto o modo como começou.
+O artigo 35 trata das atividades de transição e encerramento contratual.
+A norma lista uma série de providências que devem ser observadas: manutenção dos recursos necessários à
+continuidade do serviço, entrega da documentação final, transferência de conhecimento, devolução de
+recursos, revogação de acessos, exclusão de caixas postais e outros procedimentos correlatos.
+29
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 31
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 32 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Esses detalhes são importantes para evitar o que se chama de “apagão contratual”. Em tecnologia da
+informação, esse risco é ainda mais grave. Imagine, por exemplo, um sistema essencial ao funcionamento
+de um tribunal ou ministério cuja manutenção depende exclusivamente da contratada. Se o contrato termina
+sem transição adequada, o órgão pode simplesmente perder o controle sobre sua própria infraestrutura, ou,
+em casos extremos, ver dados sensíveis nas mãos erradas.
+A transferência de conhecimento é outro ponto central. É comum que os técnicos terceirizados acumulem
+informações práticas sobre o sistema, suas rotinas e peculiaridades. Se esse conhecimento não é
+devidamente repassado à equipe interna ou à nova contratada, o órgão fica refém da descontinuidade.
+Art. 36 – A prorrogação contratual
+O artigo 36 disciplina um momento específico: a prorrogação do contrato. É nesse ponto que o gestor precisa
+equilibrar conveniência e legalidade. Prorrogar não é um gesto automático, mas um ato administrativo
+fundamentado na manutenção da necessidade, na economicidade e na oportunidade.
+Por isso, o texto exige que o Gestor do Contrato, com base no histórico de gestão, encaminhe a
+documentação necessária com sessenta dias de antecedência. O prazo é generoso justamente para evitar
+decisões apressadas.
+Um dos aspectos mais técnicos, e também mais sensatos, é a exigência de uma nova pesquisa de preços
+antes da prorrogação. A lógica é simples: o que era vantajoso há um ou dois anos pode não ser mais hoje. O
+Fiscal Técnico, com apoio do Fiscal Administrativo, deve realizar essa pesquisa conforme as regras da IN
+SEGES nº 65/2021, garantindo que o valor do contrato continue compatível com o mercado.
+Além disso, há um cuidado especial com as soluções padronizadas incluídas nos Catálogos de Soluções de
+TIC (PMC-TIC). Se o valor contratado estiver acima do preço máximo permitido, é obrigatória a renegociação.
+Caso a contratada não aceite os novos limites, o contrato não pode ser prorrogado, a menos que haja
+justificativa formal demonstrando vantagem real para a Administração.
+Art. 37 – Legado Digital
+O artigo 37 trata do legado digital das contratações de desenvolvimento de software. Ele determina que os
+produtos resultantes desses serviços sejam catalogados e observem os normativos do Órgão Central do SISP
+sobre a disponibilização de software público.
+Isso significa que o Estado brasileiro deve preservar o conhecimento e o investimento produzidos em cada
+contratação de software, evitando o desperdício e estimulando o reaproveitamento de soluções por outros
+órgãos.
+Essa diretriz tem um componente cultural forte. Por muito tempo, cada órgão desenvolvia seus sistemas de
+forma isolada, o que resultava em duplicidade de esforços e gastos. Dois tribunais, por exemplo, contratavam
+sistemas diferentes para gerenciar processos semelhantes. Ao exigir a catalogação e o compartilhamento, a
+norma busca consolidar um ecossistema de governo digital cooperativo, onde o conhecimento é patrimônio
+coletivo, não ativo privado.
+30
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 32
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 33 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Gerenciamento de Riscos
+Art. 38 – O gerenciamento de riscos
+O artigo 38 deixa evidente que o gerenciamento de riscos deve estar integrao à Política de Gestão de Riscos
+do órgão, conforme as diretrizes da Instrução Normativa Conjunta MP/CGU nº 1, de 2016.
+Em linhas simples, gerenciar riscos é agir preventivamente. É identificar o que pode dar errado, avaliar a
+probabilidade de que isso ocorra, medir o impacto potencial e planejar respostas antes que o problema se
+concretize.
+O Mapa de Gerenciamento de Riscos
+O artigo introduz uma ferramenta fundamental: o Mapa de Gerenciamento de Riscos. Esse mapa é um
+documento dinâmico, que acompanha toda a vida do contrato e deve registrar os riscos identificados, as
+estratégias de mitigação e a evolução do tratamento dado a cada um deles.
+Durante a fase de planejamento, a Equipe de Planejamento da Contratação é responsável por elaborar
+esse mapa inicial. É o momento de pensar em perguntas como:
+• “E se o fornecedor atrasar a entrega?”
+• “E se a tecnologia escolhida se tornar obsoleta antes do prazo contratual?”
+• “E se houver falhas de segurança ou perda de dados?”
+O mapa serve exatamente para antecipar cenários e prever respostas, como exigir garantias contratuais,
+criar planos de contingência ou definir critérios técnicos mais rigorosos.
+O parágrafo primeiro detalha as etapas: identificação e análise dos riscos, avaliação das respostas conforme
+o apetite ao risco do órgão (um conceito que poderia ser traduzido como “o quanto de incerteza o órgão
+está disposto a tolerar”) e registro das ações de tratamento.
+Atualização constante
+O texto é cuidadoso ao prever que o mapa não deve ser estático. Durante a fase de seleção do fornecedor,
+o Integrante Administrativo, com o apoio dos demais integrantes, deve revisá-lo e atualizá-lo. É um
+momento sensível, pois a licitação traz novos tipos de risco, impugnações, falhas na condução do certame,
+desclassificações injustificadas, entre outros.
+Mas o trabalho mais intenso vem na fase de gestão do contrato, quando o Gestor e a Equipe de Fiscalização
+devem manter o mapa em atualização contínua, pois o dia-a-dia pode revelar novos riscos.
+A norma é precisa ao determinar que, nessa etapa, devem ser reavaliados os riscos anteriores e
+identificados novos riscos, porque o cenário tecnológico e institucional muda o tempo todo. Um sistema
+31
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 33
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 34 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+que parecia seguro em janeiro pode se tornar vulnerável em julho, por exemplo, diante de uma nova
+regulamentação de segurança cibernética ou de uma falha descoberta em um software.
+Registro documental
+O artigo também determina momentos específicos em que o mapa deve ser anexado aos autos: ao final do
+Termo de Referência, ao término da fase de seleção, anualmente durante a execução, e sempre que ocorrer
+um evento relevante. Essa exigência tem como propósito criar rastreabilidade.
+Em eventual auditoria, o gestor não poderá alegar que “não sabia do risco”; o mapa, devidamente assinado
+e atualizado, comprova que havia ciência, análise e decisão sobre cada ponto crítico. Esse registro não serve
+apenas para se proteger de questionamentos, mas também para aprimorar a gestão pública. Quando um
+órgão acumula mapas de risco de contratações anteriores, passa a identificar padrões e a prevenir problemas
+de forma mais inteligente.
+Vale notar ainda que o artigo exige assinaturas diferentes conforme a fase: a equipe de planejamento e
+seleção assina nas etapas iniciais, enquanto a equipe de fiscalização e o gestor assumem a responsabilidade
+na fase de execução.
+Por fim, o parágrafo sexto estabelece que as informações do mapa podem servir de insumo para a Matriz de
+Alocação de Riscos, prevista na Lei nº 14.133/2021. Essa matriz define quem, contratante ou contratado,
+assume cada risco, e sob quais condições haverá compensação ou reequilíbrio contratual.
+(CEBRASPE - 2024 - Analista em Ciência e Tecnologia (CAPES)/Informática) A respeito de gerenciamento de
+risco nas contratações de TI, julgue o item que se segue. A matriz de riscos é cláusula contratual que tem
+por objetivo atribuir responsabilidades às partes pelos riscos relacionados a eventos supervenientes à
+contratação, enquanto o mapa de gerenciamento de riscos é um instrumento de registro e comunicação
+da atividade de gerenciamento de riscos ao longo de todas as fases de contratação.
+Comentários:
+Correto. A matriz de riscos é mesmo uma cláusula contratual que distribui responsabilidades entre as partes
+por eventos supervenientes. Já o mapa de gerenciamento de riscos funciona como um instrumento de
+registro e comunicação, acompanhando todas as fases da contratação — do planejamento à execução.
+Gabarito: Correto
+Disposições Finais
+Art. 39 – Os casos omissos e o papel do Órgão Central do SISP
+O artigo 39 diz que eventuais lacunas ou dúvidas de interpretação sobre a norma serão resolvidas pelo Órgão
+Central do SISP, hoje vinculado à Secretaria de Governo Digital (SGD).
+32
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 34
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 35 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Vale destacar que o SISP, Sistema de Administração dos Recursos de Tecnologia da Informação, é uma rede
+complexa, que abrange centenas de órgãos federais. Se cada um resolvesse interpretar a norma de modo
+autônomo, o resultado seria o caos. Por isso, o artigo reforça o caráter coordenador do órgão central,
+inclusive autorizando-o a expedir normas complementares e publicar informações eletrônicas para orientar
+a prática dos órgãos subordinados.
+Art. 40 – Catálogo de Soluções de TIC e o PMC-TIC
+Em essência, o catálogo de soluções é uma base de dados pública e atualizada, mantida pelo Órgão Central
+do SISP, que reúne soluções tecnológicas previamente padronizadas, com suas especificações técnicas,
+condições contratuais e, talvez o mais importante, um preço máximo de compra (PMC-TIC).
+Esse catálogo tem dupla função. De um lado, promove padronização técnica, impedindo que cada órgão
+reinvente a roda a cada contratação. De outro, atua como instrumento de controle econômico, evitando
+que diferentes órgãos paguem valores muito distintos por soluções equivalentes.
+O parágrafo primeiro é claro: o PMC-TIC deve ser usado como valor máximo de referência durante o
+planejamento e antes de qualquer prorrogação contratual. Isso evita superfaturamentos e garante que o
+Estado atue como comprador racional.
+Outro ponto interessante está no parágrafo terceiro, que autoriza o SISP a celebrar acordos corporativos
+com fabricantes. É uma estratégia inteligente: ao negociar de forma centralizada com grandes fornecedores
+(como empresas de software ou de nuvem), o governo obtém melhores condições comerciais e reduz a
+fragmentação das compras públicas. Esses acordos, uma vez firmados, tornam-se vinculantes, ou seja, todos
+os órgãos devem segui-los.
+Mas, como o próprio artigo antecipa, nem sempre haverá acordo com o fabricante. Nesses casos, o SISP
+pode agir unilateralmente, construindo os catálogos a partir de pesquisas de mercado e contratações
+anteriores.
+Art. 41 – O poder normativo e orientador do SISP
+O artigo 41 reforça a autoridade do Órgão Central do SISP para definir políticas, diretrizes e supervisionar
+as atividades de gestão de recursos de TIC no âmbito do Poder Executivo Federal.
+Esse poder não é apenas administrativo, ele é também normativo e estratégico. Significa que o SISP não se
+limita a interpretar regras, mas pode criar políticas públicas voltadas à transformação digital, à
+interoperabilidade de sistemas, à segurança da informação e à governança de dados.
+Art. 42 – Aplicação subsidiária e o equilíbrio entre normas
+O artigo 42 determina que, de forma subsidiária, aplicam-se às contratações de TIC as regras do SISG (Sistema
+de Serviços Gerais), especificamente aquelas que tratam da execução indireta de serviços.
+33
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 35
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 36 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Em outras palavras, quando a IN 94/2022 não tratar de determinado aspecto, e apenas nesse caso, o gestor
+pode recorrer ao regulamento geral do SISG. No entanto, há uma ressalva importante: essa aplicação não
+pode contrariar a Instrução Normativa do SISP nem substituir suas disposições.
+O parágrafo único deixa isso ainda mais claro ao afirmar que não há aplicação subsidiária quando existir
+tratamento específico em normas, guias ou modelos do SISP.
+Art. 43 – O apoio das áreas de Compras, Licitações e Contratos
+Por fim, o artigo 43 afirma que as áreas de Compras, Licitações e Contratos devem apoiar as atividades de
+contratação de TIC, dentro de suas atribuições regimentais.
+Isso pode soar óbvio, mas quem conhece o funcionamento da máquina pública sabe que, na prática, há uma
+tensão frequente entre as áreas técnicas de TI e as áreas administrativas. O artigo tenta reduzir essa distância
+institucional, reconhecendo que o sucesso de uma contratação tecnológica depende tanto da precisão
+técnica quanto da conformidade processual.
+Pessoal, chegamos ao fim dos artigos principais da IN. Na próxima seção, trazemos um pequeno resumo do
+Anexo I, que às vezes cai em prova. Como a aula já está extensa, vamos adotar um formato esquematizado,
+otimizado para o seu estudo e revisões, ok?
+Antes, fique com essa tabela que resume vários termos que vimos ao longo de nossa aula:
+Termo Definição
+Integrante Técnico Servidor representante da Área de TIC na Equipe de Planejamento da Contratação,
+indicado pela autoridade competente dessa área. Atua no planejamento sob a
+perspectiva técnica da solução de TIC.
+Integrante Servidor representante da Área Administrativa na Equipe de Planejamento da
+Administrativo Contratação, indicado pela autoridade competente dessa área. Atua nos aspectos
+administrativos, processuais e de contratação.
+Integrante Servidor representante da Área Requisitante da solução na Equipe de Planejamento
+Requisitante da Contratação. Atua para traduzir a necessidade de negócio que justifica a
+contratação.
+Fiscal Técnico do Servidor representante da Área de TIC, indicado para fiscalizar tecnicamente o
+Contrato contrato, verificando se a execução atende às especificações técnicas da solução
+contratada.
+Fiscal Servidor representante da Área Administrativa, indicado para fiscalizar o contrato
+Administrativo do quanto aos aspectos administrativos, como prazos, documentação, habilitação,
+Contrato garantias, pagamentos, glosas e regularidade da contratada.
+Fiscal Requisitante Servidor representante da Área Requisitante da solução, indicado para fiscalizar o
+do Contrato contrato sob o ponto de vista de negócio e funcional da solução de TIC, verificando
+se a entrega atende à necessidade que motivou a contratação.
+Fiscal Setorial do Servidor representante de setores distintos ou de unidades desconcentradas do
+Contrato órgão ou entidade, indicado, quando necessário, para acompanhar a execução do
+contrato em aspectos técnicos ou administrativos.
+34
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 36
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 37 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Preposto Representante formalmente indicado pela contratada para atuar como seu
+interlocutor junto à Administração durante a execução contratual. É responsável por
+receber comunicações, tratar demandas operacionais, acompanhar a execução do
+contrato pelo lado da contratada e viabilizar providências necessárias ao
+cumprimento das obrigações assumidas.
+Gestor do Servidor designado para coordenar as atividades de gestão e fiscalização da
+Contrato execução contratual. Atua de forma mais ampla que os fiscais, articulando os
+diferentes responsáveis, acompanhando a execução do contrato, tratando
+ocorrências relevantes e adotando providências para assegurar o cumprimento das
+obrigações pactuadas.
+DFD Na terminologia atual da IN 94/2022, corresponde ao Documento de Formalização
+da Demanda — DFD: documento que detalha a necessidade da Área Requisitante a
+ser atendida pela contratação.
+ETP Estudo Técnico Preliminar: documento da primeira etapa do planejamento que
+caracteriza o interesse público envolvido, avalia a melhor solução e serve de base
+para a elaboração do Termo de Referência, caso se conclua pela viabilidade da
+contratação.
+TR Termo de Referência: artefato que consolida as condições da contratação, incluindo
+objeto, requisitos, critérios de aceitação, modelo de execução, modelo de gestão,
+obrigações, estimativas e demais elementos necessários à seleção do fornecedor e
+à futura execução contratual.
+OS Ordem de Serviço ou Ordem de Fornecimento de Bens: documento utilizado para
+solicitar formalmente à contratada a prestação de serviços ou o fornecimento de
+bens relativos ao objeto do contrato.
+TRP Termo de Recebimento Provisório: termo detalhado que declara que os serviços
+foram prestados ou declaração sumária de que as compras foram entregues, ainda
+com verificação posterior de conformidade com as exigências contratuais.
+TRD Termo de Recebimento Definitivo: termo detalhado que comprova o atendimento
+das exigências contratuais, formalizando o recebimento definitivo do objeto após a
+verificação de conformidade.
+ANEXO I - Diretrizes específicas de planejamento da contratação
+1. Contratação de licenciamento de software e serviços agregados
+Definições:
+Licenciamento de software é qualquer forma de aquisição de direitos de uso do software, seja por tempo
+indeterminado (licença perpétua), seja por cessão temporária de direito de uso (locação ou subscrição).
+Serviços agregados são serviços ligados ao licenciamento, como atualização de versão, manutenção e
+suporte técnico.
+35
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 37
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 38 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Na especificação dos requisitos, deve-se:
+• Alinhar a aquisição de licenças às necessidades do órgão, evitando gastos com produtos e serviços não
+utilizados;
+• Avaliar a real necessidade de contratar serviços agregados;
+• Prospectar alternativas junto a diferentes fabricantes e viabilizar a participação de revendedores distintos.
+No Estudo Técnico Preliminar (ETP), deve-se:
+• Definir ações para reduzir a dependência tecnológica (padrões abertos ou comuns de mercado e
+funcionalidades de migração);
+• Comparar o custo de manter a solução atual com o de substituí-la por outra semelhante, incluindo custos
+indiretos (migração de dados, novos equipamentos, implantação e treinamento);
+• Garantir compatibilidade com produtos alternativos, não aceitando condicionar o fornecimento a uma
+solução específica;
+• Avaliar permitir que empresas concorrentes disputem o serviço de suporte técnico;
+• Avaliar o custo-benefício de contratar suporte técnico e/ou atualização de versões: ambos, só um deles,
+ou nenhum.
+Vedações:
+O volume de licenças e serviços deve refletir a necessidade do órgão. É vedado incluir cláusula que, direta
+ou indiretamente:
+• Permita cobrança retroativa de suporte técnico/atualização referente a período em que o órgão ficou sem
+cobertura contratual;
+• Permita cobrança para reativação de serviços agregados;
+• Permita cobrança por correção de erros, que deve ser feita sem ônus durante a validade técnica do
+software (Cap. III da Lei nº 9.609/1998); se o erro for corrigido em versão posterior, essa versão também é
+fornecida sem ônus;
+• Exija a contratação conjugada de suporte técnico e atualização de versões quando não houver necessidade
+de ambos.
+Demais regras:
+• A demanda de licenças e serviços deve ser gradual, seguindo cronograma de implantação, pagando-se
+apenas o que for demandado, fornecido e efetivamente implantado;
+36
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 38
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 39 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+• Exigir das licitantes declaração de não ocorrência de registro de oportunidade, para garantir a
+competitividade (art. 5º da Lei nº 14.133/2021);
+• Compatibilizar prazos e níveis de serviço com as condições do fabricante, mesmo ao contratar
+revendedores.
+2. Contratação de solução de autenticação para serviços públicos digitais
+É vedada a contratação de soluções de autenticação em aplicações destinadas a serviços públicos digitais,
+salvo com autorização prévia do Órgão Central do SISP. (O ideal é usar o Gov.Br).
+3. Contratação de serviços de desenvolvimento, sustentação e
+manutenção de software
+É vedado usar os serviços contratados para desenvolver software de atividade-meio, salvo autorização do
+Órgão Central do SISP ou do órgão central do respectivo sistema estruturador.
+Software de atividade-meio são os de apoio à gestão ou administração operacional (RH, ponto eletrônico,
+portaria, biblioteca, almoxarifado, patrimônio, contratos, frotas, gestão eletrônica de documentos) que não
+atendem à área finalística (políticas públicas ou programas temáticos).
+Demais regras:
+• Pagamento por resultados e produtos entregues: todas as atividades do ciclo de vida (inclusive
+levantamento de requisitos e reuniões) já estão na métrica e não se pagam à parte, exceto se o órgão
+interromper o projeto;
+• O edital pode fixar patamar de preço para presunção de inexequibilidade, com base em pesquisa de
+mercado e de contratações similares;
+• Os direitos sobre softwares desenvolvidos no SISP (por relação contratual ou vínculo trabalhista)
+pertencem ao órgão/entidade contratante, salvo disposição expressa em contrário (art. 4º da Lei nº
+9.609/1998);
+• É vedado a agentes públicos ou terceiros apropriarem-se comercialmente desses softwares;
+• Observar integralmente a Portaria STI/MP nº 46/2016 na cessão, acesso e uso de qualquer Software de
+Governo ou Software Público Brasileiro.
+4. Contratação de infraestrutura de centro de dados, serviços em nuvem,
+sala-cofre e sala segura
+"Nuvem primeiro": para criar, ampliar ou renovar infraestrutura de centro de dados, o órgão deve contratar
+serviços de computação em nuvem, salvo quando a inviabilidade for demonstrada em ETP.
+37
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 39
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 40 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+(CEBRASPE - 2025 - Gestor de Apoio às Atividades Policiais Civis (PC DF)/Analista de Informática/Banco de
+Dados (e mais 1 concurso)) Julgue o item a seguir, com base na Instrução Normativa SGD/SEDGG/ME n.º
+94/2022, que dispõe sobre o processo de contratação de soluções de TIC. Os órgãos e as entidades que
+necessitem renovar uma infraestrutura de centro de dados deverão fazê-lo por meio da contratação de
+serviços de computação em nuvem, a não ser que um estudo técnico preliminar da contratação demonstre
+sua inviabilidade.
+Comentários:
+Correto. A IN SGD/SEDGG/ME nº 94/2022 estabelece justamente isso: órgãos que precisem renovar
+infraestrutura de data center devem migrar para nuvem, salvo se o Estudo Técnico Preliminar (ETP)
+comprovar que essa solução é inviável. É a chamada política "cloud first"!
+Gabarito: Correto
+As contratações em nuvem seguem as normas do GSI/PR e devem:
+• Exigir, com justificativa prévia na assinatura do contrato, que fornecedores privados possuam certificações
+de segurança da informação aplicáveis ao objeto e demais requisitos de mitigação de risco;
+• Assegurar, por cláusula contratual, a portabilidade de dados e softwares e a disponibilidade das
+informações para transferência de localização em prazo adequado.
+É vedada a criação ou ampliação de salas-cofre e salas seguras, salvo com autorização prévia do Órgão
+Central do SISP.
+Sala segura é sistema modular de painéis remontáveis, ambiente autoportante e estanque para proteção
+física de hardware, construído dentro da edificação e podendo ser remontado em outro local; inclui
+infraestrutura elétrica, climatização, monitoramento ambiental e detecção/alarme de incêndio.
+Sala-cofre é sala segura certificada pela norma ABNT NBR 15.247, ou pela EN 1047-2, ou por normas similares
+reconhecidas por órgãos acreditadores internacionais.
+• Na manutenção de sala-cofre, não se pode exigir exclusivamente a ABNT NBR 15.247: aceitam-se
+certificados de outras entidades credenciadas no Inmetro ou equivalentes.
+5. Contratação de empresas públicas de tecnologia da informação e
+comunicação
+Ao contratar empresas públicas de TIC, o órgão deve solicitar, junto com a proposta comercial, os
+demonstrativos de formação de preços de cada serviço e sistema, detalhados a ponto de identificar os
+insumos (recursos produtivos), com suas quantidades e custos.
+O Órgão Central do SISP pode expedir guia, manual ou modelos com os procedimentos e requisitos mínimos
+para isso.
+38
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 40
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 41 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+6. Contratação de serviços de desenvolvimento, sustentação e
+manutenção de portais na internet
+É vedada a contratação ou prorrogação de contratos de desenvolvimento, hospedagem, sustentação ou
+manutenção de portais na internet com informações institucionais, notícias ou serviços do Governo federal,
+salvo autorização do Órgão Central do SISP (art. 4º, §2º do Decreto nº 9.756/2019).
+São portais: portais institucionais (cgu.gov.br, anatel.gov.br, tesouro.gov.br), de programas e projetos
+(inova.gov.br), de notícias (brasil.gov.br) e de serviços públicos.
+Não são portais (a regra não se aplica): sítios de sistemas (scdp.gov.br), domínios mil.br (fab.mil.br), portais
+de instituições de ensino (unila.edu.br, unirio.br) e a contratação de informações produzidas pela iniciativa
+privada (mailing, conteúdo de terceiros).
+7. Requisitos e obrigações quanto à segurança da informação e
+privacidade
+O Termo de Referência de soluções de TIC deve conter, no que couber, requisitos e obrigações de Segurança
+da Informação e Privacidade (SIP), empregando o órgão aqueles que forem imprescindíveis, conforme a
+legislação e os riscos.
+A Equipe de Planejamento da Contratação deve considerar aspectos que:
+• Garantam a disponibilidade da solução de TIC;
+• Evitem vazamento de dados e fraudes digitais;
+• Exijam da contratada um processo de gestão de riscos de SIP;
+• Possibilitem a rastreabilidade (trilha de auditoria);
+• Assegurem a continuidade do negócio;
+• Tratem dados pessoais (LGPD – Lei nº 13.709/2018) e informações classificadas;
+• Prevejam auditoria de conformidade dos requisitos de SIP;
+• Assegurem a gestão e o tratamento de incidentes de forma sistematizada;
+• Adotem diretrizes para software seguro;
+• Contemplem gestão de mudanças e gestão de capacidade;
+• Implementem controles criptográficos, logs e políticas de SIP.
+Demais obrigações:
+39
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 41
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 42 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+• Considerar também o Guia de Requisitos e Obrigações de SIP publicado pelo Órgão Central do SISP;
+• Garantir que o contrato preveja sanções administrativas pelo descumprimento de cada requisito de SIP.
+8. Aquisições de ativos de tecnologia da informação e comunicação
+Nas aquisições de bens de TIC, o instrumento convocatório deve prever:
+• Na habilitação, exigência de certificações (ABNT, Inmetro ou entidades credenciadas) que atestem
+segurança do usuário e das instalações, compatibilidade eletromagnética e consumo de energia, como
+requisito de qualificação dos bens;
+• Aceitação de certificações emitidas no Sistema Brasileiro de Avaliação da Conformidade (Inmetro) e por
+organismos por ele acreditados.
+Exceção: em caso de inviabilidade técnica comprovada para obter certificações, ou de bens de elevada
+singularidade e personalização, o órgão pode, de forma justificada, dispensar as certificações.
+Saiba Mais: A IN SLTI nº 01/2010 estabelece critérios de sustentabilidade ambiental na
+aquisição de bens pela Administração Pública Federal. Para ativos de TIC, exige-se que o
+edital preveja que os produtos possuam certificação (como a do Inmetro ou equivalentes
+internacionais) que comprovem o menor impacto ambiental, eficiência energética e a
+ausência de substâncias perigosas na fabricação, alinhando a TI Verde às obrigações legais
+de desenvolvimento sustentável.
+40
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 42
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 43 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Atores e documentos
+Área requisitante demanda; área de TIC avalia viabilidade; área
+administrativa conduz a contratação.
+EPC: integrante técnico, administrativo e requisitante. Fiscalização:
+gestor e fiscais técnico, administrativo, requisitante e setorial. Vedações e limites
+Visão geral
+DFD inicia a demanda; ETP analisa alternativas; TR detalha objeto e
+execução. Não reunir mais de uma solução de TIC em um único contrato.
+Regulamenta contratações de soluções de TIC no âmbito do SISP,
+alinhada à Lei 14.133/2021. PDTIC, PCA, mapa de riscos, matriz de alocação de riscos e PMC-TIC Vedada a contratação de gestão de processos de TIC e de segurança
+estruturam a decisão. da informação; admite-se apoio sob supervisão estatal.
+Processo em três fases: planejamento, seleção do fornecedor e
+gestão do contrato. Quem fornece a solução não pode avaliá-la, mensurá-la ou apoiar sua
+fiscalização.
+Gerenciamento de riscos é transversal a todas as fases.
+Evitar subordinação de empregados, tarefas fora do escopo,
+Baixo valor pode ter dispensa parcial, mas arts. 6º e 24 permanecem
+homem-hora indiscriminada, postos de trabalho e exclusividade
+obrigatórios.
+indevida.
+CONTRATOS DE TIC
+IN 94/2022
+Planejamento - Seleção - Gestão
+Planejamento Gestão do contrato
+Etapas: instituição da EPC, elaboração do ETP e elaboração do TR. Gestor coordena fiscais, acompanha habilitação, emite recebimento
+definitivo e autoriza faturamento.
+DFD traz justificativa, estimativa de custos, quantidades e dependências
+com outras contratações. Fiscal técnico verifica conformidade; requisitante valida utilidade;
+administrativo verifica regularidade formal; setorial atua em unidades
+ETP considera alternativas, padrões de governo, custo total de Seleção do fornecedor
+descentralizadas.
+propriedade e declaração de viabilidade.
+EPC é destituída com a assinatura do contrato: planejar e fiscalizar são
+TR nasce do ETP: requisitos, responsabilidades, execução, gestão, preço, Inicia com o encaminhamento do TR à área de licitações e termina com papéis distintos.
+cronograma, NMS e critérios de aceitação. adjudicação e homologação.
+Há reunião inicial, ordens de serviço, transição contratual, prorrogação
+Pregão é obrigatório para bens e serviços comuns de TIC. com 60 dias e publicação de artefatos.
+Diálogo competitivo é cabível em contratações complexas quando a
+solução ainda precisa ser definida.
+Área de licitações conduz o certame; EPC atua de forma
+técnico-consultiva.
+Pontos de prova
+PDTIC/PCA alinham a contratação; ICTI é o índice de reajuste; PMC-TIC limita preço de itens padronizados; sistemas estruturantes podem alcançar até 15 anos;
+DataPrev (Perfil 6: Gestão de Serviços de TICp)r Godouvteorsn daen sçoaf tew Garees dtãeove dme sTeI r- c2a0ta2l6o g(Padóoss-E cdoimtaol )software público. 43
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 44 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+R - C TI IN 94 2022
+ESUMO ONTRATOS DE E DE
+Visão Geral — IN 94/2022: Contratação de Bens e Serviços de TIC
+A IN 94/2022 regulamenta as contratações de soluções de TIC no âmbito do SISP,
+em conformidade com a Lei 14.133/2021, estruturando o processo em três fases:
+Planejamento da Contratação, Seleção do Fornecedor e Gestão do Contrato,
+com gerenciamento de riscos transversal a todas as fases.
+ Aplica-se aos órgãos e entidades do Sistema de Administração dos Recursos de
+Tecnologia da Informação (SISP)
+ Contratações de baixo valor (art. 75, II, Lei 14.133/2021) podem ser dispensadas
+parcialmente, mas os arts. 6º e 24 permanecem obrigatórios
+ Contratações expressivas ou que gerem atas de registro de preços exigem aval técnico do
+Órgão Central do SISP
+Conceitos Fundamentais — Definições-Chave (Art. 2º)
+Atores do Processo
+ Área Requisitante: unidade que demanda a solução (quem "pede")
+ Área de TIC: setor técnico que avalia viabilidade e acompanha a solução
+ Área Administrativa: conduz os procedimentos de contratação (licitação, contrato)
+ Equipe de Planejamento da Contratação (EPC): grupo multidisciplinar — integrante
+técnico + administrativo + requisitante
+ Equipe de Fiscalização do Contrato: gestor + fiscais técnico, administrativo, requisitante e
+setorial
+ Preposto: representante da contratada, interlocutor com a administração
+Documentos Essenciais
+ DFD (Documento de Formalização da Demanda): primeiro documento formal, descreve a
+necessidade
+ ETP (Estudo Técnico Preliminar): caracteriza o interesse público e avalia alternativas
+ TR (Termo de Referência): especifica o objeto e as condições de execução
+ PDTIC (Plano Diretor de TIC): planejamento estratégico de TI do órgão
+ PCA (Plano de Contratações Anual): consolida todas as contratações previstas para o
+exercício seguinte
+ Mapa de Gerenciamento de Riscos: registro dinâmico dos riscos e suas medidas de
+controle
+1
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 44
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 45 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+ Matriz de Alocação de Riscos: define responsabilidades por cada risco entre contratante e
+contratada
+ PMC-TIC (Preço Máximo de Compra): teto de preço para itens de TIC padronizados no
+Catálogo de Soluções
+Bens e Serviços Comuns de TIC admitem Pregão; Bens e Serviços Especiais (alta
+complexidade/heterogeneidade) exigem descrição técnica detalhada. Sistemas
+Estruturantes (SIAFI, SIAPE, eSocial) podem ter contrato de até 15 anos.
+Vedações e Limites do Objeto (Arts. 3º ao 5º)
+Art. 3º — O que não pode ser contratado
+ Proibido reunir mais de uma solução de TIC em um único contrato
+ Vedada a contratação de gestão de processos de TIC e gestão de segurança da
+informação (funções reservadas ao Estado — Decreto 9.507/2018)
+Exceção: o apoio técnico a essas atividades pode ser contratado, desde que sob
+supervisão exclusiva de servidores públicos — pode contratar o apoio, mas não
+a autoridade.
+Art. 4º — Separação entre executor e avaliador
+ A empresa que fornece a solução não pode ser a mesma que a avalia, mensura ou apoia
+a fiscalização
+ Empresa avaliadora deve assumir responsabilidade civil objetiva, assinar termo de
+confidencialidade e não exercer funções típicas de fiscalização
+Art. 5º — Principais vedações práticas
+ Criar vínculo de subordinação com funcionários da contratada
+ Exigir tarefas fora do escopo do contrato
+ Reembolso de despesas com transporte ou hospedagem do contratado
+ Impor exigências sobre gestão interna da contratada
+ Exigir certificações de fabricantes ou empregados já certificados antes da contratação
+ Uso indiscriminado da métrica homem-hora (preferir modelo por resultados/entregas)
+ Contratações baseadas apenas em postos de trabalho alocados
+ Autodeclarações de exclusividade e critérios técnicos que distorçam a competição
+ Pagamento baseado exclusivamente em reembolso de salários
+2
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 45
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 46 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Programação Estratégica (Arts. 6º e 7º)
+ Toda contratação deve estar alinhada ao PDTIC do órgão (art. 6º, I)
+ Deve estar em consonância com a Estratégia de Governo Digital (art. 6º, II)
+ Serviços digitais devem ser integrados à plataforma gov.br (art. 6º, III)
+ Toda contratação deve constar do PCA (Decreto 10.947/2022) — art. 7º
+As três fases do processo (art. 8º): 1. Planejamento da Contratação → 2. Seleção
+do Fornecedor → 3. Gestão do Contrato. O gerenciamento de riscos é
+transversal a todas as fases.
+Fase 1 — Planejamento da Contratação (Arts. 9º a 24)
+Estrutura do Planejamento (Art. 9º)
+ Três etapas: instituição da EPC → elaboração do ETP → elaboração do TR
+ Obrigatório em todas as modalidades: inexigibilidade, dispensa e adesão a atas
+ Adesão a atas exige justificar compatibilidade com o TR do órgão gerenciador
+ Todos os registros devem ser feitos em meio digital (sistemas da Secretaria de Gestão)
+ ETP dispensa ou faculta em: guerra, calamidade pública, perturbação da ordem ou
+emergência
+Equipe de Planejamento — EPC (Art. 10)
+ Início: área requisitante envia o DFD → área de TIC verifica alinhamento com PDTIC/PCA
+→ área administrativa avalia viabilidade → publica documento instituindo a EPC
+ DFD deve conter: justificativa, estimativa de custos, dimensionamento de quantidades e
+dependências com outras contratações
+Os papéis da EPC não podem ser acumulados, salvo Integrante Requisitante +
+Técnico em casos excepcionais, mediante justificativa e aprovação do Comitê de
+Governança Digital. A autoridade máxima da área de TIC só integra a EPC com
+justificativa formal.
+Estudo Técnico Preliminar — ETP (Art. 11)
+ Elaborado pelos integrantes técnico e requisitante
+ Define necessidades de negócio e tecnológicas, detalhando objeto, requisitos e
+quantidades
+3
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 46
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 47 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+ Analisa alternativas de outros órgãos e do mercado, considerando padrões: ePing, eMAG,
+Design System de Governo
+ Aplica o conceito de custo total de propriedade (TCO): inclui manutenção, treinamento,
+suporte, migração e descarte
+ Contém declaração de viabilidade justificando a solução escolhida
+ Aprovação: integrantes técnico e requisitante + autoridade máxima da área de TIC
+Termo de Referência — TR (Art. 12 e 13)
+ Nasce do ETP e detalha o objeto para execução: descrição, códigos Catmat/Catser,
+requisitos, responsabilidades, modelo de execução, estimativa de preço e cronograma
+ Permite avaliar parcelamento, consórcios, subcontratações e licitações distintas
+ Transparência em licitações por preço global: cada serviço/produto deve ter valor
+individual discriminado ==9c109==
+ Admite consulta ou audiência pública antes do edital
+ Aprovado pela EPC + autoridade máxima da área de TIC
+Contratos de operação continuada de sistemas estruturantes (ex.: SIAFI, eSocial)
+podem ter vigência de até 15 anos — exceção expressa da norma.
+Requisitos (Art. 16)
+ Integrante Requisitante define: requisitos de negócio, legais, sociais, ambientais e de
+capacitação
+ Integrante Técnico define: requisitos tecnológicos — arquitetura, padrões, linguagens,
+implantação, garantias, perfis de equipe
+ Ambos definem em conjunto: requisitos de segurança e privacidade (LGPD)
+ Obrigatório garantir alinhamento entre requisitos de negócio e tecnológicos
+Modelo de Execução (Art. 18) e Gestão (Art. 19)
+ Define prazos, locais de entrega, modelos de relatórios e forma de pagamento por
+resultados
+ Exige: Termo de Compromisso de Sigilo (representante da contratada) + Termo de
+Ciência (cada profissional com acesso a dados)
+ Art. 19: critérios de aceitação, métricas, indicadores, Níveis Mínimos de Serviço (NMS),
+procedimentos de teste e inspeção
+ Glosas e sanções só quando houver descumprimento contratual ou não atingimento dos
+NMS
+4
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 47
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 48 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Estimativa de Preços, Orçamento e Regimes (Arts. 20 a 22)
+ Pesquisa de preços com base em catálogos oficiais e Painel de Preços — propostas de
+fornecedores apenas em último caso, com justificativa
+ PMC-TIC como referência máxima para itens padronizados
+ Cronograma físico-financeiro obrigatório para demonstrar adequação orçamentária
+ Regimes de execução: preço unitário, preço global, empreitada integral, tarefa,
+fornecimento com serviço associado
+Critério de Julgamento e Reajuste (Arts. 23 e 24)
+ Regra geral: menor preço; admite técnica e preço para objetos de maior complexidade,
+com justificativa
+ Proibidas exigências de certificações de fabricantes ou atestados de parceria exclusiva
+ Índice de reajuste: ICTI (Índice de Custos de Tecnologia da Informação — IPEA)
+O ICTI reflete variações específicas do setor de TI, sendo mais adequado que
+índices gerais como o IPCA para contratos de TIC.
+Fase 2 — Seleção do Fornecedor (Arts. 25 a 28)
+ Inicia com o encaminhamento do TR à área de licitações; termina com a adjudicação e
+homologação
+ Pregão obrigatório para bens e serviços de TIC comuns
+ Diálogo Competitivo para contratações complexas em que o Estado ainda não sabe qual
+solução precisa
+ Área de Licitações conduz o certame; não pode aceitar preços acima do PMC-TIC (salvo
+justificativa formal da autoridade de TIC)
+ A EPC permanece ativa em papel técnico-consultivo: analisa questionamentos, sugestões
+jurídicas, recursos e verifica amostras técnicas
+Fase 3 — Gestão do Contrato (Arts. 29 a 37)
+Estrutura da Fiscalização (Art. 29 e 33)
+ Gestor do Contrato: visão estratégica — coordena fiscais, acompanha habilitação da
+contratada, emite Termo de Recebimento Definitivo e autoriza faturamento
+ Fiscal Técnico: conformidade técnica — aplica listas de verificação, emite notificações, faz
+recebimento provisório
+ Fiscal Requisitante: utilidade para o negócio — verifica se a solução atende à necessidade
+real da área usuária
+5
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 48
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 49 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+ Fiscal Administrativo: regularidade formal — documentação, prazos, pagamentos,
+regularidade fiscal e trabalhista da contratada
+ Fiscal Setorial: atua em unidades descentralizadas
+A EPC é automaticamente destituída com a assinatura do contrato (art. 29, §9º).
+Quem planeja não fiscaliza — papéis distintos e complementares.
+Reunião Inicial (Art. 31) e Ordens de Serviço (Art. 32)
+ Reunião inicial obrigatória: apresentação do preposto, entrega dos Termos de
+Compromisso/Ciência de Sigilo, alinhamento operacional
+ Dispensável quando o objeto é apenas fornecimento de bens
+ Ordens de Serviço/Fornecimento: descrevem serviço, volume, cronograma e responsável
+— todas devem ser programadas dentro da vigência contratual
+Transparência, Transição e Prorrogação (Arts. 34 a 36)
+ Publicação obrigatória: ETP e TR antes da licitação; contrato e aditivos em até 30 dias
+após assinatura
+ Encerramento: transferência de conhecimento, entrega de documentação, devolução de
+recursos, revogação de acessos
+ Prorrogação: documentação com 60 dias de antecedência + nova pesquisa de preços (IN
+SEGES 65/2021)
+ Se valor contratado estiver acima do PMC-TIC, renegociação é obrigatória antes da
+prorrogação
+ Art. 37: produtos de desenvolvimento de software devem ser catalogados e
+disponibilizados como software público (reaproveitamento por outros órgãos)
+6
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 49
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 50 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Questões Comentadas
+1. (FGV - 2024 - Auditor de Contas Públicas (CGE PB)/Auditoria de Tecnologia da Informação) A
+Assessoria de Tecnologia da Informação de um órgão da Administração Pública planeja efetuar a
+contratação do serviço de desenvolvimento do novo software para gestão eletrônica de documentos.
+Sendo assim, alinhada à Instrução Normativa SGD/ME nº 94, de 23 de dezembro de 2022, a contratante
+deve:
+a) obter autorização formal do Órgão Central do respectivo sistema estruturado;
+b) elaborar o Estudo Técnico Preliminar a partir da definição do objeto no Termo de Referência;
+c) analisar a capacitação técnica do preposto responsável por acompanhar a execução do contrato;
+d) especificar o Documento de Formalização da Demanda propiciando os meios necessários à fiscalização
+do contrato;
+e) avaliar os riscos com foco na identificação das principais fontes de risco, eventos, suas causas e suas
+consequências potenciais.
+Comentários:
+(a) Correto. A IN SGD/ME nº 94/2022 exige que a contratante obtenha autorização formal do Órgão Central do
+sistema estruturado correspondente antes de contratar serviços de TI. É um passo obrigatório no processo;
+(b) Errado. A lógica é inversa: o ETP vem antes do Termo de Referência, não a partir dele. O ETP subsidia a
+elaboração do TR, e não o contrário;
+(c) Errado. A análise da capacitação técnica do preposto não é uma obrigação prevista nessa etapa pela IN
+94/2022. O preposto é figura da execução contratual, não do planejamento da contratação;
+(d) Errado. O DFD é o ponto de partida da contratação, mas ele não tem como finalidade propiciar meios de
+fiscalização do contrato — isso é papel do Termo de Referência e do plano de fiscalização;
+(e) Errado. Embora a gestão de riscos seja parte do processo, a descrição apresentada foge do escopo
+específico que a IN 94/2022 atribui à contratante nesse contexto, tornando a alternativa inadequada como
+resposta correta.
+Gabarito: Letra A
+2. (FGV - 2024 - Auditor de Contas Públicas (CGE PB)/Auditoria de Tecnologia da Informação) A Equipe
+de Planejamento da Contratação de um órgão da Administração Pública está elaborando o Termo de
+Referência (TR) para contratação dos serviços de manutenção e sustentação para o SISDELTA, um
+sistema digital que já está em produção.
+De acordo com a Instrução Normativa SGD/ME nº 94, de 23 de dezembro de 2022, a Equipe de
+Planejamento da Contratação deve:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 50
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 51 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+a) prever no TR as exigências para que a Administração intervenha, quando necessário, na gestão interna
+de profissional contratado;
+b) indicar à contratada profissionais para executar diretamente o objeto contratado, de forma a garantir o
+padrão de qualidade adotado no desenvolvimento do sistema digital;
+c) exigir que as empresas concorrentes ao processo de contratação apresentem, em seus quadros, as
+certificações e capacidades técnicas de seus funcionários como garantia para efetuar a contratação;
+d) justificar a contratação da solução de Tecnologia da Informação e Comunicação (TIC), alinhando-a ao
+Plano Diretor de Tecnologia da Informação e Comunicação (PDTIC) do órgão ou entidade;
+e) especificar a forma de reembolso das despesas com transporte, hospedagem e outros custos
+operacionais de profissionais da contratada quando acionados em situações para correção de erros críticos
+em ambiente de produção.
+Comentários:
+(a) Errado. A IN SGD/ME nº 94/2022 veda expressamente que a Administração intervenha na gestão interna
+dos profissionais da contratada — isso seria caracterização de vínculo empregatício e fere a lógica da
+terceirização; (b) Errado. Indicar profissionais específicos para executar o contrato também é proibido, pois
+configura direcionamento indevido e interferência na gestão da empresa contratada; (c) Errado. Exigir
+certificações dos funcionários como condição de habilitação fere os princípios da competitividade e isonomia.
+A norma não permite esse tipo de exigência vinculada aos quadros pessoais; (d) Correto. A IN SGD/ME nº
+94/2022 determina que a contratação de soluções de TIC deve ser justificada e alinhada ao PDTIC do órgão.
+Esse alinhamento garante que a contratação faça sentido dentro do planejamento estratégico de TI da
+instituição; (e) Errado. A norma não prevê esse tipo de especificação sobre reembolso de despesas
+operacionais dos profissionais da contratada no Termo de Referência. Isso seria detalhe de gestão interna da
+empresa.
+Gabarito: Letra D
+3. (FGV - 2024 - Auditor de Contas Públicas (CGE PB)/Auditoria de Tecnologia da Informação) Um
+órgão do Poder Executivo Federal, integrante do Sistema de Administração dos Recursos de
+Tecnologia da Informação (Sisp), está trabalhando na elaboração do Termo de Referência com foco na
+contratação do serviço de desenvolvimento de uma solução tecnológica para apoiar sua atividade-fim.
+Com base na Instrução Normativa SGD/ME nº 94, de 23 de dezembro de 2022, é obrigação da
+contratante:
+a) indicar formalmente o gestor técnico que deverá responder pela coordenação técnico-administrativa do
+contrato;
+b) descrever os critérios aplicáveis à fase de Seleção do Fornecedor que será executada após a
+adjudicação e a homologação;
+c) definir a produtividade ou capacidade mínima de fornecimento da solução tecnológica por parte da
+contratada, com base em pesquisas de mercado;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 51
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 52 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+d) explicitar o processo de reparação de quaisquer danos diretamente causados à contratada ou a
+terceiros por culpa ou dolo de seus representantes legais em decorrência da relação contratual;
+e) especificar a forma de compartilhamento, entre contratante e contratada, dos direitos de propriedade
+intelectual e direitos autorais da solução tecnológica sobre os diversos artefatos e produtos produzidos em
+decorrência da relação contratual, incluindo a documentação, os modelos de dados e as bases de dados.
+Comentários:
+(a) Errado. A IN SGD/ME nº 94/2022 não traz essa obrigação ao contratante no Termo de Referência. A
+indicação formal de gestor técnico é uma exigência de outra etapa ou instrumento contratual; (b) Errado. A
+fase de Seleção do Fornecedor ocorre antes da adjudicação e homologação, não depois. Além disso,
+descrevê-la no TR não é obrigação da contratante nesse contexto; (c) Correto. A IN SGD/ME nº 94/2022
+estabelece que é obrigação da contratante definir, com base em pesquisas de mercado, a produtividade ou
+capacidade mínima de fornecimento da solução tecnológica pela contratada. Isso garante parâmetros
+objetivos para medir a entrega; (d) Errado. A reparação de danos causados à contratada é uma obrigação da
+contratante, não uma exigência de explicitação no Termo de Referência como descrito na alternativa; (e)
+Errado. Embora a propriedade intelectual seja tema relevante em contratos de TI, a IN não prevê o
+compartilhamento entre as partes como regra — em geral, os direitos pertencem integralmente à
+Administração Pública.
+Gabarito: Letra C
+4. (FGV - 2024 - Auditor de Contas Públicas (CGE PB)/Auditoria de Tecnologia da Informação) Um
+órgão da Administração Pública Federal direta planeja modernizar seu parque tecnológico, iniciando
+pela substituição de notebooks.
+Considerando a Instrução Normativa SLTI nº 01, de 19 de janeiro de 2010, a equipe de contratação
+pode exigir em edital que os licitantes cumpram o seguinte critério de sustentabilidade ambiental:
+a) os produtos fornecidos devem utilizar materiais que sejam reciclados, reutilizados e biodegradáveis, e
+que reduzam a necessidade de manutenção;
+b) a empresa contratada deve priorizar o emprego de mão de obra, materiais, tecnologias e matérias-
+primas de origem local para construção e manutenção dos bens de informática;
+c) a empresa responsável pela proposta selecionada deverá verificar, antes da assinatura do contrato, a
+disponibilidade e a vantagem de reutilização de bens, por meio de consulta ao fórum eletrônico de materiais
+ociosos;
+d) os novos notebooks devem ter certificação do Instituto Nacional de Metrologia, Normalização e
+Qualidade Industrial (Inmetro) como produto sustentável ou de menor impacto ambiental em relação aos seus
+similares;
+e) os notebooks a serem substituídos e considerados ociosos deverão obedecer à política de inclusão
+digital do Governo Federal, por meio da ação de redistribuição desses notebooks a entidades filantrópicas
+pela empresa contratada.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 52
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 53 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Comentários:
+(a) Errado. A IN SLTI nº 01/2010 não exige que os materiais sejam biodegradáveis ou que reduzam a
+necessidade de manutenção. Essa redação mistura critérios que não constam literalmente na norma; (b)
+Errado. A priorização de mão de obra e materiais de origem local é critério voltado a obras e construções, não
+à aquisição de bens de informática como notebooks; (c) Errado. A consulta sobre reutilização de bens ociosos
+é obrigação da própria Administração antes de licitar, e não da empresa contratada antes de assinar o
+contrato; (d) Correto. A IN SLTI nº 01/2010 prevê expressamente que os bens de informática devem possuir
+certificação do Inmetro como produto sustentável ou de menor impacto ambiental em relação aos seus
+similares. Esse é um critério que pode ser exigido diretamente no edital; (e) Errado. A redistribuição de
+equipamentos ociosos a entidades filantrópicas é responsabilidade da própria Administração Pública, não da
+empresa contratada.
+Gabarito: Letra D
+5. (FGV - 2024 - Auditor de Contas Públicas (CGE PB)/Auditoria de Tecnologia da Informação) A
+Instrução Normativa SGD/ME nº 94, de 23 de dezembro de 2022, especifica as atividades de
+monitoramento e fiscalização da execução do contrato a serem exercidas pelo fiscal técnico do
+contrato, que é o responsável por:
+a) encaminhar formalmente as demandas à contratada;
+b) confeccionar e assinar o Termo de Recebimento Definitivo;
+c) autorizar o faturamento com base nas informações produzidas no Termo de Recebimento Definitivo;
+d) emitir notificações para a correção de rotinas ou de qualquer inexatidão ou irregularidade constatada,
+com a definição de prazo para a correção;
+e) prestar apoio técnico e operacional ao gestor do contrato, com a realização das tarefas referentes ao
+controle dos prazos relacionados ao contrato.
+Comentários:
+(a) Errado. Encaminhar formalmente as demandas à contratada é atribuição do gestor do contrato, não do
+fiscal técnico; (b) Errado. Confeccionar e assinar o Termo de Recebimento Definitivo cabe ao gestor do
+contrato, e não ao fiscal técnico; (c) Errado. Autorizar o faturamento com base no Termo de Recebimento
+Definitivo também é papel do gestor, não do fiscal técnico; (d) Correto. O fiscal técnico é justamente quem
+emite notificações para correção de rotinas ou irregularidades, fixando prazo para a correção, conforme a IN
+SGD/ME nº 94/2022; (e) Errado. Prestar apoio técnico ao gestor e controlar prazos é função do fiscal
+administrativo, não do fiscal técnico.
+Gabarito: Letra D
+6. (FGV - 2024 - Analista Administrativo (DNIT)/Tecnologia da Informação) A Lei nº 14.133/2021,
+conhecida como Lei de Licitações e Contratos Administrativos, juntamente com a Instrução Normativa
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 53
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 54 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+(IN) SGD/ME nº 94/2022, estabelecem as diretrizes para a contratação de bens e serviços relacionados
+à Tecnologia da Informação e Comunicação – TIC.
+Entre as opções de contratação permitidas por essas normas, está incluída a seguinte possibilidade:
+a) Empreitada por Preço Unitário, que representa a contratação de empreendimento em sua integralidade,
+compreendida a totalidade das etapas de serviços e instalações necessárias, sob inteira responsabilidade do
+contratado.
+b) Empreitada Integral, que representa regime de contratação em que, além do fornecimento do objeto, o
+contratado responsabiliza-se por sua operação, manutenção ou ambas, por tempo determinado.
+c) Adoção do critério de julgamento baseado em Técnica e Preço para contratação de bens e serviços
+especiais de tecnologia da informação e comunicação, desde que devidamente justificado nos autos.
+d) Utilização da modalidade Pregão para as contratações de que trata a Instrução Normativa sempre que a
+solução de TIC for enquadrada como bem ou serviço de alta complexidade.
+e) O emprego do Diálogo Competitivo será obrigatório sempre que a solução de TIC for enquadrada como
+bem ou serviço comum.
+Comentários:
+(a) Errado. Essa definição na verdade corresponde à Empreitada Integral, não à Empreitada por Preço
+Unitário. Há uma troca de conceitos aqui;
+(b) Errado. Essa descrição se encaixa no regime de Contratação Integrada e Sustentável ou de fornecimento
+com operação, não na Empreitada Integral como descrita;
+(c) Correto. A IN SGD/ME nº 94/2022 permite o uso do critério Técnica e Preço para bens e serviços
+especiais de TIC, desde que haja justificativa nos autos — exatamente o que a alternativa diz;
+(d) Errado. O Pregão é usado para bens e serviços comuns, não para soluções de alta complexidade.
+Inverteu a lógica aqui;
+(e) Errado. O Diálogo Competitivo não é obrigatório para bens e serviços comuns — na verdade, é uma
+modalidade voltada para contratações complexas e inovadoras, onde o mercado ajuda a construir a solução.
+Gabarito: Letra C
+7. (FGV - 2024 - Analista Administrativo (DNIT)/Tecnologia da Informação) As contratações de soluções
+de Tecnologia da Informação e Comunicação (TIC) pelos órgãos e entidades integrantes do Sistema de
+Administração dos Recursos de Tecnologia da Informação (SISP) são disciplinadas pela IN SGD/ME nº
+94, de 2022.
+Relacione os tipos de fiscais dos contratos às respectivas definições.
+1. Fiscal Técnico do Contrato
+2. Fiscal Administrativo do Contrato
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 54
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 55 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+3. Fiscal Requisitante do Contrato
+4. Fiscal Setorial do Contrato
+( ) Servidor que fiscaliza o contrato quanto aos aspectos administrativos;
+( ) Servidor acompanha a execução do contrato nos aspectos técnicos ou administrativos;
+( ) Servidor que fiscaliza o contrato do ponto de vista de negócio e funcional da solução de TIC.
+( ) Servidor que fiscaliza tecnicamente o contrato;
+Assinale a opção que indica a relação correta na ordem apresentada.
+a) 4 – 1 – 3 – 2.
+b) 2 – 4 – 3 – 1.
+c) 1 – 3 – 2 – 4.
+d) 2 – 3 – 4 – 1.
+e) 3 – 2 – 1 – 4.
+Comentários:
+(a) Errado. A sequência 4–1–3–2 não corresponde corretamente às definições apresentadas para cada tipo de
+fiscal; (b) Correto. A ordem correta é: Fiscal Administrativo (aspectos administrativos) → Fiscal Setorial
+(acompanha execução técnica ou administrativa) → Fiscal Requisitante (ponto de vista de negócio/funcional)
+→ Fiscal Técnico (fiscaliza tecnicamente). Isso dá exatamente 2–4–3–1; (c) Errado. A sequência 1–3–2–4
+inverte os papéis dos fiscais, não refletindo as definições da IN SGD/ME nº 94/2022; (d) Errado. A sequência 2
+–3–4–1 troca as posições do Fiscal Setorial e do Fiscal Requisitante, gerando uma correspondência incorreta;
+(e) Errado. A sequência 3–2–1–4 não respeita as definições estabelecidas pela norma para cada tipo de fiscal.
+Gabarito: Letra B
+8. (FGV - 2024 - Técnico de Nível Superior (TJ MS)/Analista de Sistemas Computacionais/Analista de
+Sistemas) Carlos, analista de sistemas, servidor do TJMS, foi designado para integrar a equipe de
+planejamento da contratação, cujo objetivo é a contratação de uma ferramenta de low code para o
+desenvolvimento de sistemas na linguagem PHP.
+Na condição de integrante técnico dessa equipe, Carlos será responsável pelo conjunto de:
+a) especificações funcionais de negócio e técnicas necessárias para se definir a solução de tecnologia da
+informação e comunicação a ser contratada;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 55
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 56 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+b) requisitos relevantes, vinculados aos objetivos de negócio e ligados diretamente às reais necessidades
+dos usuários finais, que deverão compor a solução desejada;
+c) todos os artefatos e documentos produzidos durante todo o ciclo de vida de uma contratação de solução
+de tecnologia da informação e comunicação;
+d) orientações administrativas a serem sugeridas para a contratação da solução de tecnologia da
+informação e comunicação;
+e) requisitos tecnológicos a serem observados na contratação da solução de tecnologia da informação e
+comunicação, necessários para garantir o pleno atendimento das funcionalidades requeridas pela Área
+Demandante.
+Comentários:
+(a) Errado. Esse conjunto de especificações funcionais de negócio e técnicas é mais amplo e corresponde ao
+papel do Documento de Oficialização da Demanda, não especificamente ao integrante técnico; (b) Errado.
+Requisitos ligados às necessidades dos usuários finais são de responsabilidade do integrante requisitante,
+não do técnico; (c) Errado. Todos os artefatos do ciclo de vida da contratação envolvem toda a equipe de
+planejamento, não apenas o integrante técnico; (d) Errado. Orientações administrativas cabem ao integrante
+administrativo da equipe de planejamento da contratação; (e) Correto. O integrante técnico é justamente o
+responsável pelos requisitos tecnológicos que garantem o pleno atendimento das funcionalidades exigidas
+pela Área Demandante, como os requisitos de plataforma PHP e low code nesse caso.
+Gabarito: Letra E
+9. (FGV - 2024 - Auditor Federal de Finanças e Controle (STN)/Econômico-Financeira/Contratações) A
+IN SGD/ME nº 94, de 23 de dezembro de 2022, que dispõe sobre o processo de contratação de
+soluções de Tecnologia da Informação e Comunicação – TIC pelos órgãos e entidades integrantes do
+Sistema de Administração dos Recursos de Tecnologia da Informação – SISP do Poder Executivo
+Federal, define o registro de oportunidade, estabelecendo que o órgão ou entidade contratante deverá
+exigir das empresas licitantes declaração que ateste a sua não ocorrência, de modo a garantir o
+seguinte princípio consagrado no Art. 5º da Lei nº 14.133/2021:
+a) Princípio da Motivação.
+b) Princípio da Economicidade.
+c) Princípio da Competitividade.
+d) Princípio da Segurança jurídica.
+e) Princípio da Segregação de funções.
+Comentários:
+(a) Errado. O Princípio da Motivação exige que os atos administrativos sejam fundamentados, o que não tem
+relação direta com o registro de oportunidade e a declaração exigida das licitantes; (b) Errado. A
+Economicidade trata do uso eficiente dos recursos públicos, mas não é o princípio que o registro de
+oportunidade visa proteger diretamente; (c) Correto. O registro de oportunidade busca evitar que empresas
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 56
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 57 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+que participaram da elaboração do projeto básico ou do termo de referência levem vantagem no certame — o
+que prejudicaria justamente a Competitividade entre os licitantes; (d) Errado. A Segurança Jurídica diz respeito
+à estabilidade das relações jurídicas e à previsibilidade das normas, não ao equilíbrio competitivo entre
+licitantes; (e) Errado. A Segregação de Funções é um princípio de controle interno, que separa
+responsabilidades para evitar fraudes, mas não é o foco do registro de oportunidade.
+Gabarito: Letra C
+10. (FGV - 2024 - Auditor Federal de Finanças e Controle (STN)/Econômico-Financeira/Contratações) A
+Instrução Normativa IN SGD/ME Nº 94/2022 dispõe sobre o processo de contratação de soluções de
+Tecnologia da Informação e Comunicação (TIC) pelos órgãos e entidades integrantes do Sistema de
+Administração dos Recursos de Tecnologia da Informação (SISP) do Poder Executivo Federal. Em
+complemento, a Instrução Normativa prevê que a fase de Gestão do Contrato se iniciará com a
+assinatura do contrato e com a nomeação do Gestor e da Equipe de Fiscalização do Contrato.
+Nesse cenário, considerando as disposições da Instrução Normativa IN SGD/ME Nº 94/2022, é correto
+afirmar que
+a) a Equipe de Planejamento da Contratação será automaticamente destituída após o cumprimento do
+contrato pelo contratado.
+b) os papéis de fiscais não poderão ser acumulados pelo mesmo servidor, salvo quanto aos papéis de
+Fiscal Requisitante e Técnico, em casos excepcionais, mediante justificativa fundamentada nos autos,
+aprovados pelo Comitê de Governança Digital do órgão ou entidade.
+c) o encargo de gestor ou fiscal poderá ser recusado pelo servidor, desde que demonstre ao superior
+hierárquico as deficiências ou limitações que possam impedir o cumprimento do exercício das atribuições.
+d) os Fiscais Técnico, Requisitante e Administrativo do Contrato não poderão ser os mesmos servidores
+que realizaram o planejamento da contratação, em observância ao princípio da segregação de funções.
+e) a autoridade máxima da Área de Tecnologia da Informação e Comunicação (TIC) não poderá ser
+indicada para os papéis de fiscais, salvo em casos excepcionais, mediante justificativa fundamentada nos
+autos, aprovados pelo Comitê de Governança Digital do órgão ou entidade.
+Comentários:
+(a) Errado. A IN 94/2022 não prevê destituição automática da Equipe de Planejamento após o cumprimento do
+contrato. Há regras específicas sobre a continuidade ou encerramento das funções; (b) Errado. A vedação de
+acúmulo de papéis de fiscais tem exceções, mas a alternativa erra ao dizer que apenas Fiscal Requisitante e
+Técnico podem ser acumulados e ao indicar aprovação pelo Comitê de Governança Digital; (c) Errado. A IN
+não prevê a possibilidade de recusa do encargo de gestor ou fiscal por limitações pessoais do servidor. O
+encargo é uma designação funcional; (d) Errado. A IN não veda expressamente que os fiscais sejam os
+mesmos servidores que participaram do planejamento. A segregação de funções não opera dessa forma na
+norma; (e) Correto. A IN 94/2022 estabelece que a autoridade máxima da área de TIC não pode ser indicada
+para os papéis de fiscais, salvo em casos excepcionais, com justificativa fundamentada nos autos e aprovação
+pelo Comitê de Governança Digital do órgão ou entidade.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 57
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 58 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Gabarito: Letra E
+11. (FGV - 2024 - Auditor Federal de Finanças e Controle (STN)/Tecnologia da Informação/Operação e
+Infraestrutura) No contexto da Instrução Normativa SGD/ME nº 94/2022, analise as afirmativas a seguir.
+I. As contratações de soluções de TIC devem estar em consonância com o PDTIC do órgão ou entidade
+integrante do SISP.
+II. As contratações de TIC devem seguir as fases de planejamento da contratação, seleção do
+fornecedor e gestão do contrato.
+III. A realização de uma audiência pública é obrigatória para todas as contratações de TIC, a fim de
+coletar feedback do público sobre o Termo de Referência.
+==9c109==
+Está correto o que se afirma em
+a) I, apenas.
+b) II, apenas.
+c) III, apenas.
+d) I e II, apenas.
+e) I, II e III.
+Comentários:
+(I) Correto. A IN SGD/ME nº 94/2022 exige que as contratações de TIC estejam alinhadas ao PDTIC do órgão
+ou entidade do SISP — sem esse alinhamento, a contratação não segue as regras da normativa;
+(II) Correto. As três fases são justamente o coração da IN 94/2022: planejamento da contratação, seleção do
+fornecedor e gestão do contrato. Esse é o fluxo obrigatório previsto na norma;
+(III) Errado. A audiência pública não é obrigatória para todas as contratações de TIC. Ela pode ocorrer em
+situações específicas, mas a IN não impõe essa exigência de forma universal para qualquer contratação.
+Itens corretos: I e II.
+Gabarito: Letra D
+12. (FGV - 2024 - Auditor Federal de Finanças e Controle (STN)/Tecnologia da Informação/Operação e
+Infraestrutura) No processo inicial de planejamento para a contratação em Tecnologia da Informação e
+Comunicação (TIC), destaca-se a importância de um documento preliminar.
+Esse documento, fundamental para definir o interesse público envolvido, identificar a solução
+adequada e estabelecer a base para a elaboração do Termo de Referência é denominado
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 58
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 59 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+a) Plano de Necessidades de TIC.
+b) Plano Diretor de TIC (PDTIC).
+c) Estudo de Viabilidade Técnica e Econômica.
+d) Estudo Técnico Preliminar.
+e) Análise de Risco de Contratação.
+Comentários:
+(a) Errado. O Plano de Necessidades de TIC não é o documento que fundamenta a contratação nem serve de
+base para o Termo de Referência; (b) Errado. O PDTIC é um documento estratégico de planejamento
+institucional, não o documento preliminar específico de uma contratação; (c) Errado. O Estudo de Viabilidade
+Técnica e Econômica pode até compor análises, mas não é o documento formal que cumpre esse papel no
+processo de contratação em TIC; (d) Correto. O Estudo Técnico Preliminar (ETP) é exatamente o documento
+que define o interesse público, identifica a solução adequada e serve de base para o Termo de Referência nas
+contratações de TIC; (e) Errado. A Análise de Risco é uma etapa do planejamento, mas não é o documento
+central que fundamenta e orienta toda a contratação.
+Gabarito: Letra D
+13. (FGV - 2024 - Auditor Federal de Finanças e Controle (STN)/Tecnologia da Informação/Operação e
+Infraestrutura) Considerando as diretrizes da Instrução Normativa SGD/ME nº 94 para a contratação de
+serviços em nuvem, analise as seguintes afirmações:
+I. A contratação de serviços em nuvem está restrita a fornecedores nacionais, como parte das políticas
+de segurança nacional e proteção de dados.
+II. As contratações de serviços em nuvem pelos órgãos e entidades do SISP devem aderir às normas
+de segurança publicadas pelo Gabinete de Segurança Institucional da Presidência da República
+(GSI/PR), garantindo a conformidade com os padrões de segurança da informação.
+III. Órgãos e entidades devem priorizar a criação, ampliação ou renovação de infraestrutura de centro
+de dados exclusivamente por meio de serviços em nuvem, sem a necessidade de avaliação técnica
+prévia para justificar outras formas de implementação.
+Está correto o que se afirma em
+a) I, apenas.
+b) II, apenas.
+c) III, apenas.
+d) I e II, apenas.
+e) I, II e III.
+Comentários:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 59
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 60 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+(I) Errado. A IN SGD/ME nº 94 não restringe a contratação apenas a fornecedores nacionais. Fornecedores
+estrangeiros podem ser contratados, desde que atendam aos requisitos legais e de segurança exigidos; (II)
+Correto. A norma exige que as contratações de serviços em nuvem pelos órgãos do SISP estejam em
+conformidade com as normas de segurança do GSI/PR, garantindo os padrões de segurança da informação;
+(III) Errado. A IN não dispensa a avaliação técnica prévia. Pelo contrário, exige que haja justificativa técnica
+quando o órgão optar por formas diferentes da nuvem para criação ou ampliação de infraestrutura.
+Itens corretos: II, apenas.
+Gabarito: Letra B
+14. (FGV - 2024 - Auditor Federal de Finanças e Controle (STN)/Tecnologia da Informação/Operação e
+Infraestrutura) De acordo com a Instrução Normativa SGD/ME nº 94/2022, o acompanhamento e a
+fiscalização de contratos de Tecnologia da Informação (TI) envolvem uma equipe dedicada a garantir a
+conformidade e a entrega dos serviços conforme o acordado. Esta equipe desempenha papéis
+específicos, cada um com responsabilidades distintas no processo de fiscalização.
+Nesse contexto, analise as afirmativas a seguir.
+I. O Gestor do Contrato deve ser obrigatoriamente um servidor da área de TI com conhecimento
+técnico específico da solução contratada.
+II. O preposto é o representante da contratada, responsável por acompanhar a execução do contrato e
+atuar como interlocutor principal junto à contratante.
+III. O Fiscal Técnico do Contrato é o servidor representante da área requisitante da solução, indicado
+pela autoridade competente para fiscalizar o contrato do ponto de vista de negócio e funcional da
+solução.
+Está correto o que se afirma em
+a) I, apenas.
+b) II, apenas.
+c) III, apenas.
+d) II e III, apenas.
+e) I, II e III.
+Comentários:
+(I) Errado. A IN SGD/ME nº 94/2022 não exige que o Gestor do Contrato seja obrigatoriamente da área de TI
+nem que tenha conhecimento técnico específico da solução. Ele é o servidor designado para coordenar e
+comandar o processo de fiscalização, sem essa restrição;
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 60
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 61 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+(II) Correto. O preposto é exatamente isso: o representante da empresa contratada, que acompanha a
+execução do contrato e serve como ponto de contato com a contratante. Essa definição está alinhada com o
+que a norma estabelece;
+(III) Errado. Quem fiscaliza do ponto de vista de negócio e funcional é o Fiscal Requisitante, não o Fiscal
+Técnico. O Fiscal Técnico cuida dos aspectos técnicos da solução. A assertiva misturou os papéis, o que a
+torna incorreta.
+Itens corretos: II, apenas.
+Gabarito: Letra B
+15. (FGV - 2024 - Auditor Federal de Finanças e Controle (STN)/Tecnologia da Informação/Operação e
+Infraestrutura) A Instrução Normativa SGD/ME nº 94/2022 especifica criteriosamente quais elementos
+são reconhecidos como recursos de Tecnologia da Informação e Comunicação (TIC) e quais não se
+enquadram nessa categoria.
+Analise os itens listados a seguir e assinale (S) para os que corretamente identificam os que são
+considerados recursos de TIC e (N) para os que não são assim considerados, conforme estabelecido
+pela referida Instrução Normativa.
+( ) Computação em Nuvem ( ) VoIP ( ) Circuito Fechado de TV – CFTV ( ) Dispositivos IoT
+As afirmativas são, respectivamente,
+a) S – S – N – S.
+b) S – N – N – S.
+c) S – N – N – N.
+d) N – S – S – N.
+e) N – N – S – S.
+Comentários:
+(a) Errado. Essa sequência marca VoIP como S, mas a IN SGD/ME nº 94/2022 não o reconhece como
+recurso de TIC; (b) Correto. Computação em Nuvem (S) e IoT (S) são recursos de TIC; VoIP (N) e CFTV (N)
+não se enquadram nessa categoria conforme a norma; (c) Errado. Dispositivos IoT são sim reconhecidos
+como recursos de TIC pela instrução normativa, então o N final está errado; (d) Errado. Essa sequência
+inverte tudo: Computação em Nuvem é claramente um recurso de TIC, não podendo ser marcado como N; (e)
+Errado. Marca Computação em Nuvem como N, o que contraria diretamente o que a IN 94/2022 estabelece.
+Gabarito: Letra B
+16. (FGV - 2024 - Auditor Federal de Finanças e Controle (STN)/Tecnologia da
+Informação/Transformação Digital) No processo de contratação de soluções de tecnologia da
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 61
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 62 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+informação e comunicação disciplinado pela instrução normativa SGD/ME nº 94, de 23 de dezembro de
+2022, é permitido
+a) estabelecer vínculo de subordinação com funcionário de empresa prestadora de serviço terceirizado.
+b) indicar pessoas expressamente nominadas para executar direta ou indiretamente o objeto contratado.
+c) aceitar declarações emitidas pela empresa proponente afirmando que seu próprio produto é exclusivo
+no mercado.
+d) elaborar estudo técnico preliminar da contratação para definir as necessidades de negócio e
+tecnológicas.
+e) definir forma de pagamento mediante exclusivo reembolso dos salários pagos
+Comentários:
+(a) Errado. A IN SGD/ME nº 94/2022 veda expressamente o estabelecimento de vínculo de subordinação com
+funcionários de empresas terceirizadas, justamente para evitar caracterização de vínculo empregatício com o
+órgão contratante; (b) Errado. Indicar pessoas nominadas para executar o objeto é proibido, pois isso feriria o
+caráter impessoal da contratação pública e poderia direcionar o contrato; (c) Errado. Declarações de
+exclusividade emitidas pela própria empresa proponente não são aceitas, já que há conflito de interesse óbvio
+— a norma exige comprovação por fontes idôneas e independentes; (d) Correto. O Estudo Técnico Preliminar
+(ETP) é uma etapa obrigatória no planejamento da contratação, servindo exatamente para mapear as
+necessidades de negócio e tecnológicas antes de qualquer aquisição; (e) Errado. O pagamento exclusivo por
+reembolso de salários é vedado, pois descaracteriza a natureza do contrato de prestação de serviços e pode
+indicar relação de emprego disfarçada.
+Gabarito: Letra D
+17. (FGV - 2024 - Auditor de Controle Externo (TCE-PA)/Administrativa/Ciência de Dados (e mais 5
+concursos)) Considerando a legislação aplicável a licitações de bens e serviços de Tecnologia da
+Informação e Comunicação (TIC), analise as afirmativas a seguir.
+I. Um acordo de nível de serviço (ANS), segundo a ITIL v4, é um acordo documentado entre um
+provedor de serviços de TIC e um cliente que define os serviços a serem prestados e o nível de
+qualidade que o provedor deve se comprometer a cumprir na prestação destes serviços. Em
+documentos da fase interna de processos licitatórios para a contratação de Centrais de Serviços
+(Service Desk), como Estudos Técnicos Preliminares ou Termos de Referência, é esperado encontrar
+requisitos da solução de TIC no formato de ANS.
+II. Na fase interna de licitações de bens e serviços de TIC no poder público, a adoção da Lei
+14.133/2021 e da IN SGD/ME nº 94/2022 são mandatórias. Além destes documentos, a equipe técnica
+responsável deve adotar princípios orientadores e boas práticas de gerenciamento de serviços de TIC.
+Para isto, a lei brasileira exige que os órgãos públicos mantenham servidores capacitados,
+exclusivamente, nesta metodologia ITIL v4 de gerenciamento de serviços de TIC.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 62
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 63 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+III. Segundo a IN SGD/ME nº 94/2022, é vedada a contratação de soluções de autenticação em
+aplicações destinadas a serviços públicos digitais, salvo nos casos em que o órgão ou entidade tenha
+obtido autorização prévia pelo Órgão Central do SISP.
+Está correto o que se afirma em
+a) I, apenas.
+b) II, apenas.
+c) I e II, apenas.
+d) I e III, apenas.
+e) II e III, apenas.
+Comentários:
+(I) Correto. O ANS (Acordo de Nível de Serviço) é exatamente isso: um documento que formaliza o que o
+provedor vai entregar e com qual qualidade. Em licitações de Service Desk, é totalmente esperado que os
+requisitos apareçam nesse formato nos ETPs e Termos de Referência;
+(II) Errado. A lei não exige que os servidores sejam capacitados exclusivamente em ITIL v4. A legislação
+incentiva boas práticas de gerenciamento de serviços, mas não impõe uma metodologia específica como
+obrigatória e exclusiva. Essa exclusividade não existe;
+(III) Correto. A IN SGD/ME nº 94/2022 veda a contratação de soluções próprias de autenticação para serviços
+públicos digitais, salvo com autorização prévia do Órgão Central do SISP — exatamente como descrito na
+assertiva.
+Itens corretos: I e III.
+Gabarito: Letra D
+18. (FGV - 2024 - Analista Judiciário (TRF 1ª Região)/Apoio Especializado/Análise de Sistemas de
+Informação) O TRF1 instituiu uma equipe de planejamento para a contratação de uma solução de
+tecnologia da informação e comunicação.
+Durante os trabalhos dessa equipe, José elaborou os requisitos de arquitetura da informação,
+incluindo a definição de padrões e significação dos termos, expressões e sinais a serem utilizados no
+nivelamento do entendimento da solução a ser contratada.
+Ao elaborar tal requisito tecnológico, José estava exercendo a atribuição de integrante:
+a) técnico, tendo realizado a atividade juntamente com o integrante demandante;
+b) técnico, tendo realizado a atividade juntamente com o integrante administrativo;
+c) administrativo, tendo realizado a atividade juntamente com o integrante técnico;
+d) administrativo, tendo realizado a atividade juntamente com o integrante demandante;
+e) demandante, tendo realizado a atividade juntamente com o integrante administrativo.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 63
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 64 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Comentários:
+(a) Correto. O integrante técnico é responsável pelos requisitos de arquitetura da informação, como padrões e
+definição de termos. Essa atividade é feita em conjunto com o integrante demandante, que representa a área
+que precisa da solução; (b) Errado. O integrante administrativo cuida de aspectos contratuais e orçamentários,
+não participa da elaboração de requisitos técnicos junto ao integrante técnico; (c) Errado. A elaboração de
+requisitos de arquitetura da informação é atribuição do integrante técnico, não do administrativo; (d) Errado. O
+integrante administrativo não tem essa atribuição técnica, e a parceria correta para essa atividade é entre o
+técnico e o demandante; (e) Errado. O integrante demandante representa a área de negócio, mas não é ele
+quem elabora os requisitos técnicos — essa é a função do integrante técnico.
+Gabarito: Letra A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 64
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 65 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Lista de Questões
+1. (FGV - 2024 - Auditor de Contas Públicas (CGE PB)/Auditoria de Tecnologia da Informação) A
+Assessoria de Tecnologia da Informação de um órgão da Administração Pública planeja efetuar a
+contratação do serviço de desenvolvimento do novo software para gestão eletrônica de documentos.
+Sendo assim, alinhada à Instrução Normativa SGD/ME nº 94, de 23 de dezembro de 2022, a contratante
+deve:
+a) obter autorização formal do Órgão Central do respectivo sistema estruturado;
+b) elaborar o Estudo Técnico Preliminar a partir da definição do objeto no Termo de Referência;
+c) analisar a capacitação técnica do preposto responsável por acompanhar a execução do contrato;
+d) especificar o Documento de Formalização da Demanda propiciando os meios necessários à fiscalização
+do contrato;
+e) avaliar os riscos com foco na identificação das principais fontes de risco, eventos, suas causas e suas
+consequências potenciais.
+2. (FGV - 2024 - Auditor de Contas Públicas (CGE PB)/Auditoria de Tecnologia da Informação) A Equipe
+de Planejamento da Contratação de um órgão da Administração Pública está elaborando o Termo de
+Referência (TR) para contratação dos serviços de manutenção e sustentação para o SISDELTA, um
+sistema digital que já está em produção.
+De acordo com a Instrução Normativa SGD/ME nº 94, de 23 de dezembro de 2022, a Equipe de
+Planejamento da Contratação deve:
+a) prever no TR as exigências para que a Administração intervenha, quando necessário, na gestão interna
+de profissional contratado;
+b) indicar à contratada profissionais para executar diretamente o objeto contratado, de forma a garantir o
+padrão de qualidade adotado no desenvolvimento do sistema digital;
+c) exigir que as empresas concorrentes ao processo de contratação apresentem, em seus quadros, as
+certificações e capacidades técnicas de seus funcionários como garantia para efetuar a contratação;
+d) justificar a contratação da solução de Tecnologia da Informação e Comunicação (TIC), alinhando-a ao
+Plano Diretor de Tecnologia da Informação e Comunicação (PDTIC) do órgão ou entidade;
+e) especificar a forma de reembolso das despesas com transporte, hospedagem e outros custos
+operacionais de profissionais da contratada quando acionados em situações para correção de erros críticos
+em ambiente de produção.
+3. (FGV - 2024 - Auditor de Contas Públicas (CGE PB)/Auditoria de Tecnologia da Informação) Um
+órgão do Poder Executivo Federal, integrante do Sistema de Administração dos Recursos de
+Tecnologia da Informação (Sisp), está trabalhando na elaboração do Termo de Referência com foco na
+contratação do serviço de desenvolvimento de uma solução tecnológica para apoiar sua atividade-fim.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 65
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 66 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Com base na Instrução Normativa SGD/ME nº 94, de 23 de dezembro de 2022, é obrigação da
+contratante:
+a) indicar formalmente o gestor técnico que deverá responder pela coordenação técnico-administrativa do
+contrato;
+b) descrever os critérios aplicáveis à fase de Seleção do Fornecedor que será executada após a
+adjudicação e a homologação;
+c) definir a produtividade ou capacidade mínima de fornecimento da solução tecnológica por parte da
+contratada, com base em pesquisas de mercado;
+d) explicitar o processo de reparação de quaisquer danos diretamente causados à contratada ou a
+terceiros por culpa ou dolo de seus representantes legais em decorrência da relação contratual;
+e) especificar a forma de compartilhamento, entre contratante e contratada, dos direitos de propriedade
+intelectual e direitos autorais da solução tecnológica sobre os diversos artefatos e produtos produzidos em
+decorrência da relação contratual, incluindo a documentação, os modelos de dados e as bases de dados.
+4. (FGV - 2024 - Auditor de Contas Públicas (CGE PB)/Auditoria de Tecnologia da Informação) Um
+órgão da Administração Pública Federal direta planeja modernizar seu parque tecnológico, iniciando
+pela substituição de notebooks.
+Considerando a Instrução Normativa SLTI nº 01, de 19 de janeiro de 2010, a equipe de contratação
+pode exigir em edital que os licitantes cumpram o seguinte critério de sustentabilidade ambiental:
+a) os produtos fornecidos devem utilizar materiais que sejam reciclados, reutilizados e biodegradáveis, e
+que reduzam a necessidade de manutenção;
+b) a empresa contratada deve priorizar o emprego de mão de obra, materiais, tecnologias e matérias-
+primas de origem local para construção e manutenção dos bens de informática;
+c) a empresa responsável pela proposta selecionada deverá verificar, antes da assinatura do contrato, a
+disponibilidade e a vantagem de reutilização de bens, por meio de consulta ao fórum eletrônico de materiais
+ociosos;
+d) os novos notebooks devem ter certificação do Instituto Nacional de Metrologia, Normalização e
+Qualidade Industrial (Inmetro) como produto sustentável ou de menor impacto ambiental em relação aos seus
+similares;
+e) os notebooks a serem substituídos e considerados ociosos deverão obedecer à política de inclusão
+digital do Governo Federal, por meio da ação de redistribuição desses notebooks a entidades filantrópicas
+pela empresa contratada.
+5. (FGV - 2024 - Auditor de Contas Públicas (CGE PB)/Auditoria de Tecnologia da Informação) A
+Instrução Normativa SGD/ME nº 94, de 23 de dezembro de 2022, especifica as atividades de
+monitoramento e fiscalização da execução do contrato a serem exercidas pelo fiscal técnico do
+contrato, que é o responsável por:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 66
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 67 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+a) encaminhar formalmente as demandas à contratada;
+b) confeccionar e assinar o Termo de Recebimento Definitivo;
+c) autorizar o faturamento com base nas informações produzidas no Termo de Recebimento Definitivo;
+d) emitir notificações para a correção de rotinas ou de qualquer inexatidão ou irregularidade constatada,
+com a definição de prazo para a correção;
+e) prestar apoio técnico e operacional ao gestor do contrato, com a realização das tarefas referentes ao
+controle dos prazos relacionados ao contrato.
+6. (FGV - 2024 - Analista Administrativo (DNIT)/Tecnologia da Informação) A Lei nº 14.133/2021,
+conhecida como Lei de Licitações e Contratos Administrativos, juntamente com a Instrução Normativa
+(IN) SGD/ME nº 94/2022, estabelecem as diretrizes para a contratação de bens e serviços relacionados
+à Tecnologia da Informação e Comunicação – TIC.
+==9c109==
+Entre as opções de contratação permitidas por essas normas, está incluída a seguinte possibilidade:
+a) Empreitada por Preço Unitário, que representa a contratação de empreendimento em sua integralidade,
+compreendida a totalidade das etapas de serviços e instalações necessárias, sob inteira responsabilidade do
+contratado.
+b) Empreitada Integral, que representa regime de contratação em que, além do fornecimento do objeto, o
+contratado responsabiliza-se por sua operação, manutenção ou ambas, por tempo determinado.
+c) Adoção do critério de julgamento baseado em Técnica e Preço para contratação de bens e serviços
+especiais de tecnologia da informação e comunicação, desde que devidamente justificado nos autos.
+d) Utilização da modalidade Pregão para as contratações de que trata a Instrução Normativa sempre que a
+solução de TIC for enquadrada como bem ou serviço de alta complexidade.
+e) O emprego do Diálogo Competitivo será obrigatório sempre que a solução de TIC for enquadrada como
+bem ou serviço comum.
+7. (FGV - 2024 - Analista Administrativo (DNIT)/Tecnologia da Informação) As contratações de soluções
+de Tecnologia da Informação e Comunicação (TIC) pelos órgãos e entidades integrantes do Sistema de
+Administração dos Recursos de Tecnologia da Informação (SISP) são disciplinadas pela IN SGD/ME nº
+94, de 2022.
+Relacione os tipos de fiscais dos contratos às respectivas definições.
+1. Fiscal Técnico do Contrato
+2. Fiscal Administrativo do Contrato
+3. Fiscal Requisitante do Contrato
+4. Fiscal Setorial do Contrato
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 67
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 68 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+( ) Servidor que fiscaliza o contrato quanto aos aspectos administrativos;
+( ) Servidor acompanha a execução do contrato nos aspectos técnicos ou administrativos;
+( ) Servidor que fiscaliza o contrato do ponto de vista de negócio e funcional da solução de TIC.
+( ) Servidor que fiscaliza tecnicamente o contrato;
+Assinale a opção que indica a relação correta na ordem apresentada.
+a) 4 – 1 – 3 – 2.
+b) 2 – 4 – 3 – 1.
+c) 1 – 3 – 2 – 4.
+d) 2 – 3 – 4 – 1.
+e) 3 – 2 – 1 – 4.
+8. (FGV - 2024 - Técnico de Nível Superior (TJ MS)/Analista de Sistemas Computacionais/Analista de
+Sistemas) Carlos, analista de sistemas, servidor do TJMS, foi designado para integrar a equipe de
+planejamento da contratação, cujo objetivo é a contratação de uma ferramenta de low code para o
+desenvolvimento de sistemas na linguagem PHP.
+Na condição de integrante técnico dessa equipe, Carlos será responsável pelo conjunto de:
+a) especificações funcionais de negócio e técnicas necessárias para se definir a solução de tecnologia da
+informação e comunicação a ser contratada;
+b) requisitos relevantes, vinculados aos objetivos de negócio e ligados diretamente às reais necessidades
+dos usuários finais, que deverão compor a solução desejada;
+c) todos os artefatos e documentos produzidos durante todo o ciclo de vida de uma contratação de solução
+de tecnologia da informação e comunicação;
+d) orientações administrativas a serem sugeridas para a contratação da solução de tecnologia da
+informação e comunicação;
+e) requisitos tecnológicos a serem observados na contratação da solução de tecnologia da informação e
+comunicação, necessários para garantir o pleno atendimento das funcionalidades requeridas pela Área
+Demandante.
+9. (FGV - 2024 - Auditor Federal de Finanças e Controle (STN)/Econômico-Financeira/Contratações) A
+IN SGD/ME nº 94, de 23 de dezembro de 2022, que dispõe sobre o processo de contratação de
+soluções de Tecnologia da Informação e Comunicação – TIC pelos órgãos e entidades integrantes do
+Sistema de Administração dos Recursos de Tecnologia da Informação – SISP do Poder Executivo
+Federal, define o registro de oportunidade, estabelecendo que o órgão ou entidade contratante deverá
+exigir das empresas licitantes declaração que ateste a sua não ocorrência, de modo a garantir o
+seguinte princípio consagrado no Art. 5º da Lei nº 14.133/2021:
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 68
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 69 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+a) Princípio da Motivação.
+b) Princípio da Economicidade.
+c) Princípio da Competitividade.
+d) Princípio da Segurança jurídica.
+e) Princípio da Segregação de funções.
+10. (FGV - 2024 - Auditor Federal de Finanças e Controle (STN)/Econômico-Financeira/Contratações) A
+Instrução Normativa IN SGD/ME Nº 94/2022 dispõe sobre o processo de contratação de soluções de
+Tecnologia da Informação e Comunicação (TIC) pelos órgãos e entidades integrantes do Sistema de
+Administração dos Recursos de Tecnologia da Informação (SISP) do Poder Executivo Federal. Em
+complemento, a Instrução Normativa prevê que a fase de Gestão do Contrato se iniciará com a
+assinatura do contrato e com a nomeação do Gestor e da Equipe de Fiscalização do Contrato.
+Nesse cenário, considerando as disposições da Instrução Normativa IN SGD/ME Nº 94/2022, é correto
+afirmar que
+a) a Equipe de Planejamento da Contratação será automaticamente destituída após o cumprimento do
+contrato pelo contratado.
+b) os papéis de fiscais não poderão ser acumulados pelo mesmo servidor, salvo quanto aos papéis de
+Fiscal Requisitante e Técnico, em casos excepcionais, mediante justificativa fundamentada nos autos,
+aprovados pelo Comitê de Governança Digital do órgão ou entidade.
+c) o encargo de gestor ou fiscal poderá ser recusado pelo servidor, desde que demonstre ao superior
+hierárquico as deficiências ou limitações que possam impedir o cumprimento do exercício das atribuições.
+d) os Fiscais Técnico, Requisitante e Administrativo do Contrato não poderão ser os mesmos servidores
+que realizaram o planejamento da contratação, em observância ao princípio da segregação de funções.
+e) a autoridade máxima da Área de Tecnologia da Informação e Comunicação (TIC) não poderá ser
+indicada para os papéis de fiscais, salvo em casos excepcionais, mediante justificativa fundamentada nos
+autos, aprovados pelo Comitê de Governança Digital do órgão ou entidade.
+11. (FGV - 2024 - Auditor Federal de Finanças e Controle (STN)/Tecnologia da Informação/Operação e
+Infraestrutura) No contexto da Instrução Normativa SGD/ME nº 94/2022, analise as afirmativas a seguir.
+I. As contratações de soluções de TIC devem estar em consonância com o PDTIC do órgão ou entidade
+integrante do SISP.
+II. As contratações de TIC devem seguir as fases de planejamento da contratação, seleção do
+fornecedor e gestão do contrato.
+III. A realização de uma audiência pública é obrigatória para todas as contratações de TIC, a fim de
+coletar feedback do público sobre o Termo de Referência.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 69
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 70 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+Está correto o que se afirma em
+a) I, apenas.
+b) II, apenas.
+c) III, apenas.
+d) I e II, apenas.
+e) I, II e III.
+12. (FGV - 2024 - Auditor Federal de Finanças e Controle (STN)/Tecnologia da Informação/Operação e
+Infraestrutura) No processo inicial de planejamento para a contratação em Tecnologia da Informação e
+Comunicação (TIC), destaca-se a importância de um documento preliminar.
+Esse documento, fundamental para definir o interesse público envolvido, identificar a solução
+adequada e estabelecer a base para a elaboração do Termo de Referência é denominado
+a) Plano de Necessidades de TIC.
+b) Plano Diretor de TIC (PDTIC).
+c) Estudo de Viabilidade Técnica e Econômica.
+d) Estudo Técnico Preliminar.
+e) Análise de Risco de Contratação.
+13. (FGV - 2024 - Auditor Federal de Finanças e Controle (STN)/Tecnologia da Informação/Operação e
+Infraestrutura) Considerando as diretrizes da Instrução Normativa SGD/ME nº 94 para a contratação de
+serviços em nuvem, analise as seguintes afirmações:
+I. A contratação de serviços em nuvem está restrita a fornecedores nacionais, como parte das políticas
+de segurança nacional e proteção de dados.
+II. As contratações de serviços em nuvem pelos órgãos e entidades do SISP devem aderir às normas
+de segurança publicadas pelo Gabinete de Segurança Institucional da Presidência da República
+(GSI/PR), garantindo a conformidade com os padrões de segurança da informação.
+III. Órgãos e entidades devem priorizar a criação, ampliação ou renovação de infraestrutura de centro
+de dados exclusivamente por meio de serviços em nuvem, sem a necessidade de avaliação técnica
+prévia para justificar outras formas de implementação.
+Está correto o que se afirma em
+a) I, apenas.
+b) II, apenas.
+c) III, apenas.
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 70
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 71 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+d) I e II, apenas.
+e) I, II e III.
+14. (FGV - 2024 - Auditor Federal de Finanças e Controle (STN)/Tecnologia da Informação/Operação e
+Infraestrutura) De acordo com a Instrução Normativa SGD/ME nº 94/2022, o acompanhamento e a
+fiscalização de contratos de Tecnologia da Informação (TI) envolvem uma equipe dedicada a garantir a
+conformidade e a entrega dos serviços conforme o acordado. Esta equipe desempenha papéis
+específicos, cada um com responsabilidades distintas no processo de fiscalização.
+Nesse contexto, analise as afirmativas a seguir.
+I. O Gestor do Contrato deve ser obrigatoriamente um servidor da área de TI com conhecimento
+técnico específico da solução contratada.
+II. O preposto é o representante da contratada, responsável por acompanhar a execução do contrato e
+atuar como interlocutor principal junto à contratante.
+III. O Fiscal Técnico do Contrato é o servidor representante da área requisitante da solução, indicado
+pela autoridade competente para fiscalizar o contrato do ponto de vista de negócio e funcional da
+solução.
+Está correto o que se afirma em
+a) I, apenas.
+b) II, apenas.
+c) III, apenas.
+d) II e III, apenas.
+e) I, II e III.
+15. (FGV - 2024 - Auditor Federal de Finanças e Controle (STN)/Tecnologia da Informação/Operação e
+Infraestrutura) A Instrução Normativa SGD/ME nº 94/2022 especifica criteriosamente quais elementos
+são reconhecidos como recursos de Tecnologia da Informação e Comunicação (TIC) e quais não se
+enquadram nessa categoria.
+Analise os itens listados a seguir e assinale (S) para os que corretamente identificam os que são
+considerados recursos de TIC e (N) para os que não são assim considerados, conforme estabelecido
+pela referida Instrução Normativa.
+( ) Computação em Nuvem ( ) VoIP ( ) Circuito Fechado de TV – CFTV ( ) Dispositivos IoT
+As afirmativas são, respectivamente,
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 71
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 72 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+a) S – S – N – S.
+b) S – N – N – S.
+c) S – N – N – N.
+d) N – S – S – N.
+e) N – N – S – S.
+16. (FGV - 2024 - Auditor Federal de Finanças e Controle (STN)/Tecnologia da
+Informação/Transformação Digital) No processo de contratação de soluções de tecnologia da
+informação e comunicação disciplinado pela instrução normativa SGD/ME nº 94, de 23 de dezembro de
+2022, é permitido
+a) estabelecer vínculo de subordinação com funcionário de empresa prestadora de serviço terceirizado.
+b) indicar pessoas expressamente nominadas para executar direta ou indiretamente o objeto contratado.
+c) aceitar declarações emitidas pela empresa proponente afirmando que seu próprio produto é exclusivo
+no mercado.
+d) elaborar estudo técnico preliminar da contratação para definir as necessidades de negócio e
+tecnológicas.
+e) definir forma de pagamento mediante exclusivo reembolso dos salários pagos
+17. (FGV - 2024 - Auditor de Controle Externo (TCE-PA)/Administrativa/Ciência de Dados (e mais 5
+concursos)) Considerando a legislação aplicável a licitações de bens e serviços de Tecnologia da
+Informação e Comunicação (TIC), analise as afirmativas a seguir.
+I. Um acordo de nível de serviço (ANS), segundo a ITIL v4, é um acordo documentado entre um
+provedor de serviços de TIC e um cliente que define os serviços a serem prestados e o nível de
+qualidade que o provedor deve se comprometer a cumprir na prestação destes serviços. Em
+documentos da fase interna de processos licitatórios para a contratação de Centrais de Serviços
+(Service Desk), como Estudos Técnicos Preliminares ou Termos de Referência, é esperado encontrar
+requisitos da solução de TIC no formato de ANS.
+II. Na fase interna de licitações de bens e serviços de TIC no poder público, a adoção da Lei
+14.133/2021 e da IN SGD/ME nº 94/2022 são mandatórias. Além destes documentos, a equipe técnica
+responsável deve adotar princípios orientadores e boas práticas de gerenciamento de serviços de TIC.
+Para isto, a lei brasileira exige que os órgãos públicos mantenham servidores capacitados,
+exclusivamente, nesta metodologia ITIL v4 de gerenciamento de serviços de TIC.
+III. Segundo a IN SGD/ME nº 94/2022, é vedada a contratação de soluções de autenticação em
+aplicações destinadas a serviços públicos digitais, salvo nos casos em que o órgão ou entidade tenha
+obtido autorização prévia pelo Órgão Central do SISP.
+Está correto o que se afirma em
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 72
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA
+--- PÁGINA 73 ---
+Paolla Ramos, Antonio Daud
+Aula 04 - Fernando Pedrosa
+a) I, apenas.
+b) II, apenas.
+c) I e II, apenas.
+d) I e III, apenas.
+e) II e III, apenas.
+18. (FGV - 2024 - Analista Judiciário (TRF 1ª Região)/Apoio Especializado/Análise de Sistemas de
+Informação) O TRF1 instituiu uma equipe de planejamento para a contratação de uma solução de
+tecnologia da informação e comunicação.
+Durante os trabalhos dessa equipe, José elaborou os requisitos de arquitetura da informação,
+incluindo a definição de padrões e significação dos termos, expressões e sinais a serem utilizados no
+nivelamento do entendimento da solução a ser contratada.
+Ao elaborar tal requisito tecnológico, José estava exercendo a atribuição de integrante:
+a) técnico, tendo realizado a atividade juntamente com o integrante demandante;
+b) técnico, tendo realizado a atividade juntamente com o integrante administrativo;
+c) administrativo, tendo realizado a atividade juntamente com o integrante técnico;
+d) administrativo, tendo realizado a atividade juntamente com o integrante demandante;
+e) demandante, tendo realizado a atividade juntamente com o integrante administrativo.
+Gabaritos
+1. Letra A
+2. Letra D
+3. Letra C
+4. Letra D
+5. Letra D
+6. Letra C
+7. Letra B
+8. Letra E
+9. Letra C
+10. Letra E
+11. Letra D
+12. Letra D
+13. Letra B
+14. Letra B
+15. Letra B
+16. Letra D
+17. Letra D
+18. Letra A
+DataPrev (Perfil 6: Gestão de Serviços de TIC) Governança e Gestão de TI - 2026 (Pós-Edital) 73
+www.estrategiaconcursos.com.br 74
+09851987700 - DANILO BRUNO SAMPAIO CONCEICAO TEIXEIRA

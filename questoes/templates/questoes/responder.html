@@ -1,0 +1,266 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Questões - Simulado</title>
+    <!-- Tailwind CSS para um design moderno e profissional -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="bg-slate-900 text-slate-100 font-sans min-h-screen flex flex-col justify-between selection:bg-blue-500 selection:text-white">
+
+    <!-- Topo / Header Profissional -->
+    <header class="w-full bg-slate-800/50 backdrop-blur-md border-b border-slate-700/50 px-6 py-4 flex justify-between items-center">
+        <div class="flex items-center space-x-3">
+            <div class="bg-blue-600 text-white p-2 rounded-xl shadow-lg shadow-blue-500/30">
+                <i class="fa-solid fa-graduation-cap text-lg"></i>
+            </div>
+            <div>
+                <h1 class="text-sm font-bold tracking-wide uppercase text-slate-400">Plataforma de Estudos</h1>
+                <p class="text-base font-semibold text-slate-200">{{ simulado_titulo|default:"Simulado Personalizado" }}</p>
+            </div>
+        </div>
+
+        <!-- Botões do Topo: Sair e Player de Música -->
+        <div class="flex items-center space-x-4">
+            
+            <!-- Widget de Música Ambiente Contínua -->
+            <div class="bg-slate-800 border border-slate-700 rounded-full px-4 py-1.5 flex items-center space-x-3 shadow-inner">
+                <div class="flex items-center space-x-2">
+                    <i id="music-icon" class="fa-solid fa-music text-blue-400 animate-pulse text-sm"></i>
+                    <span class="text-xs font-medium text-slate-300 hidden sm:inline">Lofi Focus</span>
+                </div>
+                <button onclick="toggleMusic()" id="music-btn" class="bg-slate-700 hover:bg-blue-600 text-slate-200 text-xs px-3 py-1 rounded-full transition-all duration-200 flex items-center space-x-1">
+                    <i id="play-pause-icon" class="fa-solid fa-play"></i>
+                    <span id="music-text">Tocar</span>
+                </button>
+            </div>
+
+            <!-- Botão Sair do Simulado -->
+            <a href="{% url 'meus_simulados' %}" class="bg-red-500/10 hover:bg-red-600/20 text-red-400 border border-red-500/30 text-xs font-semibold px-4 py-2 rounded-xl transition-all duration-200 flex items-center space-x-2">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                <span class="hidden sm:inline">Sair do Simulado</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal / Card da Questão -->
+    <main class="flex-grow flex items-center justify-center p-4 sm:p-6">
+        <div class="w-full max-w-3xl bg-slate-800/80 backdrop-blur-xl border border-slate-700/80 rounded-3xl shadow-2xl p-6 sm:p-10 transition-all duration-300">
+            
+            <!-- Informações da Questão e Progresso Dinâmico -->
+            <div class="flex justify-between items-center mb-6 pb-4 border-b border-slate-700/60">
+                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-blue-500/10 text-blue-400 border border-blue-500/20">
+                    <i class="fa-solid fa-bookmark mr-1.5"></i> Questão do Simulado
+                </span>
+                <div class="text-xs font-semibold text-slate-400 bg-slate-900/50 px-3 py-1 rounded-lg border border-slate-700">
+                    Progresso: <span class="text-blue-400 font-bold">{{ progresso }}</span>
+                </div>
+            </div>
+
+            <!-- Exibição de Erro caso não selecione alternativa -->
+            {% if erro %}
+            <div class="mb-4 bg-red-500/10 border border-red-500/30 text-red-400 text-xs p-3 rounded-xl">
+                {{ erro }}
+            </div>
+            {% endif %}
+
+            <!-- Enunciado com formatação tratada por JavaScript -->
+            <div class="mb-8">
+                <div id="enunciado-texto" class="text-slate-200 text-sm sm:text-base leading-relaxed text-justify font-normal bg-slate-900/40 p-5 sm:p-6 rounded-2xl border border-slate-700/60 shadow-inner space-y-3">
+                    {{ questao.enunciado }}
+                </div>
+            </div>
+
+            <!-- SE A QUESTÃO NÃO FOI RESPONDIDA AINDA -->
+            {% if not respondido %}
+            <form method="POST" class="space-y-3 mb-8">
+                {% csrf_token %}
+                
+                {% if questao.alternativa_c %}
+                    <div class="space-y-3">
+                        <label class="flex items-start space-x-3 p-3.5 rounded-xl bg-slate-900/40 border border-slate-700/60 hover:border-blue-500 cursor-pointer transition-all">
+                            <input type="radio" name="alternativa" value="A" class="mt-1 accent-blue-600" required>
+                            <span class="text-sm text-slate-200">A) {{ questao.alternativa_a }}</span>
+                        </label>
+                        <label class="flex items-start space-x-3 p-3.5 rounded-xl bg-slate-900/40 border border-slate-700/60 hover:border-blue-500 cursor-pointer transition-all">
+                            <input type="radio" name="alternativa" value="B" class="mt-1 accent-blue-600">
+                            <span class="text-sm text-slate-200">B) {{ questao.alternativa_b }}</span>
+                        </label>
+                        <label class="flex items-start space-x-3 p-3.5 rounded-xl bg-slate-900/40 border border-slate-700/60 hover:border-blue-500 cursor-pointer transition-all">
+                            <input type="radio" name="alternativa" value="C" class="mt-1 accent-blue-600">
+                            <span class="text-sm text-slate-200">C) {{ questao.alternativa_c }}</span>
+                        </label>
+                        {% if questao.alternativa_d %}
+                        <label class="flex items-start space-x-3 p-3.5 rounded-xl bg-slate-900/40 border border-slate-700/60 hover:border-blue-500 cursor-pointer transition-all">
+                            <input type="radio" name="alternativa" value="D" class="mt-1 accent-blue-600">
+                            <span class="text-sm text-slate-200">D) {{ questao.alternativa_d }}</span>
+                        </label>
+                        {% endif %}
+                        {% if questao.alternativa_e %}
+                        <label class="flex items-start space-x-3 p-3.5 rounded-xl bg-slate-900/40 border border-slate-700/60 hover:border-blue-500 cursor-pointer transition-all">
+                            <input type="radio" name="alternativa" value="E" class="mt-1 accent-blue-600">
+                            <span class="text-sm text-slate-200">E) {{ questao.alternativa_e }}</span>
+                        </label>
+                        {% endif %}
+                    </div>
+                {% else %}
+                    <label class="group flex items-center p-4 rounded-2xl bg-slate-900/40 border border-slate-700/60 hover:border-blue-500 hover:bg-slate-900/80 cursor-pointer transition-all duration-200 shadow-sm">
+                        <input type="radio" name="alternativa" value="Certo" class="w-4 h-4 text-blue-600 bg-slate-900 border-slate-600 focus:ring-blue-500 focus:ring-2" required>
+                        <span class="ml-3 text-sm sm:text-base font-medium text-slate-300 group-hover:text-white transition-colors">Certo</span>
+                    </label>
+
+                    <label class="group flex items-center p-4 rounded-2xl bg-slate-900/40 border border-slate-700/60 hover:border-blue-500 hover:bg-slate-900/80 cursor-pointer transition-all duration-200 shadow-sm">
+                        <input type="radio" name="alternativa" value="Errado" class="w-4 h-4 text-blue-600 bg-slate-900 border-slate-600 focus:ring-blue-500 focus:ring-2">
+                        <span class="ml-3 text-sm sm:text-base font-medium text-slate-300 group-hover:text-white transition-colors">Errado</span>
+                    </label>
+                {% endif %}
+
+                <!-- Botões de Ação na Tela de Resposta -->
+                <div class="pt-4 flex flex-wrap items-center gap-3">
+                    <a href="{% url 'questao_anterior' %}" class="px-6 py-3.5 bg-slate-700 hover:bg-slate-600 text-white font-semibold text-sm rounded-xl transition-all duration-200 flex items-center space-x-2">
+                        <i class="fa-solid fa-arrow-left text-xs"></i>
+                        <span>Questão Anterior</span>
+                    </a>
+
+                    <button type="submit" class="flex-grow sm:flex-grow-0 px-8 py-3.5 bg-blue-600 hover:bg-blue-500 text-white font-bold text-sm rounded-xl shadow-lg shadow-blue-600/30 transition-all duration-200 flex items-center justify-center space-x-2">
+                        <span>Responder</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+            </form>
+
+            <!-- SE A QUESTÃO JÁ FOI RESPONDIDA -->
+            {% else %}
+            <div class="space-y-6 mb-8">
+                {% if acertou %}
+                <div class="p-4 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 flex items-center space-x-3">
+                    <i class="fa-solid fa-circle-check text-xl"></i>
+                    <div>
+                        <p class="font-bold">Parabéns! Você acertou.</p>
+                        <p class="text-xs text-slate-300">Sua resposta foi: <strong>{{ escolha }}</strong></p>
+                    </div>
+                </div>
+                {% else %}
+                <div class="p-4 rounded-2xl bg-red-500/10 border border-red-500/30 text-red-400 flex items-center space-x-3">
+                    <i class="fa-solid fa-circle-xmark text-xl"></i>
+                    <div>
+                        <p class="font-bold">Você errou.</p>
+                        <p class="text-xs text-slate-300">Sua resposta: <strong>{{ escolha }}</strong> | Gabarito oficial: <strong class="text-emerald-400">{{ questao.gabarito }}</strong></p>
+                    </div>
+                </div>
+                {% endif %}
+
+                <div class="p-6 rounded-2xl bg-slate-900/60 border border-slate-700/80 shadow-inner">
+                    <div class="flex items-center space-x-2 mb-3 text-blue-400 font-semibold text-sm">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                        <span>Comentário do Professor</span>
+                    </div>
+                    <p class="text-slate-300 text-sm leading-relaxed whitespace-pre-line text-justify">
+                        {% if questao.comentario %}
+                            {{ questao.comentario }}
+                        {% else %}
+                            <span class="italic text-slate-500">Não há comentário cadastrado para esta questão.</span>
+                        {% endif %}
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-3">
+                    <a href="{% url 'questao_anterior' %}" class="px-6 py-3.5 bg-slate-700 hover:bg-slate-600 text-white font-semibold text-sm rounded-xl transition-all duration-200 flex items-center space-x-2">
+                        <i class="fa-solid fa-arrow-left text-xs"></i>
+                        <span>Questão Anterior</span>
+                    </a>
+
+                    <a href="{% url 'proxima_questao' %}" class="flex-grow sm:flex-grow-0 inline-flex items-center justify-center px-8 py-3.5 bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm rounded-xl shadow-lg shadow-blue-600/30 transition-all duration-200 space-x-2">
+                        <span>Próxima Questão</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+            </div>
+            {% endif %}
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full text-center py-4 text-xs text-slate-500 border-t border-slate-800">
+        Sistema de Alta Performance para Concursos &bull; Dataprev
+    </footer>
+
+    <!-- Elemento de Áudio Interno com carregamento agressivo em cache (preload auto) -->
+    <audio id="study-audio" preload="auto" loop>
+        <source src="{% static 'audio/lofi_foco.mp3' %}" type="audio/mp3">
+    </audio>
+
+    <!-- Script JavaScript Otimizado para Transição Instantânea -->
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const el = document.getElementById("enunciado-texto");
+            if (el) {
+                let texto = el.innerHTML;
+                texto = texto.replace(/[\r\n]+/g, " ");
+                texto = texto.replace(/\s+/g, " ");
+                texto = texto.replace(/([^\w])([A-E]\))/g, "$1<br><br>$2");
+                texto = texto.replace(/(\s\([A-E]\)\s)/g, "<br><br>$1");
+                el.innerHTML = texto;
+            }
+
+            const audio = document.getElementById('study-audio');
+            const playPauseIcon = document.getElementById('play-pause-icon');
+            const musicText = document.getElementById('music-text');
+            const musicIcon = document.getElementById('music-icon');
+            
+            let isPlaying = localStorage.getItem('lofi_playing') === 'true';
+            let savedTime = parseFloat(localStorage.getItem('lofi_time') || '0');
+
+            if (isPlaying) {
+                audio.currentTime = savedTime;
+                audio.play().then(() => {
+                    playPauseIcon.className = "fa-solid fa-pause";
+                    musicText.innerText = "Pausar";
+                    musicIcon.classList.remove("text-blue-400");
+                    musicIcon.classList.add("text-green-400");
+                }).catch(e => {
+                    isPlaying = false;
+                    localStorage.setItem('lofi_playing', 'false');
+                });
+            }
+
+            // Atualiza o tempo do áudio milissegundo a milissegundo no cache do navegador
+            audio.addEventListener('timeupdate', () => {
+                if (!audio.paused) {
+                    localStorage.setItem('lofi_time', audio.currentTime);
+                }
+            });
+        });
+
+        function toggleMusic() {
+            const audio = document.getElementById('study-audio');
+            const playPauseIcon = document.getElementById('play-pause-icon');
+            const musicText = document.getElementById('music-text');
+            const musicIcon = document.getElementById('music-icon');
+
+            if (audio.paused) {
+                audio.play().then(() => {
+                    playPauseIcon.className = "fa-solid fa-pause";
+                    musicText.innerText = "Pausar";
+                    musicIcon.classList.remove("text-blue-400");
+                    musicIcon.classList.add("text-green-400");
+                    localStorage.setItem('lofi_playing', 'true');
+                }).catch(error => {
+                    console.log("Erro ao reproduzir áudio:", error);
+                });
+            } else {
+                audio.pause();
+                playPauseIcon.className = "fa-solid fa-play";
+                musicText.innerText = "Tocar";
+                musicIcon.classList.remove("text-green-400");
+                musicIcon.classList.add("text-blue-400");
+                localStorage.setItem('lofi_playing', 'false');
+            }
+        }
+    </script>
+</body>
+</html>
